@@ -1961,6 +1961,8 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `README.md` | names | `.infra/run.mjs` |
 | `README.md` | names | `.infra/tools/repo-map.mjs` |
 | `README.md` | names | `audit.json` |
+| `README.md` | names | `catalogue/papers.json` |
+| `README.md` | names | `docs/schema-survey-second/SURVEY.md` |
 | `README.md` | names | `domains/D1.md` |
 | `README.md` | names | `domains/D9.md` |
 | `README.md` | names | `infra.json` |
@@ -1984,10 +1986,13 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `README.md` | names | `mapfill/predicates.js` |
 | `README.md` | names | `mapfill/README.md` |
 | `README.md` | names | `repo-map-manifest.json` |
-| `README.md` | names | `reports/AUDIT.md` |
+| `README.md` | names | `reports/CATALOGUE.md` |
+| `README.md` | names | `reports/FILL-REVIEW.md` |
 | `README.md` | names | `reports/FORMAL-QUEUE.md` |
-| `README.md` | names | `reports/MATHMAP.md` |
+| `README.md` | names | `reports/LANDED-REVIEW.md` |
 | `README.md` | names | `reports/MISALIGN.md` |
+| `README.md` | names | `reports/SECOND-READING.md` |
+| `README.md` | names | `reports/STRICT-READING.md` |
 | `README.md` | names | `scripts/build.mjs` |
 | `README.md` | names | `scripts/check-all.mjs` |
 | `README.md` | names | `scripts/compose.mjs` |
@@ -2803,6 +2808,8 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `scripts/build.mjs` | names | `.infra/run.mjs` |
 | `scripts/build.mjs` | names | `.infra/tools/repo-map.mjs` |
 | `scripts/build.mjs` | names | `audit.json` |
+| `scripts/build.mjs` | names | `catalogue/papers.json` |
+| `scripts/build.mjs` | names | `docs/schema-survey-second/SURVEY.md` |
 | `scripts/build.mjs` | names | `domains/D1.md` |
 | `scripts/build.mjs` | names | `infra.json` |
 | `scripts/build.mjs` | names | `infra.lock.json` |
@@ -2828,9 +2835,12 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `scripts/build.mjs` | names | `README.md` |
 | `scripts/build.mjs` | names | `repo-map-manifest.json` |
 | `scripts/build.mjs` | names | `reports/AUDIT.md` |
+| `scripts/build.mjs` | names | `reports/CATALOGUE.md` |
+| `scripts/build.mjs` | names | `reports/FILL-REVIEW.md` |
 | `scripts/build.mjs` | names | `reports/FORMAL-QUEUE.md` |
-| `scripts/build.mjs` | names | `reports/MATHMAP.md` |
+| `scripts/build.mjs` | names | `reports/LANDED-REVIEW.md` |
 | `scripts/build.mjs` | names | `reports/MISALIGN.md` |
+| `scripts/build.mjs` | names | `reports/SECOND-READING.md` |
 | `scripts/build.mjs` | names | `reports/STRICT-READING.md` |
 | `scripts/build.mjs` | names | `scripts/check-all.mjs` |
 | `scripts/build.mjs` | names | `scripts/compose.mjs` |
