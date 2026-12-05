@@ -1,0 +1,546 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Android base function row",
+  "description": "Presence is a source or artifact claim at the recorded scope. Resolve SKU and product separately. Missing or incomplete evidence is unknown. An absence requires affirmative evidence at an explicit scope. A works claim requires independent dated secondary evidence tagged to the release. The worked files wrap this row schema in their derivation input and inventory.",
+  "type": "object",
+  "$ref": "#/$defs/row",
+  "$defs": {
+    "row": {
+      "type": "object",
+      "properties": {
+        "device": {
+          "type": "string",
+          "minLength": 1
+        },
+        "base": {
+          "$ref": "#/$defs/base"
+        },
+        "function": {
+          "type": "string",
+          "pattern": "^BF-\\d{2,}$"
+        },
+        "components": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/component"
+          }
+        },
+        "present": {
+          "enum": [
+            "present",
+            "absent",
+            "unknown"
+          ]
+        },
+        "presentEvidence": {
+          "$ref": "#/$defs/presentEvidence"
+        },
+        "works": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/works"
+          }
+        },
+        "d9": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^D9-X\\d{2,}$"
+          },
+          "uniqueItems": true
+        },
+        "note": {
+          "type": "string"
+        },
+        "verdict": {
+          "enum": [
+            "CONFIRMED",
+            "MARGINAL",
+            "PLAUSIBLE",
+            "NEEDS REFINEMENT",
+            "DEAD",
+            "UNVERIFIED"
+          ]
+        }
+      },
+      "required": [
+        "device",
+        "base",
+        "function",
+        "components",
+        "present",
+        "presentEvidence",
+        "works",
+        "d9",
+        "note",
+        "verdict"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "present": {
+                "enum": [
+                  "present",
+                  "absent"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "components": {
+                "minItems": 1
+              },
+              "presentEvidence": {
+                "properties": {
+                  "label": {
+                    "enum": [
+                      "READ",
+                      "INFERRED"
+                    ]
+                  },
+                  "rules": {
+                    "minItems": 1
+                  },
+                  "scope": {
+                    "minItems": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "present": {
+                "const": "absent"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "note": {
+                "minLength": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "base": {
+      "type": "object",
+      "properties": {
+        "project": {
+          "type": "string",
+          "minLength": 1
+        },
+        "branch": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "aospTag": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "manifest": {
+          "type": "object",
+          "properties": {
+            "repo": {
+              "type": "string",
+              "minLength": 1
+            },
+            "commit": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{40}$"
+            }
+          },
+          "required": [
+            "repo",
+            "commit"
+          ],
+          "additionalProperties": false
+        },
+        "artifact": {
+          "$ref": "#/$defs/artifact"
+        },
+        "configuration": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "project",
+        "branch",
+        "aospTag"
+      ],
+      "additionalProperties": false
+    },
+    "component": {
+      "type": "object",
+      "properties": {
+        "repo": {
+          "type": "string",
+          "minLength": 1
+        },
+        "commit": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{40}$"
+        },
+        "artifact": {
+          "$ref": "#/$defs/artifact"
+        },
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "kind": {
+          "enum": [
+            "makefile",
+            "manifest",
+            "HAL",
+            "overlay",
+            "blob inventory",
+            "blob path",
+            "kernel config",
+            "compiled metadata",
+            "documentation",
+            "other"
+          ]
+        },
+        "licence": {
+          "type": "string",
+          "minLength": 1,
+          "description": "SPDX expression, a verified LicenseRef, proprietary: path and hash only, or unknown."
+        },
+        "matches": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/match"
+          }
+        },
+        "digestStatus": {
+          "enum": [
+            "computed",
+            "unknown"
+          ]
+        }
+      },
+      "required": [
+        "path",
+        "kind",
+        "licence",
+        "matches"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "oneOf": [
+            {
+              "required": [
+                "repo",
+                "commit"
+              ],
+              "not": {
+                "required": [
+                  "artifact"
+                ]
+              }
+            },
+            {
+              "required": [
+                "artifact"
+              ],
+              "not": {
+                "anyOf": [
+                  {
+                    "required": [
+                      "repo"
+                    ]
+                  },
+                  {
+                    "required": [
+                      "commit"
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "if": {
+            "not": {
+              "required": [
+                "sha256"
+              ]
+            }
+          },
+          "then": {
+            "required": [
+              "digestStatus"
+            ],
+            "properties": {
+              "digestStatus": {
+                "const": "unknown"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "blob path"
+              }
+            }
+          },
+          "then": {
+            "not": {
+              "required": [
+                "sha256"
+              ]
+            },
+            "properties": {
+              "licence": {
+                "const": "proprietary: path and hash only"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "artifact": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "enum": [
+            "stock-firmware",
+            "factory-image",
+            "OTA",
+            "GSI",
+            "build-output",
+            "other"
+          ]
+        },
+        "release": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      },
+      "required": [
+        "kind",
+        "release",
+        "url"
+      ],
+      "additionalProperties": false
+    },
+    "match": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "value": {
+          "type": "string",
+          "minLength": 1
+        },
+        "line": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "qualifier": {
+          "type": "string",
+          "minLength": 1
+        },
+        "listedBlob": {
+          "$ref": "#/$defs/listedBlob"
+        }
+      },
+      "required": [
+        "type",
+        "value"
+      ],
+      "additionalProperties": false
+    },
+    "listedBlob": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "destination": {
+          "type": "string",
+          "minLength": 1
+        },
+        "declaredDigest": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "properties": {
+                "algorithm": {
+                  "enum": [
+                    "SHA-1"
+                  ]
+                },
+                "value": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{40}$"
+                }
+              },
+              "required": [
+                "algorithm",
+                "value"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "algorithm": {
+                  "enum": [
+                    "SHA-256"
+                  ]
+                },
+                "value": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                }
+              },
+              "required": [
+                "algorithm",
+                "value"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "licence": {
+          "enum": [
+            "proprietary: path and hash only"
+          ]
+        }
+      },
+      "required": [
+        "path",
+        "destination",
+        "declaredDigest",
+        "licence"
+      ],
+      "additionalProperties": false
+    },
+    "works": {
+      "type": "object",
+      "properties": {
+        "claim": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://"
+        },
+        "date": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "evidence": {
+          "enum": [
+            "secondary"
+          ]
+        },
+        "release": {
+          "type": "string",
+          "minLength": 1
+        },
+        "result": {
+          "enum": [
+            "works",
+            "fails",
+            "mixed",
+            "other"
+          ]
+        }
+      },
+      "required": [
+        "claim",
+        "source",
+        "date",
+        "evidence",
+        "release"
+      ],
+      "additionalProperties": false
+    },
+    "presentEvidence": {
+      "type": "object",
+      "properties": {
+        "label": {
+          "enum": [
+            "READ",
+            "INFERRED",
+            "UNKNOWN"
+          ]
+        },
+        "rules": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "scope": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "partialRules": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "label",
+        "rules",
+        "scope",
+        "partialRules"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

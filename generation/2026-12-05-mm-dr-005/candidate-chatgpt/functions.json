@@ -1,0 +1,1607 @@
+{
+  "evidence": "GENERATED",
+  "addability": {
+    "soft": "A supported app, root path or module can add or configure this with lower-layer prerequisites in place.",
+    "build": "An integrated build or build artifact is needed when the mechanism is absent.",
+    "no": "Device hardware, bootloader, firmware or hardware-specific glue is required. This is not a claim that the silicon is unsupported."
+  },
+  "seedReview": [
+    {
+      "id": "BF-01",
+      "action": "split",
+      "result": [
+        "BF-01",
+        "BF-50",
+        "BF-51",
+        "BF-77"
+      ],
+      "reason": "Radio, shared IMS and two transport-specific integrations are independently evidenced.",
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-02",
+      "action": "rename",
+      "result": [
+        "BF-02"
+      ],
+      "reason": "Scope capture and modes to separately advertised features.",
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-03",
+      "action": "keep",
+      "result": [
+        "BF-03"
+      ],
+      "reason": "Treat radio and transport as bounded integration, with codec and profile observations separate.",
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-04",
+      "action": "split",
+      "result": [
+        "BF-04",
+        "BF-52",
+        "BF-53"
+      ],
+      "reason": "Installed services, push reachability and an externally computed integrity verdict have separate owners.",
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-05",
+      "action": "split",
+      "result": [
+        "BF-05",
+        "BF-54"
+      ],
+      "reason": "NFC hardware integration and payment acceptance have separate conditions.",
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-06",
+      "action": "rename",
+      "result": [
+        "BF-06"
+      ],
+      "reason": "Keep control facilities; measure standby and endurance as outcomes.",
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-07",
+      "action": "split",
+      "result": [
+        "BF-07",
+        "BF-55",
+        "BF-56"
+      ],
+      "reason": "Switch, biometric reader and IR emitter have unrelated implementations.",
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-10",
+      "action": "keep",
+      "result": [
+        "BF-10"
+      ],
+      "reason": "Track framework maintenance independently of declared patch metadata.",
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-11",
+      "action": "keep",
+      "result": [
+        "BF-11"
+      ],
+      "reason": "Backports and kernel version are separate evidence.",
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-12",
+      "action": "keep",
+      "result": [
+        "BF-12"
+      ],
+      "reason": "Separate vendor and firmware references inside the row.",
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-13",
+      "action": "keep",
+      "result": [
+        "BF-13"
+      ],
+      "reason": "Owner-key enrollment requires explicit device bootloader evidence.",
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-14",
+      "action": "keep",
+      "result": [
+        "BF-14"
+      ],
+      "reason": "A device product can support several build variants.",
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-15",
+      "action": "split",
+      "result": [
+        "BF-15",
+        "BF-57",
+        "BF-58",
+        "BF-68"
+      ],
+      "reason": "Unlock-state transition, reboot, USB policy and disk key availability have different controls.",
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-16",
+      "action": "rename",
+      "result": [
+        "BF-16"
+      ],
+      "reason": "Configurable endpoints and defaults give a bounded claim that can be checked.",
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-17",
+      "action": "rename",
+      "result": [
+        "BF-17"
+      ],
+      "reason": "Distinguish producing and reading audit records from the D9 append contract.",
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-20",
+      "action": "split",
+      "result": [
+        "BF-20",
+        "BF-59"
+      ],
+      "reason": "Superuser and privileged placement confer different authority.",
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-21",
+      "action": "keep",
+      "result": [
+        "BF-21"
+      ],
+      "reason": "Name the kernel or platform enforcement scope for each per-app mechanism.",
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-22",
+      "action": "split",
+      "result": [
+        "BF-22",
+        "BF-60",
+        "BF-61"
+      ],
+      "reason": "Permission and app-op changes, suspension and process termination have distinct effects.",
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-23",
+      "action": "keep",
+      "result": [
+        "BF-23"
+      ],
+      "reason": "Track scheduling, profile type and quotas at the base configuration.",
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-24",
+      "action": "keep",
+      "result": [
+        "BF-24"
+      ],
+      "reason": "Each sensor path and identity needs scoped evidence.",
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-25",
+      "action": "keep",
+      "result": [
+        "BF-25"
+      ],
+      "reason": "App dispatch, indexing and caller authorization are distinct evidence points.",
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-26",
+      "action": "split",
+      "result": [
+        "BF-26",
+        "BF-62"
+      ],
+      "reason": "Accessibility semantics and screen pixels have separate APIs and grants.",
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-27",
+      "action": "split",
+      "result": [
+        "BF-27",
+        "BF-63"
+      ],
+      "reason": "Charge actuator and data-partner reporting can vary independently.",
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-28",
+      "action": "keep",
+      "result": [
+        "BF-28"
+      ],
+      "reason": "Backed key handling does not imply the exact D9 approval protocol.",
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-29",
+      "action": "keep",
+      "result": [
+        "BF-29"
+      ],
+      "reason": "The port controller bounds role transitions.",
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-30",
+      "action": "keep",
+      "result": [
+        "BF-30"
+      ],
+      "reason": "Source-build customization differs from the availability of a reproducible environment.",
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-31",
+      "action": "keep",
+      "result": [
+        "BF-31"
+      ],
+      "reason": "Buildability also depends on obtainable inputs.",
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-32",
+      "action": "keep",
+      "result": [
+        "BF-32"
+      ],
+      "reason": "Require independent output comparison for reproducibility.",
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-33",
+      "action": "split",
+      "result": [
+        "BF-33",
+        "BF-75"
+      ],
+      "reason": "Slot configuration is source-readable. Observable fallback requires bootloader and updater behavior.",
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-34",
+      "action": "split",
+      "result": [
+        "BF-34",
+        "BF-64",
+        "BF-76"
+      ],
+      "reason": "Protected guests, ordinary guests and userspace packaging have different evidence thresholds.",
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-35",
+      "action": "keep",
+      "result": [
+        "BF-35"
+      ],
+      "reason": "An owner-operated channel depends on keys and an accepted installation path.",
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-40",
+      "action": "rename",
+      "result": [
+        "BF-40"
+      ],
+      "reason": "Track dated support intent and releases at a named scope.",
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-41",
+      "action": "rename",
+      "result": [
+        "BF-41"
+      ],
+      "reason": "A common image can be checked at defined image-device seams.",
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-42",
+      "action": "split",
+      "result": [
+        "BF-42",
+        "BF-86"
+      ],
+      "reason": "Installer access and enforcement policy can change independently.",
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-43",
+      "action": "rename",
+      "result": [
+        "BF-43"
+      ],
+      "reason": "Use preflight documentation and distinguish live state.",
+      "evidence": "GENERATED"
+    }
+  ],
+  "functions": [
+    {
+      "id": "BF-01",
+      "name": "Cellular calls, SMS and packet data",
+      "kind": "capability",
+      "layers": [
+        "firmware",
+        "vendor",
+        "framework"
+      ],
+      "addability": "no",
+      "scope": "Radio and core telephony integration. Carrier access and emergency calling have separate operational prerequisites.",
+      "d9": [],
+      "relatedD9": [
+        "D9-X01"
+      ],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-02",
+      "name": "Camera capture and advertised camera modes",
+      "kind": "capability",
+      "layers": [
+        "kernel",
+        "vendor",
+        "framework"
+      ],
+      "addability": "no",
+      "scope": "An advertised front, RAW or concurrent mode is scoped to its own feature declaration.",
+      "d9": [],
+      "relatedD9": [
+        "D9-X03"
+      ],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-03",
+      "name": "Bluetooth radio and audio transport",
+      "kind": "capability",
+      "layers": [
+        "firmware",
+        "kernel",
+        "vendor",
+        "mainline"
+      ],
+      "addability": "no",
+      "scope": "Profiles, codec negotiation and headset interoperability require separate observations.",
+      "d9": [],
+      "relatedD9": [
+        "D9-X01",
+        "D9-X03"
+      ],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-04",
+      "name": "Privileged app service distribution",
+      "kind": "capability",
+      "layers": [
+        "framework",
+        "services"
+      ],
+      "addability": "soft",
+      "scope": "Requires the base to provide the permissions and trust hooks those services need.",
+      "d9": [],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-05",
+      "name": "NFC radio and tag interaction",
+      "kind": "capability",
+      "layers": [
+        "firmware",
+        "kernel",
+        "vendor",
+        "mainline"
+      ],
+      "addability": "no",
+      "scope": "Basic NFC support says nothing about financial certification.",
+      "d9": [],
+      "relatedD9": [
+        "D9-X01",
+        "D9-X03"
+      ],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-06",
+      "name": "Standby and power management facilities",
+      "kind": "capability",
+      "layers": [
+        "firmware",
+        "kernel",
+        "vendor",
+        "framework"
+      ],
+      "addability": "build",
+      "scope": "Build configuration can show power controls. Battery endurance is a measurement.",
+      "d9": [],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-07",
+      "name": "Device hardware switch integration",
+      "kind": "capability",
+      "layers": [
+        "kernel",
+        "vendor",
+        "framework",
+        "services"
+      ],
+      "addability": "no",
+      "scope": "A source-level input/key handler requires the physical switch and event delivery.",
+      "d9": [],
+      "relatedD9": [
+        "D9-X03"
+      ],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-10",
+      "name": "Framework security maintenance",
+      "kind": "capability",
+      "layers": [
+        "framework",
+        "build"
+      ],
+      "addability": "build",
+      "scope": "Patch level is a declaration. Coverage needs patch or bulletin evidence.",
+      "d9": [],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-11",
+      "name": "Kernel security maintenance",
+      "kind": "capability",
+      "layers": [
+        "kernel",
+        "build"
+      ],
+      "addability": "build",
+      "scope": "Kernel version and actual backports are separate claims.",
+      "d9": [],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-12",
+      "name": "Vendor and firmware security maintenance",
+      "kind": "capability",
+      "layers": [
+        "firmware",
+        "vendor",
+        "build"
+      ],
+      "addability": "no",
+      "scope": "A firmware provenance or patch-level string is not a patch audit.",
+      "d9": [],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-13",
+      "name": "Locked verified boot with an owner-selected trust root",
+      "kind": "capability",
+      "layers": [
+        "firmware",
+        "build"
+      ],
+      "addability": "no",
+      "scope": "Image-signing configuration does not establish bootloader support for enrollment and relock.",
+      "d9": [],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-14",
+      "name": "Production user build with debug access restricted",
+      "kind": "capability",
+      "layers": [
+        "build",
+        "framework"
+      ],
+      "addability": "build",
+      "scope": "The selected build variant and resulting debug state need evidence from the build.",
+      "d9": [],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-15",
+      "name": "Lockdown action",
+      "kind": "operation",
+      "layers": [
+        "framework",
+        "services"
+      ],
+      "addability": "build",
+      "scope": "Temporarily excluding weak unlock methods needs a dedicated D9 operation.",
+      "d9": [],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-16",
+      "name": "Endpoint configuration and outbound service defaults",
+      "kind": "capability",
+      "layers": [
+        "framework",
+        "services",
+        "root"
+      ],
+      "addability": "soft",
+      "scope": "Enumerate specific endpoints and setters. Universal absence of outbound traffic needs wider evidence.",
+      "d9": [],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-17",
+      "name": "Security audit recording and retrieval",
+      "kind": "operation",
+      "layers": [
+        "framework",
+        "services"
+      ],
+      "addability": "build",
+      "scope": "Platform logging does not establish authentication, append-only retention or complete coverage.",
+      "d9": [
+        "D9-X21"
+      ],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-20",
+      "name": "User-installed superuser mediation",
+      "kind": "capability",
+      "layers": [
+        "firmware",
+        "kernel",
+        "root"
+      ],
+      "addability": "soft",
+      "scope": "Requires a boot path that permits the change and a compatible mediation mechanism.",
+      "d9": [],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-21",
+      "name": "Per-app network policy",
+      "kind": "operation",
+      "layers": [
+        "kernel",
+        "mainline",
+        "framework",
+        "root"
+      ],
+      "addability": "soft",
+      "scope": "Kernel UID rules cover specific paths and identities. D9 isolation or revocation may cover more.",
+      "d9": [
+        "D9-X04",
+        "D9-X06",
+        "D9-X24"
+      ],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-22",
+      "name": "Permission and app-op management",
+      "kind": "operation",
+      "layers": [
+        "framework",
+        "services",
+        "root"
+      ],
+      "addability": "soft",
+      "scope": "Authority, timing, exported handles and complete generation revocation are distinct.",
+      "d9": [
+        "D9-X05",
+        "D9-X06",
+        "D9-X12",
+        "D9-X24"
+      ],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-23",
+      "name": "Concurrent users or profiles",
+      "kind": "capability",
+      "layers": [
+        "framework",
+        "services"
+      ],
+      "addability": "build",
+      "scope": "Mutable quota within an existing platform ceiling is a separate soft adjustment.",
+      "d9": [],
+      "relatedD9": [
+        "D9-X04"
+      ],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-24",
+      "name": "Per-app sensor policy",
+      "kind": "operation",
+      "layers": [
+        "framework",
+        "vendor",
+        "services"
+      ],
+      "addability": "soft",
+      "scope": "Enforcement varies by sensor path and identity. Capture and policy are distinct operations.",
+      "d9": [
+        "D9-X03",
+        "D9-X06",
+        "D9-X24"
+      ],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-25",
+      "name": "AppFunctions dispatch",
+      "kind": "operation",
+      "layers": [
+        "framework",
+        "services"
+      ],
+      "addability": "build",
+      "scope": "Requires installed infrastructure, enabled controls and an authorized caller. Root can enable or use existing mechanisms.",
+      "d9": [
+        "D9-X27"
+      ],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-26",
+      "name": "Accessibility tree inspection",
+      "kind": "operation",
+      "layers": [
+        "framework",
+        "services"
+      ],
+      "addability": "soft",
+      "scope": "Semantic read is limited by app exposure and grant. New D9 contract should model the accessibility-specific source.",
+      "d9": [
+        "D9-X03"
+      ],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-27",
+      "name": "Battery charge limiting control",
+      "kind": "operation",
+      "layers": [
+        "kernel",
+        "vendor",
+        "services"
+      ],
+      "addability": "soft",
+      "scope": "Soft only with a compatible actuator and authority. Model threshold, toggle and charge mode separately in a future D9 contract.",
+      "d9": [],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-28",
+      "name": "Hardware-backed signing",
+      "kind": "operation",
+      "layers": [
+        "firmware",
+        "vendor",
+        "framework"
+      ],
+      "addability": "no",
+      "scope": "KeyMint/StrongBox declarations and attestation or end-to-end approval guarantees are separate.",
+      "d9": [
+        "D9-X19",
+        "D9-X20"
+      ],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-29",
+      "name": "USB port role control",
+      "kind": "operation",
+      "layers": [
+        "kernel",
+        "vendor",
+        "framework"
+      ],
+      "addability": "no",
+      "scope": "Host/device and power roles depend on controller, partner and policy. Add a dedicated D9 role-transition operation.",
+      "d9": [],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-30",
+      "name": "Framework replacement and customization",
+      "kind": "capability",
+      "layers": [
+        "framework",
+        "build"
+      ],
+      "addability": "build",
+      "scope": "Source availability and control over the flashed build are separate prerequisites.",
+      "d9": [],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-31",
+      "name": "Independent Android source build",
+      "kind": "capability",
+      "layers": [
+        "build",
+        "vendor",
+        "firmware"
+      ],
+      "addability": "build",
+      "scope": "D9 realization is analogous only. Local builds require sources, tools and obtainable required inputs.",
+      "d9": [],
+      "relatedD9": [
+        "D9-X30"
+      ],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-32",
+      "name": "Reproducible build outputs",
+      "kind": "capability",
+      "layers": [
+        "build"
+      ],
+      "addability": "build",
+      "scope": "Pinned inputs help, but reproducibility is a two-build verification claim.",
+      "d9": [],
+      "relatedD9": [
+        "D9-X31",
+        "D9-X34"
+      ],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-33",
+      "name": "A/B update slot fallback",
+      "kind": "capability",
+      "layers": [
+        "firmware",
+        "build",
+        "services"
+      ],
+      "addability": "no",
+      "scope": "A/B OTA fallback is not an arbitrary standalone test boot and is distinct from verified-boot anti-rollback.",
+      "d9": [],
+      "relatedD9": [
+        "D9-X37"
+      ],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-34",
+      "name": "Protected virtualization",
+      "kind": "capability",
+      "layers": [
+        "firmware",
+        "kernel",
+        "vendor",
+        "mainline"
+      ],
+      "addability": "no",
+      "scope": "Protected guests need the platform hypervisor, firmware and guest stack. A virtualization package alone is insufficient.",
+      "d9": [],
+      "relatedD9": [
+        "D9-X04"
+      ],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-35",
+      "name": "Owner-operated OTA or sideload update channel",
+      "kind": "operation",
+      "layers": [
+        "firmware",
+        "build",
+        "services"
+      ],
+      "addability": "build",
+      "scope": "Needs trusted package signing and an accepted updater path. A D9 Android update contract should model authorization and rollback.",
+      "d9": [],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-40",
+      "name": "Published support horizon",
+      "kind": "capability",
+      "layers": [
+        "build",
+        "vendor",
+        "firmware"
+      ],
+      "addability": "build",
+      "scope": "Project lifecycle is dated evidence external to a device tree.",
+      "d9": [],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-41",
+      "name": "Common system image portability",
+      "kind": "capability",
+      "layers": [
+        "vendor",
+        "framework",
+        "build"
+      ],
+      "addability": "build",
+      "scope": "Assess a specific image against each device or VM compatibility contract.",
+      "d9": [],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-42",
+      "name": "Store-independent app installation",
+      "kind": "operation",
+      "layers": [
+        "framework",
+        "services"
+      ],
+      "addability": "soft",
+      "scope": "Capture installer grants, verifier rules and target release. Device policy and proposed D9 installation contract are separate.",
+      "d9": [],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-43",
+      "name": "Preflight visibility into wipes and anti-rollback",
+      "kind": "capability",
+      "layers": [
+        "firmware",
+        "build"
+      ],
+      "addability": "no",
+      "scope": "Device instructions can document irreversible costs. Live rollback index and state are outside the source tree.",
+      "d9": [],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-50",
+      "name": "IMS voice over LTE integration",
+      "kind": "capability",
+      "layers": [
+        "firmware",
+        "vendor",
+        "framework"
+      ],
+      "addability": "no",
+      "scope": "Require IMS plus transport-specific evidence to establish integration. Subscription provisioning stays unknown from source.",
+      "d9": [],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-51",
+      "name": "IMS Wi-Fi calling integration",
+      "kind": "capability",
+      "layers": [
+        "firmware",
+        "vendor",
+        "framework"
+      ],
+      "addability": "no",
+      "scope": "Require IMS plus voice-over-Wi-Fi integration evidence. An IMS app alone is shared plumbing.",
+      "d9": [],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-52",
+      "name": "Push messaging service",
+      "kind": "capability",
+      "layers": [
+        "framework",
+        "services"
+      ],
+      "addability": "soft",
+      "scope": "An app replacement may require app cooperation or compatible store services.",
+      "d9": [],
+      "relatedD9": [
+        "D9-X01"
+      ],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-53",
+      "name": "Remote integrity attestation verdict",
+      "kind": "operation",
+      "layers": [
+        "firmware",
+        "framework",
+        "services"
+      ],
+      "addability": "no",
+      "scope": "A remote verifier sets policy. Local boot state is one possible input.",
+      "d9": [
+        "D9-X20"
+      ],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-54",
+      "name": "Contactless payment",
+      "kind": "capability",
+      "layers": [
+        "vendor",
+        "framework",
+        "services"
+      ],
+      "addability": "soft",
+      "scope": "Uses NFC/HCE or secure element where present. Wallet acceptance, issuer and remote policy are additional constraints.",
+      "d9": [],
+      "relatedD9": [
+        "D9-X01",
+        "D9-X19"
+      ],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-55",
+      "name": "Fingerprint authentication",
+      "kind": "capability",
+      "layers": [
+        "firmware",
+        "kernel",
+        "vendor",
+        "framework"
+      ],
+      "addability": "no",
+      "scope": "Feature/HAL evidence does not establish enrollment or sensor reliability.",
+      "d9": [],
+      "relatedD9": [
+        "D9-X03",
+        "D9-X24"
+      ],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-56",
+      "name": "Consumer infrared transmission",
+      "kind": "capability",
+      "layers": [
+        "kernel",
+        "vendor",
+        "framework"
+      ],
+      "addability": "no",
+      "scope": "Requires an emitter and wired driver/HAL. An IR remote app depends on both.",
+      "d9": [],
+      "relatedD9": [
+        "D9-X01"
+      ],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-57",
+      "name": "Automatic reboot to pre-unlock state",
+      "kind": "operation",
+      "layers": [
+        "framework",
+        "services",
+        "root"
+      ],
+      "addability": "soft",
+      "scope": "A privileged timer can request reboot. Pre-unlock key availability is a separate contract.",
+      "d9": [],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-58",
+      "name": "USB data restriction while locked",
+      "kind": "operation",
+      "layers": [
+        "kernel",
+        "vendor",
+        "framework"
+      ],
+      "addability": "build",
+      "scope": "Requires a hardware or gadget policy enforcement point. An app-only preference does not establish restriction.",
+      "d9": [
+        "D9-X04",
+        "D9-X06"
+      ],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-59",
+      "name": "Installation as a platform privileged component",
+      "kind": "capability",
+      "layers": [
+        "framework",
+        "services",
+        "build"
+      ],
+      "addability": "build",
+      "scope": "Partition placement, signing and allowlists are separate axes.",
+      "d9": [],
+      "relatedD9": [
+        "D9-X05"
+      ],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-60",
+      "name": "Suspend and resume an app or principal",
+      "kind": "operation",
+      "layers": [
+        "framework",
+        "services",
+        "root"
+      ],
+      "addability": "soft",
+      "scope": "Package suspension scope is narrower than the generated D9 principal contracts. No Android binding in the old attachment.",
+      "d9": [
+        "D9-X42",
+        "D9-X43"
+      ],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-61",
+      "name": "Disable or terminate application instances",
+      "kind": "operation",
+      "layers": [
+        "kernel",
+        "framework",
+        "root"
+      ],
+      "addability": "soft",
+      "scope": "Force-stop, process kill and disable have distinct restarting/storage effects. No old binding.",
+      "d9": [
+        "D9-X44"
+      ],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-62",
+      "name": "Screen image capture",
+      "kind": "operation",
+      "layers": [
+        "framework",
+        "services"
+      ],
+      "addability": "soft",
+      "scope": "User-consent capture has secure-surface exclusions. Treat pixel capture separately from accessibility.",
+      "d9": [
+        "D9-X03"
+      ],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-63",
+      "name": "USB power-source and data-partner detection",
+      "kind": "capability",
+      "layers": [
+        "kernel",
+        "vendor",
+        "framework"
+      ],
+      "addability": "no",
+      "scope": "Presence of charging control does not establish reporting of a live data connection.",
+      "d9": [],
+      "relatedD9": [
+        "D9-X03"
+      ],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-64",
+      "name": "Unprotected VM support",
+      "kind": "capability",
+      "layers": [
+        "kernel",
+        "firmware",
+        "mainline"
+      ],
+      "addability": "build",
+      "scope": "Hypervisor/virtualization support and packaging are separate prereqs.",
+      "d9": [],
+      "relatedD9": [
+        "D9-X04"
+      ],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-65",
+      "name": "Wi-Fi connectivity and hotspot",
+      "kind": "capability",
+      "layers": [
+        "firmware",
+        "kernel",
+        "vendor",
+        "mainline"
+      ],
+      "addability": "no",
+      "scope": "Station support and AP/tethering support must be qualified separately.",
+      "d9": [],
+      "relatedD9": [
+        "D9-X01"
+      ],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-66",
+      "name": "GNSS location integration",
+      "kind": "capability",
+      "layers": [
+        "firmware",
+        "vendor",
+        "framework"
+      ],
+      "addability": "no",
+      "scope": "GNSS fix quality and privacy policy require separate evidence.",
+      "d9": [],
+      "relatedD9": [
+        "D9-X03"
+      ],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-67",
+      "name": "eSIM/eUICC support",
+      "kind": "capability",
+      "layers": [
+        "firmware",
+        "vendor",
+        "framework",
+        "services"
+      ],
+      "addability": "no",
+      "scope": "Advertising eUICC indicates platform integration. Download and carrier eligibility depend on external systems.",
+      "d9": [],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-68",
+      "name": "File-based encryption / pre-unlock key separation",
+      "kind": "capability",
+      "layers": [
+        "kernel",
+        "vendor",
+        "framework"
+      ],
+      "addability": "build",
+      "scope": "Build flags and fstab establish configuration only. User data migration and live key state need observation.",
+      "d9": [],
+      "relatedD9": [
+        "D9-X17",
+        "D9-X18"
+      ],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-69",
+      "name": "AVB image signing and verification configuration",
+      "kind": "capability",
+      "layers": [
+        "firmware",
+        "build"
+      ],
+      "addability": "build",
+      "scope": "Signing topology, rollback indexes and disabled flags must be read separately from the locked boot state.",
+      "d9": [],
+      "relatedD9": [
+        "D9-X20"
+      ],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-70",
+      "name": "Connectivity egress and IPC primitives",
+      "kind": "operation",
+      "layers": [
+        "kernel",
+        "mainline",
+        "framework"
+      ],
+      "addability": "build",
+      "scope": "Socket, IPC and delegated handles are primitive bindings. Exact labels and commit guards are D9 obligations.",
+      "d9": [
+        "D9-X01",
+        "D9-X13",
+        "D9-X27"
+      ],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-71",
+      "name": "Storage and resource primitives",
+      "kind": "operation",
+      "layers": [
+        "kernel",
+        "framework"
+      ],
+      "addability": "build",
+      "scope": "The kernel or provider models specific resources. Replica erasure and owner authorization are stronger contracts.",
+      "d9": [
+        "D9-X02",
+        "D9-X07",
+        "D9-X09",
+        "D9-X22",
+        "D9-X25",
+        "D9-X26"
+      ],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-72",
+      "name": "Execution and effect-handler primitives",
+      "kind": "operation",
+      "layers": [
+        "framework",
+        "services"
+      ],
+      "addability": "soft",
+      "scope": "Thread primitives cover part of spawn/join. Pure evaluation and general handler installation have no old Android binding.",
+      "d9": [
+        "D9-X08",
+        "D9-X14",
+        "D9-X15",
+        "D9-X16"
+      ],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-73",
+      "name": "Cryptographic opaque-key transforms and freshness",
+      "kind": "operation",
+      "layers": [
+        "firmware",
+        "vendor",
+        "framework"
+      ],
+      "addability": "build",
+      "scope": "Signatures, randomness and opaque keys are partial primitives. Exact approval semantics and replay registration are separate.",
+      "d9": [
+        "D9-X17",
+        "D9-X18",
+        "D9-X19",
+        "D9-X20",
+        "D9-X23"
+      ],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-74",
+      "name": "Label transitions and external effect checks",
+      "kind": "operation",
+      "layers": [
+        "framework",
+        "services"
+      ],
+      "addability": "build",
+      "scope": "D9 declassify/endorse and exact guarded commit require mechanisms beyond any isolated permission query.",
+      "d9": [
+        "D9-X10",
+        "D9-X11",
+        "D9-X24",
+        "D9-X40"
+      ],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-75",
+      "name": "A/B slot update configuration",
+      "kind": "capability",
+      "layers": [
+        "firmware",
+        "build",
+        "services"
+      ],
+      "addability": "build",
+      "scope": "Shows partition selection or Virtual A/B recipe. Fallback behavior belongs to BF-33.",
+      "d9": [],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-76",
+      "name": "Virtualization userspace packaging",
+      "kind": "capability",
+      "layers": [
+        "framework",
+        "mainline",
+        "build"
+      ],
+      "addability": "build",
+      "scope": "Shows an AVF product recipe. BF-34 and BF-64 require more evidence.",
+      "d9": [],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-77",
+      "name": "IMS platform integration",
+      "kind": "capability",
+      "layers": [
+        "firmware",
+        "vendor",
+        "framework"
+      ],
+      "addability": "no",
+      "scope": "Shared IMS service declarations are distinct from transport-specific support.",
+      "d9": [],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-78",
+      "name": "Device sensor subsystem",
+      "kind": "capability",
+      "layers": [
+        "kernel",
+        "vendor",
+        "framework"
+      ],
+      "addability": "no",
+      "scope": "Specific sensors and supported rates are separate subclaims.",
+      "d9": [],
+      "relatedD9": [
+        "D9-X03"
+      ],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-79",
+      "name": "Recovery and installation path",
+      "kind": "capability",
+      "layers": [
+        "firmware",
+        "build",
+        "services"
+      ],
+      "addability": "build",
+      "scope": "First installation and recovery availability depend on bootloader policies and artifacts.",
+      "d9": [],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-80",
+      "name": "Touch, display and refresh controls",
+      "kind": "capability",
+      "layers": [
+        "kernel",
+        "vendor",
+        "framework"
+      ],
+      "addability": "no",
+      "scope": "Display and input stack configuration does not establish all refresh modes, responsiveness or calibration.",
+      "d9": [],
+      "relatedD9": [
+        "D9-X03"
+      ],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-81",
+      "name": "Audio routing and capture",
+      "kind": "capability",
+      "layers": [
+        "kernel",
+        "vendor",
+        "framework"
+      ],
+      "addability": "no",
+      "scope": "Audio service, microphone paths and hardware effects are separate.",
+      "d9": [],
+      "relatedD9": [
+        "D9-X01",
+        "D9-X03"
+      ],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-82",
+      "name": "Secure biometric face authentication",
+      "kind": "capability",
+      "layers": [
+        "firmware",
+        "vendor",
+        "framework"
+      ],
+      "addability": "no",
+      "scope": "A face feature declaration is not a security-class claim. Sensor, implementation and class need separate evidence.",
+      "d9": [],
+      "relatedD9": [
+        "D9-X03",
+        "D9-X24"
+      ],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-83",
+      "name": "Mainline module update channel",
+      "kind": "capability",
+      "layers": [
+        "mainline",
+        "framework",
+        "build",
+        "services"
+      ],
+      "addability": "build",
+      "scope": "APEX packaging and receiving an authorized public update are distinct.",
+      "d9": [],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-84",
+      "name": "Wearable and accessory USB transport",
+      "kind": "capability",
+      "layers": [
+        "kernel",
+        "vendor",
+        "framework"
+      ],
+      "addability": "no",
+      "scope": "Declared USB host/accessory capabilities are separate from port-role control and compatibility with a peripheral.",
+      "d9": [],
+      "relatedD9": [
+        "D9-X01"
+      ],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-85",
+      "name": "Optional peripheral and regional radio support",
+      "kind": "capability",
+      "layers": [
+        "firmware",
+        "kernel",
+        "vendor"
+      ],
+      "addability": "no",
+      "scope": "UWB, satellite and other peripheral functions need their own exact criteria and SKU evidence.",
+      "d9": [],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-86",
+      "name": "Owner-approved attestation and app verification policy",
+      "kind": "operation",
+      "layers": [
+        "firmware",
+        "framework",
+        "services"
+      ],
+      "addability": "build",
+      "scope": "App install verification policy is distinct from remote integrity verdict BF-53.",
+      "d9": [
+        "D9-X20",
+        "D9-X24"
+      ],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-87",
+      "name": "Malicious or unwanted app containment",
+      "kind": "operation",
+      "layers": [
+        "kernel",
+        "framework",
+        "services"
+      ],
+      "addability": "build",
+      "scope": "Profiles, permissions and app-ops provide partial primitives. Cross-channel isolation is a stronger contract.",
+      "d9": [
+        "D9-X04",
+        "D9-X12",
+        "D9-X24"
+      ],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-88",
+      "name": "OTA-advertised security patch metadata",
+      "kind": "capability",
+      "layers": [
+        "build",
+        "framework",
+        "vendor"
+      ],
+      "addability": "build",
+      "scope": "Separately track framework and vendor strings and compare with actual fixes.",
+      "d9": [],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-89",
+      "name": "Device maintenance and diagnostics",
+      "kind": "capability",
+      "layers": [
+        "framework",
+        "services",
+        "root"
+      ],
+      "addability": "soft",
+      "scope": "Bug reports and readable logs depend on authority and debug policy.",
+      "d9": [],
+      "relatedD9": [
+        "D9-X17",
+        "D9-X21"
+      ],
+      "evidence": "GENERATED"
+    },
+    {
+      "id": "BF-90",
+      "name": "OEM bootloader unlock path",
+      "kind": "capability",
+      "layers": [
+        "firmware",
+        "services"
+      ],
+      "addability": "no",
+      "scope": "Actual policy can depend on SKU and firmware. Source build configuration cannot grant it.",
+      "d9": [],
+      "relatedD9": [],
+      "evidence": "GENERATED"
+    }
+  ],
+  "d9Meaning": "Operation d9 links name corresponding primitives or partial realizations. See scope and repin.json for contract and release limits. Empty links indicate a domain gap. relatedD9 gives capability dependencies or analogues."
+}
