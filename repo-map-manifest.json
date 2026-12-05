@@ -50,7 +50,8 @@
     "generation/2026-12-05-mm-dr-006/candidate-claude-code": "The Claude Code session's MM-DR-006 package, landed verbatim from branch claude/kind-cray-4lfj5m at cf95f57.",
     "generation/2026-12-05-mm-dr-007": "The MM-DR-007 round: MM-DR-006's directions scored without weights, the rankings each weighting gives, and the pilots that would decide.",
     "generation/2026-12-05-mm-dr-007/candidate-chatgpt": "ChatGPT's MM-DR-007 package, landed verbatim from branch chatgpt/mm-dr-007-generator at 6e78ad5.",
-    "generation/2026-12-05-mm-dr-007/candidate-claude-code": "The Claude Code session's MM-DR-007 package, landed verbatim from branch claude/sweet-hamilton-szp9sp at 567046a."
+    "generation/2026-12-05-mm-dr-007/candidate-claude-code": "The Claude Code session's MM-DR-007 package, landed verbatim from branch claude/sweet-hamilton-szp9sp at 567046a.",
+    "generation/2026-12-05-mm-dr-008": "The MM-DR-008 round: the pilot for M-14, a register of one-way costs for eleven devices compared cell by cell with Android ROM Compat."
   },
   "docs": {
     "CLAUDE.md": "Standing instructions for agents: the checks, the layout, and the rules for origins, receipts, flags, rounds and bindings; imports the kit's shared conventions.",

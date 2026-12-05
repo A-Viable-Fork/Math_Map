@@ -45,3 +45,7 @@ The obvious ranking puts the most ambitious direction, the full capability map (
 |---|---|---|---|
 | Scores, weightings, portfolios, pilots | the operator | evidence for a ruling | a score whose cited evidence does not check |
 | The operator's weights, chosen direction and pilot | this record | ruling | none: the operator rules |
+
+## Ruling
+
+M-14, the one-way costs register, first; M-13, the release drift sentinel, second [ruling: operator, 2026-12-05]. The operator gave an order, not weights. M-14's pilot is sent as `prompts/MM-DR-008-one-way-costs-pilot.md`; M-13's follows as MM-DR-009.
