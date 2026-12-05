@@ -1,10 +1,10 @@
 # A public map of what a phone can do, how to do it, and who else can, 2026-12-05
 
-Proposal for the operator's ruling, from the MM-DR-005 intake (`generation/2026-12-05-mm-dr-005/`), read against Math_Map `061982d`. Everything below is generation unless marked; no entry, vocabulary or schema is installed by this note, and nothing here is ruled.
+Proposal for the operator's ruling, from the MM-DR-005 intake (`generation/2026-12-05-mm-dr-005/`), read against Math_Map `061982d`. Everything below is generation unless marked; no entry, vocabulary or schema is installed by this note, and nothing here is ruled. It is one candidate direction among several: at the operator's ask (2026-12-05), MM-DR-006 surveys the directions this work could take and MM-DR-007 evaluates them, and this note enters that survey as one input.
 
 ## Why
 
-The operator's direction, 2026-12-05, in conversation: the Android map is the first large open use of this map and is meant for release; it should help people understand and modify their phones as fully as possible; it should decompose everything a phone can do, so that for any function or capacity wanted it says how to get it; and it should carry adversarial resistance, given AI's growing offensive capacity. This note states a design that meets that direction. The direction is recorded; it is not a ruling on this design.
+The operator's direction, 2026-12-05, in conversation: the Android map is the first large open use of this map and is meant for release; it should help people understand and modify their phones as fully as possible; it should decompose everything a phone can do, so that for any function or capacity wanted it says how to get it; and it should carry adversarial resistance, given AI's growing offensive capacity. This note states one design that meets that direction. The direction is recorded; it is not a ruling on this design, and the operator has asked that the alternatives be laid out before any is chosen.
 
 Two reasons for release, both generated and both open to the operator. Parity: tools driven by AI will assemble each device's capabilities and reach automatically, so a public, receipted map gives the people defending phones the same picture. Actuation: the phone is where software meets individual people and the institutions they authenticate to, so the authority an agent holds on a phone, and the gate a person keeps over actions taken in their name, are among the defenses that matter most as agents gain authority by design.
 
