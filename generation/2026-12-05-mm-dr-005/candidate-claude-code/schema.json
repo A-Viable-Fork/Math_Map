@@ -1,0 +1,52 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "mm-dr-005/schema.json",
+ "title": "Base table for one device on one base",
+ "description": "MM-DR-005 Q3, GENERATED 2026-12-05. One document per device and base; one row per function in functions.json, every function present in every table so that tables compare row by row. Changes from the commissioned row: present admits 'value' for functions that are levels; a row carries scope, values and the rule log; a component carries its commit, an evidence list and, for proprietary files, a git object id in place of a sha256; works items carry the branch the report was made on. The document carries the closure it was derived from, the includes it could not read, its receipts and its failed lookups, because a row's 'unknown' means nothing without them. Other bases: stock sets base.project to the maker and base.firmware to the firmware package read (its sha256), and its components are files inside that package by path and hash (kind 'firmware package'); a derivative sets base.upstream to the base it follows and lists only the repositories it changes in closure; a generic system image sets base.project to the image's project and takes the vendor side's rows from the device's own table (scope 'device' rows are the vendor's, scope 'base' rows the image's).",
+ "type": "object",
+ "required": ["device", "base", "closure", "rows", "receipts", "failedLookups"],
+ "properties": {
+  "device": { "type": "string", "description": "The LineageOS codename, or the maker's model code for a device LineageOS does not support (never a serial or other per-unit identifier)." },
+  "base": { "$ref": "#/$defs/base" },
+  "closure": { "type": "array", "items": { "type": "object", "required": ["repo", "commit"], "properties": { "repo": { "type": "string" }, "commit": { "type": "string", "pattern": "^[0-9a-f]{40}$" }, "targetPath": { "type": ["string", "null"] }, "vendor": { "type": "boolean" } } } },
+  "baseCheckouts": { "type": "array", "items": { "type": "object", "required": ["repo", "commit"], "properties": { "repo": { "type": "string" }, "commit": { "type": "string", "pattern": "^[0-9a-f]{40}$" } } } },
+  "makefilesRead": { "type": "array", "items": { "type": "string" } },
+  "unresolvedIncludes": { "type": "array", "items": { "type": "object", "properties": { "from": { "type": "string" }, "include": { "type": "string" }, "reason": { "type": "string" } } } },
+  "variablesAssumedUnset": { "type": "array", "items": { "type": "string" } },
+  "rows": { "type": "array", "items": { "$ref": "#/$defs/row" } },
+  "receipts": { "type": "array", "items": { "$ref": "#/$defs/component" } },
+  "failedLookups": { "type": "array" }
+ },
+ "$defs": {
+  "base": { "type": "object", "required": ["project"], "properties": {
+   "project": { "type": "string" }, "branch": { "type": "string" }, "aospTag": { "type": "string" },
+   "upstream": { "type": "string", "description": "for a derivative: the base it follows, with its branch" },
+   "firmware": { "type": "object", "description": "for stock: the firmware package read", "properties": { "name": { "type": "string" }, "sha256": { "type": "string" } } } } },
+  "component": { "type": "object", "required": ["repo", "commit", "path", "licence"], "properties": {
+   "repo": { "type": "string", "description": "owner/name, or host/project for a non-GitHub source" },
+   "commit": { "type": "string" }, "path": { "type": "string" },
+   "sha256": { "type": ["string", "null"], "pattern": "^[0-9a-f]{64}$", "description": "of the file's bytes as read; null for a proprietary file, which is never read" },
+   "gitBlobId": { "type": ["string", "null"], "description": "for a proprietary file: the object id the repository's tree lists (of the LFS pointer, if the file is stored through LFS)" },
+   "kind": { "enum": ["makefile", "manifest", "HAL", "overlay", "blob path", "kernel config", "firmware package", "other"] },
+   "licence": { "type": "string", "description": "SPDX id, 'proprietary: path and hash only', or NOASSERTION with the reason" },
+   "evidence": { "type": "array", "items": { "type": "string" }, "description": "rule id and the text it matched, with any make conditions it sits under" },
+   "citedBy": { "type": "string" } } },
+  "work": { "type": "object", "required": ["claim", "source", "date", "evidence"], "properties": {
+   "claim": { "type": "string" }, "source": { "type": "string", "format": "uri" }, "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+   "branch": { "type": "string", "description": "the release and branch the report was made on, as the report or tracker states it" },
+   "evidence": { "const": "secondary" } } },
+  "row": { "type": "object", "required": ["device", "base", "function", "scope", "components", "present", "presentEvidence", "works", "d9", "verdict"], "properties": {
+   "device": { "type": "string" }, "base": { "$ref": "#/$defs/base" },
+   "function": { "type": "string", "pattern": "^BF-\\d{2}[a-z]?$" },
+   "scope": { "enum": ["device", "base", "project", "third party"], "description": "who the source that decides the row belongs to" },
+   "components": { "type": "array", "items": { "$ref": "#/$defs/component" } },
+   "present": { "enum": ["present", "absent", "unknown", "value"] },
+   "presentEvidence": { "type": "string", "description": "'read: <rule ids>' when rules decided it; 'no rule fired' or 'no rule decides this function' for unknown; a conflict names both sides" },
+   "values": { "type": "object", "additionalProperties": { "type": "string" } },
+   "works": { "type": "array", "items": { "$ref": "#/$defs/work" }, "description": "secondary reports only, added by hand, never by the derivation" },
+   "d9": { "type": "array", "items": { "type": "string", "pattern": "^D9-X\\d{2}$" } },
+   "rules": { "type": "array", "items": { "type": "object", "properties": { "rule": { "type": "string" }, "fired": { "type": "boolean" }, "effect": { "type": "string" } } } },
+   "note": { "type": "string" },
+   "verdict": { "enum": ["CONFIRMED", "MARGINAL", "PLAUSIBLE", "NEEDS REFINEMENT", "DEAD", "UNVERIFIED"], "description": "CONFIRMED: every rule that decided it was checked against a tree; PLAUSIBLE: decided by a rule still GENERATED; NEEDS REFINEMENT: decided under a make condition the derivation could not evaluate; UNVERIFIED: unknown" } } }
+ }
+}
