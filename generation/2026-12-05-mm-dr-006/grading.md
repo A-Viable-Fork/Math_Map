@@ -29,3 +29,7 @@ The two candidates agree on the shape of the space: the works column and buyer v
 ## Portfolios proposed (Q5, the generators' views, recorded, not weighed)
 
 Candidate 1: build receipts (M-02), route cards (M-03), agent authority lab (M-09). Candidate 2: derived presence contributed to Android ROM Compat (M-02 through M-06), one-way cost fields (M-14), and a proof of the anti-rollback guard (M-04).
+
+## Addendum from the MM-DR-007 intake (2026-12-05)
+
+The sentence above that no source read records one-way costs is wrong in part. Android ROM Compat's `devices.json`, at the hash this round recorded, carries brand-level `unlock_costs` for three brands (359 devices) and per-device `relock` with a `custom_key` value and source for 109. Read at the MM-DR-007 intake; details in `generation/2026-12-05-mm-dr-007/grading.md`. The text above is kept as written.
