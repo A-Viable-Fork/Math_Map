@@ -1,0 +1,245 @@
+[
+  {
+    "directions": [
+      "DIR-05"
+    ],
+    "query": "Open dedicated LineageOS wiki contribution page",
+    "url": "https://wiki.lineageos.org/contributing_wiki.html",
+    "dateTried": "2026-12-05",
+    "outcome": "Web reader could not access the URL.",
+    "consequence": "Recovered the contribution workflow from the commit-pinned Markdown source."
+  },
+  {
+    "directions": [
+      "DIR-05"
+    ],
+    "query": "Search the published LineageOS wiki for wiki-edit submission instructions",
+    "url": null,
+    "dateTried": "2026-12-05",
+    "outcome": "Search returned no results for the exact domain-filtered query.",
+    "consequence": "No current instructions cited."
+  },
+  {
+    "directions": [
+      "DIR-05"
+    ],
+    "query": "Find “Submitting to the wiki” in the LineageOS wiki repository landing page",
+    "url": "https://github.com/LineageOS/lineage_wiki",
+    "dateTried": "2026-12-05",
+    "outcome": "Phrase search returned no match.",
+    "consequence": "No submission process inferred from the page."
+  },
+  {
+    "directions": [
+      "DIR-05"
+    ],
+    "query": "Find “contribute” in the LineageOS wiki repository landing page",
+    "url": "https://github.com/LineageOS/lineage_wiki",
+    "dateTried": "2026-12-05",
+    "outcome": "Phrase search returned no match.",
+    "consequence": "The repository link supports versioned source scope only."
+  },
+  {
+    "directions": [
+      "DIR-05",
+      "DIR-11"
+    ],
+    "query": "Read hosted Nura device feature table",
+    "url": "https://wiki.nura.eco/wiki/Devices",
+    "dateTried": "2026-12-05",
+    "outcome": "Anti-bot access-denied page.",
+    "consequence": "Prior-round coverage remains a secondary lead and no direct table claim is carried."
+  },
+  {
+    "directions": [
+      "DIR-05",
+      "DIR-11"
+    ],
+    "query": "Read postmarketOS device table via original wiki domain",
+    "url": "https://wiki.postmarketos.org/wiki/Devices",
+    "dateTried": "2026-12-05",
+    "outcome": "Redirect reached the same Nura access-denied page.",
+    "consequence": "No present-day comparison of the table fields."
+  },
+  {
+    "directions": [
+      "DIR-01"
+    ],
+    "query": "Open legacy fwupd HSI reference URL",
+    "url": "https://fwupd.github.io/hsi.html",
+    "dateTried": "2026-12-05",
+    "outcome": "Response contained a redirect message only.",
+    "consequence": "Followed the canonical reference and read the specification there."
+  },
+  {
+    "directions": [
+      "DIR-03"
+    ],
+    "query": "Open Privacy Guides Android overview",
+    "url": "https://www.privacyguides.org/en/android/overview/",
+    "dateTried": "2026-12-05",
+    "outcome": "Web reader returned an inaccessible URL.",
+    "consequence": "Used the platform and project guides for observed overlap."
+  },
+  {
+    "directions": [
+      "DIR-06"
+    ],
+    "query": "Open AIDA64 publisher Android product page",
+    "url": "https://www.aida64.com/products/aida64-for-android",
+    "dateTried": "2026-12-05",
+    "outcome": "Web reader returned an inaccessible URL.",
+    "consequence": "Used the CPU Info listing and platform API reference for overlap."
+  },
+  {
+    "directions": [
+      "DIR-07"
+    ],
+    "query": "Find exact phrase “checking system state” in AndroidWorld README",
+    "url": "https://github.com/google-research/android_world",
+    "dateTried": "2026-12-05",
+    "outcome": "Phrase search returned no match.",
+    "consequence": "Used the paper abstract to verify programmatic scoring and narrowed wording to the paper."
+  },
+  {
+    "directions": [
+      "DIR-09"
+    ],
+    "query": "Read maker Service & Repair Resources page",
+    "url": "https://www.deere.com/en-us/our-company/service-repair-resources",
+    "dateTried": "2026-12-05",
+    "outcome": "Web reader exposed a one-line shell with no substantive contents.",
+    "consequence": "Indexed maker results were treated as secondary. Product, offline and phone scope remain unverified."
+  },
+  {
+    "directions": [
+      "DIR-09"
+    ],
+    "query": "Find an independent, open phone directory for authorized offline ISOBUS maintenance reads and entitlements",
+    "url": null,
+    "dateTried": "2026-12-05",
+    "outcome": "Reviewed sources established a functionality database and maker diagnostics. No exact equivalent or cross-maker offline access documentation located.",
+    "consequence": "Maintain unknown on gateway and firmware pairs whose phone-side and equipment-side evidence is incomplete."
+  },
+  {
+    "directions": [
+      "DIR-10"
+    ],
+    "query": "Verify current Bluetooth CGM service revision from the initial specification URL",
+    "url": "https://www.bluetooth.com/specifications/specs/continuous-glucose-monitoring-service-1-0-1/",
+    "dateTried": "2026-12-05",
+    "outcome": "The official page labels version 1.0.1 withdrawn.",
+    "consequence": "Found and opened the adopted 1.0.2 release page separately."
+  },
+  {
+    "directions": [
+      "DIR-01",
+      "DIR-02"
+    ],
+    "query": "Check whether Taku OS or other reviewed projects already combine product-selected capability receipts, owner routes and the proposed trust ledger",
+    "url": null,
+    "dateTried": "2026-12-05",
+    "outcome": "Found an integrated-looking Taku OS interface catalog, capability examples and an evidence view. Did not establish a full stock/downstream feature-selection and trusted-base comparison from the reviewed sources.",
+    "consequence": "Treat raw interface extraction and part of the route presentation as existing work. Avoid a broader priority or novelty claim."
+  },
+  {
+    "directions": [
+      "DIR-17"
+    ],
+    "query": "Find a source-verified universal operational oracle using static build source alone",
+    "url": null,
+    "dateTried": "2026-12-05",
+    "outcome": "Scoped build and compatibility documentation was located. No public implementation satisfying the stated binary contract was found.",
+    "consequence": "The external-prerequisite counterexample establishes the contract limit independently of search coverage."
+  },
+  {
+    "directions": [
+      "DIR-05"
+    ],
+    "query": "Open pinned README.md in LineageOS wiki source",
+    "url": "https://raw.githubusercontent.com/LineageOS/lineage_wiki/827851cf9d938907b2b6218a2856313a830bc9b8/README.md",
+    "dateTried": "2026-12-05",
+    "outcome": "Web reader failed and direct HTTP returned 404.",
+    "consequence": "Used the pinned Git tree API and recovered pages/contributing_wiki.md."
+  },
+  {
+    "directions": [
+      "DIR-05"
+    ],
+    "query": "Open official LineageOS device list with web reader",
+    "url": "https://wiki.lineageos.org/devices/",
+    "dateTried": "2026-12-05",
+    "outcome": "Web reader could not open it. Direct HTTP returned 200 and the list was read.",
+    "consequence": "Recorded the direct source and used the declared list scope."
+  },
+  {
+    "directions": [
+      "DIR-05"
+    ],
+    "query": "Open pinned LineageOS wiki tree through the GitHub HTML view",
+    "url": "https://github.com/LineageOS/lineage_wiki/tree/827851cf9d938907b2b6218a2856313a830bc9b8",
+    "dateTried": "2026-12-05",
+    "outcome": "Web reader could not open it.",
+    "consequence": "Queried the equivalent commit-pinned Git tree API and read the pinned contribution instructions."
+  },
+  {
+    "directions": [
+      "DIR-03"
+    ],
+    "query": "Open GrapheneOS usage guide at a guessed docs subdomain",
+    "url": "https://docs.grapheneos.org/usage",
+    "dateTried": "2026-12-05",
+    "outcome": "URL inaccessible in the web reader.",
+    "consequence": "The official canonical usage and features pages were reachable."
+  },
+  {
+    "directions": [
+      "DIR-09"
+    ],
+    "query": "Open first-party Operations Center PRO Service product page directly",
+    "url": "https://shop.deere.com/us/product/Operations-Center-PRO-Service/p/PROSERVICE",
+    "dateTried": "2026-12-05",
+    "outcome": "Web reader could not open the indexed URL. Direct HTTP gave 403.",
+    "consequence": "Indexed official text is secondary, and no authority claim beyond its stated scope is used."
+  },
+  {
+    "directions": [
+      "DIR-09"
+    ],
+    "query": "Check earlier supplier publication on service options",
+    "url": "https://www.deere.ca/en/publications/the-furrow/2025/fall-2025/tech-at-work/",
+    "dateTried": "2026-12-05",
+    "outcome": "The article redirected to a publication index with no readable article text.",
+    "consequence": "Its search snippet is not used as primary evidence."
+  },
+  {
+    "directions": [
+      "DIR-09"
+    ],
+    "query": "Open older John Deere customer service catalog PDF",
+    "url": "https://www.deere.com/assets/pdfs/common/parts-and-service/parts/jd-parts-harvest-2023-lo-res-zmag.pdf",
+    "dateTried": "2026-12-05",
+    "outcome": "URL inaccessible in the web reader.",
+    "consequence": "No reliance on the historical offering to establish current support."
+  },
+  {
+    "directions": [
+      "DIR-09"
+    ],
+    "query": "Search for a maker press release giving current service subscription details",
+    "url": null,
+    "dateTried": "2026-12-05",
+    "outcome": "The domain-filtered query returned no result.",
+    "consequence": "Leave scope unverified and compare with the AEF first-party pages and indexed vendor product listing."
+  },
+  {
+    "directions": [
+      "DIR-09"
+    ],
+    "query": "Read signed November maker announcement on service access and offline scope",
+    "url": "https://www.deere.com/en-us/john-deere-news/john-deere-farm-bureau-renew-repair-agreement",
+    "dateTried": "2026-12-05",
+    "outcome": "Web reader exposed a one-line shell. The indexed maker summary was visible.",
+    "consequence": "The reported expansion of offline access is secondary. The separately published issuer release and FTC case docket were directly read."
+  }
+]

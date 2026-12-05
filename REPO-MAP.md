@@ -50,6 +50,8 @@
 | `generation/2026-12-05-mm-dr-005/candidate-chatgpt` | ChatGPT's MM-DR-005 package, landed verbatim from branch chatgpt/mm-dr-005-generator at 8211251. |
 | `generation/2026-12-05-mm-dr-005/candidate-claude-code` | The Claude Code session's MM-DR-005 package, landed verbatim from branch claude/mm-dr-005-claude-generator at 20cdd64. |
 | `generation/2026-12-05-mm-dr-006` | The MM-DR-006 round: directions for an open map of phones, generated widely before any is chosen, to be evaluated in MM-DR-007. |
+| `generation/2026-12-05-mm-dr-006/candidate-chatgpt` | ChatGPT's MM-DR-006 package, landed verbatim from branch chatgpt/mm-dr-006-generator at bcb17fd. |
+| `generation/2026-12-05-mm-dr-006/candidate-claude-code` | The Claude Code session's MM-DR-006 package, landed verbatim from branch claude/kind-cray-4lfj5m at cf95f57. |
 | `lean` | A Lean 4 project on the pinned Mathlib that states and proves claims Mathlib does not cover. |
 | `lean/MathMap` | The Lean sources, one file per topic, each naming the entries it bears on. |
 | `mapfill` | The fill layer the parser applies over the landed map: clone resolution, fills, additions, conditions, corrections, invariants and formal links. |
@@ -1304,6 +1306,19 @@
 | `generation/2026-12-05-mm-dr-005/candidate-claude-code/table-dodge.json` | One file of an MM-DR-005 generator's package (report, seams, functions, schema, derivation and rules, device tables, re-pin, receipts, failed lookups), landed verbatim from its delivery branch and hashed in the round's record. |
 | `generation/2026-12-05-mm-dr-005/grading.md` | The intake's grading of MM-DR-005: what each candidate's hashes, commits and derivation reproduce, and what reading the trees finds. |
 | `generation/2026-12-05-mm-dr-005/record.md` | A generation record (kit template): the commission, seeds, candidates and handoff; expression, not evidence. |
+| `generation/2026-12-05-mm-dr-006/candidate-chatgpt/directions.json` | One file of an MM-DR-006 generator's package (report, directions, relations, prior art, failed lookups), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-006/candidate-chatgpt/failed-lookups.json` | One file of an MM-DR-006 generator's package (report, directions, relations, prior art, failed lookups), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-006/candidate-chatgpt/prior-art.json` | One file of an MM-DR-006 generator's package (report, directions, relations, prior art, failed lookups), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-006/candidate-chatgpt/relations.json` | One file of an MM-DR-006 generator's package (report, directions, relations, prior art, failed lookups), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-006/candidate-chatgpt/report.md` | One file of an MM-DR-006 generator's package (report, directions, relations, prior art, failed lookups), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-006/candidate-claude-code/directions.json` | One file of an MM-DR-006 generator's package (report, directions, relations, prior art, failed lookups), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-006/candidate-claude-code/failed-lookups.json` | One file of an MM-DR-006 generator's package (report, directions, relations, prior art, failed lookups), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-006/candidate-claude-code/prior-art.json` | One file of an MM-DR-006 generator's package (report, directions, relations, prior art, failed lookups), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-006/candidate-claude-code/relations.json` | One file of an MM-DR-006 generator's package (report, directions, relations, prior art, failed lookups), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-006/candidate-claude-code/report.md` | One file of an MM-DR-006 generator's package (report, directions, relations, prior art, failed lookups), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-006/directions-merged.json` | MM-DR-006's 38 candidate directions merged into 23 live and 2 dead, each naming the candidates that proposed it; MM-DR-007's attachment. |
+| `generation/2026-12-05-mm-dr-006/grading.md` | The intake of MM-DR-006: the merge, what the intake re-read, and the generators' portfolios recorded. |
+| `generation/2026-12-05-mm-dr-006/prior-art-checked.json` | Prior art the MM-DR-006 intake re-read itself, with hashes of the bytes as served. |
 | `generation/2026-12-05-mm-dr-006/record.md` | A generation record (kit template): the commission, seeds, candidates and handoff; expression, not evidence. |
 | `infra.json` | Configuration of the vendored Repo-Infrastructure kit: which checks run. |
 | `infra.lock.json` | Pins the vendored kit in .infra/: upstream commit and the hash of every file. |

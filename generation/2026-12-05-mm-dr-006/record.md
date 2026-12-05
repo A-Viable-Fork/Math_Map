@@ -17,11 +17,26 @@ The design note `docs/inbound/2026-12-05-phone-capability-map-design.md` (one ca
 
 ## Candidates
 
-None yet. The generators are the operator's to choose; diversity matters more here than in MM-DR-005.
+1. **ChatGPT.** Delivered to branch `chatgpt/mm-dr-006-generator` at `bcb17fd3c7258917967297a85cb1d3f09e5e0f06`: 17 directions. Landed verbatim in `candidate-chatgpt/`.
+2. **Claude Code.** A session the operator started; delivered to branch `claude/kind-cray-4lfj5m` at `cf95f5738eb2695126a950ba7df20cc9f4338dcf`: 21 directions. Landed verbatim in `candidate-claude-code/`.
+
+| File | sha256 |
+|---|---|
+| `candidate-chatgpt/directions.json` | `57055f773d1dd1e68f962645491ce5e1d96e811528157e4e2481bcf985c684f4` |
+| `candidate-chatgpt/failed-lookups.json` | `3e94af0218d2ac7ade4128cb6bfde716bd10541abb5f2ea5eab80b280ee0b191` |
+| `candidate-chatgpt/prior-art.json` | `318631e6ddfd49a1dd5420d678c6d1753a88cd59939f712d13ca23926b1f132b` |
+| `candidate-chatgpt/relations.json` | `2685303f8502e62ce20eedddabee67c3b08206f0953f8e59d48d9ed64f923208` |
+| `candidate-chatgpt/report.md` | `7bf965c6901c0c3553f164c1d7855b15bcc4b5f257391ac53d8b1c6e5d56b0f8` |
+| `candidate-claude-code/directions.json` | `c60dcddf074096d44654e88789325b1d74759d2327882c30375b46103bbb97b0` |
+| `candidate-claude-code/failed-lookups.json` | `28464d5e52d8494dc082396f96f3f078f5e503403c5231ada7d2c9b7410900c1` |
+| `candidate-claude-code/prior-art.json` | `affc22abfa6934d78b9490e5317b2478e4d9c04d4921bcc70b4241070ec17200` |
+| `candidate-claude-code/relations.json` | `770ab5ced89416221b3512c81d22f0ccaf3d7ba027025232c213260e7ca8bc1b` |
+| `candidate-claude-code/report.md` | `c2cb05161a7239548726844c41476cec89b0b417a748e1b5469a7960f83c1d0d` |
+
 
 ## Against the obvious
 
-To be written at intake.
+The obvious next step was to build the design note's slice. Both candidates instead found most of the reader-facing surface already served (Android ROM Compat for works, Taku OS for one device's platform inventory) and pointed at what no one does: derivation across devices, one-way costs, re-pinning, and proof of small guards.
 
 ## Handoff
 
