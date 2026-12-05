@@ -1,0 +1,524 @@
+[
+  {
+    "direction": "DIR-01",
+    "project": "Android ROM Compat",
+    "url": "https://android-rom-compat.peng.ly/about/",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. The first-party method and API page describes compatibility for official builds, graded works statements including inference, missing features as unknown, static JSON and a CC BY-SA 4.0 data license.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Use and improve the existing published works view. Build a linked layer only if users need the combined inventory, routes and exposure claims. Link out under the separate data license."
+  },
+  {
+    "direction": "DIR-01",
+    "project": "Android Open Source Project VINTF",
+    "url": "https://source.android.com/docs/core/architecture/vintf",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Documents device and framework manifests, compatibility matrices, a queryable VINTF object and the distinction between static declarations and collected runtime information.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Reuse the compatibility vocabulary and witness the exact build selection. A separate public explanation can add goal and exposure routes."
+  },
+  {
+    "direction": "DIR-01",
+    "project": "fwupd Host Security ID",
+    "url": "https://fwupd.github.io/libfwupdplugin/hsi.html",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Defines a host security measurement specification and individual security attributes observable by the user, under explicit scope.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Reuse the measurement scope discipline. An Android-specific integrated map serves a different platform and must connect to authority and routes separately."
+  },
+  {
+    "direction": "DIR-01",
+    "project": "GrapheneOS features",
+    "url": "https://grapheneos.org/features",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Describes the project’s own per-app network permission toggle and separately scoped privacy and security controls.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Point users to the maintainer’s control documentation. Add cross-base and claim-level evidence only when joint reading matters."
+  },
+  {
+    "direction": "DIR-01",
+    "project": "Taku OS raw Android inventory",
+    "url": "https://docs.taku.ai/os/reference/generated/raw-android/",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Publishes a bulk-searchable inventory for a pinned Android 16 downstream baseline, with source paths, revisions and file hashes. Separates declaration, caller qualification, vendor implementation and observed effects, and names exclusions.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Link or contribute to the existing source-derived Android interface index. A public alternative needs demonstrated added value from product-selected capabilities, stock/downstream comparison and a reviewed trusted-base view."
+  },
+  {
+    "direction": "DIR-01",
+    "project": "Taku OS capability overview",
+    "url": "https://docs.taku.ai/os/capabilities/overview/",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Presents an agent-oriented capability map and user scenarios tied to system primitives, APIs, caller authorization and dependencies.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Reuse or link the existing presentation of cross-layer affordances. Add an owner-specific choice and cost layer only where the integrated approach helps."
+  },
+  {
+    "direction": "DIR-02",
+    "project": "Android Open Source Project Android.bp reference",
+    "url": "https://source.android.com/docs/setup/reference/androidbp",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Describes module types, properties, generated references and scoped variables in Android build definitions.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Reuse resolved module and build metadata where available. Contribute build fixes to the appropriate project. Build the per-function witness layer only."
+  },
+  {
+    "direction": "DIR-02",
+    "project": "Android Open Source Project VINTF",
+    "url": "https://source.android.com/docs/core/architecture/vintf",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Documents device and framework manifests, compatibility matrices, a queryable VINTF object and the distinction between static declarations and collected runtime information.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Reuse the parser and official semantics for the VINTF slice. Derive explicitly conditional claims beyond that seam."
+  },
+  {
+    "direction": "DIR-02",
+    "project": "SLSA Build Provenance v1.2",
+    "url": "https://slsa.dev/spec/v1.2/build-provenance",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Specifies provenance for a build platform, definition, outputs and resolved dependencies when known, including resolved Git revisions as an example.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Reuse SLSA dependency vocabulary for artifact provenance. Retain separate evidence explaining exactly which selected input supports each feature."
+  },
+  {
+    "direction": "DIR-02",
+    "project": "Taku OS raw Android coverage manifest",
+    "url": "https://docs.taku.ai/generated/raw-android/manifest.json",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. The published generated manifest enumerates project revisions, artifact scope and provenance for the raw inventory.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Start with the incumbent’s pinned coverage metadata. Reuse or contribute generic interface extraction and build only product-selection and conditional inclusion witnesses if they are missing."
+  },
+  {
+    "direction": "DIR-03",
+    "project": "Pixel Phone Help charging optimization",
+    "url": "https://support.google.com/pixelphone/answer/6090612?hl=en",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Describes the built-in charging limit for stated models and documents periodic full charging for battery-capacity readings.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Link to the owner-facing setting for supported scopes. Contribute a clarification for a single base and build only if cross-base decisions and one-way costs matter."
+  },
+  {
+    "direction": "DIR-03",
+    "project": "Android Developers VPN guide",
+    "url": "https://developer.android.com/develop/connectivity/vpn",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Documents app VPN, per-app allow/deny sets, system UI, always-on and blocking connections outside the VPN within the stated platform scope.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Link to platform behavior and show the difference between routing and blocking. Build only the cross-base decision and bounded verification pieces."
+  },
+  {
+    "direction": "DIR-03",
+    "project": "GrapheneOS features",
+    "url": "https://grapheneos.org/features",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Describes the project’s own per-app network permission toggle and separately scoped privacy and security controls.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. The documented control can already support an owner decision where it applies. Contribute corrections to that guide when the gap is confined to that base."
+  },
+  {
+    "direction": "DIR-03",
+    "project": "Taku OS capability overview",
+    "url": "https://docs.taku.ai/os/capabilities/overview/",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Presents an agent-oriented capability map and user scenarios tied to system primitives, APIs, caller authorization and dependencies.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. The public use-oriented navigation already helps find capabilities. A new card earns its place with release-specific reversibility, costs and independent verification for a real owner goal."
+  },
+  {
+    "direction": "DIR-04",
+    "project": "seL4 verification",
+    "url": "https://sel4.systems/Verification/",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Describes formal functional correctness and its assumptions, with separate configurations and stronger properties where established.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Reuse its proof and assumption discipline. The Android update predicate and its implementation correspondence need their own reviewed claims."
+  },
+  {
+    "direction": "DIR-04",
+    "project": "Android Verified Boot",
+    "url": "https://source.android.com/docs/security/features/verifiedboot/avb",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Documents reference libavb and platform-specific I/O, trust anchors and rollback metadata responsibilities.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Contribute clear links and scope corrections to existing update and verification docs. Build a small proof only where the reference design and product implementation leave a decision open."
+  },
+  {
+    "direction": "DIR-05",
+    "project": "Android ROM Compat",
+    "url": "https://android-rom-compat.peng.ly/about/",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. The first-party method and API page describes compatibility for official builds, graded works statements including inference, missing features as unknown, static JSON and a CC BY-SA 4.0 data license.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Contribution beats a second compatibility table if the host accepts scope improvements. Keep external data under its license and submit original patches."
+  },
+  {
+    "direction": "DIR-05",
+    "project": "LineageOS wiki source",
+    "url": "https://api.github.com/repos/LineageOS/lineage_wiki/git/trees/827851cf9d938907b2b6218a2856313a830bc9b8",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. The commit-pinned wiki tree contains the site’s device-data and page sources. The public list illustrates the resulting device support view.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Favor existing device pages for supported build and installation facts. Confirm submission policy and host capacity before taking on recurring work."
+  },
+  {
+    "direction": "DIR-05",
+    "project": "LineageOS device support requirements",
+    "url": "https://github.com/LineageOS/charter/blob/main/device-support-requirements.md",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Defines ship-ready functionality requirements and exceptions for supported LineageOS devices.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Use the host’s own ship criteria as the boundary for changes to official support claims."
+  },
+  {
+    "direction": "DIR-05",
+    "project": "LineageOS wiki contribution guide",
+    "url": "https://raw.githubusercontent.com/LineageOS/lineage_wiki/827851cf9d938907b2b6218a2856313a830bc9b8/pages/contributing_wiki.md",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. At the pinned wiki revision, documents editing, build previews and Gerrit review for changes.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Use the documented review channel for scoped LineageOS corrections. Acceptance and stewardship remain with the host."
+  },
+  {
+    "direction": "DIR-05",
+    "project": "LineageOS wiki devices",
+    "url": "https://wiki.lineageos.org/devices/",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Lists supported hardware model families, grouped and linked to device pages.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Link and improve the established list instead of duplicating basic device support facts."
+  },
+  {
+    "direction": "DIR-05",
+    "project": "Taku OS source and contributing",
+    "url": "https://docs.taku.ai/os/contributing/overview/",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Distinguishes open code and component contribution avenues from marketplace and device support claims.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Propose generic inventory corrections upstream if its norms align. Retain a separate witness only for coverage a host cannot represent."
+  },
+  {
+    "direction": "DIR-06",
+    "project": "CPU Info on F-Droid",
+    "url": "https://f-droid.org/packages/com.kgurgul.cpuinfo/",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. The distributor’s app listing describes inventory of Android hardware and software, including sensor and battery data.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. A general hardware display duplicates the incumbent. Propose a caller-visible and permission-scoped layer if the design can coexist with the project’s privacy and audience choices."
+  },
+  {
+    "direction": "DIR-06",
+    "project": "Android PackageManager",
+    "url": "https://developer.android.com/reference/android/content/pm/PackageManager#hasSystemFeature(java.lang.String)",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Documents the system feature query and individually defined features.",
+    "duplicate": "NO",
+    "contributeOrBuild": "INFERRED. Use the supported platform query and build only honest interpretation and scoped benign observations. A palette of hidden queries adds risk for little gain."
+  },
+  {
+    "direction": "DIR-07",
+    "project": "AndroidWorld",
+    "url": "https://arxiv.org/abs/2405.14573",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. The project paper describes an Android emulator benchmark of parameterized tasks with programmatic rewards based on system state.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Reuse the emulator and state-based scoring idea. The dedicated authorization oracle, independent reviewer and inert revocation cases are a distinct evaluation contract."
+  },
+  {
+    "direction": "DIR-07",
+    "project": "AgentDojo",
+    "url": "https://agentdojo.spylab.ai/",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. The project describes an evaluation environment for agents that use tools and for defenses against untrusted inputs.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Reuse principles for validating defense outcomes in a closed environment. A phone-specific permission and effect model remains work."
+  },
+  {
+    "direction": "DIR-07",
+    "project": "Taku OS capability status and evidence",
+    "url": "https://docs.taku.ai/os/capabilities/status/",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Labels research, emulator verification and implementation evidence, with prerequisites and links to per-capability records.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Reuse the proof-of-execution versus declaration distinction in fixtures. A denial and revocation oracle remains a separate task from capability verification."
+  },
+  {
+    "direction": "DIR-08",
+    "project": "European Commission smartphone and tablet energy labelling",
+    "url": "https://energy-efficient-products.ec.europa.eu/product-list/smartphones-and-tablets_en",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Describes EU-scope obligations and labels for repairability and other product dimensions, including the policy basis for spare parts and operating system updates.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Use regional label evidence for repair and support conditions instead of recreating it. A joint constraint filter is useful only where it changes decisions."
+  },
+  {
+    "direction": "DIR-08",
+    "project": "Pixel Phone Help update policy",
+    "url": "https://support.google.com/pixelphone/answer/4457705?hl=en",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Documents update commitments for the maker’s own supported families with a date-start rule and different windows.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Use written maker commitments for date claims, and distinguish policy promises from observed delivery."
+  },
+  {
+    "direction": "DIR-08",
+    "project": "iFixit smartphone repairability scores",
+    "url": "https://www.ifixit.com/repairability/smartphone-repairability-scores",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. States a teardown and scoring methodology, with a published comparison and links to repair evidence.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Link existing repair scores and their scope. Preserve user must-haves separately from aggregate scores."
+  },
+  {
+    "direction": "DIR-09",
+    "project": "AEF ISOBUS Database",
+    "url": "https://www.aef-online.org/products/aef-isobus-database.html",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Documents product and combination compatibility by certified functionality, with a first-party database and mobile access.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Contribute authorized profiles to AEF if it accepts owner-facing scope qualifiers. A new generic ISOBUS compatibility directory would duplicate it."
+  },
+  {
+    "direction": "DIR-09",
+    "project": "AEF ISOBUS CheckTool",
+    "url": "https://www.aef-online.org/products/check-tool.html",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Documents diagnostics collection on a bus and comparison with records in the AEF database via online analysis.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Link authorized diagnostics and keep an offline entitlement field only if the incumbent result does not answer it. Add no device-control tooling."
+  },
+  {
+    "direction": "DIR-09",
+    "project": "John Deere Operations Center PRO Service",
+    "url": "https://shop.deere.com/us/product/Operations-Center-PRO-Service/p/PROSERVICE",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "SECONDARY. The maker’s indexed result describes an organization-scoped service entitlement for supported equipment. The product page itself could not be retrieved, and phone and offline scope were not checked.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Link the official service option without assuming universal phone support, offline operation or access from ownership alone. Compare requirements across maker scopes only if justified."
+  },
+  {
+    "direction": "DIR-09",
+    "project": "John Deere launch announcement for Operations Center PRO Service",
+    "url": "https://www.prnewswire.com/news-releases/john-deere-launches-enhanced-digital-self-repair-tool-302518689.html",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. The issuer’s release describes a manufacturer-defined service product and says that an owner can grant an independent provider access to diagnostic and repair information.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Link the published owner-authorized service. Independent cross-maker verification must handle product scope and changing access terms."
+  },
+  {
+    "direction": "DIR-09",
+    "project": "John Deere and Farm Bureau repair agreement announcement",
+    "url": "https://www.deere.com/en-us/john-deere-news/john-deere-farm-bureau-renew-repair-agreement",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "SECONDARY. The maker reports expanded offline access for its service product. Which functions and Android clients this covers remain unverified.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Verify the claimed offline functions at release and equipment scope before treating offline operation as a gap or listing it as supported."
+  },
+  {
+    "direction": "DIR-09",
+    "project": "FTC public case docket, Deere & Company",
+    "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/211-0191-deere-company-ftc-v",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. The docket records the July 2026 settlement on equipment repair access. It supplies a dated policy event relevant to whether older entitlement descriptions carry forward.",
+    "duplicate": "NO",
+    "contributeOrBuild": "INFERRED. Date entitlement evidence and re-read it after policy changes. A docket entry by itself does not establish any specific phone or gateway capability."
+  },
+  {
+    "direction": "DIR-10",
+    "project": "Dexcom Clarity CSV export",
+    "url": "https://www.dexcom.com/m/faqs/can-i-export-raw-data",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. The maker help page describes export to CSV from Clarity reports after sign-in for the chosen date interval.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Use the documented export. A second vendor-specific export UI adds little. Format and continuity evidence across phone changes could add value."
+  },
+  {
+    "direction": "DIR-10",
+    "project": "Dexcom Clarity upload",
+    "url": "https://www.dexcom.com/en-us/faqs/how-does-dexcom-clarity-get-my-data",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. The maker help page describes the internet-dependent phone-app upload route and a separate receiver-to-computer route for reports.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Reuse the documented phone and receiver branches as separate prerequisite claims, with release and region left explicit."
+  },
+  {
+    "direction": "DIR-10",
+    "project": "Android Health Connect data types",
+    "url": "https://developer.android.com/health-and-fitness/health-connect/data-types",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Documents a data model including glucose records and separately scoped read permissions and history access.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Build only the demonstrated interpretation and interoperability gap beyond existing data and permissions. A standardized data type alone supplies no authorization or import compatibility for a specific peripheral."
+  },
+  {
+    "direction": "DIR-10",
+    "project": "Bluetooth SIG CGM Service 1.0.2",
+    "url": "https://www.bluetooth.com/specifications/specs/continuous-glucose-monitoring-service-1-0-2/",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Identifies an adopted Continuous Glucose Monitoring Service specification for an interoperable GATT service. The specification documents a service profile, so compatibility must still be established for each implementation.",
+    "duplicate": "NO",
+    "contributeOrBuild": "INFERRED. Use only as transport vocabulary. Export, cloud dependency and phone-switch continuity require separate evidence."
+  },
+  {
+    "direction": "DIR-11",
+    "project": "Android CTS result guidance",
+    "url": "https://source.android.com/docs/compatibility/cts/interpret",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Describes machine-readable per-test output, aggregate outcome including unexecuted tests and result interpretation for a named suite.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Adapt precise per-test and unexecuted-state fields. A compact community exchange must preserve independent repeats, applicability and contradictory scoped reports."
+  },
+  {
+    "direction": "DIR-11",
+    "project": "Test Anything Protocol version 14",
+    "url": "https://testanything.org/tap-version-14-specification.html",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Specifies a machine-readable stream exchanged between a test and its harness, including test results and diagnostics.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Reuse a test output format when useful, adding an outer envelope for release scope and provenance. Prefer adoption in existing tables before stand-alone hosting."
+  },
+  {
+    "direction": "DIR-12",
+    "project": "Android Help backup and restore",
+    "url": "https://support.google.com/android/answer/2819582?hl=en",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Provides owner-facing recovery guidance and documents variation by phone, Android version and profile.",
+    "duplicate": "NO",
+    "contributeOrBuild": "INFERRED. Use existing owner-facing guidance as a private input where it fits. The private notes require no public project or private data contribution."
+  },
+  {
+    "direction": "DIR-12",
+    "project": "Android ROM Compat",
+    "url": "https://android-rom-compat.peng.ly/about/",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. The first-party method and API page describes compatibility for official builds, graded works statements including inference, missing features as unknown, static JSON and a CC BY-SA 4.0 data license.",
+    "duplicate": "NO",
+    "contributeOrBuild": "INFERRED. Read existing reports when relevant. A shared dataset would contradict the privacy and upkeep terms of the private notebook direction."
+  },
+  {
+    "direction": "DIR-13",
+    "project": "GitHub dependency review",
+    "url": "https://docs.github.com/en/code-security/concepts/supply-chain-security/dependency-review",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Describes a pull-request review of changes in dependencies in manifests and lock files, with associated security and license information.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Reuse ordinary dependency-review tooling. A named claim graph, freshness and human acknowledgment are additional work."
+  },
+  {
+    "direction": "DIR-13",
+    "project": "Math_Map MM-DR-005 grading",
+    "url": "https://github.com/A-Viable-Fork/math_map/blob/9fb922a5c39c3b99e9460681ed54ea8b1ca5b61c/generation/2026-12-05-mm-dr-005/grading.md",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Reports independent reproduction of the derivations and hash changes under pinned sources, the overlay coverage miss and the distinction between source presence and works.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Extend the verified re-pin mechanism into a queue with explicit dispositions and scope, instead of rewriting its hashing stage."
+  },
+  {
+    "direction": "DIR-14",
+    "project": "iFixit smartphone repairability scores",
+    "url": "https://www.ifixit.com/repairability/smartphone-repairability-scores",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. States a teardown and scoring methodology, with a published comparison and links to repair evidence.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Contribute repair evidence to a host when it already captures the physical and revision facts. Build only the evidence-linked crosswalk into software claims if required."
+  },
+  {
+    "direction": "DIR-14",
+    "project": "Android Open Source Project key attestation",
+    "url": "https://source.android.com/docs/security/features/keystore/attestation",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Documents hardware-backed key status, properties and usage constraints as attestation claims.",
+    "duplicate": "NO",
+    "contributeOrBuild": "INFERRED. Use the attestation guide for a scoped key claim. Verify other physical dependencies from their own sources."
+  },
+  {
+    "direction": "DIR-15",
+    "project": "Android Developers USB host guide",
+    "url": "https://developer.android.com/develop/connectivity/usb/host",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Documents USB host feature declaration, Android enumeration and permission-mediated access to attached devices.",
+    "duplicate": "NO",
+    "contributeOrBuild": "INFERRED. Use Android’s host and permission mechanism as a prerequisite. Build the measurement oracle only."
+  },
+  {
+    "direction": "DIR-15",
+    "project": "USB-IF Test and Measurement Class library listing",
+    "url": "https://www.usb.org/documents?items_per_page=50&order=name_1&search=&sort=asc&type%5B0%5D=55",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. The standards body’s document library lists the USB Test and Measurement Class specification.",
+    "duplicate": "NO",
+    "contributeOrBuild": "INFERRED. Use the interface specification within its scope. No standard citation by itself validates an Android stream."
+  },
+  {
+    "direction": "DIR-15",
+    "project": "libsigrok",
+    "url": "https://sigrok.org/wiki/Libsigrok",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. The project documents device access drivers and file format support for instruments including logic analyzers.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Reuse available driver or format paths where they apply. Contribute reusable fixtures upstream and keep the phone-specific test harness thin."
+  },
+  {
+    "direction": "DIR-15",
+    "project": "PyVISA-sim",
+    "url": "https://pyvisa.readthedocs.io/projects/pyvisa-sim/en/latest/",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Documents a simulator backend and custom simulated instruments for application testing without real equipment.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Use the simulator concept or an applicable backend rather than write a second simulator framework. Android capture and stream fidelity checks must still be evidenced."
+  },
+  {
+    "direction": "DIR-16",
+    "project": "Android AppFunctions",
+    "url": "https://developer.android.com/ai/appfunctions",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Documents discovery and invocation of app-supplied functions by authorized callers with platform permission.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Integrate with authorized app functions where appropriate. Build only the cooperating-app approval and commit semantics and residual coverage ledger."
+  },
+  {
+    "direction": "DIR-16",
+    "project": "Android PendingIntent API",
+    "url": "https://developer.android.com/reference/android/app/PendingIntent",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Documents delegation of an operation under the creator’s identity and cancellation by the creator.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Use existing constrained delegation primitives as building blocks. Bind app-level consent to the actual effect and verify cancellation behavior in fixtures."
+  },
+  {
+    "direction": "DIR-16",
+    "project": "Taku OS capability overview",
+    "url": "https://docs.taku.ai/os/capabilities/overview/",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Presents an agent-oriented capability map and user scenarios tied to system primitives, APIs, caller authorization and dependencies.",
+    "duplicate": "PARTIAL",
+    "contributeOrBuild": "INFERRED. Investigate whether a cooperating-app adapter can be evaluated on the existing agent surface. A new general agent platform would duplicate existing work."
+  },
+  {
+    "direction": "DIR-17",
+    "project": "Android Open Source Project VINTF",
+    "url": "https://source.android.com/docs/core/architecture/vintf",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Documents device and framework manifests, compatibility matrices, a queryable VINTF object and the distinction between static declarations and collected runtime information.",
+    "duplicate": "NO",
+    "contributeOrBuild": "INFERRED. Use source declarations to answer validated compatibility predicates. A static component of VINTF cannot establish external service operation."
+  },
+  {
+    "direction": "DIR-17",
+    "project": "Google Phone app Wi-Fi calling help",
+    "url": "https://support.google.com/phoneapp/answer/2811843?hl=en",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Documents that carrier support affects availability of carrier Wi-Fi calling.",
+    "duplicate": "NO",
+    "contributeOrBuild": "INFERRED. Document that an external prerequisite can differ while the source pin stays equal. Drop the universal binary contract and adopt scoped observations."
+  },
+  {
+    "direction": "DIR-17",
+    "project": "Math_Map MM-DR-005 grading",
+    "url": "https://github.com/A-Viable-Fork/math_map/blob/9fb922a5c39c3b99e9460681ed54ea8b1ca5b61c/generation/2026-12-05-mm-dr-005/grading.md",
+    "dateRead": "2026-12-05",
+    "whatItCovers": "READ. Reports independent reproduction of the derivations and hash changes under pinned sources, the overlay coverage miss and the distinction between source presence and works.",
+    "duplicate": "NO",
+    "contributeOrBuild": "INFERRED. Keep the useful declaration compiler and separate dated reports from inferred predictions."
+  }
+]
