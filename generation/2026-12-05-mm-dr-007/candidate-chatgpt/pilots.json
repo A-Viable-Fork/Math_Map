@@ -1,0 +1,109 @@
+{
+  "round": "MM-DR-007",
+  "source_revision": "7c7ed424a4032586fd17baaf0bf98cffe7463e09",
+  "first_pilot": "T1",
+  "label": "GENERATED",
+  "pilots": [
+    {
+      "id": "T1",
+      "name": "Paired replay of release review and one-way warnings",
+      "label": "GENERATED",
+      "directions": [
+        "M-13",
+        "M-14"
+      ],
+      "comparison": "Compare each narrowly scoped intervention to its own current workflow using a shared evidence pack. Report separate results for reviewers and owners. The trial tests whether each produces a useful decision, without combining the two groups' metrics into a winner.",
+      "calendar_days_max": 5,
+      "planned_work": "Four person-days of preparation, facilitation and review. Freeze the cases and scoring rules before feedback.",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Verified boot, Re-pin hashes and commits, LineageOS fork, and Disagreements, settled / Prior art"
+        },
+        {
+          "source": "P",
+          "locator": "rows[LineageOS / pinned open update guard] and rows[Android ROM Compat / devices.json]"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-13 / discriminatingTest"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-04 / discriminatingTest"
+        }
+      ],
+      "build": [
+        "Reuse the intake-reproduced re-pin, fork comparison and scoped verified-boot witnesses as inputs. Replace scopes and examples with generic A and B in trial material.",
+        "For M-13, build a five-claim local dependency queue and an eight-event replay. Use five material changes and three immaterial changes established independently, including a scope or selection change with identical dependency content. Compare against ordinary file-change lists.",
+        "For M-14, draft six short warning or unknown rows with scope and evidence grade. Use read evidence and abstract error cases for update acceptance and irreversible costs. Compare with an equivalent compatibility summary without the new fields."
+      ],
+      "measure": [
+        "Two maintainer-role reviewers use counterbalanced matched case packs. Measure material alerts, false alerts, existing guidance left current after material change, and reviewer minutes per correctly dispositioned claim. Record counts and times only.",
+        "Four owner-role readers each answer two matched hypothetical decisions per condition in counterbalanced order. At least two scripted cases require a justified stop because evidence is insufficient. A blinded rubric checks action or stop, reason, and whether the reader overreads source presence as device acceptance. Report aggregate counts only."
+      ],
+      "decision_rules": [
+        {
+          "direction": "M-13",
+          "raises": "Flags all 5 material events, produces at most 1 alert on 3 irrelevant events, leaves no stale guidance current, and reduces median review minutes per correctly dispositioned claim by at least 25% versus the file list.",
+          "kills_for_slice": "Any material miss or stale-current result kills the queue's use for current guidance in this slice. If false alerts or review time exceed thresholds with no safety miss, keep the reproduced byte sentinel and defer queue claims."
+        },
+        {
+          "direction": "M-14",
+          "raises": "An independent review finds at least 3 useful sourced cautions in 6 rows and confirms all unknown marks. Readers make at least 2 more correct decisions across 8 paired decisions than the compatibility baseline, with no unsafe affirmative recommendation in edited rows or reader responses.",
+          "kills_for_slice": "Fewer than 3 scoped cautions from available sources or any unsafe affirmative recommendation kills owner-facing publication in this slice. Equal decision quality with adequate evidence leaves value unshown."
+        }
+      ],
+      "interpretation": "If only one meets its threshold, raise that direction for its demonstrated use. If both pass, the commissioning person's audience and Q2 weighting determine which to fund first. If both fail, retain the reproduced source evidence and narrow the next experiment. Small samples establish failure signals and practical feasibility only.",
+      "safeguards": "Historical source evidence and invented review events only. Generic scope labels and aggregate timings. No real-phone changes, per-unit data, account data, sensitive deltas in public trial materials, or instructions for misuse."
+    },
+    {
+      "id": "T2",
+      "name": "Declaration witness versus a reversible goal card",
+      "label": "GENERATED",
+      "directions": [
+        "M-02",
+        "M-03"
+      ],
+      "comparison": "Test what additional help a bounded owner card provides over a declaration and what declaration support a maintainer can trust. Run if the intended audience still makes either contender relevant.",
+      "calendar_days_max": 4,
+      "planned_work": "Three person-days including case design and review.",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Candidate 1 and Candidate 2 / Derivation, and Disagreements, settled / overlay coverage miss"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-02 and DIR-03 / discriminatingTest"
+        },
+        {
+          "source": "CR",
+          "locator": "DIR-02 foundation of DIR-03"
+        }
+      ],
+      "build": [
+        "Use two reproduced product recipes and four ordinary declaration rows per recipe, including one overlay-dependent case. Independently hand-check eight expected outcomes and add an unsupported synthetic case expected to stay unknown.",
+        "Render one owner card per supported benign goal with a reversible option, scope and stop condition. Present an equivalent source-only view as the comparison. Use only an inert settings mock or fixtures."
+      ],
+      "measure": [
+        "Across two maintainers, check outcome and witness agreement for eight grounded rows and whether the unsupported case remains unknown.",
+        "In six owner-role comparisons, counterbalance matched scenarios and versions of the material. Measure correct scope and undo/stop, unnecessary escalation, and task time."
+      ],
+      "decision_rules": [
+        {
+          "direction": "M-02",
+          "raises": "All eight expected outcomes and witnesses agree, with the unsupported case unknown and output reproducible.",
+          "kills_for_slice": "A wrong present result or a silent unresolved condition kills the slice as evidence for owner advice. Retain any independently reproduced rows with pin and scope."
+        },
+        {
+          "direction": "M-03",
+          "raises": "At least 5 of 6 owners using a card name the correct scope and undo or justified stop, at least two more do so than with source only, and none choose unnecessary escalation.",
+          "kills_for_slice": "A route needs unsupported authority, yields a needless escalation, or produces no advantage over equivalent source material. Keep the card unpublished for that goal."
+        }
+      ],
+      "interpretation": "A compiler pass and card failure favor investment in the evidence layer. A card pass with a declaration failure supports only cards backed independently by scoped public or observed evidence. A mock result cannot substantiate real device behavior.",
+      "safeguards": "Benign goals and inert workflows only. Source receipts are represented by fictional scopes for readers. No personal or device identifiers and no live settings changes."
+    }
+  ]
+}

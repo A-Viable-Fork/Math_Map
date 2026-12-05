@@ -1,0 +1,181 @@
+{
+  "round": "MM-DR-007",
+  "source_revision": "7c7ed424a4032586fd17baaf0bf98cffe7463e09",
+  "sources": {
+    "G": "generation/2026-12-05-mm-dr-005/grading.md",
+    "P": "generation/2026-12-05-mm-dr-006/prior-art-checked.json",
+    "M": "generation/2026-12-05-mm-dr-006/directions-merged.json",
+    "CG": "generation/2026-12-05-mm-dr-006/candidate-chatgpt/directions.json",
+    "CC": "generation/2026-12-05-mm-dr-006/candidate-claude-code/directions.json",
+    "CR": "generation/2026-12-05-mm-dr-006/candidate-chatgpt/relations.json",
+    "AR": "generation/2026-12-05-mm-dr-006/candidate-claude-code/relations.json"
+  },
+  "portfolios": [
+    {
+      "id": "P1",
+      "name": "Build receipts and current owner guidance",
+      "label": "GENERATED",
+      "directions": [
+        "M-02",
+        "M-13",
+        "M-03"
+      ],
+      "relationships": [
+        {
+          "from": "M-02",
+          "to": "M-13",
+          "kind": "foundation of",
+          "label": "INFERRED",
+          "source": "CR",
+          "candidate_edge": [
+            "DIR-02",
+            "DIR-13"
+          ],
+          "use": "Attach selection witnesses and unresolved dependencies to reviewable claims."
+        },
+        {
+          "from": "M-13",
+          "to": "M-03",
+          "kind": "foundation of",
+          "label": "INFERRED",
+          "source": "CR",
+          "candidate_edge": [
+            "DIR-13",
+            "DIR-03"
+          ],
+          "use": "Mark a route stale when its claim dependencies change and require re-review."
+        },
+        {
+          "from": "M-02",
+          "to": "M-03",
+          "kind": "foundation of",
+          "label": "INFERRED",
+          "source": "CR",
+          "candidate_edge": [
+            "DIR-02",
+            "DIR-03"
+          ],
+          "use": "Use a pinned selection receipt only for prerequisites it actually demonstrates."
+        }
+      ],
+      "needs_first": "Use the reproduced inputs to assign one stable meaning to a short set of claims, attach dated pins and an explicit unknown state, and give each of two draft cards a reviewer. Verify a reversible route separately before offering it as live guidance.",
+      "prerequisites_sources": [
+        {
+          "source": "G",
+          "locator": "What this hands on / proposals 1 through 4"
+        }
+      ],
+      "shared_cost": "The compiler and queue compete for the first engineering sprint in the same relation file. Begin with the existing reproduced outputs and a narrow review queue."
+    },
+    {
+      "id": "P2",
+      "name": "Observation evidence and one-way owner decisions",
+      "label": "GENERATED",
+      "directions": [
+        "M-08",
+        "M-14",
+        "M-11"
+      ],
+      "relationships": [
+        {
+          "from": "M-08",
+          "to": "M-14",
+          "kind": "foundation of",
+          "label": "INFERRED",
+          "source": "AR",
+          "candidate_edge": [
+            "DIR-07",
+            "DIR-04"
+          ],
+          "use": "Carry independent, dated observations for facts that source cannot resolve, when they can be gathered safely."
+        },
+        {
+          "from": "M-14",
+          "to": "M-11",
+          "kind": "foundation of",
+          "label": "INFERRED",
+          "source": "AR",
+          "candidate_edge": [
+            "DIR-04",
+            "DIR-10"
+          ],
+          "use": "Expose a receipted one-way cost as a purchase constraint, with unknowns blocking affirmative matches."
+        }
+      ],
+      "needs_first": "Agree on a warning-only field set and a dated scope with a reviewer. Test a minimal observation schema with synthetic records and conflicting evidence. Use public evidence for the pilot and leave unresolved firmware and eligibility facts unknown.",
+      "prerequisites_sources": [
+        {
+          "source": "G",
+          "locator": "Verified boot and Disagreements, settled"
+        },
+        {
+          "source": "P",
+          "locator": "rows[Android ROM Compat / devices.json]"
+        }
+      ],
+      "shared_cost": "Synthetic format validation and review of public receipts come before any user observations. A buyer-facing match requires additional current variant and regional evidence."
+    },
+    {
+      "id": "P3",
+      "name": "Change-aware proof and trust ledger",
+      "label": "GENERATED",
+      "directions": [
+        "M-13",
+        "M-04",
+        "M-05"
+      ],
+      "relationships": [
+        {
+          "from": "M-13",
+          "to": "M-04",
+          "kind": "foundation of",
+          "label": "INFERRED",
+          "source": "CR",
+          "candidate_edge": [
+            "DIR-13",
+            "DIR-04"
+          ],
+          "use": "Trigger review of proof correspondence when the implementation or a pinned assumption changes."
+        },
+        {
+          "from": "M-04",
+          "to": "M-05",
+          "kind": "foundation of",
+          "label": "INFERRED",
+          "source": "AR",
+          "candidate_edge": [
+            "DIR-05",
+            "DIR-06"
+          ],
+          "use": "Populate one ledger node with a scoped proof and publish its residual assumptions as assumptions."
+        }
+      ],
+      "needs_first": "Pick one decision-bearing open predicate. Obtain the exact pin, explicit error cases, an independent correspondence reviewer and an abstract differential oracle. Identify closed dependencies before expanding the ledger.",
+      "prerequisites_sources": [
+        {
+          "source": "P",
+          "locator": "rows[LineageOS / pinned open update guard]"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 1 / What reproduces (read) / Re-pin hashes"
+        }
+      ],
+      "shared_cost": "Proof depth and chain breadth compete for reviewers. Scope the ledger around one useful decision only after the predicate remains relevant at its evidence boundary."
+    }
+  ],
+  "commission_constraint": {
+    "label": "INFERRED",
+    "evidence": "M-23 excludes each public portfolio as stated. It can serve as a private comparison condition.",
+    "sources": [
+      {
+        "source": "CR",
+        "locator": "DIR-12 excludes public directions"
+      },
+      {
+        "source": "AR",
+        "locator": "DIR-21 excludes public directions"
+      }
+    ]
+  }
+}
