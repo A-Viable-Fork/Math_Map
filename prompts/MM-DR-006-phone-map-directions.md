@@ -26,16 +26,17 @@ The person who commissioned this wants the work, eventually, to help people unde
 
 ### Q1. Generate the directions
 
-Propose at least ten distinct directions. Distinct means a reader would build different things. Spread them across these axes, and say where each sits on every axis:
+Propose at least ten distinct directions. Distinct means a reader would build different things. Spread them across these seven axes, and say where each sits on every axis:
 
-- **Audience:** people changing their own phones; ROM and device maintainers; security researchers and defenders; developers of privileged apps and on-device agents; people choosing a phone; policy and standards bodies; AI evaluators studying what agents can do through phones.
+- **Audience:** people changing their own phones; people in a trade or field using the phone to work their equipment; ROM and device maintainers; security researchers and defenders; developers of privileged apps and on-device agents; people choosing a phone; policy and standards bodies; AI evaluators studying what agents can do through phones.
 - **Form:** a dataset; a derivation tool; a generated site; an app on the phone; proofs about small critical components; a standard or schema others adopt; contributions into existing projects.
 - **Breadth against depth:** every device shallowly, or one device to the edge of what is known.
 - **Build against contribute:** a new project, or work fed into the LineageOS wiki, Android ROM Compat, postmarketOS or upstream AOSP.
-- **What it decomposes:** what a base provides; everything the hardware can do; who holds authority (including agents) and what can steer them; what is proved or assumed in the trust chain.
+- **What it decomposes:** what a base provides; everything the hardware can do; the phone's interfaces to other technology; who holds authority (including agents) and what can steer them; what is proved or assumed in the trust chain.
 - **Horizon:** useful within a month, within a year, or only at scale.
+- **What the phone connects to:** the phone as the interface to other technology in a domain: farm equipment and its controllers, food and drink production (fermentation, cellars, sensors), field teams (emergency services, military), vehicles, medical devices, home and industrial controllers, scientific instruments. Through which of the phone's interfaces (USB host, Bluetooth LE, NFC, UWB, Wi-Fi, cellular, satellite, GNSS, audio, the camera as a sensor, serial and bus adapters), what the other side speaks, and who controls that side (its maker, its owner, a standard). The examples are invented and illustrative; propose the domains where the phone's role is largest.
 
-Include, among the ten: the attached design as written; at least two narrower directions carved out of it; at least two that contradict it (a different audience or form that would make it the wrong design); at least one that contributes to existing projects instead of building; and the null direction (build nothing public, keep the work private to the commissioning person's own phone), stated at its strongest.
+Include, among the ten: the attached design as written; at least two narrower directions carved out of it; at least two that contradict it (a different audience or form that would make it the wrong design); at least one that contributes to existing projects instead of building; at least two in which the phone is the interface to another domain's technology, each naming the domain, the interfaces and who controls the other side (including where its owner is locked out of their own equipment); and the null direction (build nothing public, keep the work private to the commissioning person's own phone), stated at its strongest.
 
 ### Q2. State each direction fully
 
@@ -48,7 +49,7 @@ For each direction give:
   "question": "the one question a user brings to it, in their words",
   "audience": "who, and how many of them plausibly exist (with source or GENERATED)",
   "form": "what is built or contributed",
-  "axes": { "audience": "", "form": "", "breadthDepth": "", "buildContribute": "", "decomposes": "", "horizon": "" },
+  "axes": { "audience": "", "form": "", "breadthDepth": "", "buildContribute": "", "decomposes": "", "horizon": "", "connectsTo": "" },
   "needs": "data, curation, proofs, observations, infrastructure; what MM-DR-005 already supplies and what it does not",
   "upkeep": "what it costs to keep correct as Android, LineageOS and devices move, and who would do it",
   "evidenceOfFeasibility": "what MM-DR-005 or another read source shows, labelled READ, SECONDARY, INFERRED or GENERATED",

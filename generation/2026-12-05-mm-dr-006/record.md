@@ -9,7 +9,7 @@ Date: 2026-12-05
 
 ## Reaching for
 
-At least ten distinct directions for an open project built on Math_Map's Android work, spread across audience, form, breadth against depth, build against contribute, what is decomposed and horizon; each stated with its question, needs, upkeep, failure modes, dual use, a discriminating pilot and a feasibility verdict; the relations between them; prior art after generation; and the generator's own portfolio kept apart.
+At least ten distinct directions for an open project built on Math_Map's Android work, spread across audience, form, breadth against depth, build against contribute, what is decomposed, horizon and what the phone connects to (added at the operator's ask the same day: the phone as the interface to a domain's equipment, a farmer's, a winemaker's, a field team's); each stated with its question, needs, upkeep, failure modes, dual use, a discriminating pilot and a feasibility verdict; the relations between them; prior art after generation; and the generator's own portfolio kept apart.
 
 ## Seeds
 
