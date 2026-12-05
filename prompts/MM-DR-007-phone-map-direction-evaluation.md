@@ -4,9 +4,9 @@
 **Target:** an evaluation of each candidate direction against stated criteria, unweighted, with the weightings under which each would win and the cheapest pilots that would separate the leaders
 **Scaffold:** Math_Map (A-Viable-Fork/math_map), the MM-DR-005 and MM-DR-006 rounds
 **Direction:** Judge evidence, not taste. The weights belong to the person who commissioned the work; this round shows what follows from each choice of weights.
-**Date:** drafted 2026-12-05; sent after MM-DR-006's intake
+**Date:** drafted 2026-12-05; sent 2026-12-05 after MM-DR-006's intake
 
-*Attach: `directions-merged.json` (MM-DR-006's directions, merged by the intake, each naming the candidates that proposed it), `relations-merged.json`, `prior-art-checked.json` (prior art the intake re-read), and `generation/2026-12-05-mm-dr-005/grading.md`. Before sending: strip the Scaffold Update Notes at the end.*
+*Attach, or read from the repository at the commit named in the record: `generation/2026-12-05-mm-dr-006/directions-merged.json` (MM-DR-006's 38 candidate directions merged by the intake into 23 live and 2 dead, each naming the candidate ids that proposed it); the full records behind each merged direction, in `generation/2026-12-05-mm-dr-006/candidate-chatgpt/directions.json` and `candidate-claude-code/directions.json`; the two candidates' `relations.json` in the same directories (each in its own candidate's ids, mapped to merged ids through `directions-merged.json`); `generation/2026-12-05-mm-dr-006/prior-art-checked.json` (prior art the intake re-read); and `generation/2026-12-05-mm-dr-005/grading.md`. Score the merged directions, using the merged ids. Before sending: strip the Scaffold Update Notes at the end.*
 
 ---
 

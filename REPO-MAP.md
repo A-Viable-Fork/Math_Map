@@ -52,6 +52,7 @@
 | `generation/2026-12-05-mm-dr-006` | The MM-DR-006 round: directions for an open map of phones, generated widely before any is chosen, to be evaluated in MM-DR-007. |
 | `generation/2026-12-05-mm-dr-006/candidate-chatgpt` | ChatGPT's MM-DR-006 package, landed verbatim from branch chatgpt/mm-dr-006-generator at bcb17fd. |
 | `generation/2026-12-05-mm-dr-006/candidate-claude-code` | The Claude Code session's MM-DR-006 package, landed verbatim from branch claude/kind-cray-4lfj5m at cf95f57. |
+| `generation/2026-12-05-mm-dr-007` | The MM-DR-007 round: MM-DR-006's directions scored without weights, the rankings each weighting gives, and the pilots that would decide. |
 | `lean` | A Lean 4 project on the pinned Mathlib that states and proves claims Mathlib does not cover. |
 | `lean/MathMap` | The Lean sources, one file per topic, each naming the entries it bears on. |
 | `mapfill` | The fill layer the parser applies over the landed map: clone resolution, fills, additions, conditions, corrections, invariants and formal links. |
@@ -1320,6 +1321,7 @@
 | `generation/2026-12-05-mm-dr-006/grading.md` | The intake of MM-DR-006: the merge, what the intake re-read, and the generators' portfolios recorded. |
 | `generation/2026-12-05-mm-dr-006/prior-art-checked.json` | Prior art the MM-DR-006 intake re-read itself, with hashes of the bytes as served. |
 | `generation/2026-12-05-mm-dr-006/record.md` | A generation record (kit template): the commission, seeds, candidates and handoff; expression, not evidence. |
+| `generation/2026-12-05-mm-dr-007/record.md` | A generation record (kit template): the commission, seeds, candidates and handoff; expression, not evidence. |
 | `infra.json` | Configuration of the vendored Repo-Infrastructure kit: which checks run. |
 | `infra.lock.json` | Pins the vendored kit in .infra/: upstream commit and the hash of every file. |
 | `lean/.gitignore` | Keeps Lake's build directory out of git. |
