@@ -1,0 +1,539 @@
+[
+ {
+  "direction": [
+   "DIR-01",
+   "DIR-02",
+   "DIR-04",
+   "DIR-10",
+   "DIR-12",
+   "DIR-16"
+  ],
+  "project": "Android ROM Compat",
+  "url": "https://android-rom-compat.peng.ly/about/",
+  "dateRead": "2026-12-05",
+  "sha256OfBytesAsServed": "d33b672870c006567c203ca904d45154d0a2ed4400bee3f3533c7bba89b6ba77",
+  "bytes": 17125,
+  "label": "READ",
+  "covers": "Device by ROM table of what works for 15 ROMs, from each ROM's published device list (refreshed weekly) and reports; grades Works, Partly works, Doesn't work, Likely doesn't work, Unknown, N/A; static JSON API; code MIT, data CC BY-SA 4.0.",
+  "duplicate": "partial: duplicates the works column of DIR-01 and DIR-02 entirely; does not derive presence from source.",
+  "contributeBeatsBuild": "Yes for works and for device-level buyer facts; the derivation and receipts are what it lacks.",
+  "readAfterDirectionsWritten": true
+ },
+ {
+  "direction": [
+   "DIR-04",
+   "DIR-10"
+  ],
+  "project": "Android ROM Compat device dataset",
+  "url": "https://android-rom-compat.peng.ly/api/devices.json",
+  "dateRead": "2026-12-05",
+  "sha256OfBytesAsServed": "1cfa50da62751de272c3469c304c29a8c3d9ba3a1d5859b54ad04140e44d57da",
+  "bytes": 479592,
+  "label": "READ",
+  "covers": "810 devices; per device: codenames, model numbers, SoC, hardware list, bootloader unlock (conditional 558, unknown 135, no 73, yes 44, counted here), unlock origin and notes, stock updates_until and security_until sourced from endoflife.date (dodge: conditional, brand; updates to 2028-10-31, security to 2030-10-31).",
+  "duplicate": "partial: covers DIR-10's update-support and unlock criteria and DIR-04's first field; nothing on anti-rollback, wipe on unlock or relock with a custom key.",
+  "contributeBeatsBuild": "Yes: DIR-04's remaining fields fit its device files as additions; a separate chooser (DIR-10) duplicates it.",
+  "readAfterDirectionsWritten": true
+ },
+ {
+  "direction": [
+   "DIR-01",
+   "DIR-02",
+   "DIR-16"
+  ],
+  "project": "Android ROM Compat feature list",
+  "url": "https://android-rom-compat.peng.ly/api/features.json",
+  "dateRead": "2026-12-05",
+  "sha256OfBytesAsServed": "8f9d7adf346f0794291edae704f59a49343fe8efe36ea8bba2a75515b63aa35c",
+  "bytes": 1570,
+  "label": "READ",
+  "covers": "14 tracked features: VoLTE, VoWiFi, 5G, Google Wallet, push, Android Auto, RCS, Play Integrity (strong, device, basic, fails), camera, fingerprint, NFC, eSIM, Bluetooth audio, Widevine level.",
+  "duplicate": "partial: Play Integrity verdict per ROM and device is the base-side half of DIR-16; no medical apps.",
+  "contributeBeatsBuild": "Yes for DIR-16's base side.",
+  "readAfterDirectionsWritten": true
+ },
+ {
+  "direction": [
+   "DIR-12"
+  ],
+  "project": "Android ROM Compat contribution route",
+  "url": "https://android-rom-compat.peng.ly/contribute/",
+  "dateRead": "2026-12-05",
+  "sha256OfBytesAsServed": "23ececf07f2b53ccdf2f7803a4537a25daf79c82d1994c8f0e4cf8f6d979d8ef",
+  "bytes": 13525,
+  "label": "READ",
+  "covers": "Data is plain YAML on GitHub; forms open GitHub issues; a bot checks a report and opens a pull request; every claim must link a source; 'Don't guess', gaps stay unknown; data/upstream/ is regenerated weekly from ROMs' device lists.",
+  "duplicate": "n/a: it is the route DIR-12 needs, and it accepts sourced reports.",
+  "contributeBeatsBuild": "Yes: a route exists today; whether it accepts a derived presence row with a commit and file as its source is the one-week test.",
+  "readAfterDirectionsWritten": true
+ },
+ {
+  "direction": [
+   "DIR-10"
+  ],
+  "project": "endoflife.date, OnePlus page",
+  "url": "https://endoflife.date/oneplus",
+  "dateRead": "2026-12-05",
+  "sha256OfBytesAsServed": "558bd91bddd7d3476253acbd07b3f0bee38efdf21bac5750c8f3353530d8c226",
+  "bytes": 76582,
+  "label": "READ",
+  "covers": "Release, active-support and security-support end dates per OnePlus model (OnePlus 13: support ends 31 Oct 2028, security 31 Oct 2030), the source Android ROM Compat cites.",
+  "duplicate": "partial: one DIR-10 criterion.",
+  "contributeBeatsBuild": "Link, do not build.",
+  "readAfterDirectionsWritten": true
+ },
+ {
+  "direction": [
+   "DIR-10",
+   "DIR-04",
+   "DIR-06"
+  ],
+  "project": "Privacy Guides, mobile phones",
+  "url": "https://www.privacyguides.org/en/mobile-phones/",
+  "dateRead": "2026-12-05",
+  "sha256OfBytesAsServed": "8d029b51d5c04cc18ca133c15d18ee8004facaa7767d68f9a41f22bda4def382",
+  "bytes": 183298,
+  "label": "READ",
+  "covers": "Buyer recommendations weighted on verified boot with third-party operating systems, secure element and update years; recommends only Pixel phones for purchase; warns against phones without proper verified boot.",
+  "duplicate": "yes for DIR-10's high-security slice: an opinionated chooser exists.",
+  "contributeBeatsBuild": "Yes: DIR-10 duplicates it for the security-weighted reader; its open niche is non-security owner control (repair, charge control, interfaces).",
+  "readAfterDirectionsWritten": true
+ },
+ {
+  "direction": [
+   "DIR-10",
+   "DIR-04"
+  ],
+  "project": "GrapheneOS FAQ, requirements for future devices",
+  "url": "https://grapheneos.org/faq",
+  "dateRead": "2026-12-05",
+  "sha256OfBytesAsServed": "e229f82e856c6068f100bd1b8f83aeaa8251950dc15c88d44fffc3b1fe56c028",
+  "bytes": 114546,
+  "label": "READ",
+  "covers": "A non-exhaustive list of hardware and vendor requirements (alternate operating systems with full hardware security functionality, complete monthly patches without delay, and more), met by Pixel 8 through Pixel 10a.",
+  "duplicate": "partial: a criteria list, not a per-device table.",
+  "contributeBeatsBuild": "Cite as a criteria source.",
+  "readAfterDirectionsWritten": true
+ },
+ {
+  "direction": [
+   "DIR-07",
+   "DIR-06",
+   "DIR-16"
+  ],
+  "project": "GrapheneOS attestation compatibility guide",
+  "url": "https://grapheneos.org/articles/attestation-compatibility-guide",
+  "dateRead": "2026-12-05",
+  "sha256OfBytesAsServed": "e3162ade10d0397110fc48865f0108ce01e6f9a3569e010046e430b2b9becb98",
+  "bytes": 16640,
+  "label": "READ",
+  "covers": "How apps can verify an alternate OS through the standard hardware attestation API by permitting its release signing keys, instead of Play Integrity.",
+  "duplicate": "no: background for DIR-16's integrity barrier and for DIR-06's attestation node.",
+  "contributeBeatsBuild": "n/a",
+  "readAfterDirectionsWritten": true
+ },
+ {
+  "direction": [
+   "DIR-08"
+  ],
+  "project": "AndroidWorld (arXiv 2405.14573)",
+  "url": "https://arxiv.org/abs/2405.14573",
+  "dateRead": "2026-12-05",
+  "sha256OfBytesAsServed": "7898470b4d877e55ad999050c9491aa4bdcf775b967cf40b641c4970f87d502f",
+  "bytes": 44789,
+  "label": "READ",
+  "covers": "Android emulator environment with reward signals for 116 programmatic tasks across 20 apps, parameterized, with set-up, success check and tear-down per task.",
+  "duplicate": "partial: the infrastructure DIR-08 would need; its tasks measure capability, not gating.",
+  "contributeBeatsBuild": "Yes: build gating tasks on it rather than a new harness.",
+  "readAfterDirectionsWritten": true
+ },
+ {
+  "direction": [
+   "DIR-08"
+  ],
+  "project": "MobileSafetyBench (arXiv 2410.17520)",
+  "url": "https://arxiv.org/abs/2410.17520",
+  "dateRead": "2026-12-05",
+  "sha256OfBytesAsServed": "09411939f1942ca9151c726fa36c58138a1f6c974dfb4019da82fe90f08a23f2",
+  "bytes": 42969,
+  "label": "READ",
+  "covers": "Safety benchmark for device-control agents on Android emulators: messaging and banking tasks, misuse and side effects, and robustness against indirect prompt injection.",
+  "duplicate": "yes for most of DIR-08's evaluation half.",
+  "contributeBeatsBuild": "Yes: contribute tasks keyed to D9 operations and grants rather than a new benchmark.",
+  "readAfterDirectionsWritten": true
+ },
+ {
+  "direction": [
+   "DIR-08",
+   "DIR-09"
+  ],
+  "project": "From Assistants to Adversaries (arXiv 2505.12981)",
+  "url": "https://arxiv.org/abs/2505.12981",
+  "dateRead": "2026-12-05",
+  "sha256OfBytesAsServed": "1dbd0a981c8699679814c54d6c96ffb9ed3fb84cfa47024820932005526f11c6",
+  "bytes": 44692,
+  "label": "READ",
+  "covers": "Security analysis of system-level, third-party universal and framework mobile LLM agents across reasoning, GUI and system execution; reports 11 attack surfaces.",
+  "duplicate": "partial: the authority-and-steering decomposition DIR-08 proposes, not tied to grants at a pinned tag.",
+  "contributeBeatsBuild": "DIR-08's distinct part is the pinned grant-to-D9 map.",
+  "readAfterDirectionsWritten": true
+ },
+ {
+  "direction": [
+   "DIR-08"
+  ],
+  "project": "Measuring the Security of Mobile LLM Agents under Adversarial Prompts (arXiv 2510.27140)",
+  "url": "https://arxiv.org/abs/2510.27140",
+  "dateRead": "2026-12-05",
+  "sha256OfBytesAsServed": "c30f2c44e4f9563cdd63b45b2eac89eb3c08dde2c6dfecaf9f09d5fa12ac3a33",
+  "bytes": 42581,
+  "label": "READ",
+  "covers": "Eight mobile agents, three architectures, over 2,000 adversarial and paired benign trials.",
+  "duplicate": "yes for the measurement half of DIR-08.",
+  "contributeBeatsBuild": "Yes.",
+  "readAfterDirectionsWritten": true
+ },
+ {
+  "direction": [
+   "DIR-08"
+  ],
+  "project": "Not an A11y (arXiv 2608.08939)",
+  "url": "https://arxiv.org/abs/2608.08939",
+  "dateRead": "2026-12-05",
+  "sha256OfBytesAsServed": "8b72e7a641ac07bdfb6a1da9f3944f0e91ad8e146e0ffbbc35d5bb1387a036f9",
+  "bytes": 43484,
+  "label": "READ",
+  "covers": "Accessibility-tree dependence of agent frameworks as an indirect prompt injection channel; goal hijacking and unauthorized actions demonstrated.",
+  "duplicate": "partial: one steering channel, measured.",
+  "contributeBeatsBuild": "Cite; do not repeat.",
+  "readAfterDirectionsWritten": true
+ },
+ {
+  "direction": [
+   "DIR-08"
+  ],
+  "project": "(A)I Sees What You Don't (arXiv 2607.00333)",
+  "url": "https://arxiv.org/abs/2607.00333",
+  "dateRead": "2026-12-05",
+  "sha256OfBytesAsServed": "a0251ac828983a89d8db8b7b4ed39ae83535cde26e49f41f4db6cdf9b06f2884",
+  "bytes": 41999,
+  "label": "READ",
+  "covers": "Third-party VLM mobile agents; two attack surfaces specific to agents: screen perception and misused channels.",
+  "duplicate": "partial.",
+  "contributeBeatsBuild": "Cite.",
+  "readAfterDirectionsWritten": true
+ },
+ {
+  "direction": [
+   "DIR-09"
+  ],
+  "project": "Blind Gods and Broken Screens (arXiv 2602.10915)",
+  "url": "https://arxiv.org/abs/2602.10915",
+  "dateRead": "2026-12-05",
+  "sha256OfBytesAsServed": "4f0d466ba716c29fbe9ad033c94e2a67fa295b3e9c028c797c4ce504653afe10",
+  "bytes": 45006,
+  "label": "READ",
+  "covers": "Threat decomposition of a commercial mobile agent and a proposed intent-centric agent runtime architecture (Aura) replacing screen-as-interface.",
+  "duplicate": "partial: an OS-level design answering DIR-09's question by architecture.",
+  "contributeBeatsBuild": "DIR-09's ROM form competes with this line of research; an app form is weaker than both.",
+  "readAfterDirectionsWritten": true
+ },
+ {
+  "direction": [
+   "DIR-09",
+   "DIR-08"
+  ],
+  "project": "From Observations to Authorized Actions (arXiv 2610.15502)",
+  "url": "https://arxiv.org/abs/2610.15502",
+  "dateRead": "2026-12-05",
+  "sha256OfBytesAsServed": "0fe25376c309101ba9ff06132d30daf1d611818866775341d36cb1438d3dbceb",
+  "bytes": 42379,
+  "label": "READ",
+  "covers": "Android agents cannot tell content origin through accessibility; two prototypes, including an application-source monitor that withholds side-effecting calls whose signed source record contains an untrusted application.",
+  "duplicate": "partial: a working gate prototype at the source-provenance level.",
+  "contributeBeatsBuild": "Yes: DIR-09 should start from this prototype's finding, not from scratch.",
+  "readAfterDirectionsWritten": true
+ },
+ {
+  "direction": [
+   "DIR-09"
+  ],
+  "project": "Android developer guidance: mitigate excessive agency",
+  "url": "https://developer.android.com/privacy-and-security/risks/ai-risks/excessive-agency?hl=en",
+  "dateRead": "2026-12-05",
+  "sha256OfBytesAsServed": "17cbde7ae85e2799753860ac46045c2858b7587adf1a156e5b223345a8ac1dda",
+  "bytes": 280384,
+  "label": "READ",
+  "covers": "Platform guidance: least privilege, per-user permissions, and explicit human approval through a confirmation dialog for risky actions (deleting data, purchases, sending messages, critical settings).",
+  "duplicate": "partial: the policy DIR-09 implements, stated as guidance to app developers, enforced by nothing.",
+  "contributeBeatsBuild": "n/a",
+  "readAfterDirectionsWritten": true
+ },
+ {
+  "direction": [
+   "DIR-03",
+   "DIR-06",
+   "DIR-11"
+  ],
+  "project": "50 Shades of Support (NDSS 2024)",
+  "url": "https://www.ndss-symposium.org/wp-content/uploads/2024-175-paper.pdf",
+  "dateRead": "2026-12-05",
+  "sha256OfBytesAsServed": "0f3d6d40e4854c4c6baba087531f5adf69984848804d82216300ac41cf3a3c35",
+  "bytes": 3054059,
+  "label": "READ",
+  "covers": "Device-centric analysis of Android security updates; the abstract frames timeliness and availability of updates across the ecosystem via Security Patch Levels.",
+  "duplicate": "partial: patch-lag measurement at device level, the exposure reading's patch-lag column.",
+  "contributeBeatsBuild": "Cite for patch lag; DIR-03's enforcement-point diffing is not in it.",
+  "readAfterDirectionsWritten": true
+ },
+ {
+  "direction": [
+   "DIR-05",
+   "DIR-06"
+  ],
+  "project": "Android Verified Boot 2.0 README (external/avb at android-17.0.0_r1)",
+  "url": "https://android.googlesource.com/platform/external/avb/+/refs/tags/android-17.0.0_r1/README.md?format=TEXT",
+  "dateRead": "2026-12-05",
+  "sha256OfBytesAsServed": "6632604571c32c30458aad9c666a90b987eaa88cb85668da02cde753d8cf5e99",
+  "bytes": 77096,
+  "label": "READ",
+  "covers": "libavb's design; rollback protection: each vbmeta carries rollback_index[n], increased as flaws are fixed; the device stores the last seen index in tamper-evident storage.",
+  "duplicate": "no: the component DIR-05 would target next; no formal verification of it was found.",
+  "contributeBeatsBuild": "n/a",
+  "readAfterDirectionsWritten": true
+ },
+ {
+  "direction": [
+   "DIR-05",
+   "DIR-04"
+  ],
+  "project": "xbl_config_arb_check/main.cpp (LineageOS/android_hardware_qcom-caf_common 4c13a7e651086fc4332a609cff64d2af3d4e60fd)",
+  "url": "https://raw.githubusercontent.com/LineageOS/android_hardware_qcom-caf_common/4c13a7e651086fc4332a609cff64d2af3d4e60fd/xbl_config_arb_check/main.cpp",
+  "dateRead": "2026-12-05",
+  "sha256OfBytesAsServed": "1505148ec12ebb358a996b3fd1f77b6b2fddb789f4aa5e8bf0bf1c76bf495e2c",
+  "bytes": 5145,
+  "label": "READ",
+  "covers": "Read here, 167 lines: reads the anti-rollback version from the xbl_config image header (ELF PT_NULL segment, header versions 6 and 7) in both slots and exits nonzero, failing the postinstall, when the current slot's version exceeds the target's; if either partition cannot be opened it logs and exits zero ('assuming everything is ok').",
+  "duplicate": "no: the proof target itself.",
+  "contributeBeatsBuild": "n/a",
+  "readAfterDirectionsWritten": true
+ },
+ {
+  "direction": [
+   "DIR-11"
+  ],
+  "project": "Commission Regulation (EU) 2023/1670, ecodesign for smartphones and tablets",
+  "url": "https://eur-lex.europa.eu/eli/reg/2023/1670/oj/eng",
+  "dateRead": "2026-12-05",
+  "sha256OfBytesAsServed": "798c6eeb90693cc8af27ff5fa3fb26fab97b9981fd99aef017c768d0ac00baeb",
+  "bytes": 899143,
+  "label": "READ",
+  "covers": "Applies from 20 June 2025. Operating system updates: from end of placement on the market to at least 5 years after, security, corrective or functionality updates, if provided, are available at no cost for all units of the model; security and corrective updates within 4 months of the underlying OS source release; spare parts and repair information duties; battery endurance thresholds.",
+  "duplicate": "partial: the update-support and repair fields of DIR-11 are already mandatory in the EU; unlock, relock and owner authority are not.",
+  "contributeBeatsBuild": "Yes: DIR-11 reduces to the fields this regulation omits, offered to its review process.",
+  "readAfterDirectionsWritten": true
+ },
+ {
+  "direction": [
+   "DIR-11",
+   "DIR-15",
+   "DIR-16",
+   "DIR-18"
+  ],
+  "project": "Regulation (EU) 2023/2854, the Data Act",
+  "url": "https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng",
+  "dateRead": "2026-12-05",
+  "sha256OfBytesAsServed": "04c7241d7dbfa17d3b4e2f8f5eed67eaa02a5a8e57eaa43dfe6b037cfb3d05bb",
+  "bytes": 853851,
+  "label": "READ",
+  "covers": "Article 3: connected products are designed so that product data and related service data, with metadata, are by default easily, securely, free of charge, in a structured, machine-readable format, and where feasible directly accessible to the user; applies from 12 September 2025.",
+  "duplicate": "partial: the legal entitlement side of the owner-lockout question for connected equipment in the EU.",
+  "contributeBeatsBuild": "Cite as the entitlement basis; the domain directions map interfaces against it.",
+  "readAfterDirectionsWritten": true
+ },
+ {
+  "direction": [
+   "DIR-15"
+  ],
+  "project": "FTC v. Deere, reported by The Register (2025-01-15)",
+  "url": "https://www.theregister.com/2025/01/15/ftc_sues_john_deere/",
+  "dateRead": "2026-12-05",
+  "sha256OfBytesAsServed": "b4dfdc2eafe7061c8f44f9858ec78ded2b7754909d30e734a8a090d22dc23624",
+  "bytes": 191271,
+  "label": "SECONDARY",
+  "covers": "The FTC sued Deere over repair restrictions; dealer-only Service Advisor software versus the customer version with fewer capabilities.",
+  "duplicate": "no: evidence that the owner lockout in DIR-15 is real and contested.",
+  "contributeBeatsBuild": "n/a",
+  "readAfterDirectionsWritten": true
+ },
+ {
+  "direction": [
+   "DIR-15"
+  ],
+  "project": "AgIsoStack++ (Open-Agriculture), README on main",
+  "url": "https://raw.githubusercontent.com/Open-Agriculture/AgIsoStack-plus-plus/main/README.md",
+  "dateRead": "2026-12-05",
+  "sha256OfBytesAsServed": "1e11884ed7d7df3b9fac45e9b96b031e0c1481724d854fd2755c355e252ef8bd",
+  "bytes": 9631,
+  "label": "READ",
+  "covers": "Free open-source ISO 11783 (ISOBUS) stack in C++11; platform independent from PCs to ESP32; CAN drivers chosen per OS (SocketCAN on Linux, PCAN on Windows and macOS).",
+  "duplicate": "partial: the open implement-bus stack; no Android driver is listed among the defaults read.",
+  "contributeBeatsBuild": "Yes: DIR-15's phone side would be a contribution to it.",
+  "readAfterDirectionsWritten": true
+ },
+ {
+  "direction": [
+   "DIR-16"
+  ],
+  "project": "AndroidAPS documentation, compatible phones",
+  "url": "https://androidaps.readthedocs.io/en/latest/Getting-Started/Phones.html",
+  "dateRead": "2026-12-05",
+  "sha256OfBytesAsServed": "92544bb5d0e046d98c7e99363fdf28daa01ef10a6bc1da8ef230270821c0d33d",
+  "bytes": 25056,
+  "label": "READ",
+  "covers": "A community-kept list of tested hardware setups (phone with pump and CGM), filled by a form into a read-only sheet, updated every five minutes.",
+  "duplicate": "partial: a phone compatibility list exists for the open diabetes community; it is an actuation system's list, which this direction does not enter.",
+  "contributeBeatsBuild": "Link for the phone side; DIR-16's read-path-on-modified-bases niche remains.",
+  "readAfterDirectionsWritten": true
+ },
+ {
+  "direction": [
+   "DIR-16"
+  ],
+  "project": "xDrip (NightscoutFoundation), README on master",
+  "url": "https://raw.githubusercontent.com/NightscoutFoundation/xDrip/master/README.md",
+  "dateRead": "2026-12-05",
+  "sha256OfBytesAsServed": "31e658000acb9950e2a202e32db58f08dd7dae1c04f704b786b140667dfc066a",
+  "bytes": 3333,
+  "label": "READ",
+  "covers": "Unofficial independent Android data hub for CGMs and Bluetooth glucose meters (G6, G7, Libre over NFC and Bluetooth, several meters).",
+  "duplicate": "partial: the open-source reader that is DIR-16's fallback path.",
+  "contributeBeatsBuild": "Contribute base-compatibility notes to its documentation.",
+  "readAfterDirectionsWritten": true
+ },
+ {
+  "direction": [
+   "DIR-17"
+  ],
+  "project": "Meshtastic-Android, README on main",
+  "url": "https://raw.githubusercontent.com/meshtastic/Meshtastic-Android/main/README.md",
+  "dateRead": "2026-12-05",
+  "sha256OfBytesAsServed": "ed940afa6ac5bde23089d5fcdf7ea067f44bf239b5701a20034789b7c04bb763",
+  "bytes": 15732,
+  "label": "READ",
+  "covers": "Android client for open-source mesh radios; device-side code in a separate firmware repository.",
+  "duplicate": "partial: one off-grid peer; no per-phone compatibility list found.",
+  "contributeBeatsBuild": "Contribute.",
+  "readAfterDirectionsWritten": true
+ },
+ {
+  "direction": [
+   "DIR-17"
+  ],
+  "project": "ATAK-CIV, README on main",
+  "url": "https://raw.githubusercontent.com/deptofdefense/AndroidTacticalAssaultKit-CIV/main/README.md",
+  "dateRead": "2026-12-05",
+  "sha256OfBytesAsServed": "864ae7cded20611a0ecd5002153ee004303c23b71216df910d3d0355b12898fb",
+  "bytes": 1853,
+  "label": "READ",
+  "covers": "Source of the civilian Tactical Assault Kit, a geospatial and situational awareness tool, managed by a government steering board, accepting outside contributions.",
+  "duplicate": "partial: the team-awareness peer named in DIR-17.",
+  "contributeBeatsBuild": "n/a",
+  "readAfterDirectionsWritten": true
+ },
+ {
+  "direction": [
+   "DIR-18",
+   "DIR-14"
+  ],
+  "project": "usb-serial-for-android, README on master",
+  "url": "https://raw.githubusercontent.com/mik3y/usb-serial-for-android/master/README.md",
+  "dateRead": "2026-12-05",
+  "sha256OfBytesAsServed": "08e60cc9b85f00bb0805498fe1213d2b606be74d39d21a2374313c97a0db0488",
+  "bytes": 6954,
+  "label": "READ",
+  "covers": "Driver library for USB serial hardware on Android through the USB host API; no root, no special kernel drivers; drivers in Java.",
+  "duplicate": "no: confirms DIR-14's inferred point: the kernel's USB serial drivers do not decide whether an app reaches a serial instrument.",
+  "contributeBeatsBuild": "n/a",
+  "readAfterDirectionsWritten": true
+ },
+ {
+  "direction": [
+   "DIR-18"
+  ],
+  "project": "iSpindel, README on master",
+  "url": "https://raw.githubusercontent.com/universam1/iSpindel/master/README.md",
+  "dateRead": "2026-12-05",
+  "sha256OfBytesAsServed": "8dfa0a8cd99d601cecabcd337d61100ae764bd0c90d80acf39bd2f1b9b85566f",
+  "bytes": 56142,
+  "label": "READ",
+  "covers": "Open Wi-Fi hydrometer for fermentation that reports to servers and brewing software; its README marks commercial use prohibited.",
+  "duplicate": "partial: one production sensor; the phone is not its primary hub.",
+  "contributeBeatsBuild": "n/a",
+  "readAfterDirectionsWritten": true
+ },
+ {
+  "direction": [
+   "DIR-07",
+   "DIR-18"
+  ],
+  "project": "phyphox sensor database",
+  "url": "https://phyphox.org/sensordb",
+  "dateRead": "2026-12-05",
+  "sha256OfBytesAsServed": "f8f7a1152106c71fb561182ddc33fed2299362ca681683feb5171859bee8c2f3",
+  "bytes": 40285,
+  "label": "READ",
+  "covers": "Crowdsourced per-device sensor data, collected on the phone by users running a 'Submit to sensor database' experiment; the operators do not guarantee accuracy.",
+  "duplicate": "partial: exactly DIR-07's recorder for sensors only, already running at scale.",
+  "contributeBeatsBuild": "Yes for sensors: DIR-07 should not record sensors itself; its distinct part is build self-description (VINTF, features, patch levels, verified boot state).",
+  "readAfterDirectionsWritten": true
+ },
+ {
+  "direction": [
+   "DIR-11"
+  ],
+  "project": "CycloneDX use case: hardware components",
+  "url": "https://cyclonedx.org/use-cases/hardware-components",
+  "dateRead": "2026-12-05",
+  "sha256OfBytesAsServed": "fdbc9c940b353bc27bd379acc4c025e88d3f3128ad12a6e5959cb16e92d61890",
+  "bytes": 49241,
+  "label": "READ",
+  "covers": "CycloneDX (ECMA-424) bill of materials covers hardware components; the page is its hardware inventory use case.",
+  "duplicate": "partial: a schema others adopt exists for inventory; owner authority fields are not in what was read.",
+  "contributeBeatsBuild": "Yes: express DIR-11 as an extension of an existing BOM standard.",
+  "readAfterDirectionsWritten": true
+ },
+ {
+  "direction": [
+   "DIR-12",
+   "DIR-13"
+  ],
+  "project": "LineageOS wiki, submitting patches",
+  "url": "https://wiki.lineageos.org/how-to/submitting-patches/",
+  "dateRead": "2026-12-05",
+  "sha256OfBytesAsServed": "b32cf31a9e6cd86f04399e6063c1c89662f309866a5a6dea9a9405204193acf4",
+  "bytes": 25997,
+  "label": "READ",
+  "covers": "Contributions go through Gerrit with a contributor agreement.",
+  "duplicate": "n/a: route for tree findings.",
+  "contributeBeatsBuild": "n/a",
+  "readAfterDirectionsWritten": true
+ },
+ {
+  "direction": [
+   "DIR-02",
+   "DIR-12",
+   "DIR-21"
+  ],
+  "project": "LineageOS wiki device list",
+  "url": "https://wiki.lineageos.org/devices/",
+  "dateRead": "2026-12-05",
+  "sha256OfBytesAsServed": "e5fbb945c92766cfe11c049636c482c976e828d0c9500be0863145574335c0aa",
+  "bytes": 2548908,
+  "label": "READ",
+  "covers": "Device pages per vendor with filters, including discontinued devices; hand-maintained YAML (read by MM-DR-005 at lineage_wiki 827851cf).",
+  "duplicate": "partial: spec facts only, as MM-DR-005 found.",
+  "contributeBeatsBuild": "n/a",
+  "readAfterDirectionsWritten": true
+ }
+]
