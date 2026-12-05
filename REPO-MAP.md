@@ -47,6 +47,7 @@
 | `generation/2026-10-23-un-001` | The UN-001 round: the logged effect tested in two shapes (D9-X40 landed), a host restyling a guest, a principal's lifecycle, and the per-UID firewall binding, from the Unattested inbound notes. |
 | `generation/2026-12-05-mm-dr-005` | The MM-DR-005 round: a public map of Android bases (seams, base functions, a per-device table derived from LineageOS source, the D9 re-pin to android-17.0.0_r1), sent to two generators. |
 | `generation/2026-12-05-mm-dr-005/attachments` | What MM-DR-005 sent with its prompt: the base-function seed, the D9 operations, the Android binding pin, and the trees' heads. |
+| `generation/2026-12-05-mm-dr-005/candidate-chatgpt` | ChatGPT's MM-DR-005 package, landed verbatim from branch chatgpt/mm-dr-005-generator at 8211251. |
 | `lean` | A Lean 4 project on the pinned Mathlib that states and proves claims Mathlib does not cover. |
 | `lean/MathMap` | The Lean sources, one file per topic, each naming the entries it bears on. |
 | `mapfill` | The fill layer the parser applies over the landed map: clone resolution, fills, additions, conditions, corrections, invariants and formal links. |
@@ -109,6 +110,7 @@
 | `docs/schema-survey/pilots/run_pilots.py` | disposable experiments for the schema survey, with bounded claims and explicit negative controls. |
 | `docs/schema-survey/verify_survey.py` | checks the survey's frozen generation, complete rankings, receipts, bounded results and edit scope. |
 | `generation/2026-10-23-un-001/test-both.mjs` | the UN-001 round's test of both shapes for a logged effect, on the flows that found the gap. |
+| `generation/2026-12-05-mm-dr-005/candidate-chatgpt/derive.mjs` | derive scoped Android base declarations from immutable Git trees. |
 | `mapfill/additions.js` | additions. |
 | `mapfill/alignment.js` | the reading ledger for misalignment leads (scripts/misalign.mjs). |
 | `mapfill/android.js` | the Android binding layer. |
@@ -1276,6 +1278,17 @@
 | `generation/2026-12-05-mm-dr-005/attachments/base-functions-seed.json` | A seed vocabulary of 35 base functions, generic and generated, for MM-DR-005 to test, split, merge or extend. |
 | `generation/2026-12-05-mm-dr-005/attachments/d9-operations.json` | The 44 D9 operations of mapfill/generated.js (id, name, kind, tags, description, input, output), exported for MM-DR-005. |
 | `generation/2026-12-05-mm-dr-005/attachments/pins.json` | The AOSP tag and the lineage-24.0 heads of the trees MM-DR-005 reads, by git ls-remote on 2026-12-05. |
+| `generation/2026-12-05-mm-dr-005/candidate-chatgpt/failed-lookups.json` | One file of an MM-DR-005 generator's package (report, seams, functions, schema, derivation and rules, device tables, re-pin, receipts, failed lookups), landed verbatim from its delivery branch and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-005/candidate-chatgpt/functions.json` | One file of an MM-DR-005 generator's package (report, seams, functions, schema, derivation and rules, device tables, re-pin, receipts, failed lookups), landed verbatim from its delivery branch and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-005/candidate-chatgpt/receipts.json` | One file of an MM-DR-005 generator's package (report, seams, functions, schema, derivation and rules, device tables, re-pin, receipts, failed lookups), landed verbatim from its delivery branch and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-005/candidate-chatgpt/repin.json` | One file of an MM-DR-005 generator's package (report, seams, functions, schema, derivation and rules, device tables, re-pin, receipts, failed lookups), landed verbatim from its delivery branch and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-005/candidate-chatgpt/report.md` | One file of an MM-DR-005 generator's package (report, seams, functions, schema, derivation and rules, device tables, re-pin, receipts, failed lookups), landed verbatim from its delivery branch and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-005/candidate-chatgpt/rules.json` | One file of an MM-DR-005 generator's package (report, seams, functions, schema, derivation and rules, device tables, re-pin, receipts, failed lookups), landed verbatim from its delivery branch and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-005/candidate-chatgpt/schema.json` | One file of an MM-DR-005 generator's package (report, seams, functions, schema, derivation and rules, device tables, re-pin, receipts, failed lookups), landed verbatim from its delivery branch and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-005/candidate-chatgpt/seams.json` | One file of an MM-DR-005 generator's package (report, seams, functions, schema, derivation and rules, device tables, re-pin, receipts, failed lookups), landed verbatim from its delivery branch and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-005/candidate-chatgpt/table-FP6.json` | One file of an MM-DR-005 generator's package (report, seams, functions, schema, derivation and rules, device tables, re-pin, receipts, failed lookups), landed verbatim from its delivery branch and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-005/candidate-chatgpt/table-dodge.json` | One file of an MM-DR-005 generator's package (report, seams, functions, schema, derivation and rules, device tables, re-pin, receipts, failed lookups), landed verbatim from its delivery branch and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-005/grading.md` | The intake's grading of MM-DR-005: what each candidate's hashes, commits and derivation reproduce, and what reading the trees finds. |
 | `generation/2026-12-05-mm-dr-005/record.md` | A generation record (kit template): the commission, seeds, candidates and handoff; expression, not evidence. |
 | `infra.json` | Configuration of the vendored Repo-Infrastructure kit: which checks run. |
 | `infra.lock.json` | Pins the vendored kit in .infra/: upstream commit and the hash of every file. |

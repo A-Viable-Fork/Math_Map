@@ -1,0 +1,526 @@
+{
+  "fileLookups": [
+    {
+      "repo": "platform/bionic",
+      "revision": "06356e41c5ed7b12220b24c05ba4fdb873b126a7",
+      "path": "LICENSE",
+      "url": "https://android.googlesource.com/platform/bionic/+/06356e41c5ed7b12220b24c05ba4fdb873b126a7/LICENSE?format=TEXT",
+      "error": "HTTP 404",
+      "attempt": 1,
+      "outcome": "unresolved"
+    },
+    {
+      "repo": "platform/bionic",
+      "revision": "f22516cbc67e81c13cf943ce02f01b8929a98726",
+      "path": "LICENSE",
+      "url": "https://android.googlesource.com/platform/bionic/+/f22516cbc67e81c13cf943ce02f01b8929a98726/LICENSE?format=TEXT",
+      "error": "HTTP 404",
+      "attempt": 1,
+      "outcome": "unresolved"
+    },
+    {
+      "repo": "platform/manifest",
+      "revision": "5bc9a7ce1cd78dd53613bbfd0ebf506e1e4adb0f",
+      "path": "LICENSE",
+      "url": "https://android.googlesource.com/platform/manifest/+/5bc9a7ce1cd78dd53613bbfd0ebf506e1e4adb0f/LICENSE?format=TEXT",
+      "error": "HTTP 404",
+      "attempt": 1,
+      "outcome": "unresolved"
+    },
+    {
+      "repo": "platform/system/update_engine",
+      "revision": "4591637f51644f5429f9e2fe589ab22b92f61842",
+      "path": "LICENSE",
+      "url": "https://android.googlesource.com/platform/system/update_engine/+/4591637f51644f5429f9e2fe589ab22b92f61842/LICENSE?format=TEXT",
+      "error": "HTTP 404",
+      "attempt": 1,
+      "outcome": "unresolved"
+    },
+    {
+      "repo": "platform/bionic",
+      "revision": "06356e41c5ed7b12220b24c05ba4fdb873b126a7",
+      "path": "NOTICE",
+      "url": "https://android.googlesource.com/platform/bionic/+/06356e41c5ed7b12220b24c05ba4fdb873b126a7/NOTICE?format=TEXT",
+      "error": "HTTP 404",
+      "attempt": 1,
+      "outcome": "unresolved"
+    },
+    {
+      "repo": "platform/bionic",
+      "revision": "f22516cbc67e81c13cf943ce02f01b8929a98726",
+      "path": "NOTICE",
+      "url": "https://android.googlesource.com/platform/bionic/+/f22516cbc67e81c13cf943ce02f01b8929a98726/NOTICE?format=TEXT",
+      "error": "HTTP 404",
+      "attempt": 1,
+      "outcome": "unresolved"
+    },
+    {
+      "repo": "platform/manifest",
+      "revision": "15128c9e27cfa599c48d294babd39286ee8f1426",
+      "path": "NOTICE",
+      "url": "https://android.googlesource.com/platform/manifest/+/15128c9e27cfa599c48d294babd39286ee8f1426/NOTICE?format=TEXT",
+      "error": "HTTP 404",
+      "attempt": 1,
+      "outcome": "unresolved"
+    },
+    {
+      "repo": "platform/manifest",
+      "revision": "5bc9a7ce1cd78dd53613bbfd0ebf506e1e4adb0f",
+      "path": "NOTICE",
+      "url": "https://android.googlesource.com/platform/manifest/+/5bc9a7ce1cd78dd53613bbfd0ebf506e1e4adb0f/NOTICE?format=TEXT",
+      "error": "HTTP 404",
+      "attempt": 1,
+      "outcome": "unresolved"
+    },
+    {
+      "repo": "platform/system/apex",
+      "revision": "ce2bb9f710183c864040401d859874b5723e44d8",
+      "path": "NOTICE",
+      "url": "https://android.googlesource.com/platform/system/apex/+/ce2bb9f710183c864040401d859874b5723e44d8/NOTICE?format=TEXT",
+      "error": "HTTP 404",
+      "attempt": 1,
+      "outcome": "unresolved"
+    },
+    {
+      "repo": "platform/system/core",
+      "revision": "545d2487e38192a2ce25040897ced877cf6b4f53",
+      "path": "NOTICE",
+      "url": "https://android.googlesource.com/platform/system/core/+/545d2487e38192a2ce25040897ced877cf6b4f53/NOTICE?format=TEXT",
+      "error": "HTTP 404",
+      "attempt": 1,
+      "outcome": "unresolved"
+    },
+    {
+      "repo": "platform/system/core",
+      "revision": "545d2487e38192a2ce25040897ced877cf6b4f53",
+      "path": "adb/daemon/main.cpp",
+      "url": "https://android.googlesource.com/platform/system/core/+/545d2487e38192a2ce25040897ced877cf6b4f53/adb/daemon/main.cpp?format=TEXT",
+      "error": "HTTP 404",
+      "attempt": 1,
+      "outcome": "unresolved"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "revision": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "core/java/android/app/appfunctions/AppFunctionManager.java",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/core/java/android/app/appfunctions/AppFunctionManager.java?format=TEXT",
+      "error": "HTTP 429",
+      "attempt": 1,
+      "outcome": "recovered"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "revision": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "core/java/android/app/appfunctions/ExecuteAppFunctionRequest.java",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/core/java/android/app/appfunctions/ExecuteAppFunctionRequest.java?format=TEXT",
+      "error": "HTTP 429",
+      "attempt": 1,
+      "outcome": "recovered"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "revision": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "core/java/android/net/VpnService.java",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/core/java/android/net/VpnService.java?format=TEXT",
+      "error": "HTTP 429",
+      "attempt": 1,
+      "outcome": "recovered"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "revision": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "media/java/android/media/AudioRecord.java",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/media/java/android/media/AudioRecord.java?format=TEXT",
+      "error": "HTTP 429",
+      "attempt": 1,
+      "outcome": "recovered"
+    },
+    {
+      "repo": "platform/system/sepolicy",
+      "revision": "e066568e98d86db31a9346d30977f3632fa7073c",
+      "path": "private/seapp_contexts",
+      "url": "https://android.googlesource.com/platform/system/sepolicy/+/e066568e98d86db31a9346d30977f3632fa7073c/private/seapp_contexts?format=TEXT",
+      "error": "HTTP 429",
+      "attempt": 1,
+      "outcome": "recovered"
+    },
+    {
+      "repo": "platform/system/netd",
+      "revision": "43c893c7f33de178d6edaf5be49aed0794b3a917",
+      "path": "server/NetdNativeService.cpp",
+      "url": "https://android.googlesource.com/platform/system/netd/+/43c893c7f33de178d6edaf5be49aed0794b3a917/server/NetdNativeService.cpp?format=TEXT",
+      "error": "HTTP 429",
+      "attempt": 1,
+      "outcome": "recovered"
+    },
+    {
+      "repo": "platform/packages/modules/Connectivity",
+      "revision": "347fbd34b368d19f0d87e908ea101eed3601a731",
+      "path": "service/src/com/android/server/ConnectivityService.java",
+      "url": "https://android.googlesource.com/platform/packages/modules/Connectivity/+/347fbd34b368d19f0d87e908ea101eed3601a731/service/src/com/android/server/ConnectivityService.java?format=TEXT",
+      "error": "HTTP 429",
+      "attempt": 1,
+      "outcome": "recovered"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "revision": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "services/core/java/com/android/server/am/BroadcastSkipPolicy.java",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/services/core/java/com/android/server/am/BroadcastSkipPolicy.java?format=TEXT",
+      "error": "HTTP 429",
+      "attempt": 1,
+      "outcome": "recovered"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "revision": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "services/core/java/com/android/server/clipboard/ClipboardService.java",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/services/core/java/com/android/server/clipboard/ClipboardService.java?format=TEXT",
+      "error": "HTTP 429",
+      "attempt": 1,
+      "outcome": "recovered"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "revision": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "services/core/java/com/android/server/pm/UserManagerService.java",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/services/core/java/com/android/server/pm/UserManagerService.java?format=TEXT",
+      "error": "HTTP 429",
+      "attempt": 1,
+      "outcome": "recovered"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "revision": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java?format=TEXT",
+      "error": "HTTP 429",
+      "attempt": 1,
+      "outcome": "recovered"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "revision": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "core/java/android/app/AppOpsManager.java",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/core/java/android/app/AppOpsManager.java?format=TEXT",
+      "error": "HTTP 503",
+      "attempt": 1,
+      "outcome": "recovered"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "revision": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "core/java/android/app/appfunctions/AppFunctionManager.java",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/core/java/android/app/appfunctions/AppFunctionManager.java?format=TEXT",
+      "error": "HTTP 503",
+      "attempt": 1,
+      "outcome": "recovered"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "revision": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "core/java/android/app/appfunctions/AppFunctionService.java",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/core/java/android/app/appfunctions/AppFunctionService.java?format=TEXT",
+      "error": "HTTP 503",
+      "attempt": 1,
+      "outcome": "recovered"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "revision": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "core/java/android/content/Context.java",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/core/java/android/content/Context.java?format=TEXT",
+      "error": "HTTP 503",
+      "attempt": 1,
+      "outcome": "recovered"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "revision": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "core/java/android/content/PermissionChecker.java",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/core/java/android/content/PermissionChecker.java?format=TEXT",
+      "error": "HTTP 503",
+      "attempt": 1,
+      "outcome": "recovered"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "revision": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "core/java/android/content/pm/PackageManager.java",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/core/java/android/content/pm/PackageManager.java?format=TEXT",
+      "error": "HTTP 503",
+      "attempt": 1,
+      "outcome": "recovered"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "revision": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "core/java/android/hardware/SensorManager.java",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/core/java/android/hardware/SensorManager.java?format=TEXT",
+      "error": "HTTP 503",
+      "attempt": 1,
+      "outcome": "recovered"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "revision": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "core/res/AndroidManifest.xml",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/core/res/AndroidManifest.xml?format=TEXT",
+      "error": "HTTP 503",
+      "attempt": 1,
+      "outcome": "recovered"
+    },
+    {
+      "repo": "platform/packages/modules/adb",
+      "revision": "9084198a2d4b0f6a0f174260fb42da33485b684d",
+      "path": "daemon/main.cpp",
+      "url": "https://android.googlesource.com/platform/packages/modules/adb/+/9084198a2d4b0f6a0f174260fb42da33485b684d/daemon/main.cpp?format=TEXT",
+      "error": "HTTP 503",
+      "attempt": 1,
+      "outcome": "recovered"
+    },
+    {
+      "repo": "platform/manifest",
+      "revision": "15128c9e27cfa599c48d294babd39286ee8f1426",
+      "path": "default.xml",
+      "url": "https://android.googlesource.com/platform/manifest/+/15128c9e27cfa599c48d294babd39286ee8f1426/default.xml?format=TEXT",
+      "error": "HTTP 503",
+      "attempt": 1,
+      "outcome": "recovered"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "revision": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "keystore/java/android/security/keystore2/AndroidKeyStoreSignatureSpiBase.java",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/keystore/java/android/security/keystore2/AndroidKeyStoreSignatureSpiBase.java?format=TEXT",
+      "error": "HTTP 503",
+      "attempt": 1,
+      "outcome": "recovered"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "revision": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "services/appfunctions/java/com/android/server/appfunctions/AppFunctionManagerServiceImpl.java",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/services/appfunctions/java/com/android/server/appfunctions/AppFunctionManagerServiceImpl.java?format=TEXT",
+      "error": "HTTP 503",
+      "attempt": 1,
+      "outcome": "recovered"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "revision": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "services/core/java/com/android/server/appop/AppOpsService.java",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/services/core/java/com/android/server/appop/AppOpsService.java?format=TEXT",
+      "error": "HTTP 503",
+      "attempt": 1,
+      "outcome": "recovered"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "revision": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/services/core/java/com/android/server/net/NetworkPolicyManagerService.java?format=TEXT",
+      "error": "HTTP 503",
+      "attempt": 1,
+      "outcome": "recovered"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "revision": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "services/core/java/com/android/server/pm/permission/PermissionManagerService.java",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/services/core/java/com/android/server/pm/permission/PermissionManagerService.java?format=TEXT",
+      "error": "HTTP 503",
+      "attempt": 1,
+      "outcome": "recovered"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "revision": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "core/java/android/app/AppOpsManager.java",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/core/java/android/app/AppOpsManager.java?format=TEXT",
+      "error": "HTTP 429",
+      "attempt": 2,
+      "outcome": "recovered"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "revision": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "core/java/android/app/appfunctions/AppFunctionManager.java",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/core/java/android/app/appfunctions/AppFunctionManager.java?format=TEXT",
+      "error": "HTTP 429",
+      "attempt": 2,
+      "outcome": "recovered"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "revision": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "core/java/android/app/appfunctions/ExecuteAppFunctionRequest.java",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/core/java/android/app/appfunctions/ExecuteAppFunctionRequest.java?format=TEXT",
+      "error": "HTTP 429",
+      "attempt": 2,
+      "outcome": "recovered"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "revision": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "core/java/android/net/VpnService.java",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/core/java/android/net/VpnService.java?format=TEXT",
+      "error": "HTTP 429",
+      "attempt": 2,
+      "outcome": "recovered"
+    },
+    {
+      "repo": "platform/packages/modules/Connectivity",
+      "revision": "347fbd34b368d19f0d87e908ea101eed3601a731",
+      "path": "service/src/com/android/server/ConnectivityService.java",
+      "url": "https://android.googlesource.com/platform/packages/modules/Connectivity/+/347fbd34b368d19f0d87e908ea101eed3601a731/service/src/com/android/server/ConnectivityService.java?format=TEXT",
+      "error": "HTTP 429",
+      "attempt": 2,
+      "outcome": "recovered"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "revision": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "services/appfunctions/java/com/android/server/appfunctions/AppFunctionManagerServiceImpl.java",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/services/appfunctions/java/com/android/server/appfunctions/AppFunctionManagerServiceImpl.java?format=TEXT",
+      "error": "HTTP 429",
+      "attempt": 2,
+      "outcome": "recovered"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "revision": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "services/core/java/com/android/server/clipboard/ClipboardService.java",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/services/core/java/com/android/server/clipboard/ClipboardService.java?format=TEXT",
+      "error": "HTTP 429",
+      "attempt": 2,
+      "outcome": "recovered"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "revision": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java?format=TEXT",
+      "error": "HTTP 429",
+      "attempt": 2,
+      "outcome": "recovered"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "revision": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "core/java/android/app/appfunctions/AppFunctionManager.java",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/core/java/android/app/appfunctions/AppFunctionManager.java?format=TEXT",
+      "error": "HTTP 429",
+      "attempt": 3,
+      "outcome": "recovered"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "revision": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "services/core/java/com/android/server/clipboard/ClipboardService.java",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/services/core/java/com/android/server/clipboard/ClipboardService.java?format=TEXT",
+      "error": "HTTP 429",
+      "attempt": 3,
+      "outcome": "recovered"
+    },
+    {
+      "repo": "platform/packages/modules/Connectivity",
+      "revision": "347fbd34b368d19f0d87e908ea101eed3601a731",
+      "path": "service/src/com/android/server/ConnectivityService.java",
+      "url": "https://android.googlesource.com/platform/packages/modules/Connectivity/+/347fbd34b368d19f0d87e908ea101eed3601a731/service/src/com/android/server/ConnectivityService.java?format=TEXT",
+      "error": "HTTP 503",
+      "attempt": 3,
+      "outcome": "recovered"
+    },
+    {
+      "repo": "LineageOS/android",
+      "revision": "4843590fdd7a4eff6b0e97f68643cffce352b3dd",
+      "path": "AndroidProducts.mk",
+      "error": "Git path missing",
+      "outcome": "device-only product entry, manifest read at default.xml"
+    },
+    {
+      "repo": "LineageOS/lineage_wiki",
+      "revision": "827851cf9d938907b2b6218a2856313a830bc9b8",
+      "path": "LICENSE",
+      "error": "HTTP 404",
+      "outcome": "per-file licence unknown"
+    },
+    {
+      "repo": "AOSP documentation",
+      "revision": "retrieved 2026-12-05",
+      "path": "/docs/core/architecture/vintf/fcm-lifecycle",
+      "error": "HTTP 404",
+      "outcome": "recovered at /docs/core/architecture/vintf/fcm"
+    },
+    {
+      "repo": "LineageOS/android_hardware_oplus",
+      "revision": "09e74c2aae835eb6c6f66d2b3b234fec06900daa",
+      "path": "lineage.dependencies",
+      "error": "Path absent in listed Git tree",
+      "outcome": "terminal declared dependency"
+    },
+    {
+      "repo": "LineageOS/android_hardware_samsung_slsi_nfc",
+      "revision": "88490b4408246e6c10ef1a6942844796f66dee5e",
+      "path": "lineage.dependencies",
+      "error": "Path absent in listed Git tree",
+      "outcome": "terminal declared dependency"
+    },
+    {
+      "repo": "LineageOS/android_kernel_fairphone_sm7635",
+      "revision": "f99234670c5e0762a0ace25d8f6927a64d5a978e",
+      "path": "lineage.dependencies",
+      "error": "Path absent in listed Git tree",
+      "outcome": "terminal declared dependency"
+    },
+    {
+      "repo": "LineageOS/android_kernel_fairphone_sm7635-devicetrees",
+      "revision": "74222dbe129509eae6f85639f482e5b4ce321f9a",
+      "path": "lineage.dependencies",
+      "error": "Path absent in listed Git tree",
+      "outcome": "terminal declared dependency"
+    },
+    {
+      "repo": "LineageOS/android_kernel_fairphone_sm7635-modules",
+      "revision": "9d8594b7a4d0c1b8f04cd858e7e6467192552b90",
+      "path": "lineage.dependencies",
+      "error": "Path absent in listed Git tree",
+      "outcome": "terminal declared dependency"
+    },
+    {
+      "repo": "LineageOS/android_kernel_oneplus_sm8750",
+      "revision": "01ee97578159bc9cb2a60f559d20510ce33add6a",
+      "path": "lineage.dependencies",
+      "error": "Path absent in listed Git tree",
+      "outcome": "terminal declared dependency"
+    },
+    {
+      "repo": "LineageOS/android_kernel_oneplus_sm8750-devicetrees",
+      "revision": "d77b6851f0db0d2dcf8cae500489316353ee51d6",
+      "path": "lineage.dependencies",
+      "error": "Path absent in listed Git tree",
+      "outcome": "terminal declared dependency"
+    },
+    {
+      "repo": "LineageOS/android_kernel_oneplus_sm8750-modules",
+      "revision": "95464088e045bdbe2c81d2f8e27dcfc8698a0df1",
+      "path": "lineage.dependencies",
+      "error": "Path absent in listed Git tree",
+      "outcome": "terminal declared dependency"
+    }
+  ],
+  "nonFileSearches": [
+    {
+      "scope": "dodge LineageOS 24.0",
+      "lookedFor": "Dated operation of IMS voice, Wi-Fi calling, camera, NFC, fingerprint, switch, IR and charge control",
+      "outcome": "Wiki hardware and support metadata and source-based VoLTE prediction found. No dated matching measured results established."
+    },
+    {
+      "scope": "FP6 LineageOS 24.0",
+      "lookedFor": "Dated operation of IMS voice, Wi-Fi calling, camera, NFC, fingerprint, switch, IR and charge control",
+      "outcome": "Official 23.2 context found. No dated matching 24.0 operational result established."
+    }
+  ],
+  "coverageNotes": "All 164 Q6 file reads ultimately succeeded. Unresolved Make references in the tables are outside the scanned include lock. Metadata-only vendor references were intentionally not opened as files."
+}
