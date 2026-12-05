@@ -1,0 +1,2515 @@
+{
+ "round": "MM-DR-007",
+ "method": "Each score maps low 1, medium 2, high 3; a direction's total is the weighted mean. unknown is ranked twice, once as low (pessimistic) and once as high (optimistic), so no weight is hidden in how missing evidence is treated. Ties share a rank. The weights are this generator's illustrations; the commissioning person's weights are theirs to set.",
+ "weightings": [
+  {
+   "id": "W1-equal",
+   "description": "Equal: every criterion weight 1.",
+   "weights": {
+    "value": 1,
+    "feasibility": 1,
+    "upkeep": 1,
+    "distinctness": 1,
+    "defensive_balance": 1,
+    "safety_leverage": 1,
+    "fit": 1,
+    "time_to_first_use": 1
+   },
+   "ranking_unknown_as_low": [
+    {
+     "rank": 1,
+     "direction": "M-13",
+     "score": 2.5
+    },
+    {
+     "rank": 2,
+     "direction": "M-14",
+     "score": 2.375
+    },
+    {
+     "rank": 3,
+     "direction": "M-02",
+     "score": 2.25
+    },
+    {
+     "rank": 3,
+     "direction": "M-23",
+     "score": 2.25
+    },
+    {
+     "rank": 5,
+     "direction": "M-04",
+     "score": 2.125
+    },
+    {
+     "rank": 5,
+     "direction": "M-06",
+     "score": 2.125
+    },
+    {
+     "rank": 5,
+     "direction": "M-10",
+     "score": 2.125
+    },
+    {
+     "rank": 8,
+     "direction": "M-01",
+     "score": 2.0
+    },
+    {
+     "rank": 8,
+     "direction": "M-03",
+     "score": 2.0
+    },
+    {
+     "rank": 8,
+     "direction": "M-05",
+     "score": 2.0
+    },
+    {
+     "rank": 8,
+     "direction": "M-09",
+     "score": 2.0
+    },
+    {
+     "rank": 8,
+     "direction": "M-11",
+     "score": 2.0
+    },
+    {
+     "rank": 13,
+     "direction": "M-07",
+     "score": 1.875
+    },
+    {
+     "rank": 13,
+     "direction": "M-08",
+     "score": 1.875
+    },
+    {
+     "rank": 13,
+     "direction": "M-12",
+     "score": 1.875
+    },
+    {
+     "rank": 13,
+     "direction": "M-16",
+     "score": 1.875
+    },
+    {
+     "rank": 17,
+     "direction": "M-20",
+     "score": 1.75
+    },
+    {
+     "rank": 17,
+     "direction": "M-21",
+     "score": 1.75
+    },
+    {
+     "rank": 19,
+     "direction": "M-22",
+     "score": 1.625
+    },
+    {
+     "rank": 20,
+     "direction": "M-15",
+     "score": 1.5
+    },
+    {
+     "rank": 20,
+     "direction": "M-17",
+     "score": 1.5
+    },
+    {
+     "rank": 20,
+     "direction": "M-18",
+     "score": 1.5
+    },
+    {
+     "rank": 20,
+     "direction": "M-19",
+     "score": 1.5
+    }
+   ],
+   "ranking_unknown_as_high": [
+    {
+     "rank": 1,
+     "direction": "M-13",
+     "score": 2.5
+    },
+    {
+     "rank": 2,
+     "direction": "M-14",
+     "score": 2.375
+    },
+    {
+     "rank": 3,
+     "direction": "M-02",
+     "score": 2.25
+    },
+    {
+     "rank": 3,
+     "direction": "M-03",
+     "score": 2.25
+    },
+    {
+     "rank": 3,
+     "direction": "M-23",
+     "score": 2.25
+    },
+    {
+     "rank": 6,
+     "direction": "M-04",
+     "score": 2.125
+    },
+    {
+     "rank": 6,
+     "direction": "M-06",
+     "score": 2.125
+    },
+    {
+     "rank": 6,
+     "direction": "M-07",
+     "score": 2.125
+    },
+    {
+     "rank": 6,
+     "direction": "M-10",
+     "score": 2.125
+    },
+    {
+     "rank": 6,
+     "direction": "M-12",
+     "score": 2.125
+    },
+    {
+     "rank": 6,
+     "direction": "M-16",
+     "score": 2.125
+    },
+    {
+     "rank": 12,
+     "direction": "M-01",
+     "score": 2.0
+    },
+    {
+     "rank": 12,
+     "direction": "M-05",
+     "score": 2.0
+    },
+    {
+     "rank": 12,
+     "direction": "M-09",
+     "score": 2.0
+    },
+    {
+     "rank": 12,
+     "direction": "M-11",
+     "score": 2.0
+    },
+    {
+     "rank": 12,
+     "direction": "M-21",
+     "score": 2.0
+    },
+    {
+     "rank": 17,
+     "direction": "M-08",
+     "score": 1.875
+    },
+    {
+     "rank": 17,
+     "direction": "M-22",
+     "score": 1.875
+    },
+    {
+     "rank": 19,
+     "direction": "M-15",
+     "score": 1.75
+    },
+    {
+     "rank": 19,
+     "direction": "M-20",
+     "score": 1.75
+    },
+    {
+     "rank": 21,
+     "direction": "M-17",
+     "score": 1.5
+    },
+    {
+     "rank": 21,
+     "direction": "M-18",
+     "score": 1.5
+    },
+    {
+     "rank": 21,
+     "direction": "M-19",
+     "score": 1.5
+    }
+   ]
+  },
+  {
+   "id": "W2-value-first",
+   "description": "Value first: value 4, every other criterion 1.",
+   "weights": {
+    "value": 4,
+    "feasibility": 1,
+    "upkeep": 1,
+    "distinctness": 1,
+    "defensive_balance": 1,
+    "safety_leverage": 1,
+    "fit": 1,
+    "time_to_first_use": 1
+   },
+   "ranking_unknown_as_low": [
+    {
+     "rank": 1,
+     "direction": "M-14",
+     "score": 2.545
+    },
+    {
+     "rank": 2,
+     "direction": "M-06",
+     "score": 2.364
+    },
+    {
+     "rank": 2,
+     "direction": "M-13",
+     "score": 2.364
+    },
+    {
+     "rank": 4,
+     "direction": "M-02",
+     "score": 2.182
+    },
+    {
+     "rank": 5,
+     "direction": "M-10",
+     "score": 2.091
+    },
+    {
+     "rank": 6,
+     "direction": "M-01",
+     "score": 2.0
+    },
+    {
+     "rank": 6,
+     "direction": "M-03",
+     "score": 2.0
+    },
+    {
+     "rank": 6,
+     "direction": "M-09",
+     "score": 2.0
+    },
+    {
+     "rank": 6,
+     "direction": "M-11",
+     "score": 2.0
+    },
+    {
+     "rank": 10,
+     "direction": "M-07",
+     "score": 1.909
+    },
+    {
+     "rank": 10,
+     "direction": "M-08",
+     "score": 1.909
+    },
+    {
+     "rank": 10,
+     "direction": "M-16",
+     "score": 1.909
+    },
+    {
+     "rank": 10,
+     "direction": "M-23",
+     "score": 1.909
+    },
+    {
+     "rank": 14,
+     "direction": "M-04",
+     "score": 1.818
+    },
+    {
+     "rank": 14,
+     "direction": "M-21",
+     "score": 1.818
+    },
+    {
+     "rank": 16,
+     "direction": "M-05",
+     "score": 1.727
+    },
+    {
+     "rank": 17,
+     "direction": "M-12",
+     "score": 1.636
+    },
+    {
+     "rank": 17,
+     "direction": "M-17",
+     "score": 1.636
+    },
+    {
+     "rank": 17,
+     "direction": "M-18",
+     "score": 1.636
+    },
+    {
+     "rank": 17,
+     "direction": "M-19",
+     "score": 1.636
+    },
+    {
+     "rank": 21,
+     "direction": "M-20",
+     "score": 1.545
+    },
+    {
+     "rank": 22,
+     "direction": "M-22",
+     "score": 1.455
+    },
+    {
+     "rank": 23,
+     "direction": "M-15",
+     "score": 1.364
+    }
+   ],
+   "ranking_unknown_as_high": [
+    {
+     "rank": 1,
+     "direction": "M-14",
+     "score": 2.545
+    },
+    {
+     "rank": 2,
+     "direction": "M-06",
+     "score": 2.364
+    },
+    {
+     "rank": 2,
+     "direction": "M-12",
+     "score": 2.364
+    },
+    {
+     "rank": 2,
+     "direction": "M-13",
+     "score": 2.364
+    },
+    {
+     "rank": 5,
+     "direction": "M-02",
+     "score": 2.182
+    },
+    {
+     "rank": 5,
+     "direction": "M-03",
+     "score": 2.182
+    },
+    {
+     "rank": 7,
+     "direction": "M-07",
+     "score": 2.091
+    },
+    {
+     "rank": 7,
+     "direction": "M-10",
+     "score": 2.091
+    },
+    {
+     "rank": 7,
+     "direction": "M-16",
+     "score": 2.091
+    },
+    {
+     "rank": 10,
+     "direction": "M-01",
+     "score": 2.0
+    },
+    {
+     "rank": 10,
+     "direction": "M-09",
+     "score": 2.0
+    },
+    {
+     "rank": 10,
+     "direction": "M-11",
+     "score": 2.0
+    },
+    {
+     "rank": 10,
+     "direction": "M-21",
+     "score": 2.0
+    },
+    {
+     "rank": 14,
+     "direction": "M-08",
+     "score": 1.909
+    },
+    {
+     "rank": 14,
+     "direction": "M-23",
+     "score": 1.909
+    },
+    {
+     "rank": 16,
+     "direction": "M-04",
+     "score": 1.818
+    },
+    {
+     "rank": 17,
+     "direction": "M-05",
+     "score": 1.727
+    },
+    {
+     "rank": 18,
+     "direction": "M-17",
+     "score": 1.636
+    },
+    {
+     "rank": 18,
+     "direction": "M-18",
+     "score": 1.636
+    },
+    {
+     "rank": 18,
+     "direction": "M-19",
+     "score": 1.636
+    },
+    {
+     "rank": 18,
+     "direction": "M-22",
+     "score": 1.636
+    },
+    {
+     "rank": 22,
+     "direction": "M-15",
+     "score": 1.545
+    },
+    {
+     "rank": 22,
+     "direction": "M-20",
+     "score": 1.545
+    }
+   ]
+  },
+  {
+   "id": "W3-safety-first",
+   "description": "Safety first: safety leverage 4, defensive balance 2, every other criterion 1.",
+   "weights": {
+    "value": 1,
+    "feasibility": 1,
+    "upkeep": 1,
+    "distinctness": 1,
+    "defensive_balance": 2,
+    "safety_leverage": 4,
+    "fit": 1,
+    "time_to_first_use": 1
+   },
+   "ranking_unknown_as_low": [
+    {
+     "rank": 1,
+     "direction": "M-13",
+     "score": 2.583
+    },
+    {
+     "rank": 2,
+     "direction": "M-10",
+     "score": 2.417
+    },
+    {
+     "rank": 3,
+     "direction": "M-03",
+     "score": 2.333
+    },
+    {
+     "rank": 3,
+     "direction": "M-14",
+     "score": 2.333
+    },
+    {
+     "rank": 5,
+     "direction": "M-01",
+     "score": 2.25
+    },
+    {
+     "rank": 5,
+     "direction": "M-05",
+     "score": 2.25
+    },
+    {
+     "rank": 5,
+     "direction": "M-09",
+     "score": 2.25
+    },
+    {
+     "rank": 8,
+     "direction": "M-04",
+     "score": 2.083
+    },
+    {
+     "rank": 8,
+     "direction": "M-11",
+     "score": 2.083
+    },
+    {
+     "rank": 10,
+     "direction": "M-02",
+     "score": 2.0
+    },
+    {
+     "rank": 10,
+     "direction": "M-07",
+     "score": 2.0
+    },
+    {
+     "rank": 10,
+     "direction": "M-12",
+     "score": 2.0
+    },
+    {
+     "rank": 10,
+     "direction": "M-23",
+     "score": 2.0
+    },
+    {
+     "rank": 14,
+     "direction": "M-06",
+     "score": 1.917
+    },
+    {
+     "rank": 15,
+     "direction": "M-16",
+     "score": 1.75
+    },
+    {
+     "rank": 16,
+     "direction": "M-08",
+     "score": 1.667
+    },
+    {
+     "rank": 16,
+     "direction": "M-20",
+     "score": 1.667
+    },
+    {
+     "rank": 16,
+     "direction": "M-21",
+     "score": 1.667
+    },
+    {
+     "rank": 19,
+     "direction": "M-22",
+     "score": 1.583
+    },
+    {
+     "rank": 20,
+     "direction": "M-15",
+     "score": 1.5
+    },
+    {
+     "rank": 20,
+     "direction": "M-18",
+     "score": 1.5
+    },
+    {
+     "rank": 22,
+     "direction": "M-17",
+     "score": 1.417
+    },
+    {
+     "rank": 22,
+     "direction": "M-19",
+     "score": 1.417
+    }
+   ],
+   "ranking_unknown_as_high": [
+    {
+     "rank": 1,
+     "direction": "M-13",
+     "score": 2.583
+    },
+    {
+     "rank": 2,
+     "direction": "M-03",
+     "score": 2.5
+    },
+    {
+     "rank": 3,
+     "direction": "M-10",
+     "score": 2.417
+    },
+    {
+     "rank": 4,
+     "direction": "M-14",
+     "score": 2.333
+    },
+    {
+     "rank": 5,
+     "direction": "M-01",
+     "score": 2.25
+    },
+    {
+     "rank": 5,
+     "direction": "M-05",
+     "score": 2.25
+    },
+    {
+     "rank": 5,
+     "direction": "M-09",
+     "score": 2.25
+    },
+    {
+     "rank": 8,
+     "direction": "M-07",
+     "score": 2.167
+    },
+    {
+     "rank": 8,
+     "direction": "M-12",
+     "score": 2.167
+    },
+    {
+     "rank": 10,
+     "direction": "M-04",
+     "score": 2.083
+    },
+    {
+     "rank": 10,
+     "direction": "M-11",
+     "score": 2.083
+    },
+    {
+     "rank": 12,
+     "direction": "M-02",
+     "score": 2.0
+    },
+    {
+     "rank": 12,
+     "direction": "M-23",
+     "score": 2.0
+    },
+    {
+     "rank": 14,
+     "direction": "M-06",
+     "score": 1.917
+    },
+    {
+     "rank": 14,
+     "direction": "M-16",
+     "score": 1.917
+    },
+    {
+     "rank": 16,
+     "direction": "M-21",
+     "score": 1.833
+    },
+    {
+     "rank": 17,
+     "direction": "M-22",
+     "score": 1.75
+    },
+    {
+     "rank": 18,
+     "direction": "M-08",
+     "score": 1.667
+    },
+    {
+     "rank": 18,
+     "direction": "M-15",
+     "score": 1.667
+    },
+    {
+     "rank": 18,
+     "direction": "M-20",
+     "score": 1.667
+    },
+    {
+     "rank": 21,
+     "direction": "M-18",
+     "score": 1.5
+    },
+    {
+     "rank": 22,
+     "direction": "M-17",
+     "score": 1.417
+    },
+    {
+     "rank": 22,
+     "direction": "M-19",
+     "score": 1.417
+    }
+   ]
+  },
+  {
+   "id": "W4-least-upkeep",
+   "description": "Least upkeep: upkeep 4, every other criterion 1.",
+   "weights": {
+    "value": 1,
+    "feasibility": 1,
+    "upkeep": 4,
+    "distinctness": 1,
+    "defensive_balance": 1,
+    "safety_leverage": 1,
+    "fit": 1,
+    "time_to_first_use": 1
+   },
+   "ranking_unknown_as_low": [
+    {
+     "rank": 1,
+     "direction": "M-23",
+     "score": 2.455
+    },
+    {
+     "rank": 2,
+     "direction": "M-04",
+     "score": 2.364
+    },
+    {
+     "rank": 2,
+     "direction": "M-06",
+     "score": 2.364
+    },
+    {
+     "rank": 2,
+     "direction": "M-13",
+     "score": 2.364
+    },
+    {
+     "rank": 5,
+     "direction": "M-14",
+     "score": 2.273
+    },
+    {
+     "rank": 6,
+     "direction": "M-02",
+     "score": 2.182
+    },
+    {
+     "rank": 6,
+     "direction": "M-12",
+     "score": 2.182
+    },
+    {
+     "rank": 8,
+     "direction": "M-21",
+     "score": 2.091
+    },
+    {
+     "rank": 9,
+     "direction": "M-11",
+     "score": 2.0
+    },
+    {
+     "rank": 9,
+     "direction": "M-22",
+     "score": 2.0
+    },
+    {
+     "rank": 11,
+     "direction": "M-07",
+     "score": 1.909
+    },
+    {
+     "rank": 11,
+     "direction": "M-08",
+     "score": 1.909
+    },
+    {
+     "rank": 11,
+     "direction": "M-16",
+     "score": 1.909
+    },
+    {
+     "rank": 14,
+     "direction": "M-10",
+     "score": 1.818
+    },
+    {
+     "rank": 14,
+     "direction": "M-20",
+     "score": 1.818
+    },
+    {
+     "rank": 16,
+     "direction": "M-01",
+     "score": 1.727
+    },
+    {
+     "rank": 16,
+     "direction": "M-03",
+     "score": 1.727
+    },
+    {
+     "rank": 16,
+     "direction": "M-05",
+     "score": 1.727
+    },
+    {
+     "rank": 16,
+     "direction": "M-09",
+     "score": 1.727
+    },
+    {
+     "rank": 20,
+     "direction": "M-15",
+     "score": 1.636
+    },
+    {
+     "rank": 20,
+     "direction": "M-17",
+     "score": 1.636
+    },
+    {
+     "rank": 20,
+     "direction": "M-19",
+     "score": 1.636
+    },
+    {
+     "rank": 23,
+     "direction": "M-18",
+     "score": 1.364
+    }
+   ],
+   "ranking_unknown_as_high": [
+    {
+     "rank": 1,
+     "direction": "M-23",
+     "score": 2.455
+    },
+    {
+     "rank": 2,
+     "direction": "M-04",
+     "score": 2.364
+    },
+    {
+     "rank": 2,
+     "direction": "M-06",
+     "score": 2.364
+    },
+    {
+     "rank": 2,
+     "direction": "M-12",
+     "score": 2.364
+    },
+    {
+     "rank": 2,
+     "direction": "M-13",
+     "score": 2.364
+    },
+    {
+     "rank": 6,
+     "direction": "M-14",
+     "score": 2.273
+    },
+    {
+     "rank": 6,
+     "direction": "M-21",
+     "score": 2.273
+    },
+    {
+     "rank": 8,
+     "direction": "M-02",
+     "score": 2.182
+    },
+    {
+     "rank": 8,
+     "direction": "M-22",
+     "score": 2.182
+    },
+    {
+     "rank": 10,
+     "direction": "M-07",
+     "score": 2.091
+    },
+    {
+     "rank": 10,
+     "direction": "M-16",
+     "score": 2.091
+    },
+    {
+     "rank": 12,
+     "direction": "M-11",
+     "score": 2.0
+    },
+    {
+     "rank": 13,
+     "direction": "M-03",
+     "score": 1.909
+    },
+    {
+     "rank": 13,
+     "direction": "M-08",
+     "score": 1.909
+    },
+    {
+     "rank": 15,
+     "direction": "M-10",
+     "score": 1.818
+    },
+    {
+     "rank": 15,
+     "direction": "M-15",
+     "score": 1.818
+    },
+    {
+     "rank": 15,
+     "direction": "M-20",
+     "score": 1.818
+    },
+    {
+     "rank": 18,
+     "direction": "M-01",
+     "score": 1.727
+    },
+    {
+     "rank": 18,
+     "direction": "M-05",
+     "score": 1.727
+    },
+    {
+     "rank": 18,
+     "direction": "M-09",
+     "score": 1.727
+    },
+    {
+     "rank": 21,
+     "direction": "M-17",
+     "score": 1.636
+    },
+    {
+     "rank": 21,
+     "direction": "M-19",
+     "score": 1.636
+    },
+    {
+     "rank": 23,
+     "direction": "M-18",
+     "score": 1.364
+    }
+   ]
+  },
+  {
+   "id": "W5-fastest-use",
+   "description": "Fastest first use: time to first use 4, every other criterion 1.",
+   "weights": {
+    "value": 1,
+    "feasibility": 1,
+    "upkeep": 1,
+    "distinctness": 1,
+    "defensive_balance": 1,
+    "safety_leverage": 1,
+    "fit": 1,
+    "time_to_first_use": 4
+   },
+   "ranking_unknown_as_low": [
+    {
+     "rank": 1,
+     "direction": "M-13",
+     "score": 2.636
+    },
+    {
+     "rank": 2,
+     "direction": "M-14",
+     "score": 2.545
+    },
+    {
+     "rank": 3,
+     "direction": "M-23",
+     "score": 2.455
+    },
+    {
+     "rank": 4,
+     "direction": "M-06",
+     "score": 2.364
+    },
+    {
+     "rank": 5,
+     "direction": "M-03",
+     "score": 2.273
+    },
+    {
+     "rank": 5,
+     "direction": "M-11",
+     "score": 2.273
+    },
+    {
+     "rank": 7,
+     "direction": "M-02",
+     "score": 2.182
+    },
+    {
+     "rank": 8,
+     "direction": "M-01",
+     "score": 2.0
+    },
+    {
+     "rank": 8,
+     "direction": "M-05",
+     "score": 2.0
+    },
+    {
+     "rank": 8,
+     "direction": "M-09",
+     "score": 2.0
+    },
+    {
+     "rank": 11,
+     "direction": "M-07",
+     "score": 1.909
+    },
+    {
+     "rank": 11,
+     "direction": "M-08",
+     "score": 1.909
+    },
+    {
+     "rank": 11,
+     "direction": "M-16",
+     "score": 1.909
+    },
+    {
+     "rank": 14,
+     "direction": "M-04",
+     "score": 1.818
+    },
+    {
+     "rank": 14,
+     "direction": "M-10",
+     "score": 1.818
+    },
+    {
+     "rank": 14,
+     "direction": "M-20",
+     "score": 1.818
+    },
+    {
+     "rank": 14,
+     "direction": "M-21",
+     "score": 1.818
+    },
+    {
+     "rank": 18,
+     "direction": "M-22",
+     "score": 1.727
+    },
+    {
+     "rank": 19,
+     "direction": "M-12",
+     "score": 1.636
+    },
+    {
+     "rank": 19,
+     "direction": "M-15",
+     "score": 1.636
+    },
+    {
+     "rank": 21,
+     "direction": "M-17",
+     "score": 1.364
+    },
+    {
+     "rank": 21,
+     "direction": "M-18",
+     "score": 1.364
+    },
+    {
+     "rank": 21,
+     "direction": "M-19",
+     "score": 1.364
+    }
+   ],
+   "ranking_unknown_as_high": [
+    {
+     "rank": 1,
+     "direction": "M-13",
+     "score": 2.636
+    },
+    {
+     "rank": 2,
+     "direction": "M-14",
+     "score": 2.545
+    },
+    {
+     "rank": 3,
+     "direction": "M-03",
+     "score": 2.455
+    },
+    {
+     "rank": 3,
+     "direction": "M-23",
+     "score": 2.455
+    },
+    {
+     "rank": 5,
+     "direction": "M-06",
+     "score": 2.364
+    },
+    {
+     "rank": 6,
+     "direction": "M-11",
+     "score": 2.273
+    },
+    {
+     "rank": 7,
+     "direction": "M-02",
+     "score": 2.182
+    },
+    {
+     "rank": 8,
+     "direction": "M-07",
+     "score": 2.091
+    },
+    {
+     "rank": 8,
+     "direction": "M-16",
+     "score": 2.091
+    },
+    {
+     "rank": 10,
+     "direction": "M-01",
+     "score": 2.0
+    },
+    {
+     "rank": 10,
+     "direction": "M-05",
+     "score": 2.0
+    },
+    {
+     "rank": 10,
+     "direction": "M-09",
+     "score": 2.0
+    },
+    {
+     "rank": 10,
+     "direction": "M-21",
+     "score": 2.0
+    },
+    {
+     "rank": 14,
+     "direction": "M-08",
+     "score": 1.909
+    },
+    {
+     "rank": 14,
+     "direction": "M-22",
+     "score": 1.909
+    },
+    {
+     "rank": 16,
+     "direction": "M-04",
+     "score": 1.818
+    },
+    {
+     "rank": 16,
+     "direction": "M-10",
+     "score": 1.818
+    },
+    {
+     "rank": 16,
+     "direction": "M-12",
+     "score": 1.818
+    },
+    {
+     "rank": 16,
+     "direction": "M-15",
+     "score": 1.818
+    },
+    {
+     "rank": 16,
+     "direction": "M-20",
+     "score": 1.818
+    },
+    {
+     "rank": 21,
+     "direction": "M-17",
+     "score": 1.364
+    },
+    {
+     "rank": 21,
+     "direction": "M-18",
+     "score": 1.364
+    },
+    {
+     "rank": 21,
+     "direction": "M-19",
+     "score": 1.364
+    }
+   ]
+  },
+  {
+   "id": "W6-evidence-first",
+   "description": "Evidence first: feasibility shown 4, distinctness 2, every other criterion 1.",
+   "weights": {
+    "value": 1,
+    "feasibility": 4,
+    "upkeep": 1,
+    "distinctness": 2,
+    "defensive_balance": 1,
+    "safety_leverage": 1,
+    "fit": 1,
+    "time_to_first_use": 1
+   },
+   "ranking_unknown_as_low": [
+    {
+     "rank": 1,
+     "direction": "M-13",
+     "score": 2.583
+    },
+    {
+     "rank": 2,
+     "direction": "M-23",
+     "score": 2.333
+    },
+    {
+     "rank": 3,
+     "direction": "M-02",
+     "score": 2.25
+    },
+    {
+     "rank": 3,
+     "direction": "M-14",
+     "score": 2.25
+    },
+    {
+     "rank": 5,
+     "direction": "M-04",
+     "score": 2.167
+    },
+    {
+     "rank": 6,
+     "direction": "M-10",
+     "score": 2.083
+    },
+    {
+     "rank": 7,
+     "direction": "M-05",
+     "score": 2.0
+    },
+    {
+     "rank": 7,
+     "direction": "M-06",
+     "score": 2.0
+    },
+    {
+     "rank": 9,
+     "direction": "M-09",
+     "score": 1.917
+    },
+    {
+     "rank": 9,
+     "direction": "M-11",
+     "score": 1.917
+    },
+    {
+     "rank": 11,
+     "direction": "M-16",
+     "score": 1.833
+    },
+    {
+     "rank": 12,
+     "direction": "M-01",
+     "score": 1.75
+    },
+    {
+     "rank": 12,
+     "direction": "M-20",
+     "score": 1.75
+    },
+    {
+     "rank": 14,
+     "direction": "M-03",
+     "score": 1.667
+    },
+    {
+     "rank": 14,
+     "direction": "M-08",
+     "score": 1.667
+    },
+    {
+     "rank": 14,
+     "direction": "M-12",
+     "score": 1.667
+    },
+    {
+     "rank": 17,
+     "direction": "M-07",
+     "score": 1.583
+    },
+    {
+     "rank": 18,
+     "direction": "M-21",
+     "score": 1.5
+    },
+    {
+     "rank": 19,
+     "direction": "M-17",
+     "score": 1.417
+    },
+    {
+     "rank": 19,
+     "direction": "M-18",
+     "score": 1.417
+    },
+    {
+     "rank": 19,
+     "direction": "M-19",
+     "score": 1.417
+    },
+    {
+     "rank": 19,
+     "direction": "M-22",
+     "score": 1.417
+    },
+    {
+     "rank": 23,
+     "direction": "M-15",
+     "score": 1.333
+    }
+   ],
+   "ranking_unknown_as_high": [
+    {
+     "rank": 1,
+     "direction": "M-13",
+     "score": 2.583
+    },
+    {
+     "rank": 2,
+     "direction": "M-23",
+     "score": 2.333
+    },
+    {
+     "rank": 3,
+     "direction": "M-02",
+     "score": 2.25
+    },
+    {
+     "rank": 3,
+     "direction": "M-14",
+     "score": 2.25
+    },
+    {
+     "rank": 5,
+     "direction": "M-04",
+     "score": 2.167
+    },
+    {
+     "rank": 5,
+     "direction": "M-16",
+     "score": 2.167
+    },
+    {
+     "rank": 7,
+     "direction": "M-10",
+     "score": 2.083
+    },
+    {
+     "rank": 8,
+     "direction": "M-03",
+     "score": 2.0
+    },
+    {
+     "rank": 8,
+     "direction": "M-05",
+     "score": 2.0
+    },
+    {
+     "rank": 8,
+     "direction": "M-06",
+     "score": 2.0
+    },
+    {
+     "rank": 11,
+     "direction": "M-07",
+     "score": 1.917
+    },
+    {
+     "rank": 11,
+     "direction": "M-09",
+     "score": 1.917
+    },
+    {
+     "rank": 11,
+     "direction": "M-11",
+     "score": 1.917
+    },
+    {
+     "rank": 14,
+     "direction": "M-12",
+     "score": 1.833
+    },
+    {
+     "rank": 14,
+     "direction": "M-21",
+     "score": 1.833
+    },
+    {
+     "rank": 16,
+     "direction": "M-01",
+     "score": 1.75
+    },
+    {
+     "rank": 16,
+     "direction": "M-20",
+     "score": 1.75
+    },
+    {
+     "rank": 16,
+     "direction": "M-22",
+     "score": 1.75
+    },
+    {
+     "rank": 19,
+     "direction": "M-08",
+     "score": 1.667
+    },
+    {
+     "rank": 19,
+     "direction": "M-15",
+     "score": 1.667
+    },
+    {
+     "rank": 21,
+     "direction": "M-17",
+     "score": 1.417
+    },
+    {
+     "rank": 21,
+     "direction": "M-18",
+     "score": 1.417
+    },
+    {
+     "rank": 21,
+     "direction": "M-19",
+     "score": 1.417
+    }
+   ]
+  },
+  {
+   "id": "W7-fit-first",
+   "description": "Fit first: fit 4, every other criterion 1.",
+   "weights": {
+    "value": 1,
+    "feasibility": 1,
+    "upkeep": 1,
+    "distinctness": 1,
+    "defensive_balance": 1,
+    "safety_leverage": 1,
+    "fit": 4,
+    "time_to_first_use": 1
+   },
+   "ranking_unknown_as_low": [
+    {
+     "rank": 1,
+     "direction": "M-13",
+     "score": 2.636
+    },
+    {
+     "rank": 2,
+     "direction": "M-02",
+     "score": 2.455
+    },
+    {
+     "rank": 2,
+     "direction": "M-23",
+     "score": 2.455
+    },
+    {
+     "rank": 4,
+     "direction": "M-04",
+     "score": 2.364
+    },
+    {
+     "rank": 4,
+     "direction": "M-10",
+     "score": 2.364
+    },
+    {
+     "rank": 6,
+     "direction": "M-01",
+     "score": 2.273
+    },
+    {
+     "rank": 6,
+     "direction": "M-05",
+     "score": 2.273
+    },
+    {
+     "rank": 6,
+     "direction": "M-09",
+     "score": 2.273
+    },
+    {
+     "rank": 6,
+     "direction": "M-14",
+     "score": 2.273
+    },
+    {
+     "rank": 10,
+     "direction": "M-08",
+     "score": 2.182
+    },
+    {
+     "rank": 11,
+     "direction": "M-03",
+     "score": 2.0
+    },
+    {
+     "rank": 12,
+     "direction": "M-07",
+     "score": 1.909
+    },
+    {
+     "rank": 12,
+     "direction": "M-12",
+     "score": 1.909
+    },
+    {
+     "rank": 12,
+     "direction": "M-16",
+     "score": 1.909
+    },
+    {
+     "rank": 15,
+     "direction": "M-06",
+     "score": 1.818
+    },
+    {
+     "rank": 15,
+     "direction": "M-20",
+     "score": 1.818
+    },
+    {
+     "rank": 17,
+     "direction": "M-11",
+     "score": 1.727
+    },
+    {
+     "rank": 18,
+     "direction": "M-21",
+     "score": 1.545
+    },
+    {
+     "rank": 19,
+     "direction": "M-22",
+     "score": 1.455
+    },
+    {
+     "rank": 20,
+     "direction": "M-15",
+     "score": 1.364
+    },
+    {
+     "rank": 20,
+     "direction": "M-17",
+     "score": 1.364
+    },
+    {
+     "rank": 20,
+     "direction": "M-18",
+     "score": 1.364
+    },
+    {
+     "rank": 20,
+     "direction": "M-19",
+     "score": 1.364
+    }
+   ],
+   "ranking_unknown_as_high": [
+    {
+     "rank": 1,
+     "direction": "M-13",
+     "score": 2.636
+    },
+    {
+     "rank": 2,
+     "direction": "M-02",
+     "score": 2.455
+    },
+    {
+     "rank": 2,
+     "direction": "M-23",
+     "score": 2.455
+    },
+    {
+     "rank": 4,
+     "direction": "M-04",
+     "score": 2.364
+    },
+    {
+     "rank": 4,
+     "direction": "M-10",
+     "score": 2.364
+    },
+    {
+     "rank": 6,
+     "direction": "M-01",
+     "score": 2.273
+    },
+    {
+     "rank": 6,
+     "direction": "M-05",
+     "score": 2.273
+    },
+    {
+     "rank": 6,
+     "direction": "M-09",
+     "score": 2.273
+    },
+    {
+     "rank": 6,
+     "direction": "M-14",
+     "score": 2.273
+    },
+    {
+     "rank": 10,
+     "direction": "M-03",
+     "score": 2.182
+    },
+    {
+     "rank": 10,
+     "direction": "M-08",
+     "score": 2.182
+    },
+    {
+     "rank": 12,
+     "direction": "M-07",
+     "score": 2.091
+    },
+    {
+     "rank": 12,
+     "direction": "M-12",
+     "score": 2.091
+    },
+    {
+     "rank": 12,
+     "direction": "M-16",
+     "score": 2.091
+    },
+    {
+     "rank": 15,
+     "direction": "M-06",
+     "score": 1.818
+    },
+    {
+     "rank": 15,
+     "direction": "M-20",
+     "score": 1.818
+    },
+    {
+     "rank": 17,
+     "direction": "M-11",
+     "score": 1.727
+    },
+    {
+     "rank": 17,
+     "direction": "M-21",
+     "score": 1.727
+    },
+    {
+     "rank": 19,
+     "direction": "M-22",
+     "score": 1.636
+    },
+    {
+     "rank": 20,
+     "direction": "M-15",
+     "score": 1.545
+    },
+    {
+     "rank": 21,
+     "direction": "M-17",
+     "score": 1.364
+    },
+    {
+     "rank": 21,
+     "direction": "M-18",
+     "score": 1.364
+    },
+    {
+     "rank": 21,
+     "direction": "M-19",
+     "score": 1.364
+    }
+   ]
+  },
+  {
+   "id": "W8-public-good",
+   "description": "Public good: value 3, distinctness 3, safety leverage 2, every other criterion 1.",
+   "weights": {
+    "value": 3,
+    "feasibility": 1,
+    "upkeep": 1,
+    "distinctness": 3,
+    "defensive_balance": 1,
+    "safety_leverage": 2,
+    "fit": 1,
+    "time_to_first_use": 1
+   },
+   "ranking_unknown_as_low": [
+    {
+     "rank": 1,
+     "direction": "M-13",
+     "score": 2.385
+    },
+    {
+     "rank": 1,
+     "direction": "M-14",
+     "score": 2.385
+    },
+    {
+     "rank": 3,
+     "direction": "M-02",
+     "score": 2.231
+    },
+    {
+     "rank": 4,
+     "direction": "M-10",
+     "score": 2.154
+    },
+    {
+     "rank": 5,
+     "direction": "M-01",
+     "score": 2.077
+    },
+    {
+     "rank": 5,
+     "direction": "M-04",
+     "score": 2.077
+    },
+    {
+     "rank": 7,
+     "direction": "M-06",
+     "score": 2.0
+    },
+    {
+     "rank": 8,
+     "direction": "M-03",
+     "score": 1.923
+    },
+    {
+     "rank": 8,
+     "direction": "M-05",
+     "score": 1.923
+    },
+    {
+     "rank": 8,
+     "direction": "M-09",
+     "score": 1.923
+    },
+    {
+     "rank": 11,
+     "direction": "M-08",
+     "score": 1.846
+    },
+    {
+     "rank": 11,
+     "direction": "M-11",
+     "score": 1.846
+    },
+    {
+     "rank": 13,
+     "direction": "M-07",
+     "score": 1.769
+    },
+    {
+     "rank": 13,
+     "direction": "M-12",
+     "score": 1.769
+    },
+    {
+     "rank": 13,
+     "direction": "M-23",
+     "score": 1.769
+    },
+    {
+     "rank": 16,
+     "direction": "M-16",
+     "score": 1.692
+    },
+    {
+     "rank": 17,
+     "direction": "M-17",
+     "score": 1.615
+    },
+    {
+     "rank": 17,
+     "direction": "M-18",
+     "score": 1.615
+    },
+    {
+     "rank": 17,
+     "direction": "M-19",
+     "score": 1.615
+    },
+    {
+     "rank": 17,
+     "direction": "M-21",
+     "score": 1.615
+    },
+    {
+     "rank": 21,
+     "direction": "M-20",
+     "score": 1.462
+    },
+    {
+     "rank": 22,
+     "direction": "M-22",
+     "score": 1.385
+    },
+    {
+     "rank": 23,
+     "direction": "M-15",
+     "score": 1.308
+    }
+   ],
+   "ranking_unknown_as_high": [
+    {
+     "rank": 1,
+     "direction": "M-03",
+     "score": 2.385
+    },
+    {
+     "rank": 1,
+     "direction": "M-13",
+     "score": 2.385
+    },
+    {
+     "rank": 1,
+     "direction": "M-14",
+     "score": 2.385
+    },
+    {
+     "rank": 4,
+     "direction": "M-02",
+     "score": 2.231
+    },
+    {
+     "rank": 4,
+     "direction": "M-07",
+     "score": 2.231
+    },
+    {
+     "rank": 4,
+     "direction": "M-12",
+     "score": 2.231
+    },
+    {
+     "rank": 7,
+     "direction": "M-10",
+     "score": 2.154
+    },
+    {
+     "rank": 7,
+     "direction": "M-16",
+     "score": 2.154
+    },
+    {
+     "rank": 9,
+     "direction": "M-01",
+     "score": 2.077
+    },
+    {
+     "rank": 9,
+     "direction": "M-04",
+     "score": 2.077
+    },
+    {
+     "rank": 9,
+     "direction": "M-21",
+     "score": 2.077
+    },
+    {
+     "rank": 12,
+     "direction": "M-06",
+     "score": 2.0
+    },
+    {
+     "rank": 13,
+     "direction": "M-05",
+     "score": 1.923
+    },
+    {
+     "rank": 13,
+     "direction": "M-09",
+     "score": 1.923
+    },
+    {
+     "rank": 15,
+     "direction": "M-08",
+     "score": 1.846
+    },
+    {
+     "rank": 15,
+     "direction": "M-11",
+     "score": 1.846
+    },
+    {
+     "rank": 15,
+     "direction": "M-22",
+     "score": 1.846
+    },
+    {
+     "rank": 18,
+     "direction": "M-15",
+     "score": 1.769
+    },
+    {
+     "rank": 18,
+     "direction": "M-23",
+     "score": 1.769
+    },
+    {
+     "rank": 20,
+     "direction": "M-17",
+     "score": 1.615
+    },
+    {
+     "rank": 20,
+     "direction": "M-18",
+     "score": 1.615
+    },
+    {
+     "rank": 20,
+     "direction": "M-19",
+     "score": 1.615
+    },
+    {
+     "rank": 23,
+     "direction": "M-20",
+     "score": 1.462
+    }
+   ]
+  }
+ ],
+ "robustness": {
+  "M-01": {
+   "top5_count_unknown_low": 2,
+   "top5_count_unknown_high": 1,
+   "leads_unknown_low": [],
+   "leads_unknown_high": [],
+   "best_rank_unknown_low": 5,
+   "worst_rank_unknown_low": 16
+  },
+  "M-02": {
+   "top5_count_unknown_low": 5,
+   "top5_count_unknown_high": 5,
+   "leads_unknown_low": [],
+   "leads_unknown_high": [],
+   "best_rank_unknown_low": 2,
+   "worst_rank_unknown_low": 10
+  },
+  "M-03": {
+   "top5_count_unknown_low": 2,
+   "top5_count_unknown_high": 5,
+   "leads_unknown_low": [],
+   "leads_unknown_high": [
+    "W8-public-good"
+   ],
+   "best_rank_unknown_low": 3,
+   "worst_rank_unknown_low": 16
+  },
+  "M-04": {
+   "top5_count_unknown_low": 5,
+   "top5_count_unknown_high": 3,
+   "leads_unknown_low": [],
+   "leads_unknown_high": [],
+   "best_rank_unknown_low": 2,
+   "worst_rank_unknown_low": 14
+  },
+  "M-05": {
+   "top5_count_unknown_low": 1,
+   "top5_count_unknown_high": 1,
+   "leads_unknown_low": [],
+   "leads_unknown_high": [],
+   "best_rank_unknown_low": 5,
+   "worst_rank_unknown_low": 16
+  },
+  "M-06": {
+   "top5_count_unknown_low": 4,
+   "top5_count_unknown_high": 3,
+   "leads_unknown_low": [],
+   "leads_unknown_high": [],
+   "best_rank_unknown_low": 2,
+   "worst_rank_unknown_low": 15
+  },
+  "M-07": {
+   "top5_count_unknown_low": 0,
+   "top5_count_unknown_high": 1,
+   "leads_unknown_low": [],
+   "leads_unknown_high": [],
+   "best_rank_unknown_low": 10,
+   "worst_rank_unknown_low": 17
+  },
+  "M-08": {
+   "top5_count_unknown_low": 0,
+   "top5_count_unknown_high": 0,
+   "leads_unknown_low": [],
+   "leads_unknown_high": [],
+   "best_rank_unknown_low": 10,
+   "worst_rank_unknown_low": 16
+  },
+  "M-09": {
+   "top5_count_unknown_low": 1,
+   "top5_count_unknown_high": 1,
+   "leads_unknown_low": [],
+   "leads_unknown_high": [],
+   "best_rank_unknown_low": 5,
+   "worst_rank_unknown_low": 16
+  },
+  "M-10": {
+   "top5_count_unknown_low": 5,
+   "top5_count_unknown_high": 2,
+   "leads_unknown_low": [],
+   "leads_unknown_high": [],
+   "best_rank_unknown_low": 2,
+   "worst_rank_unknown_low": 14
+  },
+  "M-11": {
+   "top5_count_unknown_low": 1,
+   "top5_count_unknown_high": 0,
+   "leads_unknown_low": [],
+   "leads_unknown_high": [],
+   "best_rank_unknown_low": 5,
+   "worst_rank_unknown_low": 17
+  },
+  "M-12": {
+   "top5_count_unknown_low": 0,
+   "top5_count_unknown_high": 3,
+   "leads_unknown_low": [],
+   "leads_unknown_high": [],
+   "best_rank_unknown_low": 6,
+   "worst_rank_unknown_low": 19
+  },
+  "M-13": {
+   "top5_count_unknown_low": 8,
+   "top5_count_unknown_high": 8,
+   "leads_unknown_low": [
+    "W1-equal",
+    "W3-safety-first",
+    "W5-fastest-use",
+    "W6-evidence-first",
+    "W7-fit-first",
+    "W8-public-good"
+   ],
+   "leads_unknown_high": [
+    "W1-equal",
+    "W3-safety-first",
+    "W5-fastest-use",
+    "W6-evidence-first",
+    "W7-fit-first",
+    "W8-public-good"
+   ],
+   "best_rank_unknown_low": 1,
+   "worst_rank_unknown_low": 2
+  },
+  "M-14": {
+   "top5_count_unknown_low": 7,
+   "top5_count_unknown_high": 6,
+   "leads_unknown_low": [
+    "W2-value-first",
+    "W8-public-good"
+   ],
+   "leads_unknown_high": [
+    "W2-value-first",
+    "W8-public-good"
+   ],
+   "best_rank_unknown_low": 1,
+   "worst_rank_unknown_low": 6
+  },
+  "M-15": {
+   "top5_count_unknown_low": 0,
+   "top5_count_unknown_high": 0,
+   "leads_unknown_low": [],
+   "leads_unknown_high": [],
+   "best_rank_unknown_low": 19,
+   "worst_rank_unknown_low": 23
+  },
+  "M-16": {
+   "top5_count_unknown_low": 0,
+   "top5_count_unknown_high": 1,
+   "leads_unknown_low": [],
+   "leads_unknown_high": [],
+   "best_rank_unknown_low": 10,
+   "worst_rank_unknown_low": 16
+  },
+  "M-17": {
+   "top5_count_unknown_low": 0,
+   "top5_count_unknown_high": 0,
+   "leads_unknown_low": [],
+   "leads_unknown_high": [],
+   "best_rank_unknown_low": 17,
+   "worst_rank_unknown_low": 22
+  },
+  "M-18": {
+   "top5_count_unknown_low": 0,
+   "top5_count_unknown_high": 0,
+   "leads_unknown_low": [],
+   "leads_unknown_high": [],
+   "best_rank_unknown_low": 17,
+   "worst_rank_unknown_low": 23
+  },
+  "M-19": {
+   "top5_count_unknown_low": 0,
+   "top5_count_unknown_high": 0,
+   "leads_unknown_low": [],
+   "leads_unknown_high": [],
+   "best_rank_unknown_low": 17,
+   "worst_rank_unknown_low": 22
+  },
+  "M-20": {
+   "top5_count_unknown_low": 0,
+   "top5_count_unknown_high": 0,
+   "leads_unknown_low": [],
+   "leads_unknown_high": [],
+   "best_rank_unknown_low": 12,
+   "worst_rank_unknown_low": 21
+  },
+  "M-21": {
+   "top5_count_unknown_low": 0,
+   "top5_count_unknown_high": 0,
+   "leads_unknown_low": [],
+   "leads_unknown_high": [],
+   "best_rank_unknown_low": 8,
+   "worst_rank_unknown_low": 18
+  },
+  "M-22": {
+   "top5_count_unknown_low": 0,
+   "top5_count_unknown_high": 0,
+   "leads_unknown_low": [],
+   "leads_unknown_high": [],
+   "best_rank_unknown_low": 9,
+   "worst_rank_unknown_low": 22
+  },
+  "M-23": {
+   "top5_count_unknown_low": 5,
+   "top5_count_unknown_high": 5,
+   "leads_unknown_low": [
+    "W4-least-upkeep"
+   ],
+   "leads_unknown_high": [
+    "W4-least-upkeep"
+   ],
+   "best_rank_unknown_low": 1,
+   "worst_rank_unknown_low": 13
+  }
+ },
+ "sensitivity_equal_base": {
+  "method": "Start from equal weights, raise one criterion's weight from 1 to 6, unknown as low; leaders at each step.",
+  "by_criterion": {
+   "value": [
+    {
+     "weight": 1,
+     "leaders": [
+      "M-13"
+     ]
+    },
+    {
+     "weight": 2,
+     "leaders": [
+      "M-13",
+      "M-14"
+     ]
+    },
+    {
+     "weight": 3,
+     "leaders": [
+      "M-14"
+     ]
+    },
+    {
+     "weight": 4,
+     "leaders": [
+      "M-14"
+     ]
+    },
+    {
+     "weight": 5,
+     "leaders": [
+      "M-14"
+     ]
+    },
+    {
+     "weight": 6,
+     "leaders": [
+      "M-14"
+     ]
+    }
+   ],
+   "feasibility": [
+    {
+     "weight": 1,
+     "leaders": [
+      "M-13"
+     ]
+    },
+    {
+     "weight": 2,
+     "leaders": [
+      "M-13"
+     ]
+    },
+    {
+     "weight": 3,
+     "leaders": [
+      "M-13"
+     ]
+    },
+    {
+     "weight": 4,
+     "leaders": [
+      "M-13"
+     ]
+    },
+    {
+     "weight": 5,
+     "leaders": [
+      "M-13"
+     ]
+    },
+    {
+     "weight": 6,
+     "leaders": [
+      "M-13"
+     ]
+    }
+   ],
+   "upkeep": [
+    {
+     "weight": 1,
+     "leaders": [
+      "M-13"
+     ]
+    },
+    {
+     "weight": 2,
+     "leaders": [
+      "M-13"
+     ]
+    },
+    {
+     "weight": 3,
+     "leaders": [
+      "M-13",
+      "M-23"
+     ]
+    },
+    {
+     "weight": 4,
+     "leaders": [
+      "M-23"
+     ]
+    },
+    {
+     "weight": 5,
+     "leaders": [
+      "M-23"
+     ]
+    },
+    {
+     "weight": 6,
+     "leaders": [
+      "M-23"
+     ]
+    }
+   ],
+   "distinctness": [
+    {
+     "weight": 1,
+     "leaders": [
+      "M-13"
+     ]
+    },
+    {
+     "weight": 2,
+     "leaders": [
+      "M-13"
+     ]
+    },
+    {
+     "weight": 3,
+     "leaders": [
+      "M-02",
+      "M-13"
+     ]
+    },
+    {
+     "weight": 4,
+     "leaders": [
+      "M-02"
+     ]
+    },
+    {
+     "weight": 5,
+     "leaders": [
+      "M-02"
+     ]
+    },
+    {
+     "weight": 6,
+     "leaders": [
+      "M-02"
+     ]
+    }
+   ],
+   "defensive_balance": [
+    {
+     "weight": 1,
+     "leaders": [
+      "M-13"
+     ]
+    },
+    {
+     "weight": 2,
+     "leaders": [
+      "M-13",
+      "M-14"
+     ]
+    },
+    {
+     "weight": 3,
+     "leaders": [
+      "M-14"
+     ]
+    },
+    {
+     "weight": 4,
+     "leaders": [
+      "M-14"
+     ]
+    },
+    {
+     "weight": 5,
+     "leaders": [
+      "M-14"
+     ]
+    },
+    {
+     "weight": 6,
+     "leaders": [
+      "M-14"
+     ]
+    }
+   ],
+   "safety_leverage": [
+    {
+     "weight": 1,
+     "leaders": [
+      "M-13"
+     ]
+    },
+    {
+     "weight": 2,
+     "leaders": [
+      "M-13"
+     ]
+    },
+    {
+     "weight": 3,
+     "leaders": [
+      "M-13"
+     ]
+    },
+    {
+     "weight": 4,
+     "leaders": [
+      "M-13"
+     ]
+    },
+    {
+     "weight": 5,
+     "leaders": [
+      "M-13"
+     ]
+    },
+    {
+     "weight": 6,
+     "leaders": [
+      "M-13"
+     ]
+    }
+   ],
+   "fit": [
+    {
+     "weight": 1,
+     "leaders": [
+      "M-13"
+     ]
+    },
+    {
+     "weight": 2,
+     "leaders": [
+      "M-13"
+     ]
+    },
+    {
+     "weight": 3,
+     "leaders": [
+      "M-13"
+     ]
+    },
+    {
+     "weight": 4,
+     "leaders": [
+      "M-13"
+     ]
+    },
+    {
+     "weight": 5,
+     "leaders": [
+      "M-13"
+     ]
+    },
+    {
+     "weight": 6,
+     "leaders": [
+      "M-13"
+     ]
+    }
+   ],
+   "time_to_first_use": [
+    {
+     "weight": 1,
+     "leaders": [
+      "M-13"
+     ]
+    },
+    {
+     "weight": 2,
+     "leaders": [
+      "M-13"
+     ]
+    },
+    {
+     "weight": 3,
+     "leaders": [
+      "M-13"
+     ]
+    },
+    {
+     "weight": 4,
+     "leaders": [
+      "M-13"
+     ]
+    },
+    {
+     "weight": 5,
+     "leaders": [
+      "M-13"
+     ]
+    },
+    {
+     "weight": 6,
+     "leaders": [
+      "M-13"
+     ]
+    }
+   ]
+  }
+ }
+}
