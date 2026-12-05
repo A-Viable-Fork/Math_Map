@@ -1,0 +1,833 @@
+{
+ "question": "MM-DR-005 Q2: the vocabulary of base functions",
+ "status": "GENERATED 2026-12-05; tested against two trees (dodge, FP6) through rules.json",
+ "addable": "soft = root, a module or an app; build = needs a source build; no = the device decides",
+ "kinds": {
+  "capability": "a property of the device and its glue",
+  "operation": "D9 has, or should have, an operation for it",
+  "value": "a level or version, recorded as a value",
+  "operation host": "hosts operations without being one"
+ },
+ "seedDecisions": [
+  {
+   "id": "BF-01",
+   "decision": "split",
+   "reason": "into BF-01 (cellular voice, SMS, data), BF-01a (VoLTE), BF-01b (Wi-Fi calling) and BF-01c (eSIM, added): each has its own markers in a tree (RIL service, IMS stack, IWLAN service, eUICC feature) and each fails separately in practice"
+  },
+  {
+   "id": "BF-02",
+   "decision": "keep",
+   "reason": "one marker (a camera provider HAL) decides presence; the vendor's processing features are a works question, not a presence one"
+  },
+  {
+   "id": "BF-03",
+   "decision": "keep",
+   "reason": "decided by the Bluetooth feature declaration"
+  },
+  {
+   "id": "BF-04",
+   "decision": "split",
+   "reason": "the services layer stays as BF-04 (base, soft); integrity verdicts move to BF-44, decided by a third party's policy and the bootloader state, never by the base's source"
+  },
+  {
+   "id": "BF-05",
+   "decision": "split",
+   "reason": "into BF-05 (NFC with an NFC HAL) and BF-05a (an embedded secure element reachable through OMAPI); tap-to-pay itself depends on a wallet and on BF-44 and is not a base function"
+  },
+  {
+   "id": "BF-06",
+   "decision": "drop",
+   "reason": "battery life and standby is a measured property, not something present or absent; it belongs in observations (works), not in the presence table"
+  },
+  {
+   "id": "BF-07",
+   "decision": "split",
+   "reason": "into BF-07a (IR), BF-07b (hardware switch), BF-07c (fingerprint) and BF-07d (face unlock, added): different hardware with different markers"
+  },
+  {
+   "id": "BF-10",
+   "decision": "rename",
+   "reason": "\"Framework security patch level (declared)\": the source gives a declared level, a value, not presence"
+  },
+  {
+   "id": "BF-11",
+   "decision": "rename",
+   "reason": "\"Kernel version and branch\": a value; the patch state of a source-built kernel is its LTS sublevel, which the Makefile states"
+  },
+  {
+   "id": "BF-12",
+   "decision": "rename",
+   "reason": "\"Vendor and firmware patch level (declared)\": the tree declares VENDOR_SECURITY_PATCH for the blobs it extracts; the blobs' own level is not read"
+  },
+  {
+   "id": "BF-13",
+   "decision": "split",
+   "reason": "into BF-13a (the build signs for and enforces verified boot, a build decision readable in BoardConfig) and BF-13b (the bootloader accepts a user-set key, a firmware property no tree states)"
+  },
+  {
+   "id": "BF-14",
+   "decision": "keep",
+   "reason": "a project property (official build variant); no device-tree rule decides it"
+  },
+  {
+   "id": "BF-15",
+   "decision": "split",
+   "reason": "into BF-15a (auto-reboot after inactivity), BF-15b (USB data blocked while locked: LineageOS's restrictor asks the device's USB HAL) and BF-15c (lockdown): three mechanisms at three layers"
+  },
+  {
+   "id": "BF-16",
+   "decision": "keep",
+   "reason": "no rule decides it from a tree; kept so the table says unknown rather than dropping a function people choose bases for"
+  },
+  {
+   "id": "BF-17",
+   "decision": "keep",
+   "reason": "the intrusion-detection API is in the base; whether it is enabled is not read"
+  },
+  {
+   "id": "BF-20",
+   "decision": "keep",
+   "reason": "root is added above the base (soft) or placed by a build"
+  },
+  {
+   "id": "BF-21",
+   "decision": "keep",
+   "reason": "decided by kernel config (BPF, cgroup BPF, xt_owner) and the base's netd"
+  },
+  {
+   "id": "BF-22",
+   "decision": "keep",
+   "reason": "framework-level, present in the base"
+  },
+  {
+   "id": "BF-23",
+   "decision": "keep",
+   "reason": "decided by the maximum-users overlay for presence; running several at once is a further limit not read"
+  },
+  {
+   "id": "BF-24",
+   "decision": "keep",
+   "reason": "framework-level (sensor privacy service plus permissions and app ops)"
+  },
+  {
+   "id": "BF-25",
+   "decision": "keep",
+   "reason": "framework-level"
+  },
+  {
+   "id": "BF-26",
+   "decision": "keep",
+   "reason": "framework-level"
+  },
+  {
+   "id": "BF-27",
+   "decision": "split",
+   "reason": "into BF-27a (charge limit through LineageOS Health), BF-27b (telling a data port from a charger, needs USB HAL data-signal control; no tree marker found) and BF-27c (reverse wireless charging, added)"
+  },
+  {
+   "id": "BF-28",
+   "decision": "split",
+   "reason": "into BF-28a (TEE-backed KeyMint) and BF-28b (StrongBox): different hardware, different guarantees, separately declared"
+  },
+  {
+   "id": "BF-29",
+   "decision": "keep",
+   "reason": "a USB HAL service is the marker"
+  },
+  {
+   "id": "BF-30",
+   "decision": "drop",
+   "reason": "\"framework departures\" names every change a source build can make, not a function a base provides; what a base departs in is recorded per row of repin.json (LineageOS fork against AOSP)"
+  },
+  {
+   "id": "BF-31",
+   "decision": "keep",
+   "reason": "INFERRED from the public resolvability of every input; a build can still fail"
+  },
+  {
+   "id": "BF-32",
+   "decision": "keep",
+   "reason": "no source read decides it"
+  },
+  {
+   "id": "BF-33",
+   "decision": "keep",
+   "reason": "A/B with boot-control fallback, decided by AB_OTA_UPDATER or AB_OTA_PARTITIONS"
+  },
+  {
+   "id": "BF-34",
+   "decision": "split",
+   "reason": "into BF-34a (the virtualization framework is in the product) and BF-34b (protected VMs: pvmfw and the hypervisor flag)"
+  },
+  {
+   "id": "BF-35",
+   "decision": "keep",
+   "reason": "the base updater's server is a system property"
+  },
+  {
+   "id": "BF-40",
+   "decision": "rename",
+   "reason": "\"A maintained tree on the current branch\": a value (the device tree's head on the branch) with a secondary report of whether builds are announced"
+  },
+  {
+   "id": "BF-41",
+   "decision": "drop",
+   "reason": "a property of the project across devices, not of a base on a device; the schema's base object already records it"
+  },
+  {
+   "id": "BF-42",
+   "decision": "keep",
+   "reason": "the developer-verification hook is in the base; its policy is not read"
+  },
+  {
+   "id": "BF-43",
+   "decision": "keep",
+   "reason": "a check before a one-way cost is readable (dodge's anti-rollback postinstall); the absence of a check is not readable from a tree"
+  }
+ ],
+ "functions": [
+  {
+   "id": "BF-01",
+   "function": "Cellular voice, SMS and mobile data (vendor RIL)",
+   "group": "carrying the day",
+   "kind": "capability",
+   "layers": [
+    "boot and firmware",
+    "vendor",
+    "system"
+   ],
+   "addable": "no",
+   "d9": []
+  },
+  {
+   "id": "BF-01a",
+   "function": "Voice over LTE/NR (an IMS stack in the build)",
+   "group": "carrying the day",
+   "kind": "capability",
+   "layers": [
+    "boot and firmware",
+    "vendor",
+    "system"
+   ],
+   "addable": "no",
+   "d9": []
+  },
+  {
+   "id": "BF-01b",
+   "function": "Wi-Fi calling (IMS over an IWLAN data service)",
+   "group": "carrying the day",
+   "kind": "capability",
+   "layers": [
+    "boot and firmware",
+    "vendor",
+    "system"
+   ],
+   "addable": "no",
+   "d9": []
+  },
+  {
+   "id": "BF-01c",
+   "function": "eSIM (the eUICC feature)",
+   "group": "carrying the day",
+   "kind": "capability",
+   "layers": [
+    "boot and firmware",
+    "vendor",
+    "system"
+   ],
+   "addable": "no",
+   "d9": []
+  },
+  {
+   "id": "BF-02",
+   "function": "Camera (a vendor camera provider HAL)",
+   "group": "carrying the day",
+   "kind": "capability",
+   "layers": [
+    "boot and firmware",
+    "kernel",
+    "vendor"
+   ],
+   "addable": "no",
+   "d9": [
+    "D9-X03"
+   ],
+   "note": "a frame is a sensor reading in D9 terms; no camera binding exists yet"
+  },
+  {
+   "id": "BF-03",
+   "function": "Bluetooth, audio included",
+   "group": "carrying the day",
+   "kind": "capability",
+   "layers": [
+    "boot and firmware",
+    "vendor",
+    "system"
+   ],
+   "addable": "no",
+   "d9": [
+    "D9-X01"
+   ],
+   "note": "a Bluetooth transmission is a Send; not bound"
+  },
+  {
+   "id": "BF-04",
+   "function": "A privileged app services layer (Google's, microG, or none)",
+   "group": "carrying the day",
+   "kind": "operation host",
+   "layers": [
+    "privileged services",
+    "system"
+   ],
+   "addable": "soft",
+   "d9": []
+  },
+  {
+   "id": "BF-05",
+   "function": "NFC (feature and HAL)",
+   "group": "carrying the day",
+   "kind": "capability",
+   "layers": [
+    "boot and firmware",
+    "vendor",
+    "system"
+   ],
+   "addable": "no",
+   "d9": []
+  },
+  {
+   "id": "BF-05a",
+   "function": "Embedded secure element reachable through OMAPI",
+   "group": "carrying the day",
+   "kind": "capability",
+   "layers": [
+    "boot and firmware",
+    "vendor"
+   ],
+   "addable": "no",
+   "d9": [
+    "D9-X17",
+    "D9-X19"
+   ]
+  },
+  {
+   "id": "BF-07a",
+   "function": "IR transmitter",
+   "group": "carrying the day",
+   "kind": "capability",
+   "layers": [
+    "vendor"
+   ],
+   "addable": "no",
+   "d9": []
+  },
+  {
+   "id": "BF-07b",
+   "function": "Hardware switch (alert slider)",
+   "group": "carrying the day",
+   "kind": "capability",
+   "layers": [
+    "kernel",
+    "vendor",
+    "system"
+   ],
+   "addable": "no",
+   "d9": []
+  },
+  {
+   "id": "BF-07c",
+   "function": "Fingerprint reader",
+   "group": "carrying the day",
+   "kind": "capability",
+   "layers": [
+    "boot and firmware",
+    "vendor"
+   ],
+   "addable": "no",
+   "d9": []
+  },
+  {
+   "id": "BF-07d",
+   "function": "Face unlock",
+   "group": "carrying the day",
+   "kind": "capability",
+   "layers": [
+    "vendor",
+    "system"
+   ],
+   "addable": "no",
+   "d9": []
+  },
+  {
+   "id": "BF-10",
+   "function": "Framework security patch level (declared)",
+   "group": "security floor",
+   "kind": "value",
+   "layers": [
+    "build and signing",
+    "system"
+   ],
+   "addable": "build",
+   "d9": []
+  },
+  {
+   "id": "BF-11",
+   "function": "Kernel version and branch",
+   "group": "security floor",
+   "kind": "value",
+   "layers": [
+    "kernel"
+   ],
+   "addable": "build",
+   "d9": []
+  },
+  {
+   "id": "BF-12",
+   "function": "Vendor and firmware patch level (declared)",
+   "group": "security floor",
+   "kind": "value",
+   "layers": [
+    "boot and firmware",
+    "vendor"
+   ],
+   "addable": "no",
+   "d9": []
+  },
+  {
+   "id": "BF-13a",
+   "function": "The build signs for and enforces verified boot",
+   "group": "security floor",
+   "kind": "operation",
+   "layers": [
+    "build and signing",
+    "boot and firmware"
+   ],
+   "addable": "build",
+   "d9": [
+    "D9-X20"
+   ],
+   "note": "boot-time signature verification is a Verify with a pinned key; D9-X20's Android binding is java.security.Signature, not AVB"
+  },
+  {
+   "id": "BF-13b",
+   "function": "The bootloader accepts a user-set verified-boot key",
+   "group": "security floor",
+   "kind": "capability",
+   "layers": [
+    "boot and firmware"
+   ],
+   "addable": "no",
+   "d9": [
+    "D9-X20"
+   ]
+  },
+  {
+   "id": "BF-14",
+   "function": "A user build with the debug surface off",
+   "group": "security floor",
+   "kind": "capability",
+   "layers": [
+    "build and signing"
+   ],
+   "addable": "build",
+   "d9": []
+  },
+  {
+   "id": "BF-15a",
+   "function": "Auto-reboot to the sealed state after inactivity",
+   "group": "security floor",
+   "kind": "operation",
+   "layers": [
+    "system"
+   ],
+   "addable": "build",
+   "d9": []
+  },
+  {
+   "id": "BF-15b",
+   "function": "USB data blocked while locked",
+   "group": "security floor",
+   "kind": "operation",
+   "layers": [
+    "system",
+    "vendor",
+    "kernel"
+   ],
+   "addable": "build, and no where the USB HAL cannot disable data signalling",
+   "d9": [
+    "D9-X24"
+   ]
+  },
+  {
+   "id": "BF-15c",
+   "function": "A lockdown action",
+   "group": "security floor",
+   "kind": "operation",
+   "layers": [
+    "system"
+   ],
+   "addable": "build",
+   "d9": [
+    "D9-X42"
+   ],
+   "note": "lockdown suspends the biometric and trust-agent principals' ability to unlock; nearest D9 entry, not an exact match"
+  },
+  {
+   "id": "BF-16",
+   "function": "No vendor phone-home; network endpoints settable",
+   "group": "security floor",
+   "kind": "operation",
+   "layers": [
+    "privileged services",
+    "system"
+   ],
+   "addable": "soft for removals, build for endpoints",
+   "d9": [
+    "D9-X01"
+   ]
+  },
+  {
+   "id": "BF-17",
+   "function": "A readable security record",
+   "group": "security floor",
+   "kind": "operation",
+   "layers": [
+    "system",
+    "root"
+   ],
+   "addable": "soft",
+   "d9": [
+    "D9-X21",
+    "D9-X28"
+   ]
+  },
+  {
+   "id": "BF-20",
+   "function": "Root, or a privileged component the user installs",
+   "group": "control surface",
+   "kind": "capability",
+   "layers": [
+    "root",
+    "build and signing"
+   ],
+   "addable": "soft (root); build (system placement)",
+   "d9": []
+  },
+  {
+   "id": "BF-21",
+   "function": "Per-app network rules in the kernel",
+   "group": "control surface",
+   "kind": "operation",
+   "layers": [
+    "kernel",
+    "system",
+    "root"
+   ],
+   "addable": "soft where the kernel has BPF and xt_owner",
+   "d9": [
+    "D9-X01",
+    "D9-X12",
+    "D9-X24"
+   ]
+  },
+  {
+   "id": "BF-22",
+   "function": "Permission revocation, app ops, suspend, disable, force-stop",
+   "group": "control surface",
+   "kind": "operation",
+   "layers": [
+    "system",
+    "root"
+   ],
+   "addable": "soft",
+   "d9": [
+    "D9-X06",
+    "D9-X24",
+    "D9-X42",
+    "D9-X43",
+    "D9-X44"
+   ]
+  },
+  {
+   "id": "BF-23",
+   "function": "Several user profiles",
+   "group": "control surface",
+   "kind": "operation",
+   "layers": [
+    "system"
+   ],
+   "addable": "soft up to the platform limit; build beyond it",
+   "d9": [
+    "D9-X04"
+   ]
+  },
+  {
+   "id": "BF-24",
+   "function": "Sensor access gated per app",
+   "group": "control surface",
+   "kind": "operation",
+   "layers": [
+    "system",
+    "root"
+   ],
+   "addable": "soft",
+   "d9": [
+    "D9-X03",
+    "D9-X24"
+   ]
+  },
+  {
+   "id": "BF-25",
+   "function": "Calling apps through AppFunctions",
+   "group": "control surface",
+   "kind": "operation",
+   "layers": [
+    "system"
+   ],
+   "addable": "build, or root as a system app",
+   "d9": [
+    "D9-X27"
+   ]
+  },
+  {
+   "id": "BF-26",
+   "function": "Reading the screen or the accessibility tree",
+   "group": "control surface",
+   "kind": "operation",
+   "layers": [
+    "system"
+   ],
+   "addable": "soft",
+   "d9": [],
+   "note": "D9 has no operation for reading another principal's presented state; D9-X07 (Read stored state) is the nearest and does not fit: the screen is not a named resource of the reader. Proposed: a new D9 operation \"Observe a principal's presented state\""
+  },
+  {
+   "id": "BF-27a",
+   "function": "Charge limit",
+   "group": "control surface",
+   "kind": "capability",
+   "layers": [
+    "vendor",
+    "kernel",
+    "system"
+   ],
+   "addable": "soft where the kernel exposes the node",
+   "d9": []
+  },
+  {
+   "id": "BF-27b",
+   "function": "Telling a data port from a charger (USB data signalling control)",
+   "group": "control surface",
+   "kind": "capability",
+   "layers": [
+    "vendor",
+    "kernel"
+   ],
+   "addable": "no",
+   "d9": []
+  },
+  {
+   "id": "BF-27c",
+   "function": "Reverse wireless charging",
+   "group": "control surface",
+   "kind": "capability",
+   "layers": [
+    "vendor",
+    "kernel"
+   ],
+   "addable": "no",
+   "d9": []
+  },
+  {
+   "id": "BF-28a",
+   "function": "A TEE-backed key store (KeyMint)",
+   "group": "control surface",
+   "kind": "capability",
+   "layers": [
+    "boot and firmware",
+    "vendor"
+   ],
+   "addable": "no below the framework; soft above",
+   "d9": [
+    "D9-X17",
+    "D9-X18",
+    "D9-X19"
+   ]
+  },
+  {
+   "id": "BF-28b",
+   "function": "A StrongBox key store",
+   "group": "control surface",
+   "kind": "capability",
+   "layers": [
+    "boot and firmware",
+    "vendor"
+   ],
+   "addable": "no",
+   "d9": [
+    "D9-X17",
+    "D9-X18",
+    "D9-X19"
+   ]
+  },
+  {
+   "id": "BF-29",
+   "function": "Control of the USB port's role",
+   "group": "control surface",
+   "kind": "capability",
+   "layers": [
+    "kernel",
+    "vendor",
+    "system"
+   ],
+   "addable": "soft",
+   "d9": []
+  },
+  {
+   "id": "BF-31",
+   "function": "A build the user's own machines can produce",
+   "group": "changing the system",
+   "kind": "operation",
+   "layers": [
+    "build and signing"
+   ],
+   "addable": "build",
+   "d9": [
+    "D9-X30"
+   ],
+   "note": "a build is a realized derivation in D9 terms; D9-X30 is bound to Nix, not to the Android build"
+  },
+  {
+   "id": "BF-32",
+   "function": "Pinned and reproducible builds",
+   "group": "changing the system",
+   "kind": "operation",
+   "layers": [
+    "build and signing"
+   ],
+   "addable": "build",
+   "d9": [
+    "D9-X30",
+    "D9-X31"
+   ]
+  },
+  {
+   "id": "BF-33",
+   "function": "Updates to the inactive slot with fallback (A/B)",
+   "group": "changing the system",
+   "kind": "operation",
+   "layers": [
+    "boot and firmware",
+    "build and signing"
+   ],
+   "addable": "build, bounded by anti-rollback",
+   "d9": [],
+   "note": "structural analog of D9-X36/D9-X37 (switch, roll back a generation); not a binding"
+  },
+  {
+   "id": "BF-34a",
+   "function": "Virtualization framework (non-protected VMs)",
+   "group": "changing the system",
+   "kind": "operation",
+   "layers": [
+    "kernel",
+    "system"
+   ],
+   "addable": "build",
+   "d9": [
+    "D9-X04"
+   ]
+  },
+  {
+   "id": "BF-34b",
+   "function": "Protected VMs (pvmfw, hypervisor support)",
+   "group": "changing the system",
+   "kind": "capability",
+   "layers": [
+    "boot and firmware",
+    "kernel"
+   ],
+   "addable": "no",
+   "d9": [
+    "D9-X04"
+   ]
+  },
+  {
+   "id": "BF-35",
+   "function": "The user's own update channel",
+   "group": "changing the system",
+   "kind": "operation",
+   "layers": [
+    "build and signing",
+    "system"
+   ],
+   "addable": "build or root",
+   "d9": [
+    "D9-X20",
+    "D9-X31"
+   ],
+   "note": "an update is fetched content accepted against a signature"
+  },
+  {
+   "id": "BF-40",
+   "function": "A maintained tree on the current branch",
+   "group": "horizon",
+   "kind": "value",
+   "layers": [
+    "build and signing"
+   ],
+   "addable": "no",
+   "d9": []
+  },
+  {
+   "id": "BF-42",
+   "function": "Installing apps without registering with a store or developer program",
+   "group": "horizon",
+   "kind": "operation",
+   "layers": [
+    "system",
+    "privileged services"
+   ],
+   "addable": "soft on a base without a refusing verifier",
+   "d9": []
+  },
+  {
+   "id": "BF-43",
+   "function": "One-way costs checked before they are paid",
+   "group": "horizon",
+   "kind": "capability",
+   "layers": [
+    "boot and firmware",
+    "build and signing"
+   ],
+   "addable": "no",
+   "d9": []
+  },
+  {
+   "id": "BF-44",
+   "function": "Passing a third party's integrity check",
+   "group": "horizon",
+   "kind": "capability",
+   "layers": [
+    "boot and firmware",
+    "privileged services"
+   ],
+   "addable": "no: a third party decides",
+   "d9": [],
+   "note": "moved from BF-04; no source in the base decides it"
+  },
+  {
+   "id": "BF-50",
+   "function": "Vendor interface level and its fit with the base framework",
+   "group": "horizon",
+   "kind": "value",
+   "layers": [
+    "vendor",
+    "system"
+   ],
+   "addable": "no",
+   "d9": [],
+   "note": "added: the vendor/system seam's window, per device"
+  }
+ ]
+}

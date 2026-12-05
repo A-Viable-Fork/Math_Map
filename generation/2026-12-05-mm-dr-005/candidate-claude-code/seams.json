@@ -1,0 +1,174 @@
+{
+ "question": "MM-DR-005 Q1: the layers of an Android base on a Treble, GKI-era device, and the seams between them",
+ "read": "2026-12-05",
+ "layers": [
+  {
+   "id": "L0",
+   "layer": "hardware",
+   "note": "the SoC, radios, sensors, secure element; fixed per device"
+  },
+  {
+   "id": "L1",
+   "layer": "boot and firmware",
+   "note": "primary and secondary bootloaders (xbl, abl), TrustZone (tz), hypervisor (hyp), modem, DSPs, pvmfw; shipped as signed images on their own partitions"
+  },
+  {
+   "id": "L2",
+   "layer": "kernel and its modules",
+   "note": "boot/init_boot/vendor_boot images, vendor_dlkm and system_dlkm modules, device trees (dtb, dtbo)"
+  },
+  {
+   "id": "L3",
+   "layer": "vendor",
+   "note": "vendor and odm partitions: HAL services, vendor libraries, firmware files, vendor sepolicy, the device VINTF manifest"
+  },
+  {
+   "id": "L4",
+   "layer": "system",
+   "note": "system, system_ext and product partitions: the framework, system apps, the framework compatibility matrices"
+  },
+  {
+   "id": "L5",
+   "layer": "mainline modules (APEX)",
+   "note": "updatable APEX packages carried in the system image; on a stock device updatable apart from it"
+  },
+  {
+   "id": "L6",
+   "layer": "privileged services",
+   "note": "a privileged app services layer (Google's, microG, or none) and its permissions"
+  },
+  {
+   "id": "L7",
+   "layer": "build and signing",
+   "note": "the source manifest, the build configuration, the platform, APEX and AVB keys"
+  },
+  {
+   "id": "L8",
+   "layer": "root, where present",
+   "note": "a patched boot or init_boot image, or a privileged component the user installs"
+  }
+ ],
+ "seams": [
+  {
+   "seam": "firmware/kernel (L1/L2)",
+   "contract": "The bootloader loads the boot images and checks them against vbmeta when locked; the boot image header version (4 on both worked devices) and the bootconfig are what crosses. Anti-rollback indexes in vbmeta and in the firmware images are one-way.",
+   "source": [
+    "https://source.android.com/docs/security/features/verifiedboot/device-state (page last updated 2026-09-30, read 2026-12-05)",
+    "LineageOS/android_device_oneplus_sm8750-common@38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef BoardConfigCommon.mk (BOARD_BOOT_HEADER_VERSION, BOARD_AVB_*_ROLLBACK_INDEX)",
+    "LineageOS/android_hardware_qcom-caf_common@4c13a7e651086fc4332a609cff64d2af3d4e60fd xbl_config_arb_check/main.cpp"
+   ],
+   "owners": {
+    "below": "the SoC vendor and the device maker (signed images); on LineageOS the same images are re-shipped from the stock firmware",
+    "above": "the base builder (boot, init_boot, vendor_boot built from source)"
+   },
+   "independentUpdate": "Below cannot be built by the base; on both worked devices the base re-ships it (TheMuppets BoardConfigVendor.mk adds abl, xbl, tz, hyp, modem and others to AB_OTA_PARTITIONS; Android.mk adds each radio image with a sha1 check), so firmware changes only when the base changes its vendor repository. Above updates freely within the anti-rollback index and the bootloader's lock state. The user-settable root of trust is optional per the AOSP document (\"Devices can optionally allow the user to configure the root of trust\").",
+   "declaredNotEnforced": "A rollback index the build sets to the patch timestamp is enforced by the bootloader only when it is locked; with --flags 3 in vbmeta (dodge as written) verification is off.",
+   "verdict": "CONFIRMED"
+  },
+  {
+   "seam": "kernel/vendor modules (L2/L3)",
+   "contract": "The Generic Kernel Image exposes a stable Kernel Module Interface (KMI) so that the GKI kernel and vendor modules can be updated independently (AOSP GKI document). The framework names, per FCM level, the kernel branches it accepts: level 8 takes android14 5.15 and 6.1 configs, level 202404 takes 6.6, 202504 takes 6.12, 202604 takes 6.18.",
+   "source": [
+    "https://source.android.com/docs/core/architecture/kernel/generic-kernel-image (page last updated 2026-12-01, read 2026-12-05)",
+    "android.googlesource.com/platform/hardware/interfaces@0162af698935100a590b7359581ac8b1b80693e5 compatibility_matrices/Android.bp (sha256 f70b9dfae474513e87cb0060f216598438b5f23be2951ee3db03390f45752f4b)",
+    "android.googlesource.com/kernel/configs@553fd8d034110b4a63834e676533f5cc4c5e0089 kernel-lifetimes.xml (sha256 32eaefbdea170b60b959b16718794c1bbd34b158b48fef78f16eff4077cb11bd)"
+   ],
+   "owners": {
+    "below": "Google (GKI binary) on a stock device; on LineageOS the base builds the kernel from the device's kernel tree",
+    "above": "the SoC vendor and device maker (vendor_dlkm modules); on LineageOS built from the device's modules tree in the same build"
+   },
+   "independentUpdate": "On the worked LineageOS devices the two sides are not updated independently: BoardConfig sets BOARD_USES_GENERIC_KERNEL_IMAGE and builds the kernel and TARGET_KERNEL_EXT_MODULES from source together. The independence the GKI document describes holds for a Google-signed GKI with a frozen KMI, which these builds do not use (INFERRED from the build variables). Kernel branch end of life: android14-6.1 2029-07-01, android15-6.6 2028-07-01 (kernel-lifetimes.xml).",
+   "declaredNotEnforced": "KMI symbol lists bind only builds that use them; a source-built kernel with source-built modules is checked by nothing at this seam except the module loader.",
+   "verdict": "CONFIRMED"
+  },
+  {
+   "seam": "vendor/system (L3/L4)",
+   "contract": "VINTF: the device manifest declares a target framework compatibility matrix level; the framework ships matrices for the levels it supports. At android-17.0.0_r1 the default build installs matrices 7, 8, 202404, 202504 and 202604 (202704 only with RELEASE_AIDL_USE_UNFROZEN). The AOSP FCM document: Treble images were backward compatible with the previous three vendor versions (four total); \"this span has increased to support the current and six previous FCM versions (seven total) for 202404 and beyond.\" Also crossing: the split sepolicy, stable AIDL interfaces, vendor API level.",
+   "source": [
+    "android.googlesource.com/platform/hardware/interfaces@0162af698935100a590b7359581ac8b1b80693e5 compatibility_matrices/Android.bp (sha256 f70b9dfae474513e87cb0060f216598438b5f23be2951ee3db03390f45752f4b)",
+    "https://source.android.com/docs/core/architecture/vintf/fcm (page last updated 2026-12-01, read 2026-12-05)",
+    "LineageOS/android_device_oneplus_sm8750-common@38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef vintf/manifest_sun.xml (target-level 202404)",
+    "LineageOS/android_device_fairphone_FP6@85d886e133906af7e70b038247b6e7e16d592d02 vintf/manifest.xml (target-level 8)"
+   ],
+   "owners": {
+    "below": "the SoC vendor and device maker; on LineageOS the blobs are extracted from a stock release (FP6's proprietary-files.txt names FP6.QREL.16.115.0; dodge's product makefile overrides the fingerprint to a stock Android 16 build)",
+    "above": "the base (framework from source)"
+   },
+   "independentUpdate": "Yes within the window: an Android 17 framework runs over vendor blobs extracted from stock Android 16 on both worked devices, because their target levels (202404, 8) are among the matrices android-17.0.0_r1 installs. Bounded by the window above; FP6 at level 8 depends on the pre-202404 rule, and the round did not read when level 8 leaves the installed set.",
+   "declaredNotEnforced": "Compatibility is checked at build time and at OTA against the matrices; it says the declared interfaces match, not that a vendor blob from an older release behaves correctly under the newer framework. Behavioural compatibility is unchecked (INFERRED).",
+   "verdict": "CONFIRMED"
+  },
+  {
+   "seam": "system/mainline (L4/L5)",
+   "contract": "APEX packages carry versioned, separately signed modules inside the system image.",
+   "source": [
+    "https://source.android.com/docs/core/ota/apex (page last updated 2026-12-01, read 2026-12-05)"
+   ],
+   "owners": {
+    "below": "the base builder (system image)",
+    "above": "Google on stock devices; the base builder on LineageOS, which builds the modules from the manifest's sources"
+   },
+   "independentUpdate": "Not read in this round: whether a LineageOS build can take Google's signed module updates depends on the APEX keys and the update channel, which were not read. UNVERIFIED.",
+   "declaredNotEnforced": "unknown",
+   "verdict": "UNVERIFIED"
+  },
+  {
+   "seam": "system/privileged services (L4/L6)",
+   "contract": "Privileged apps in priv-app are granted privileged permissions only through allowlists in the permissions directories; a services layer is either built in or added later as a privileged component.",
+   "source": [
+    "LineageOS/android_device_oneplus_sm8750-common@38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef common.mk (privapp-permissions-hotword.xml copied to product/etc/permissions)",
+    "LineageOS/android_device_fairphone_FP6@85d886e133906af7e70b038247b6e7e16d592d02 euicc/privapp_allowlist_com.google.android.euicc.xml"
+   ],
+   "owners": {
+    "below": "the base",
+    "above": "Google, microG, or nobody; the user chooses after install on LineageOS"
+   },
+   "independentUpdate": "The services layer updates as apps; its privileges are fixed by the base's allowlists and signatures. Whether the base admits microG's signature spoofing was not read. PLAUSIBLE.",
+   "declaredNotEnforced": "unknown",
+   "verdict": "PLAUSIBLE"
+  },
+  {
+   "seam": "base/build and signing (L4/L7)",
+   "contract": "The manifest names every source project at a revision; the build signs the platform, APEXes and vbmeta. LineageOS/android lineage-24.0 default.xml takes 936 of its 1067 projects from AOSP at refs/tags/android-17.0.0_r1 and the other 131 from LineageOS forks, and snippets/lineage.xml adds 177 more projects; the forks include frameworks/base, Connectivity, sepolicy and MediaProvider among them; LineageOS sets its own platform security patch level (2026-11-01 in vendor/lineage release/flag_values/cp2a) over AOSP's cp2a value (2026-06-05).",
+   "source": [
+    "LineageOS/android@4843590fdd7a4eff6b0e97f68643cffce352b3dd default.xml, snippets/lineage.xml",
+    "LineageOS/android_vendor_lineage@1696e9a3c9680d5f11f98a825a6f6ac2ade2adbb release/flag_values/cp2a/RELEASE_PLATFORM_SECURITY_PATCH.textproto, vars/aosp_target_release",
+    "android.googlesource.com/platform/build/release@c85f4aebe46714235599a9bd6430a0fe30c6e8d5 flag_values/cp2a/RELEASE_PLATFORM_SECURITY_PATCH.textproto"
+   ],
+   "owners": {
+    "below": "AOSP (936 projects at the tag)",
+    "above": "LineageOS (forks and its own projects), then whoever signs the build"
+   },
+   "independentUpdate": "Each forked project moves on its own branch; the AOSP projects move only when the manifest's tag moves. A security patch level is a declaration in a release flag, not a reading of which fixes are merged.",
+   "declaredNotEnforced": "The patch level is declared; no check in the tree ties it to merged fixes.",
+   "verdict": "CONFIRMED"
+  },
+  {
+   "seam": "device glue/framework (L3/L4, LineageOS)",
+   "contract": "LineageOS adds its own HAL interfaces between its framework features and device glue: vendor.lineage.health (charging control), vendor.lineage.touch, vendor.lineage.livedisplay, vendor.lineage.powershare, and runtime resource overlays the device tree ships.",
+   "source": [
+    "LineageOS/android_device_oneplus_sm8750-common@38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef common.mk",
+    "LineageOS/android_device_fairphone_FP6@85d886e133906af7e70b038247b6e7e16d592d02 device.mk"
+   ],
+   "owners": {
+    "below": "the device maintainers (HAL implementations in device or hardware trees)",
+    "above": "LineageOS (lineage-sdk, Settings)"
+   },
+   "independentUpdate": "Both sides ship in the same build; the seam is internal to the base.",
+   "declaredNotEnforced": "A device that configures a LineageOS HAL with a sysfs node the kernel lacks builds and fails only at runtime (INFERRED).",
+   "verdict": "CONFIRMED"
+  },
+  {
+   "seam": "base/root (L4/L8)",
+   "contract": "Root on a base without it means a patched boot or init_boot image, or a privileged component added to the system partitions.",
+   "source": [],
+   "owners": {
+    "below": "the base",
+    "above": "the user"
+   },
+   "independentUpdate": "Not read in this round. UNVERIFIED.",
+   "declaredNotEnforced": "unknown",
+   "verdict": "UNVERIFIED"
+  }
+ ]
+}

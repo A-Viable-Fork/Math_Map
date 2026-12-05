@@ -43,7 +43,8 @@
     "audit/landed-blind": "The landed review's blind packets, one per round, drawn after every fifth batch.",
     "generation/2026-12-05-mm-dr-005": "The MM-DR-005 round: a public map of Android bases (seams, base functions, a per-device table derived from LineageOS source, the D9 re-pin to android-17.0.0_r1), sent to two generators.",
     "generation/2026-12-05-mm-dr-005/attachments": "What MM-DR-005 sent with its prompt: the base-function seed, the D9 operations, the Android binding pin, and the trees' heads.",
-    "generation/2026-12-05-mm-dr-005/candidate-chatgpt": "ChatGPT's MM-DR-005 package, landed verbatim from branch chatgpt/mm-dr-005-generator at 8211251."
+    "generation/2026-12-05-mm-dr-005/candidate-chatgpt": "ChatGPT's MM-DR-005 package, landed verbatim from branch chatgpt/mm-dr-005-generator at 8211251.",
+    "generation/2026-12-05-mm-dr-005/candidate-claude-code": "The Claude Code session's MM-DR-005 package, landed verbatim from branch claude/mm-dr-005-claude-generator at 20cdd64."
   },
   "docs": {
     "CLAUDE.md": "Standing instructions for agents: the checks, the layout, and the rules for origins, receipts, flags, rounds and bindings; imports the kit's shared conventions.",

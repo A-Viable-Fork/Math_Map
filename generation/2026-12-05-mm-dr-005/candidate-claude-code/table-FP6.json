@@ -1,0 +1,2047 @@
+{
+ "table": "MM-DR-005 base table for FP6",
+ "deriveOutputSha256": "010176ad6740f32a701282e79b4fa45d675084cbca38633e8bd5a65c1ee2be78",
+ "reproduce": "Run derive.mjs with rules.json on the commits in `closure` and `baseCheckouts`; its stdout is byte-identical to this file with every row's `works` emptied and the three fields `table`, `deriveOutputSha256`, `reproduce`, `worksNote` removed (sha256 above).",
+ "worksNote": "`works` is filled by hand from the public sources named, read 2026-12-05; derive.mjs never writes it. Every report found is on a lineage-23 build: none is on lineage-24.0, so none says whether a function works on the branch this table describes.",
+ "derivedBy": "derive.mjs (MM-DR-005 candidate), rules.json",
+ "rulesSha256": "e026eeafb3baf1529e58b066a85a9d840b06fd1ce354c343be02d94de4cc1c8f",
+ "device": "FP6",
+ "base": {
+  "project": "LineageOS",
+  "branch": "lineage-24.0",
+  "aospTag": "android-17.0.0_r1"
+ },
+ "closure": [
+  {
+   "repo": "LineageOS/android_device_fairphone_FP6",
+   "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+   "targetPath": "device/fairphone/FP6",
+   "vendor": false
+  },
+  {
+   "repo": "LineageOS/android_hardware_samsung_slsi_nfc",
+   "commit": "88490b4408246e6c10ef1a6942844796f66dee5e",
+   "targetPath": "hardware/samsung_slsi/nfc",
+   "vendor": false
+  },
+  {
+   "repo": "LineageOS/android_kernel_fairphone_sm7635",
+   "commit": "f99234670c5e0762a0ace25d8f6927a64d5a978e",
+   "targetPath": "kernel/fairphone/sm7635",
+   "vendor": false
+  },
+  {
+   "repo": "LineageOS/android_kernel_fairphone_sm7635-devicetrees",
+   "commit": "74222dbe129509eae6f85639f482e5b4ce321f9a",
+   "targetPath": "kernel/fairphone/sm7635-devicetrees",
+   "vendor": false
+  },
+  {
+   "repo": "LineageOS/android_kernel_fairphone_sm7635-modules",
+   "commit": "9d8594b7a4d0c1b8f04cd858e7e6467192552b90",
+   "targetPath": "kernel/fairphone/sm7635-modules",
+   "vendor": false
+  },
+  {
+   "repo": "TheMuppets/proprietary_vendor_fairphone_FP6",
+   "commit": "e78a9529617af8094749acdf9e55bca2550fcdd5",
+   "targetPath": "vendor/fairphone/FP6",
+   "vendor": true
+  }
+ ],
+ "baseCheckouts": [
+  {
+   "repo": "LineageOS/android_frameworks_base",
+   "commit": "a50a09ec6066424694cad43a9c7d091fc5a140b8"
+  },
+  {
+   "repo": "LineageOS/android_lineage-sdk",
+   "commit": "501bc2129ccd4091a0c65545212ec857ef38d722"
+  },
+  {
+   "repo": "LineageOS/android_packages_apps_Updater",
+   "commit": "1623c335bdc527d13f44b1a3cfff3a366e45f904"
+  },
+  {
+   "repo": "LineageOS/android_vendor_lineage",
+   "commit": "1696e9a3c9680d5f11f98a825a6f6ac2ade2adbb"
+  }
+ ],
+ "makefilesRead": [
+  "android_device_fairphone_FP6:BoardConfig.mk",
+  "android_device_fairphone_FP6:device.mk",
+  "android_device_fairphone_FP6:lineage_FP6.mk",
+  "proprietary_vendor_fairphone_FP6:BoardConfigVendor.mk",
+  "proprietary_vendor_fairphone_FP6:FP6-vendor.mk"
+ ],
+ "unresolvedIncludes": [
+  {
+   "from": "android_device_fairphone_FP6/BoardConfig.mk",
+   "include": "device/qcom/sepolicy_vndr/SEPolicy.mk",
+   "reason": "outside the closure"
+  },
+  {
+   "from": "android_device_fairphone_FP6/BoardConfig.mk",
+   "include": "vendor/lineage/config/BoardConfigReservedSize.mk",
+   "reason": "outside the closure"
+  },
+  {
+   "from": "android_device_fairphone_FP6/device.mk",
+   "include": "$(SRC_TARGET_DIR)/product/core_64_bit_only.mk",
+   "reason": "unexpanded variable"
+  },
+  {
+   "from": "android_device_fairphone_FP6/device.mk",
+   "include": "$(SRC_TARGET_DIR)/product/emulated_storage.mk",
+   "reason": "unexpanded variable"
+  },
+  {
+   "from": "android_device_fairphone_FP6/device.mk",
+   "include": "$(SRC_TARGET_DIR)/product/full_base_telephony.mk",
+   "reason": "unexpanded variable"
+  },
+  {
+   "from": "android_device_fairphone_FP6/device.mk",
+   "include": "$(SRC_TARGET_DIR)/product/generic_ramdisk.mk",
+   "reason": "unexpanded variable"
+  },
+  {
+   "from": "android_device_fairphone_FP6/device.mk",
+   "include": "$(SRC_TARGET_DIR)/product/virtual_ab_ota/launch_with_vendor_ramdisk.mk",
+   "reason": "unexpanded variable"
+  },
+  {
+   "from": "android_device_fairphone_FP6/device.mk",
+   "include": "frameworks/native/build/phone-xhdpi-6144-dalvik-heap.mk",
+   "reason": "outside the closure"
+  },
+  {
+   "from": "android_device_fairphone_FP6/device.mk",
+   "include": "hardware/qcom-caf/common/common.mk",
+   "reason": "outside the closure"
+  },
+  {
+   "from": "android_device_fairphone_FP6/device.mk",
+   "include": "packages/modules/Virtualization/apex/product_packages.mk",
+   "reason": "outside the closure"
+  },
+  {
+   "from": "android_device_fairphone_FP6/lineage_FP6.mk",
+   "include": "vendor/lineage/config/common_full_phone.mk",
+   "reason": "outside the closure"
+  }
+ ],
+ "variablesAssumedUnset": [
+  "AVB_CUSTOM_KEY_PATH",
+  "WITH_AVB"
+ ],
+ "rows": [
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-01",
+   "scope": "device",
+   "components": [
+    {
+     "repo": "LineageOS/android_device_fairphone_FP6",
+     "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+     "path": "BoardConfig.mk",
+     "kind": "makefile",
+     "sha256": "bb00bce52bcd1a602c59f05005f3e4f1c59f28c8905a2a159fbb578a49f6f9c3",
+     "licence": "Apache-2.0",
+     "evidence": [
+      "R-01-ril: ENABLE_VENDOR_RIL_SERVICE := true"
+     ]
+    },
+    {
+     "repo": "LineageOS/android_device_fairphone_FP6",
+     "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+     "path": "device.mk",
+     "kind": "makefile",
+     "sha256": "584934f706613796edfc29b56d57af1632447f05efa2d28ff827f03fcaf7f153",
+     "licence": "Apache-2.0",
+     "evidence": [
+      "R-01-ril: PRODUCT_COPY_FILES frameworks/native/data/etc/android.hardware.telephony.gsm.xml"
+     ]
+    }
+   ],
+   "present": "present",
+   "presentEvidence": "read: R-01-ril",
+   "works": [],
+   "d9": [],
+   "rules": [
+    {
+     "rule": "R-01-ril",
+     "fired": true,
+     "effect": "present"
+    }
+   ],
+   "note": "",
+   "verdict": "CONFIRMED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-01a",
+   "scope": "device",
+   "components": [
+    {
+     "repo": "LineageOS/android_device_fairphone_FP6",
+     "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+     "path": "device.mk",
+     "kind": "makefile",
+     "sha256": "584934f706613796edfc29b56d57af1632447f05efa2d28ff827f03fcaf7f153",
+     "licence": "Apache-2.0",
+     "evidence": [
+      "R-01a-ims: PRODUCT_COPY_FILES frameworks/native/data/etc/android.hardware.telephony.ims.xml"
+     ]
+    },
+    {
+     "repo": "LineageOS/android_device_fairphone_FP6",
+     "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+     "path": "proprietary-files.txt",
+     "kind": "blob path",
+     "sha256": "1aace9630fbc15c8f47764845f2846c2dfd68e58a0c023690e9e5c086a314a1f",
+     "licence": "NOASSERTION (no licence header in file)",
+     "evidence": [
+      "R-01a-ims: blob system_ext/priv-app/ims/ims.apk"
+     ]
+    }
+   ],
+   "present": "present",
+   "presentEvidence": "read: R-01a-ims",
+   "works": [],
+   "d9": [],
+   "rules": [
+    {
+     "rule": "R-01a-ims",
+     "fired": true,
+     "effect": "present"
+    }
+   ],
+   "note": "",
+   "verdict": "CONFIRMED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-01b",
+   "scope": "device",
+   "components": [
+    {
+     "repo": "LineageOS/android_device_fairphone_FP6",
+     "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+     "path": "overlay/FrameworksResCommon_Sys/res/values/config_telephony.xml",
+     "kind": "overlay",
+     "sha256": "8c1db5d6147e417baa98eb28915b2bf9a35d22be4b63eaafd8102ae5c5bc10ae",
+     "licence": "Apache-2.0",
+     "evidence": [
+      "R-01b-wfc: overlay config_wlan_data_service_package=vendor.qti.iwlan"
+     ]
+    },
+    {
+     "repo": "LineageOS/android_device_fairphone_FP6",
+     "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+     "path": "overlay/FrameworksResCommon_Sys/res/values/config.xml",
+     "kind": "overlay",
+     "sha256": "b118b2a674049844c1694e730076790758d198fe61687082bf03e7fb2f40842f",
+     "licence": "Apache-2.0",
+     "evidence": [
+      "R-01b-wfc: overlay config_device_wfc_ims_available=true"
+     ]
+    },
+    {
+     "repo": "LineageOS/android_device_fairphone_FP6",
+     "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+     "path": "proprietary-files.txt",
+     "kind": "blob path",
+     "sha256": "1aace9630fbc15c8f47764845f2846c2dfd68e58a0c023690e9e5c086a314a1f",
+     "licence": "NOASSERTION (no licence header in file)",
+     "evidence": [
+      "R-01b-wfc: blob system_ext/priv-app/ims/ims.apk",
+      "R-01b-wfc: blob vendor/app/IWlanService/IWlanService.apk"
+     ]
+    }
+   ],
+   "present": "present",
+   "presentEvidence": "read: R-01b-wfc",
+   "works": [],
+   "d9": [],
+   "rules": [
+    {
+     "rule": "R-01b-wfc",
+     "fired": true,
+     "effect": "present"
+    }
+   ],
+   "note": "",
+   "verdict": "CONFIRMED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-01c",
+   "scope": "device",
+   "components": [
+    {
+     "repo": "LineageOS/android_device_fairphone_FP6",
+     "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+     "path": "device.mk",
+     "kind": "makefile",
+     "sha256": "584934f706613796edfc29b56d57af1632447f05efa2d28ff827f03fcaf7f153",
+     "licence": "Apache-2.0",
+     "evidence": [
+      "R-01c-euicc: PRODUCT_COPY_FILES frameworks/native/data/etc/android.hardware.telephony.euicc.xml"
+     ]
+    }
+   ],
+   "present": "present",
+   "presentEvidence": "read: R-01c-euicc",
+   "works": [],
+   "d9": [],
+   "rules": [
+    {
+     "rule": "R-01c-euicc",
+     "fired": true,
+     "effect": "present"
+    }
+   ],
+   "note": "",
+   "verdict": "CONFIRMED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-02",
+   "scope": "device",
+   "components": [
+    {
+     "repo": "LineageOS/android_device_fairphone_FP6",
+     "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+     "path": "proprietary-files.txt",
+     "kind": "blob path",
+     "sha256": "1aace9630fbc15c8f47764845f2846c2dfd68e58a0c023690e9e5c086a314a1f",
+     "licence": "NOASSERTION (no licence header in file)",
+     "evidence": [
+      "R-02-camera: blob vendor/bin/hw/vendor.qti.camera.provider-service_64",
+      "R-02-camera: blob vendor/etc/init/vendor.qti.camera.provider-service_64.rc",
+      "R-02-camera: blob vendor/etc/vintf/manifest/vendor.qti.camera.provider.xml"
+     ]
+    }
+   ],
+   "present": "present",
+   "presentEvidence": "read: R-02-camera",
+   "works": [],
+   "d9": [
+    "D9-X03"
+   ],
+   "rules": [
+    {
+     "rule": "R-02-camera",
+     "fired": true,
+     "effect": "present"
+    }
+   ],
+   "note": "D9-X03 covers a camera frame only as a sensor reading; the D9 Android binding binds SensorManager, location and AudioRecord, not the camera.",
+   "verdict": "CONFIRMED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-03",
+   "scope": "device",
+   "components": [
+    {
+     "repo": "LineageOS/android_device_fairphone_FP6",
+     "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+     "path": "device.mk",
+     "kind": "makefile",
+     "sha256": "584934f706613796edfc29b56d57af1632447f05efa2d28ff827f03fcaf7f153",
+     "licence": "Apache-2.0",
+     "evidence": [
+      "R-03-bt: PRODUCT_COPY_FILES frameworks/native/data/etc/android.hardware.bluetooth.xml"
+     ]
+    }
+   ],
+   "present": "present",
+   "presentEvidence": "read: R-03-bt",
+   "works": [],
+   "d9": [
+    "D9-X01"
+   ],
+   "rules": [
+    {
+     "rule": "R-03-bt",
+     "fired": true,
+     "effect": "present"
+    }
+   ],
+   "note": "",
+   "verdict": "CONFIRMED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-04",
+   "scope": "base",
+   "components": [],
+   "present": "unknown",
+   "presentEvidence": "no rule decides this function",
+   "works": [],
+   "d9": [],
+   "rules": [],
+   "note": "",
+   "verdict": "UNVERIFIED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-05",
+   "scope": "device",
+   "components": [
+    {
+     "repo": "LineageOS/android_device_fairphone_FP6",
+     "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+     "path": "device.mk",
+     "kind": "makefile",
+     "sha256": "584934f706613796edfc29b56d57af1632447f05efa2d28ff827f03fcaf7f153",
+     "licence": "Apache-2.0",
+     "evidence": [
+      "R-05-nfc: PRODUCT_COPY_FILES frameworks/native/data/etc/android.hardware.nfc.xml",
+      "R-05-nfc: PRODUCT_PACKAGES android.hardware.nfc-service.sec"
+     ]
+    }
+   ],
+   "present": "present",
+   "presentEvidence": "read: R-05-nfc",
+   "works": [],
+   "d9": [],
+   "rules": [
+    {
+     "rule": "R-05-nfc",
+     "fired": true,
+     "effect": "present"
+    }
+   ],
+   "note": "",
+   "verdict": "CONFIRMED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-05a",
+   "scope": "device",
+   "components": [],
+   "present": "unknown",
+   "presentEvidence": "no rule fired (R-05a-ese)",
+   "works": [],
+   "d9": [
+    "D9-X17",
+    "D9-X19"
+   ],
+   "rules": [
+    {
+     "rule": "R-05a-ese",
+     "fired": false,
+     "effect": "present"
+    }
+   ],
+   "note": "",
+   "verdict": "UNVERIFIED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-07a",
+   "scope": "device",
+   "components": [],
+   "present": "unknown",
+   "presentEvidence": "no rule fired (R-07a-ir)",
+   "works": [],
+   "d9": [],
+   "rules": [
+    {
+     "rule": "R-07a-ir",
+     "fired": false,
+     "effect": "present"
+    }
+   ],
+   "note": "",
+   "verdict": "UNVERIFIED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-07b",
+   "scope": "device",
+   "components": [
+    {
+     "repo": "LineageOS/android_device_fairphone_FP6",
+     "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+     "path": "device.mk",
+     "kind": "makefile",
+     "sha256": "584934f706613796edfc29b56d57af1632447f05efa2d28ff827f03fcaf7f153",
+     "licence": "Apache-2.0",
+     "evidence": [
+      "R-07b-switch: PRODUCT_PACKAGES AlertSliderResFP6",
+      "R-07b-switch: PRODUCT_PACKAGES LineageResAlertSlider"
+     ]
+    },
+    {
+     "repo": "LineageOS/android_device_fairphone_FP6",
+     "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+     "path": "keylayout/fpv6_switch_key.kl",
+     "kind": "other",
+     "sha256": "c35c2d87ae08372e911081435eb56376d1db8eee5db9d4c14e25b6d76033dd90",
+     "licence": "NOASSERTION (no licence header in file)",
+     "evidence": [
+      "R-07b-switch: file present"
+     ]
+    }
+   ],
+   "present": "present",
+   "presentEvidence": "read: R-07b-switch",
+   "works": [],
+   "d9": [],
+   "rules": [
+    {
+     "rule": "R-07b-switch",
+     "fired": true,
+     "effect": "present"
+    }
+   ],
+   "note": "",
+   "verdict": "CONFIRMED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-07c",
+   "scope": "device",
+   "components": [
+    {
+     "repo": "LineageOS/android_device_fairphone_FP6",
+     "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+     "path": "device.mk",
+     "kind": "makefile",
+     "sha256": "584934f706613796edfc29b56d57af1632447f05efa2d28ff827f03fcaf7f153",
+     "licence": "Apache-2.0",
+     "evidence": [
+      "R-07c-fp: PRODUCT_COPY_FILES frameworks/native/data/etc/android.hardware.fingerprint.xml",
+      "R-07c-fp: PRODUCT_PACKAGES android.hardware.biometrics.fingerprint-service.lineage"
+     ]
+    },
+    {
+     "repo": "LineageOS/android_device_fairphone_FP6",
+     "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+     "path": "proprietary-files.txt",
+     "kind": "blob path",
+     "sha256": "1aace9630fbc15c8f47764845f2846c2dfd68e58a0c023690e9e5c086a314a1f",
+     "licence": "NOASSERTION (no licence header in file)",
+     "evidence": [
+      "R-07c-fp: blob vendor/lib64/hw/fingerprint.default.so"
+     ]
+    },
+    {
+     "repo": "TheMuppets/proprietary_vendor_fairphone_FP6",
+     "commit": "e78a9529617af8094749acdf9e55bca2550fcdd5",
+     "path": "FP6-vendor.mk",
+     "kind": "makefile",
+     "sha256": "9b04d28cdcf32ed9ca4196d80e17921614924cabfcafe68772f07e348e69c890",
+     "licence": "NOASSERTION (generated file, no licence header)",
+     "evidence": [
+      "R-07c-fp: PRODUCT_PACKAGES fingerprint.default"
+     ]
+    }
+   ],
+   "present": "present",
+   "presentEvidence": "read: R-07c-fp",
+   "works": [],
+   "d9": [],
+   "rules": [
+    {
+     "rule": "R-07c-fp",
+     "fired": true,
+     "effect": "present"
+    }
+   ],
+   "note": "",
+   "verdict": "CONFIRMED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-07d",
+   "scope": "device",
+   "components": [],
+   "present": "unknown",
+   "presentEvidence": "no rule fired (R-07d-face)",
+   "works": [],
+   "d9": [],
+   "rules": [
+    {
+     "rule": "R-07d-face",
+     "fired": false,
+     "effect": "present"
+    }
+   ],
+   "note": "",
+   "verdict": "UNVERIFIED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-10",
+   "scope": "base",
+   "components": [
+    {
+     "repo": "LineageOS/android_vendor_lineage",
+     "commit": "1696e9a3c9680d5f11f98a825a6f6ac2ade2adbb",
+     "path": "release/flag_values/cp2a/RELEASE_PLATFORM_SECURITY_PATCH.textproto",
+     "kind": "other",
+     "sha256": "8de2478ab211a09b26a6eb9ebbfe4a29bd4c342da2816dfb1d9f1bd77a056c67",
+     "licence": "NOASSERTION (no licence header in file)"
+    }
+   ],
+   "present": "value",
+   "presentEvidence": "read: value rules",
+   "values": {
+    "platformSecurityPatch": "2026-11-01"
+   },
+   "works": [],
+   "d9": [],
+   "rules": [
+    {
+     "rule": "R-10-spl",
+     "fired": true
+    }
+   ],
+   "note": "",
+   "verdict": "CONFIRMED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-11",
+   "scope": "device",
+   "components": [
+    {
+     "repo": "LineageOS/android_device_fairphone_FP6",
+     "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+     "path": "BoardConfig.mk",
+     "kind": "makefile",
+     "sha256": "bb00bce52bcd1a602c59f05005f3e4f1c59f28c8905a2a159fbb578a49f6f9c3",
+     "licence": "Apache-2.0"
+    },
+    {
+     "repo": "LineageOS/android_kernel_fairphone_sm7635",
+     "commit": "f99234670c5e0762a0ace25d8f6927a64d5a978e",
+     "path": "Makefile",
+     "kind": "makefile",
+     "sha256": "9a4f84fb1f83874feab3e80bfa0dcab643dc785935b2c9d9a2c78539d27c3801",
+     "licence": "GPL-2.0"
+    }
+   ],
+   "present": "value",
+   "presentEvidence": "read: value rules",
+   "values": {
+    "kernelVersion": "6.1.182",
+    "kernelConfig": "gki_defconfig vendor/fps_GKI.config"
+   },
+   "works": [],
+   "d9": [],
+   "rules": [
+    {
+     "rule": "R-11-kver",
+     "fired": true
+    },
+    {
+     "rule": "R-11-kcfg",
+     "fired": true
+    }
+   ],
+   "note": "",
+   "verdict": "CONFIRMED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-12",
+   "scope": "device",
+   "components": [
+    {
+     "repo": "LineageOS/android_device_fairphone_FP6",
+     "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+     "path": "BoardConfig.mk",
+     "kind": "makefile",
+     "sha256": "bb00bce52bcd1a602c59f05005f3e4f1c59f28c8905a2a159fbb578a49f6f9c3",
+     "licence": "Apache-2.0"
+    }
+   ],
+   "present": "value",
+   "presentEvidence": "read: value rules",
+   "values": {
+    "vendorSecurityPatch": "2026-10-05",
+    "bootSecurityPatch": "2026-10-05"
+   },
+   "works": [],
+   "d9": [],
+   "rules": [
+    {
+     "rule": "R-12-vspl",
+     "fired": true
+    },
+    {
+     "rule": "R-12-bspl",
+     "fired": true
+    }
+   ],
+   "note": "The value is the level the device tree declares for its vendor blobs (VENDOR_SECURITY_PATCH); the blobs' actual level is not read.",
+   "verdict": "CONFIRMED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-13a",
+   "scope": "device",
+   "components": [
+    {
+     "repo": "LineageOS/android_device_fairphone_FP6",
+     "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+     "path": "BoardConfig.mk",
+     "kind": "makefile",
+     "sha256": "bb00bce52bcd1a602c59f05005f3e4f1c59f28c8905a2a159fbb578a49f6f9c3",
+     "licence": "Apache-2.0",
+     "evidence": [
+      "R-13a-hook: AVB_CUSTOM_KEY_PATH := external/avb/test/data/testkey_rsa4096.pem [under: else of ifneq (,$(AVB_CUSTOM_KEY_PATH))]",
+      "R-13a-hook: BOARD_AVB_BOOT_KEY_PATH := $(AVB_CUSTOM_KEY_PATH)",
+      "R-13a-hook: BOARD_AVB_INIT_BOOT_KEY_PATH := $(AVB_CUSTOM_KEY_PATH)",
+      "R-13a-hook: BOARD_AVB_KEY_PATH := $(AVB_CUSTOM_KEY_PATH) [under: ifneq (,$(AVB_CUSTOM_KEY_PATH))]",
+      "R-13a-hook: BOARD_AVB_RECOVERY_KEY_PATH := $(AVB_CUSTOM_KEY_PATH)",
+      "R-13a-hook: BOARD_AVB_VBMETA_SYSTEM_KEY_PATH := $(AVB_CUSTOM_KEY_PATH)",
+      "R-13a-hook: ifneq ($(WITH_AVB),true)",
+      "R-13a-hook: ifneq (,$(AVB_CUSTOM_KEY_PATH))"
+     ]
+    }
+   ],
+   "present": "present",
+   "presentEvidence": "read: R-13a-hook",
+   "works": [],
+   "d9": [
+    "D9-X20"
+   ],
+   "rules": [
+    {
+     "rule": "R-13a-hook",
+     "fired": true,
+     "effect": "present"
+    },
+    {
+     "rule": "R-13a-off",
+     "fired": false,
+     "effect": "absent"
+    }
+   ],
+   "note": "",
+   "verdict": "CONFIRMED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-13b",
+   "scope": "device",
+   "components": [],
+   "present": "unknown",
+   "presentEvidence": "no rule decides this function",
+   "works": [],
+   "d9": [
+    "D9-X20"
+   ],
+   "rules": [],
+   "note": "",
+   "verdict": "UNVERIFIED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-14",
+   "scope": "project",
+   "components": [],
+   "present": "unknown",
+   "presentEvidence": "no rule decides this function",
+   "works": [],
+   "d9": [],
+   "rules": [],
+   "note": "",
+   "verdict": "UNVERIFIED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-15a",
+   "scope": "base",
+   "components": [],
+   "present": "unknown",
+   "presentEvidence": "no rule decides this function",
+   "works": [],
+   "d9": [],
+   "rules": [],
+   "note": "",
+   "verdict": "UNVERIFIED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-15b",
+   "scope": "device",
+   "components": [
+    {
+     "repo": "LineageOS/android_lineage-sdk",
+     "commit": "501bc2129ccd4091a0c65545212ec857ef38d722",
+     "path": "lineage/lib/main/java/org/lineageos/platform/internal/TrustInterfaceService.java",
+     "kind": "other",
+     "sha256": "b353deff7f3f429073c153cfc96d90bc26dbbfc6aa08c1f370ff34b851639ade",
+     "licence": "Apache-2.0"
+    }
+   ],
+   "present": "unknown",
+   "presentEvidence": "no rule fired (R-15b-mech)",
+   "values": {
+    "baseMechanism": "canUsbDataSignalingBeDisabled"
+   },
+   "works": [],
+   "d9": [
+    "D9-X24"
+   ],
+   "rules": [
+    {
+     "rule": "R-15b-mech",
+     "fired": true
+    }
+   ],
+   "note": "",
+   "verdict": "UNVERIFIED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-15c",
+   "scope": "base",
+   "components": [
+    {
+     "repo": "LineageOS/android_frameworks_base",
+     "commit": "a50a09ec6066424694cad43a9c7d091fc5a140b8",
+     "path": "core/java/com/android/internal/widget/LockPatternUtils.java",
+     "kind": "other",
+     "sha256": "132f749dfb326a868376c5453839cd96ed93832333caf99221b677e03ccb34a6",
+     "licence": "Apache-2.0 (licence notice, no SPDX tag)",
+     "evidence": [
+      "R-15c-lockdown: STRONG_AUTH_REQUIRED_AFTER_USER_LOCKDOWN"
+     ]
+    }
+   ],
+   "present": "present",
+   "presentEvidence": "read: R-15c-lockdown",
+   "works": [],
+   "d9": [
+    "D9-X42"
+   ],
+   "rules": [
+    {
+     "rule": "R-15c-lockdown",
+     "fired": true,
+     "effect": "present"
+    }
+   ],
+   "note": "",
+   "verdict": "PLAUSIBLE"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-16",
+   "scope": "base",
+   "components": [],
+   "present": "unknown",
+   "presentEvidence": "no rule decides this function",
+   "works": [],
+   "d9": [
+    "D9-X01"
+   ],
+   "rules": [],
+   "note": "",
+   "verdict": "UNVERIFIED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-17",
+   "scope": "base",
+   "components": [
+    {
+     "repo": "LineageOS/android_frameworks_base",
+     "commit": "a50a09ec6066424694cad43a9c7d091fc5a140b8",
+     "path": "core/java/android/security/intrusiondetection/IntrusionDetectionManager.java",
+     "kind": "other",
+     "sha256": "85e4c942e0264e713a3e8f9aa06e37dc81fec28de08d339738f30b07bd460fac",
+     "licence": "Apache-2.0 (licence notice, no SPDX tag)"
+    }
+   ],
+   "present": "unknown",
+   "presentEvidence": "no rule fired (R-17-mech)",
+   "values": {
+    "baseMechanism": "class IntrusionDetectionManager"
+   },
+   "works": [],
+   "d9": [
+    "D9-X21",
+    "D9-X28"
+   ],
+   "rules": [
+    {
+     "rule": "R-17-mech",
+     "fired": true
+    }
+   ],
+   "note": "",
+   "verdict": "UNVERIFIED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-20",
+   "scope": "base",
+   "components": [],
+   "present": "unknown",
+   "presentEvidence": "no rule decides this function",
+   "works": [],
+   "d9": [],
+   "rules": [],
+   "note": "",
+   "verdict": "UNVERIFIED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-21",
+   "scope": "device",
+   "components": [
+    {
+     "repo": "LineageOS/android_kernel_fairphone_sm7635",
+     "commit": "f99234670c5e0762a0ace25d8f6927a64d5a978e",
+     "path": "arch/arm64/configs/gki_defconfig",
+     "kind": "kernel config",
+     "sha256": "a03859a46afa4ac93874f9b6d10b6e74fec174c379b81fdd19d9062ffca7be27",
+     "licence": "NOASSERTION (no licence header in file)",
+     "evidence": [
+      "R-21-bpf: CONFIG_BPF_SYSCALL=y",
+      "R-21-bpf: CONFIG_CGROUP_BPF=y",
+      "R-21-owner: CONFIG_NETFILTER_XT_MATCH_OWNER=y"
+     ]
+    }
+   ],
+   "present": "present",
+   "presentEvidence": "read: R-21-bpf, R-21-owner",
+   "works": [],
+   "d9": [
+    "D9-X01",
+    "D9-X12",
+    "D9-X24"
+   ],
+   "rules": [
+    {
+     "rule": "R-21-bpf",
+     "fired": true,
+     "effect": "present"
+    },
+    {
+     "rule": "R-21-owner",
+     "fired": true,
+     "effect": "present"
+    }
+   ],
+   "note": "",
+   "verdict": "CONFIRMED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-22",
+   "scope": "base",
+   "components": [
+    {
+     "repo": "LineageOS/android_frameworks_base",
+     "commit": "a50a09ec6066424694cad43a9c7d091fc5a140b8",
+     "path": "core/java/android/content/pm/PackageManager.java",
+     "kind": "other",
+     "sha256": "3e771f10893dbca6017d7d36b33a092e203c77601ec45617e6402e3314e5381f",
+     "licence": "Apache-2.0 (licence notice, no SPDX tag)",
+     "evidence": [
+      "R-22-appops: setPackagesSuspended"
+     ]
+    },
+    {
+     "repo": "LineageOS/android_frameworks_base",
+     "commit": "a50a09ec6066424694cad43a9c7d091fc5a140b8",
+     "path": "services/core/java/com/android/server/appop/AppOpsService.java",
+     "kind": "other",
+     "sha256": "b0721b834c12345c650ef60a756fc1288f5afd67e91a9c37fe8f7286a7863e76",
+     "licence": "Apache-2.0 (licence notice, no SPDX tag)",
+     "evidence": [
+      "R-22-appops: file present in base"
+     ]
+    }
+   ],
+   "present": "present",
+   "presentEvidence": "read: R-22-appops",
+   "works": [],
+   "d9": [
+    "D9-X06",
+    "D9-X24",
+    "D9-X42",
+    "D9-X43",
+    "D9-X44"
+   ],
+   "rules": [
+    {
+     "rule": "R-22-appops",
+     "fired": true,
+     "effect": "present"
+    }
+   ],
+   "note": "",
+   "verdict": "PLAUSIBLE"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-23",
+   "scope": "device",
+   "components": [],
+   "present": "unknown",
+   "presentEvidence": "no rule fired (R-23-users)",
+   "works": [],
+   "d9": [
+    "D9-X04"
+   ],
+   "rules": [
+    {
+     "rule": "R-23-users",
+     "fired": false,
+     "effect": "present"
+    }
+   ],
+   "note": "",
+   "verdict": "UNVERIFIED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-24",
+   "scope": "base",
+   "components": [
+    {
+     "repo": "LineageOS/android_frameworks_base",
+     "commit": "a50a09ec6066424694cad43a9c7d091fc5a140b8",
+     "path": "services/core/java/com/android/server/sensorprivacy/SensorPrivacyService.java",
+     "kind": "other",
+     "sha256": "99fea6bfb0d46267c762bbdc3875ffb9214573bea5faf28f325d19d1f95f9d09",
+     "licence": "Apache-2.0 (licence notice, no SPDX tag)",
+     "evidence": [
+      "R-24-sensorprivacy: file present in base"
+     ]
+    }
+   ],
+   "present": "present",
+   "presentEvidence": "read: R-24-sensorprivacy",
+   "works": [],
+   "d9": [
+    "D9-X03",
+    "D9-X24"
+   ],
+   "rules": [
+    {
+     "rule": "R-24-sensorprivacy",
+     "fired": true,
+     "effect": "present"
+    }
+   ],
+   "note": "",
+   "verdict": "PLAUSIBLE"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-25",
+   "scope": "base",
+   "components": [
+    {
+     "repo": "LineageOS/android_frameworks_base",
+     "commit": "a50a09ec6066424694cad43a9c7d091fc5a140b8",
+     "path": "core/java/android/app/appfunctions/AppFunctionManager.java",
+     "kind": "other",
+     "sha256": "eec9abc640171c4dc8a84aac9b2086a9dee73290e6f51b53f51c72556476fcad",
+     "licence": "Apache-2.0 (licence notice, no SPDX tag)",
+     "evidence": [
+      "R-25-appfunctions: file present in base"
+     ]
+    },
+    {
+     "repo": "LineageOS/android_frameworks_base",
+     "commit": "a50a09ec6066424694cad43a9c7d091fc5a140b8",
+     "path": "services/appfunctions/java/com/android/server/appfunctions/AppFunctionManagerServiceImpl.java",
+     "kind": "other",
+     "sha256": "1ddaad870018378e4b8072e1c8803b07728486a8281d31cd6ad7fa78c35f55af",
+     "licence": "Apache-2.0 (licence notice, no SPDX tag)",
+     "evidence": [
+      "R-25-appfunctions: file present in base"
+     ]
+    }
+   ],
+   "present": "present",
+   "presentEvidence": "read: R-25-appfunctions",
+   "works": [],
+   "d9": [
+    "D9-X27"
+   ],
+   "rules": [
+    {
+     "rule": "R-25-appfunctions",
+     "fired": true,
+     "effect": "present"
+    }
+   ],
+   "note": "",
+   "verdict": "PLAUSIBLE"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-26",
+   "scope": "base",
+   "components": [
+    {
+     "repo": "LineageOS/android_frameworks_base",
+     "commit": "a50a09ec6066424694cad43a9c7d091fc5a140b8",
+     "path": "core/java/android/view/accessibility/AccessibilityNodeInfo.java",
+     "kind": "other",
+     "sha256": "347dde063a512e37a2f7752f0ea4bf6e8e362054c79154b0448852c936d30b56",
+     "licence": "Apache-2.0 (licence notice, no SPDX tag)",
+     "evidence": [
+      "R-26-a11y: file present in base"
+     ]
+    }
+   ],
+   "present": "present",
+   "presentEvidence": "read: R-26-a11y",
+   "works": [],
+   "d9": [],
+   "rules": [
+    {
+     "rule": "R-26-a11y",
+     "fired": true,
+     "effect": "present"
+    }
+   ],
+   "note": "",
+   "verdict": "PLAUSIBLE"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-27a",
+   "scope": "device",
+   "components": [
+    {
+     "repo": "LineageOS/android_device_fairphone_FP6",
+     "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+     "path": "device.mk",
+     "kind": "makefile",
+     "sha256": "584934f706613796edfc29b56d57af1632447f05efa2d28ff827f03fcaf7f153",
+     "licence": "Apache-2.0",
+     "evidence": [
+      "R-27a-chgctl: $(call soong_config_set,lineage_health,charging_control_charging_path,/sys/class/qcom-battery/charge_disable)"
+     ]
+    }
+   ],
+   "present": "present",
+   "presentEvidence": "read: R-27a-chgctl",
+   "works": [],
+   "d9": [],
+   "rules": [
+    {
+     "rule": "R-27a-chgctl",
+     "fired": true,
+     "effect": "present"
+    }
+   ],
+   "note": "",
+   "verdict": "CONFIRMED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-27b",
+   "scope": "device",
+   "components": [],
+   "present": "unknown",
+   "presentEvidence": "no rule decides this function",
+   "works": [],
+   "d9": [],
+   "rules": [],
+   "note": "",
+   "verdict": "UNVERIFIED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-27c",
+   "scope": "device",
+   "components": [],
+   "present": "unknown",
+   "presentEvidence": "no rule fired (R-27c-powershare)",
+   "works": [],
+   "d9": [],
+   "rules": [
+    {
+     "rule": "R-27c-powershare",
+     "fired": false,
+     "effect": "present"
+    }
+   ],
+   "note": "",
+   "verdict": "UNVERIFIED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-28a",
+   "scope": "device",
+   "components": [
+    {
+     "repo": "LineageOS/android_device_fairphone_FP6",
+     "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+     "path": "proprietary-files.txt",
+     "kind": "blob path",
+     "sha256": "1aace9630fbc15c8f47764845f2846c2dfd68e58a0c023690e9e5c086a314a1f",
+     "licence": "NOASSERTION (no licence header in file)",
+     "evidence": [
+      "R-28a-keymint: blob vendor/bin/hw/android.hardware.security.keymint-service-qti",
+      "R-28a-keymint: blob vendor/etc/init/android.hardware.security.keymint-service-qti.rc",
+      "R-28a-keymint: blob vendor/etc/vintf/manifest/android.hardware.security.keymint-service-qti.xml",
+      "R-28a-keymint: blob vendor/lib64/libqtikeymint.so"
+     ]
+    }
+   ],
+   "present": "present",
+   "presentEvidence": "read: R-28a-keymint",
+   "works": [],
+   "d9": [
+    "D9-X17",
+    "D9-X18",
+    "D9-X19"
+   ],
+   "rules": [
+    {
+     "rule": "R-28a-keymint",
+     "fired": true,
+     "effect": "present"
+    }
+   ],
+   "note": "",
+   "verdict": "CONFIRMED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-28b",
+   "scope": "device",
+   "components": [],
+   "present": "unknown",
+   "presentEvidence": "no rule fired (R-28b-strongbox)",
+   "works": [],
+   "d9": [
+    "D9-X17",
+    "D9-X18",
+    "D9-X19"
+   ],
+   "rules": [
+    {
+     "rule": "R-28b-strongbox",
+     "fired": false,
+     "effect": "present"
+    }
+   ],
+   "note": "",
+   "verdict": "UNVERIFIED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-29",
+   "scope": "device",
+   "components": [
+    {
+     "repo": "LineageOS/android_device_fairphone_FP6",
+     "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+     "path": "device.mk",
+     "kind": "makefile",
+     "sha256": "584934f706613796edfc29b56d57af1632447f05efa2d28ff827f03fcaf7f153",
+     "licence": "Apache-2.0",
+     "evidence": [
+      "R-29-usb: PRODUCT_PACKAGES android.hardware.usb-service.qti"
+     ]
+    }
+   ],
+   "present": "present",
+   "presentEvidence": "read: R-29-usb",
+   "works": [],
+   "d9": [],
+   "rules": [
+    {
+     "rule": "R-29-usb",
+     "fired": true,
+     "effect": "present"
+    }
+   ],
+   "note": "",
+   "verdict": "CONFIRMED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-31",
+   "scope": "device",
+   "components": [
+    {
+     "repo": "TheMuppets/proprietary_vendor_fairphone_FP6",
+     "commit": "e78a9529617af8094749acdf9e55bca2550fcdd5",
+     "path": "FP6-vendor.mk",
+     "kind": "makefile",
+     "sha256": "9b04d28cdcf32ed9ca4196d80e17921614924cabfcafe68772f07e348e69c890",
+     "licence": "NOASSERTION (generated file, no licence header)",
+     "evidence": [
+      "R-31-vendor: vendor file listed (git blob f8f1d2ded5d8d7b023f313bba22e623102b113b2)"
+     ]
+    }
+   ],
+   "present": "present",
+   "presentEvidence": "read: R-31-vendor",
+   "works": [],
+   "d9": [
+    "D9-X30"
+   ],
+   "rules": [
+    {
+     "rule": "R-31-vendor",
+     "fired": true,
+     "effect": "present"
+    }
+   ],
+   "note": "",
+   "verdict": "PLAUSIBLE"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-32",
+   "scope": "project",
+   "components": [],
+   "present": "unknown",
+   "presentEvidence": "no rule decides this function",
+   "works": [],
+   "d9": [
+    "D9-X30",
+    "D9-X31"
+   ],
+   "rules": [],
+   "note": "",
+   "verdict": "UNVERIFIED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-33",
+   "scope": "device",
+   "components": [
+    {
+     "repo": "LineageOS/android_device_fairphone_FP6",
+     "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+     "path": "BoardConfig.mk",
+     "kind": "makefile",
+     "sha256": "bb00bce52bcd1a602c59f05005f3e4f1c59f28c8905a2a159fbb578a49f6f9c3",
+     "licence": "Apache-2.0",
+     "evidence": [
+      "R-33-abparts: AB_OTA_PARTITIONS += boot dtbo init_boot odm product pvmfw recovery system system_dlkm system_ext vbmeta vbmeta_system vendor vendor_boot vendor_dlkm"
+     ]
+    },
+    {
+     "repo": "LineageOS/android_device_fairphone_FP6",
+     "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+     "path": "device.mk",
+     "kind": "makefile",
+     "sha256": "584934f706613796edfc29b56d57af1632447f05efa2d28ff827f03fcaf7f153",
+     "licence": "Apache-2.0",
+     "evidence": [
+      "R-33-abparts: $(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota/launch_with_vendor_ramdisk.mk)"
+     ]
+    }
+   ],
+   "present": "present",
+   "presentEvidence": "read: R-33-abparts",
+   "works": [],
+   "d9": [],
+   "rules": [
+    {
+     "rule": "R-33-ab",
+     "fired": false,
+     "effect": "present"
+    },
+    {
+     "rule": "R-33-abparts",
+     "fired": true,
+     "effect": "present"
+    }
+   ],
+   "note": "Structural analog of D9-X36/D9-X37 (switch and roll back a system generation), which this map binds to NixOS only.",
+   "verdict": "CONFIRMED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-34a",
+   "scope": "device",
+   "components": [
+    {
+     "repo": "LineageOS/android_device_fairphone_FP6",
+     "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+     "path": "device.mk",
+     "kind": "makefile",
+     "sha256": "584934f706613796edfc29b56d57af1632447f05efa2d28ff827f03fcaf7f153",
+     "licence": "Apache-2.0",
+     "evidence": [
+      "R-34a-avf: $(call inherit-product, packages/modules/Virtualization/apex/product_packages.mk)"
+     ]
+    }
+   ],
+   "present": "present",
+   "presentEvidence": "read: R-34a-avf",
+   "works": [],
+   "d9": [
+    "D9-X04"
+   ],
+   "rules": [
+    {
+     "rule": "R-34a-avf",
+     "fired": true,
+     "effect": "present"
+    }
+   ],
+   "note": "",
+   "verdict": "CONFIRMED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-34b",
+   "scope": "device",
+   "components": [
+    {
+     "repo": "LineageOS/android_device_fairphone_FP6",
+     "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+     "path": "BoardConfig.mk",
+     "kind": "makefile",
+     "sha256": "bb00bce52bcd1a602c59f05005f3e4f1c59f28c8905a2a159fbb578a49f6f9c3",
+     "licence": "Apache-2.0",
+     "evidence": [
+      "R-34b-pvm: BOARD_AVB_VBMETA_SYSTEM := system system_ext product pvmfw"
+     ]
+    }
+   ],
+   "present": "present",
+   "presentEvidence": "read: R-34b-pvm",
+   "works": [],
+   "d9": [
+    "D9-X04"
+   ],
+   "rules": [
+    {
+     "rule": "R-34b-pvm",
+     "fired": true,
+     "effect": "present"
+    }
+   ],
+   "note": "",
+   "verdict": "CONFIRMED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-35",
+   "scope": "base",
+   "components": [
+    {
+     "repo": "LineageOS/android_packages_apps_Updater",
+     "commit": "1623c335bdc527d13f44b1a3cfff3a366e45f904",
+     "path": "app/src/main/java/org/lineageos/updater/deviceinfo/DeviceInfoUtils.kt",
+     "kind": "other",
+     "sha256": "f83df1efb3c76a1ba4181ce2917b809b58dc163c9842f468fd7409559f4b7e96",
+     "licence": "Apache-2.0",
+     "evidence": [
+      "R-35-updater: lineage.updater.uri"
+     ]
+    }
+   ],
+   "present": "present",
+   "presentEvidence": "read: R-35-updater",
+   "works": [],
+   "d9": [
+    "D9-X20",
+    "D9-X31"
+   ],
+   "rules": [
+    {
+     "rule": "R-35-updater",
+     "fired": true,
+     "effect": "present"
+    }
+   ],
+   "note": "",
+   "verdict": "PLAUSIBLE"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-40",
+   "scope": "device",
+   "components": [],
+   "present": "value",
+   "presentEvidence": "read: value rules",
+   "values": {
+    "deviceTreeHead": "85d886e133906af7e70b038247b6e7e16d592d02"
+   },
+   "works": [
+    {
+     "claim": "The LineageOS wiki device data lists version 23.2 only, current_branch 23.2: no 24.0 build is announced for this device although the tree has a lineage-24.0 branch.",
+     "source": "https://github.com/LineageOS/lineage_wiki/blob/827851cf9d938907b2b6218a2856313a830bc9b8/_data/devices/FP6.yml",
+     "date": "2026-12-05",
+     "branch": "wiki main at the commit named",
+     "evidence": "secondary"
+    }
+   ],
+   "d9": [],
+   "rules": [
+    {
+     "rule": "R-40-head",
+     "fired": true
+    }
+   ],
+   "note": "",
+   "verdict": "CONFIRMED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-42",
+   "scope": "base",
+   "components": [
+    {
+     "repo": "LineageOS/android_frameworks_base",
+     "commit": "a50a09ec6066424694cad43a9c7d091fc5a140b8",
+     "path": "core/java/android/content/pm/verify/developer/DeveloperVerifierService.java",
+     "kind": "other",
+     "sha256": "0c790b7487dc09451714bedf72cd6ffdbdf0372825866a55bceb960c44ae836a",
+     "licence": "Apache-2.0 (licence notice, no SPDX tag)"
+    }
+   ],
+   "present": "unknown",
+   "presentEvidence": "no rule fired (R-42-mech)",
+   "values": {
+    "baseMechanism": "class DeveloperVerifierService"
+   },
+   "works": [],
+   "d9": [],
+   "rules": [
+    {
+     "rule": "R-42-mech",
+     "fired": true
+    }
+   ],
+   "note": "",
+   "verdict": "UNVERIFIED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-43",
+   "scope": "device",
+   "components": [],
+   "present": "unknown",
+   "presentEvidence": "no rule fired (R-43-arb)",
+   "works": [],
+   "d9": [],
+   "rules": [
+    {
+     "rule": "R-43-arb",
+     "fired": false,
+     "effect": "present"
+    }
+   ],
+   "note": "",
+   "verdict": "UNVERIFIED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-44",
+   "scope": "third party",
+   "components": [],
+   "present": "unknown",
+   "presentEvidence": "no rule decides this function",
+   "works": [],
+   "d9": [],
+   "rules": [],
+   "note": "",
+   "verdict": "UNVERIFIED"
+  },
+  {
+   "device": "FP6",
+   "base": {
+    "project": "LineageOS",
+    "branch": "lineage-24.0",
+    "aospTag": "android-17.0.0_r1"
+   },
+   "function": "BF-50",
+   "scope": "device",
+   "components": [
+    {
+     "repo": "LineageOS/android_device_fairphone_FP6",
+     "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+     "path": "vintf/manifest.xml",
+     "kind": "manifest",
+     "sha256": "0a6de30fafdffb1c1d3e9882ae51dc3ac81b5eb9d517c55c58f483cb0e463ab4",
+     "licence": "BSD-3-Clause-Clear"
+    }
+   ],
+   "present": "value",
+   "presentEvidence": "read: value rules",
+   "values": {
+    "targetFcmLevel": "8",
+    "baseInstallsMatrix": "yes"
+   },
+   "works": [],
+   "d9": [],
+   "rules": [
+    {
+     "rule": "R-50-fcm",
+     "fired": true
+    },
+    {
+     "rule": "R-50-supported",
+     "fired": true
+    }
+   ],
+   "note": "The vendor side's target framework compatibility matrix level, and whether the base framework installs a matrix of that level.",
+   "verdict": "CONFIRMED"
+  }
+ ],
+ "receipts": [
+  {
+   "repo": "LineageOS/android_device_fairphone_FP6",
+   "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+   "path": "BoardConfig.mk",
+   "kind": "makefile",
+   "sha256": "bb00bce52bcd1a602c59f05005f3e4f1c59f28c8905a2a159fbb578a49f6f9c3",
+   "licence": "Apache-2.0"
+  },
+  {
+   "repo": "LineageOS/android_device_fairphone_FP6",
+   "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+   "path": "device.mk",
+   "kind": "makefile",
+   "sha256": "584934f706613796edfc29b56d57af1632447f05efa2d28ff827f03fcaf7f153",
+   "licence": "Apache-2.0"
+  },
+  {
+   "repo": "LineageOS/android_device_fairphone_FP6",
+   "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+   "path": "keylayout/fpv6_switch_key.kl",
+   "kind": "other",
+   "sha256": "c35c2d87ae08372e911081435eb56376d1db8eee5db9d4c14e25b6d76033dd90",
+   "licence": "NOASSERTION (no licence header in file)"
+  },
+  {
+   "repo": "LineageOS/android_device_fairphone_FP6",
+   "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+   "path": "lineage_FP6.mk",
+   "kind": "makefile",
+   "sha256": "64fba9bc04c7eb8ac3a13300d8fc81c5338cebe616922671e5b90e33772bc4e2",
+   "licence": "Apache-2.0"
+  },
+  {
+   "repo": "LineageOS/android_device_fairphone_FP6",
+   "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+   "path": "lineage.dependencies",
+   "kind": "manifest",
+   "sha256": "0cf31a4959b7a7d8e3313bc5e46641d3be3a6e1d23f02cecf0f2e80bd6ef30a6",
+   "licence": "NOASSERTION (no licence header in file)"
+  },
+  {
+   "repo": "LineageOS/android_device_fairphone_FP6",
+   "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+   "path": "overlay/FrameworksResCommon_Sys/res/values/config_telephony.xml",
+   "kind": "overlay",
+   "sha256": "8c1db5d6147e417baa98eb28915b2bf9a35d22be4b63eaafd8102ae5c5bc10ae",
+   "licence": "Apache-2.0"
+  },
+  {
+   "repo": "LineageOS/android_device_fairphone_FP6",
+   "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+   "path": "overlay/FrameworksResCommon_Sys/res/values/config.xml",
+   "kind": "overlay",
+   "sha256": "b118b2a674049844c1694e730076790758d198fe61687082bf03e7fb2f40842f",
+   "licence": "Apache-2.0"
+  },
+  {
+   "repo": "LineageOS/android_device_fairphone_FP6",
+   "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+   "path": "proprietary-files.txt",
+   "kind": "blob path",
+   "sha256": "1aace9630fbc15c8f47764845f2846c2dfd68e58a0c023690e9e5c086a314a1f",
+   "licence": "NOASSERTION (no licence header in file)"
+  },
+  {
+   "repo": "LineageOS/android_device_fairphone_FP6",
+   "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+   "path": "vintf/manifest.xml",
+   "kind": "manifest",
+   "sha256": "0a6de30fafdffb1c1d3e9882ae51dc3ac81b5eb9d517c55c58f483cb0e463ab4",
+   "licence": "BSD-3-Clause-Clear"
+  },
+  {
+   "repo": "LineageOS/android_frameworks_base",
+   "commit": "a50a09ec6066424694cad43a9c7d091fc5a140b8",
+   "path": "core/java/android/app/appfunctions/AppFunctionManager.java",
+   "kind": "other",
+   "sha256": "eec9abc640171c4dc8a84aac9b2086a9dee73290e6f51b53f51c72556476fcad",
+   "licence": "Apache-2.0 (licence notice, no SPDX tag)"
+  },
+  {
+   "repo": "LineageOS/android_frameworks_base",
+   "commit": "a50a09ec6066424694cad43a9c7d091fc5a140b8",
+   "path": "core/java/android/content/pm/PackageManager.java",
+   "kind": "other",
+   "sha256": "3e771f10893dbca6017d7d36b33a092e203c77601ec45617e6402e3314e5381f",
+   "licence": "Apache-2.0 (licence notice, no SPDX tag)"
+  },
+  {
+   "repo": "LineageOS/android_frameworks_base",
+   "commit": "a50a09ec6066424694cad43a9c7d091fc5a140b8",
+   "path": "core/java/android/content/pm/verify/developer/DeveloperVerifierService.java",
+   "kind": "other",
+   "sha256": "0c790b7487dc09451714bedf72cd6ffdbdf0372825866a55bceb960c44ae836a",
+   "licence": "Apache-2.0 (licence notice, no SPDX tag)"
+  },
+  {
+   "repo": "LineageOS/android_frameworks_base",
+   "commit": "a50a09ec6066424694cad43a9c7d091fc5a140b8",
+   "path": "core/java/android/security/intrusiondetection/IntrusionDetectionManager.java",
+   "kind": "other",
+   "sha256": "85e4c942e0264e713a3e8f9aa06e37dc81fec28de08d339738f30b07bd460fac",
+   "licence": "Apache-2.0 (licence notice, no SPDX tag)"
+  },
+  {
+   "repo": "LineageOS/android_frameworks_base",
+   "commit": "a50a09ec6066424694cad43a9c7d091fc5a140b8",
+   "path": "core/java/android/view/accessibility/AccessibilityNodeInfo.java",
+   "kind": "other",
+   "sha256": "347dde063a512e37a2f7752f0ea4bf6e8e362054c79154b0448852c936d30b56",
+   "licence": "Apache-2.0 (licence notice, no SPDX tag)"
+  },
+  {
+   "repo": "LineageOS/android_frameworks_base",
+   "commit": "a50a09ec6066424694cad43a9c7d091fc5a140b8",
+   "path": "core/java/com/android/internal/widget/LockPatternUtils.java",
+   "kind": "other",
+   "sha256": "132f749dfb326a868376c5453839cd96ed93832333caf99221b677e03ccb34a6",
+   "licence": "Apache-2.0 (licence notice, no SPDX tag)"
+  },
+  {
+   "repo": "LineageOS/android_frameworks_base",
+   "commit": "a50a09ec6066424694cad43a9c7d091fc5a140b8",
+   "path": "services/appfunctions/java/com/android/server/appfunctions/AppFunctionManagerServiceImpl.java",
+   "kind": "other",
+   "sha256": "1ddaad870018378e4b8072e1c8803b07728486a8281d31cd6ad7fa78c35f55af",
+   "licence": "Apache-2.0 (licence notice, no SPDX tag)"
+  },
+  {
+   "repo": "LineageOS/android_frameworks_base",
+   "commit": "a50a09ec6066424694cad43a9c7d091fc5a140b8",
+   "path": "services/core/java/com/android/server/appop/AppOpsService.java",
+   "kind": "other",
+   "sha256": "b0721b834c12345c650ef60a756fc1288f5afd67e91a9c37fe8f7286a7863e76",
+   "licence": "Apache-2.0 (licence notice, no SPDX tag)"
+  },
+  {
+   "repo": "LineageOS/android_frameworks_base",
+   "commit": "a50a09ec6066424694cad43a9c7d091fc5a140b8",
+   "path": "services/core/java/com/android/server/sensorprivacy/SensorPrivacyService.java",
+   "kind": "other",
+   "sha256": "99fea6bfb0d46267c762bbdc3875ffb9214573bea5faf28f325d19d1f95f9d09",
+   "licence": "Apache-2.0 (licence notice, no SPDX tag)"
+  },
+  {
+   "repo": "LineageOS/android_kernel_fairphone_sm7635",
+   "commit": "f99234670c5e0762a0ace25d8f6927a64d5a978e",
+   "path": "arch/arm64/configs/gki_defconfig",
+   "kind": "kernel config",
+   "sha256": "a03859a46afa4ac93874f9b6d10b6e74fec174c379b81fdd19d9062ffca7be27",
+   "licence": "NOASSERTION (no licence header in file)"
+  },
+  {
+   "repo": "LineageOS/android_kernel_fairphone_sm7635",
+   "commit": "f99234670c5e0762a0ace25d8f6927a64d5a978e",
+   "path": "arch/arm64/configs/vendor/fps_GKI.config",
+   "kind": "kernel config",
+   "sha256": "14c8bc756b5e8b734f3899a2621bb62fbc3fb0cfcec3b1b6c360fa143eea5623",
+   "licence": "NOASSERTION (no licence header in file)"
+  },
+  {
+   "repo": "LineageOS/android_kernel_fairphone_sm7635",
+   "commit": "f99234670c5e0762a0ace25d8f6927a64d5a978e",
+   "path": "Makefile",
+   "kind": "makefile",
+   "sha256": "9a4f84fb1f83874feab3e80bfa0dcab643dc785935b2c9d9a2c78539d27c3801",
+   "licence": "GPL-2.0"
+  },
+  {
+   "repo": "LineageOS/android_lineage-sdk",
+   "commit": "501bc2129ccd4091a0c65545212ec857ef38d722",
+   "path": "lineage/lib/main/java/org/lineageos/platform/internal/TrustInterfaceService.java",
+   "kind": "other",
+   "sha256": "b353deff7f3f429073c153cfc96d90bc26dbbfc6aa08c1f370ff34b851639ade",
+   "licence": "Apache-2.0"
+  },
+  {
+   "repo": "LineageOS/android_packages_apps_Updater",
+   "commit": "1623c335bdc527d13f44b1a3cfff3a366e45f904",
+   "path": "app/src/main/java/org/lineageos/updater/deviceinfo/DeviceInfoUtils.kt",
+   "kind": "other",
+   "sha256": "f83df1efb3c76a1ba4181ce2917b809b58dc163c9842f468fd7409559f4b7e96",
+   "licence": "Apache-2.0"
+  },
+  {
+   "repo": "LineageOS/android_vendor_lineage",
+   "commit": "1696e9a3c9680d5f11f98a825a6f6ac2ade2adbb",
+   "path": "release/flag_values/cp2a/RELEASE_PLATFORM_SECURITY_PATCH.textproto",
+   "kind": "other",
+   "sha256": "8de2478ab211a09b26a6eb9ebbfe4a29bd4c342da2816dfb1d9f1bd77a056c67",
+   "licence": "NOASSERTION (no licence header in file)"
+  },
+  {
+   "repo": "TheMuppets/proprietary_vendor_fairphone_FP6",
+   "commit": "e78a9529617af8094749acdf9e55bca2550fcdd5",
+   "path": "BoardConfigVendor.mk",
+   "kind": "makefile",
+   "sha256": "4b481db64314a4baacb84fa4ca176079ed27909d7c2af9bc265542b529b6adc6",
+   "licence": "NOASSERTION (generated file, no licence header)"
+  },
+  {
+   "repo": "TheMuppets/proprietary_vendor_fairphone_FP6",
+   "commit": "e78a9529617af8094749acdf9e55bca2550fcdd5",
+   "path": "FP6-vendor.mk",
+   "kind": "makefile",
+   "sha256": "9b04d28cdcf32ed9ca4196d80e17921614924cabfcafe68772f07e348e69c890",
+   "licence": "NOASSERTION (generated file, no licence header)"
+  }
+ ],
+ "failedLookups": []
+}

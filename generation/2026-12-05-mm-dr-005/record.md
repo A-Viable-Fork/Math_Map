@@ -25,7 +25,8 @@ The prompt carries MM-DR-002's discipline into a new shape: present (what the tr
 ## Candidates
 
 1. **ChatGPT.** Read the commission from the repository and delivered to branch `chatgpt/mm-dr-005-generator` at `82112510e76bcaa0b9677124e398130f56b03e7a`. Verdict MARGINAL: a pinned source scan derives scoped capability declarations; working status needs observations. Landed verbatim in `candidate-chatgpt/`.
-2. **Claude Code.** A separate session started from this one, writing its package to its own branch. Pending.
+2. **Claude Code.** A separate session started from this one; delivered to branch `claude/mm-dr-005-claude-generator` at `20cdd6490bd759e4206206570d2c638639b9d468` after the operator allowed the commit with the gate failing only on repo-map descriptions. Verdict NEEDS REFINEMENT, with the same reformulation. Landed verbatim in `candidate-claude-code/`.
+
 Candidate 1 files, landed from `8211251`:
 
 | File | sha256 |
@@ -42,11 +43,27 @@ Candidate 1 files, landed from `8211251`:
 | `candidate-chatgpt/table-FP6.json` | `615e72bc7d67a568ba87c64fd471f223058622bfa2dbb34e4fac246f1128708b` |
 | `candidate-chatgpt/table-dodge.json` | `14bb661504e75e7bf56824c4c1c03e3021bbff6b1e8126375ce8098be98ef3b7` |
 
+Candidate 2 files, landed from `20cdd64`:
+
+| File | sha256 |
+|---|---|
+| `candidate-claude-code/derive.mjs` | `8f08754cda286398348c1c25d8ea57e21b2df9d307efdba3a170e5e76dc569d7` |
+| `candidate-claude-code/failed-lookups.json` | `ee62aac33bea3b1c13102a4f8eef9bed977a9e2d8bbbe979a09b4393cb49b981` |
+| `candidate-claude-code/functions.json` | `9c018ba943a02df12aacf3ec9b8531400b20009c6b36de55c6c82098778701d9` |
+| `candidate-claude-code/receipts.json` | `e57ab3d6a94590b94099c1a8a60c91e4b2cacf7960d7f3a721ec19c54995ba38` |
+| `candidate-claude-code/repin.json` | `1f9f9cf15c7fbba181cfa21e9c4728c436d06526e307e78c9267ca2bf1c3d661` |
+| `candidate-claude-code/report.md` | `b49addb03903e5378902c660eebaa5a5e7906a118f27affdcf0013a112ba430f` |
+| `candidate-claude-code/rules.json` | `e026eeafb3baf1529e58b066a85a9d840b06fd1ce354c343be02d94de4cc1c8f` |
+| `candidate-claude-code/schema.json` | `de60b7c6ec242a718692cfc51cb6c1ef93653a1970033394b1594c25b8e88482` |
+| `candidate-claude-code/seams.json` | `e93764833be93ba1306ae1360f4960bd145b46491cf702cc59023b4fe297f66e` |
+| `candidate-claude-code/table-FP6.json` | `f9faa848a3c19ad99892ff40a20f09ed88e434c3340ba677f8f17d8c6e0baba8` |
+| `candidate-claude-code/table-dodge.json` | `a686988f5024516b06cc16b98145ad691dbc3d0dcb322c23463554bc40612d67` |
+
 The Claude Code generator and this session's intake are the same model family, so the grading leans on re-fetching every commit, path and hash and on the comparison with the ChatGPT candidate, never on the Claude candidate's agreement with the intake.
 
 ## Against the obvious
 
-To be written at intake.
+The obvious version is a hand-kept table of what works per device and ROM, and one exists (Android ROM Compat, found by candidate 1). Both candidates went the other way: derive what the build carries from the source at pinned commits, keep works apart as dated reports, and tie the framework rows to the D9 bindings and their re-pin. That is the part no source read in this round already does.
 
 ## Handoff
 
