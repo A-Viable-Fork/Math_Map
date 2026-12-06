@@ -53,7 +53,8 @@
     "generation/2026-12-05-mm-dr-007/candidate-claude-code": "The Claude Code session's MM-DR-007 package, landed verbatim from branch claude/sweet-hamilton-szp9sp at 567046a.",
     "generation/2026-12-05-mm-dr-008": "The MM-DR-008 round: the pilot for M-14, a register of one-way costs for eleven devices compared cell by cell with Android ROM Compat.",
     "generation/2026-12-05-mm-dr-008/candidate-chatgpt": "ChatGPT's MM-DR-008 package, landed verbatim from branch chatgpt/mm-dr-008-generator at e905336.",
-    "generation/2026-12-05-mm-dr-008/candidate-claude-code": "The Claude Code session's MM-DR-008 package, landed verbatim from branch claude/gallant-allen-zwq5ps at 4865f5d."
+    "generation/2026-12-05-mm-dr-008/candidate-claude-code": "The Claude Code session's MM-DR-008 package, landed verbatim from branch claude/gallant-allen-zwq5ps at 4865f5d.",
+    "generation/2026-12-06-mm-dr-009": "The MM-DR-009 round: the pilot for M-13, drift in each Android binding's enforcement read at the method across the re-pin, against whole-file hashes."
   },
   "docs": {
     "CLAUDE.md": "Standing instructions for agents: the checks, the layout, and the rules for origins, receipts, flags, rounds and bindings; imports the kit's shared conventions.",
