@@ -56,6 +56,8 @@
 | `generation/2026-12-05-mm-dr-007/candidate-chatgpt` | ChatGPT's MM-DR-007 package, landed verbatim from branch chatgpt/mm-dr-007-generator at 6e78ad5. |
 | `generation/2026-12-05-mm-dr-007/candidate-claude-code` | The Claude Code session's MM-DR-007 package, landed verbatim from branch claude/sweet-hamilton-szp9sp at 567046a. |
 | `generation/2026-12-05-mm-dr-008` | The MM-DR-008 round: the pilot for M-14, a register of one-way costs for eleven devices compared cell by cell with Android ROM Compat. |
+| `generation/2026-12-05-mm-dr-008/candidate-chatgpt` | ChatGPT's MM-DR-008 package, landed verbatim from branch chatgpt/mm-dr-008-generator at e905336. |
+| `generation/2026-12-05-mm-dr-008/candidate-claude-code` | The Claude Code session's MM-DR-008 package, landed verbatim from branch claude/gallant-allen-zwq5ps at 4865f5d. |
 | `lean` | A Lean 4 project on the pinned Mathlib that states and proves claims Mathlib does not cover. |
 | `lean/MathMap` | The Lean sources, one file per topic, each naming the entries it bears on. |
 | `mapfill` | The fill layer the parser applies over the landed map: clone resolution, fills, additions, conditions, corrections, invariants and formal links. |
@@ -1336,6 +1338,17 @@
 | `generation/2026-12-05-mm-dr-007/candidate-claude-code/weightings.json` | One file of an MM-DR-007 generator's package (report, scores, weightings, portfolios, pilots), landed verbatim and hashed in the round's record. |
 | `generation/2026-12-05-mm-dr-007/grading.md` | The intake of MM-DR-007: where the two evaluations agree, the disagreements settled, a correction to MM-DR-006, and the pilots recommended. |
 | `generation/2026-12-05-mm-dr-007/record.md` | A generation record (kit template): the commission, seeds, candidates and handoff; expression, not evidence. |
+| `generation/2026-12-05-mm-dr-008/candidate-chatgpt/cells.json` | One file of an MM-DR-008 generator's package (report, cells, comparison, sources, held list), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-008/candidate-chatgpt/compare.json` | One file of an MM-DR-008 generator's package (report, cells, comparison, sources, held list), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-008/candidate-chatgpt/held.json` | One file of an MM-DR-008 generator's package (report, cells, comparison, sources, held list), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-008/candidate-chatgpt/report.md` | One file of an MM-DR-008 generator's package (report, cells, comparison, sources, held list), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-008/candidate-chatgpt/sources.json` | One file of an MM-DR-008 generator's package (report, cells, comparison, sources, held list), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-008/candidate-claude-code/cells.json` | One file of an MM-DR-008 generator's package (report, cells, comparison, sources, held list), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-008/candidate-claude-code/compare.json` | One file of an MM-DR-008 generator's package (report, cells, comparison, sources, held list), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-008/candidate-claude-code/held.json` | One file of an MM-DR-008 generator's package (report, cells, comparison, sources, held list), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-008/candidate-claude-code/report.md` | One file of an MM-DR-008 generator's package (report, cells, comparison, sources, held list), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-008/candidate-claude-code/sources.json` | One file of an MM-DR-008 generator's package (report, cells, comparison, sources, held list), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-008/grading.md` | The intake of MM-DR-008: the fold of M-14 into contributing to Android ROM Compat, how firm it is, and what survives. |
 | `generation/2026-12-05-mm-dr-008/record.md` | A generation record (kit template): the commission, seeds, candidates and handoff; expression, not evidence. |
 | `infra.json` | Configuration of the vendored Repo-Infrastructure kit: which checks run. |
 | `infra.lock.json` | Pins the vendored kit in .infra/: upstream commit and the hash of every file. |

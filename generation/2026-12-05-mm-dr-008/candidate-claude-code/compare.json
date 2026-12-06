@@ -1,0 +1,665 @@
+[
+ {
+  "device": "dodge",
+  "field": "unlock",
+  "comparison": "differs",
+  "rc_field": "bootloader.unlock",
+  "rc_holds": "conditional, no condition named",
+  "rc_origin": "brand",
+  "adds_sourced_device_fact": false,
+  "note": "Both are weak: ROM Compat's value is a brand default; the register's is an inference from a page that names no condition."
+ },
+ {
+  "device": "dodge",
+  "field": "unlock_losses",
+  "comparison": "absent",
+  "rc_field": "unlock_costs",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": false
+ },
+ {
+  "device": "dodge",
+  "field": "relock_custom_key",
+  "comparison": "absent",
+  "rc_field": "relock",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": true,
+  "parts": {
+   "device": "absent (both unknown)",
+   "tree": "absent"
+  }
+ },
+ {
+  "device": "dodge",
+  "field": "rollback_floor",
+  "comparison": "absent",
+  "rc_field": "(none)",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": false
+ },
+ {
+  "device": "dodge",
+  "field": "return_to_stock",
+  "comparison": "absent",
+  "rc_field": "(none)",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": false
+ },
+ {
+  "device": "dodge",
+  "field": "verified_boot_as_built",
+  "comparison": "absent",
+  "rc_field": "(none)",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": true,
+  "note": "device record holds no verified-boot field; roms.json holds a ROM-level LineageOS security.verified_boot=false that agrees"
+ },
+ {
+  "device": "akita",
+  "field": "unlock",
+  "comparison": "same",
+  "rc_field": "bootloader.unlock",
+  "rc_holds": "conditional, carrier models",
+  "rc_origin": "device",
+  "adds_sourced_device_fact": false,
+  "note": "ROM Compat cites the same page."
+ },
+ {
+  "device": "akita",
+  "field": "unlock_losses",
+  "comparison": "absent",
+  "rc_field": "unlock_costs",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": false
+ },
+ {
+  "device": "akita",
+  "field": "relock_custom_key",
+  "comparison": "absent",
+  "rc_field": "relock.custom_key",
+  "rc_holds": "yes (device half only)",
+  "rc_origin": "device",
+  "adds_sourced_device_fact": true,
+  "parts": {
+   "device": "same",
+   "tree": "absent"
+  }
+ },
+ {
+  "device": "akita",
+  "field": "rollback_floor",
+  "comparison": "absent",
+  "rc_field": "(none)",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": true
+ },
+ {
+  "device": "akita",
+  "field": "return_to_stock",
+  "comparison": "absent",
+  "rc_field": "(none)",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": true
+ },
+ {
+  "device": "akita",
+  "field": "verified_boot_as_built",
+  "comparison": "absent",
+  "rc_field": "(none)",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": true,
+  "note": "device record holds no verified-boot field; roms.json holds a ROM-level LineageOS security.verified_boot=false that agrees"
+ },
+ {
+  "device": "FP5",
+  "field": "unlock",
+  "comparison": "same",
+  "rc_field": "bootloader.unlock",
+  "rc_holds": "yes",
+  "rc_origin": "brand",
+  "adds_sourced_device_fact": false
+ },
+ {
+  "device": "FP5",
+  "field": "unlock_losses",
+  "comparison": "absent",
+  "rc_field": "unlock_costs",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": false,
+  "note": "Brand-level page, so it does not count as device-specific."
+ },
+ {
+  "device": "FP5",
+  "field": "relock_custom_key",
+  "comparison": "absent",
+  "rc_field": "relock.custom_key",
+  "rc_holds": "yes (device half only)",
+  "rc_origin": "device",
+  "adds_sourced_device_fact": true,
+  "parts": {
+   "device": "same",
+   "tree": "absent"
+  },
+  "note": "The tree half is READ; the device half is INFERRED."
+ },
+ {
+  "device": "FP5",
+  "field": "rollback_floor",
+  "comparison": "absent",
+  "rc_field": "(none)",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": false,
+  "note": "The enforcement is a Fairphone-wide statement."
+ },
+ {
+  "device": "FP5",
+  "field": "return_to_stock",
+  "comparison": "absent",
+  "rc_field": "(none)",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": true
+ },
+ {
+  "device": "FP5",
+  "field": "verified_boot_as_built",
+  "comparison": "absent",
+  "rc_field": "(none)",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": true,
+  "note": "device record holds no verified-boot field; roms.json holds a ROM-level LineageOS security.verified_boot=false that agrees"
+ },
+ {
+  "device": "FP6",
+  "field": "unlock",
+  "comparison": "same",
+  "rc_field": "bootloader.unlock",
+  "rc_holds": "yes",
+  "rc_origin": "brand",
+  "adds_sourced_device_fact": false
+ },
+ {
+  "device": "FP6",
+  "field": "unlock_losses",
+  "comparison": "absent",
+  "rc_field": "unlock_costs",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": false,
+  "note": "Brand-level page, so it does not count as device-specific."
+ },
+ {
+  "device": "FP6",
+  "field": "relock_custom_key",
+  "comparison": "absent",
+  "rc_field": "relock.custom_key",
+  "rc_holds": "yes (device half only)",
+  "rc_origin": "rom",
+  "adds_sourced_device_fact": true,
+  "parts": {
+   "device": "same",
+   "tree": "absent"
+  },
+  "note": "The tree half is READ; the device half is INFERRED."
+ },
+ {
+  "device": "FP6",
+  "field": "rollback_floor",
+  "comparison": "absent",
+  "rc_field": "(none)",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": false,
+  "note": "The enforcement is a Fairphone-wide statement."
+ },
+ {
+  "device": "FP6",
+  "field": "return_to_stock",
+  "comparison": "absent",
+  "rc_field": "(none)",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": true
+ },
+ {
+  "device": "FP6",
+  "field": "verified_boot_as_built",
+  "comparison": "absent",
+  "rc_field": "(none)",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": true,
+  "note": "device record holds no verified-boot field; roms.json holds a ROM-level LineageOS security.verified_boot=false that agrees"
+ },
+ {
+  "device": "fuxi",
+  "field": "unlock",
+  "comparison": "same",
+  "rc_field": "bootloader.unlock",
+  "rc_holds": "conditional, no condition named",
+  "rc_origin": "brand",
+  "adds_sourced_device_fact": false,
+  "note": "The register names the condition class; both are brand rules."
+ },
+ {
+  "device": "fuxi",
+  "field": "unlock_losses",
+  "comparison": "differs",
+  "rc_field": "unlock_costs",
+  "rc_holds": "the same page, its inoperability clause",
+  "rc_origin": "brand",
+  "adds_sourced_device_fact": false,
+  "note": "Same page, different clause: ROM Compat records inoperability, the register the warranty clause."
+ },
+ {
+  "device": "fuxi",
+  "field": "relock_custom_key",
+  "comparison": "rc_more",
+  "rc_field": "relock.custom_key",
+  "rc_holds": "no, with a note",
+  "rc_origin": "device",
+  "adds_sourced_device_fact": true,
+  "parts": {
+   "device": "rc_more",
+   "tree": "absent"
+  }
+ },
+ {
+  "device": "fuxi",
+  "field": "rollback_floor",
+  "comparison": "same",
+  "rc_field": "unlock_costs",
+  "rc_holds": "the same brand rollback warning",
+  "rc_origin": "brand",
+  "adds_sourced_device_fact": false,
+  "note": "ROM Compat files it under unlock costs."
+ },
+ {
+  "device": "fuxi",
+  "field": "return_to_stock",
+  "comparison": "rc_more",
+  "rc_field": "relock.notes",
+  "rc_holds": "locked, it boots only Xiaomi software",
+  "rc_origin": "device",
+  "adds_sourced_device_fact": false,
+  "note": "ROM Compat's relock note implies relocking to the vendor key works."
+ },
+ {
+  "device": "fuxi",
+  "field": "verified_boot_as_built",
+  "comparison": "absent",
+  "rc_field": "(none)",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": true,
+  "note": "device record holds no verified-boot field; roms.json holds a ROM-level LineageOS security.verified_boot=false that agrees"
+ },
+ {
+  "device": "dm1q",
+  "field": "unlock",
+  "comparison": "differs",
+  "rc_field": "bootloader.unlock",
+  "rc_holds": "conditional, no condition named",
+  "rc_origin": "brand",
+  "adds_sourced_device_fact": true
+ },
+ {
+  "device": "dm1q",
+  "field": "unlock_losses",
+  "comparison": "same",
+  "rc_field": "unlock_costs",
+  "rc_holds": "the Knox fuse and what it ends",
+  "rc_origin": "brand",
+  "adds_sourced_device_fact": false
+ },
+ {
+  "device": "dm1q",
+  "field": "relock_custom_key",
+  "comparison": "absent",
+  "rc_field": "relock",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": true,
+  "parts": {
+   "device": "absent (both unknown)",
+   "tree": "absent"
+  }
+ },
+ {
+  "device": "dm1q",
+  "field": "rollback_floor",
+  "comparison": "absent",
+  "rc_field": "(none)",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": false
+ },
+ {
+  "device": "dm1q",
+  "field": "return_to_stock",
+  "comparison": "same",
+  "rc_field": "unlock_costs",
+  "rc_holds": "the Knox loss persists on stock",
+  "rc_origin": "brand",
+  "adds_sourced_device_fact": false
+ },
+ {
+  "device": "dm1q",
+  "field": "verified_boot_as_built",
+  "comparison": "absent",
+  "rc_field": "(none)",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": true,
+  "note": "device record holds no verified-boot field; roms.json holds a ROM-level LineageOS security.verified_boot=false that agrees"
+ },
+ {
+  "device": "pdx225",
+  "field": "unlock",
+  "comparison": "same",
+  "rc_field": "bootloader.unlock",
+  "rc_holds": "conditional, no condition named",
+  "rc_origin": "brand",
+  "adds_sourced_device_fact": false
+ },
+ {
+  "device": "pdx225",
+  "field": "unlock_losses",
+  "comparison": "same",
+  "rc_field": "unlock_costs",
+  "rc_holds": "the DRM key loss",
+  "rc_origin": "brand",
+  "adds_sourced_device_fact": false,
+  "note": "The register adds the warranty and upgrade clauses from the same page."
+ },
+ {
+  "device": "pdx225",
+  "field": "relock_custom_key",
+  "comparison": "absent",
+  "rc_field": "relock",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": true,
+  "parts": {
+   "device": "absent (both unknown)",
+   "tree": "absent"
+  }
+ },
+ {
+  "device": "pdx225",
+  "field": "rollback_floor",
+  "comparison": "absent",
+  "rc_field": "(none)",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": false
+ },
+ {
+  "device": "pdx225",
+  "field": "return_to_stock",
+  "comparison": "absent",
+  "rc_field": "(none)",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": false,
+  "note": "ROM Compat's DRM note does not address return to stock."
+ },
+ {
+  "device": "pdx225",
+  "field": "verified_boot_as_built",
+  "comparison": "absent",
+  "rc_field": "(none)",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": true,
+  "note": "device record holds no verified-boot field; roms.json holds a ROM-level LineageOS security.verified_boot=false that agrees"
+ },
+ {
+  "device": "bangkk",
+  "field": "unlock",
+  "comparison": "same",
+  "rc_field": "bootloader.unlock",
+  "rc_holds": "conditional, no condition named",
+  "rc_origin": "brand",
+  "adds_sourced_device_fact": false
+ },
+ {
+  "device": "bangkk",
+  "field": "unlock_losses",
+  "comparison": "absent",
+  "rc_field": "unlock_costs",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": false
+ },
+ {
+  "device": "bangkk",
+  "field": "relock_custom_key",
+  "comparison": "rc_more",
+  "rc_field": "relock.custom_key",
+  "rc_holds": "yes",
+  "rc_origin": "device",
+  "adds_sourced_device_fact": true,
+  "parts": {
+   "device": "rc_more",
+   "tree": "absent"
+  }
+ },
+ {
+  "device": "bangkk",
+  "field": "rollback_floor",
+  "comparison": "absent",
+  "rc_field": "(none)",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": false
+ },
+ {
+  "device": "bangkk",
+  "field": "return_to_stock",
+  "comparison": "absent",
+  "rc_field": "(none)",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": false
+ },
+ {
+  "device": "bangkk",
+  "field": "verified_boot_as_built",
+  "comparison": "absent",
+  "rc_field": "(none)",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": true,
+  "note": "device record holds no verified-boot field; roms.json holds a ROM-level LineageOS security.verified_boot=false that agrees"
+ },
+ {
+  "device": "Spacewar",
+  "field": "unlock",
+  "comparison": "same",
+  "rc_field": "bootloader.unlock",
+  "rc_holds": "yes, citing the wiki",
+  "rc_origin": "device",
+  "adds_sourced_device_fact": false
+ },
+ {
+  "device": "Spacewar",
+  "field": "unlock_losses",
+  "comparison": "absent",
+  "rc_field": "unlock_costs",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": false
+ },
+ {
+  "device": "Spacewar",
+  "field": "relock_custom_key",
+  "comparison": "rc_more",
+  "rc_field": "relock.custom_key",
+  "rc_holds": "yes",
+  "rc_origin": "device",
+  "adds_sourced_device_fact": true,
+  "parts": {
+   "device": "rc_more",
+   "tree": "absent"
+  }
+ },
+ {
+  "device": "Spacewar",
+  "field": "rollback_floor",
+  "comparison": "absent",
+  "rc_field": "(none)",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": false
+ },
+ {
+  "device": "Spacewar",
+  "field": "return_to_stock",
+  "comparison": "absent",
+  "rc_field": "(none)",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": false
+ },
+ {
+  "device": "Spacewar",
+  "field": "verified_boot_as_built",
+  "comparison": "absent",
+  "rc_field": "(none)",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": true,
+  "note": "device record holds no verified-boot field; roms.json holds a ROM-level LineageOS security.verified_boot=false that agrees"
+ },
+ {
+  "device": "pista",
+  "field": "unlock",
+  "comparison": "same",
+  "rc_field": "bootloader.unlock",
+  "rc_holds": "conditional, China units and monthly slots",
+  "rc_origin": "device",
+  "adds_sourced_device_fact": false
+ },
+ {
+  "device": "pista",
+  "field": "unlock_losses",
+  "comparison": "absent",
+  "rc_field": "unlock_costs",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": false
+ },
+ {
+  "device": "pista",
+  "field": "relock_custom_key",
+  "comparison": "absent",
+  "rc_field": "relock",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": true,
+  "parts": {
+   "device": "absent (both unknown)",
+   "tree": "absent"
+  }
+ },
+ {
+  "device": "pista",
+  "field": "rollback_floor",
+  "comparison": "absent",
+  "rc_field": "(none)",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": false
+ },
+ {
+  "device": "pista",
+  "field": "return_to_stock",
+  "comparison": "absent",
+  "rc_field": "(none)",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": false
+ },
+ {
+  "device": "pista",
+  "field": "verified_boot_as_built",
+  "comparison": "absent",
+  "rc_field": "(none)",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": true,
+  "note": "device record holds no verified-boot field; roms.json holds a ROM-level LineageOS security.verified_boot=false that agrees"
+ },
+ {
+  "device": "sake",
+  "field": "unlock",
+  "comparison": "same",
+  "rc_field": "bootloader.unlock",
+  "rc_holds": "no, citing the wiki",
+  "rc_origin": "device",
+  "adds_sourced_device_fact": false
+ },
+ {
+  "device": "sake",
+  "field": "unlock_losses",
+  "comparison": "absent",
+  "rc_field": "unlock_costs",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": false
+ },
+ {
+  "device": "sake",
+  "field": "relock_custom_key",
+  "comparison": "absent",
+  "rc_field": "relock",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": true,
+  "parts": {
+   "device": "absent (both unknown)",
+   "tree": "absent"
+  }
+ },
+ {
+  "device": "sake",
+  "field": "rollback_floor",
+  "comparison": "absent",
+  "rc_field": "(none)",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": false
+ },
+ {
+  "device": "sake",
+  "field": "return_to_stock",
+  "comparison": "absent",
+  "rc_field": "(none)",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": false
+ },
+ {
+  "device": "sake",
+  "field": "verified_boot_as_built",
+  "comparison": "absent",
+  "rc_field": "(none)",
+  "rc_holds": "nothing",
+  "rc_origin": "",
+  "adds_sourced_device_fact": true,
+  "note": "device record holds no verified-boot field; roms.json holds a ROM-level LineageOS security.verified_boot=false that agrees"
+ }
+]
