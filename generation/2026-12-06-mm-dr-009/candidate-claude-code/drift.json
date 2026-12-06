@@ -1,0 +1,974 @@
+{
+ "prompt": "MM-DR-009",
+ "from": "android-16.0.0_r4",
+ "classes": [
+  "file_same",
+  "unit_same",
+  "unit_changed_no_bearing",
+  "unit_changed_bears",
+  "unit_moved_or_gone",
+  "no_enforcement_point"
+ ],
+ "rows": [
+  {
+   "row": 1,
+   "entry": "D9-X01",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_changed_bears",
+   "reason": "getNetPermForUid gains a branch that reads a UID's INTERNET bit from a different (chunk) map when UID migration is enabled; the store the row's INTERNET gate reads from may move. setNetPermForUids alone: the pre-T branch calls a logging wrapper instead of netd directly; the T-and-later map writes are unchanged",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 1,
+   "entry": "D9-X01",
+   "ref": "lineage-24.0",
+   "class": "unit_changed_bears",
+   "reason": "getNetPermForUid gains a branch that reads a UID's INTERNET bit from a different (chunk) map when UID migration is enabled; the store the row's INTERNET gate reads from may move. setNetPermForUids alone: the pre-T branch calls a logging wrapper instead of netd directly; the T-and-later map writes are unchanged",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 2,
+   "entry": "D9-X01",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_changed_bears",
+   "reason": "getNetPermForUid gains a branch that reads a UID's INTERNET bit from a different (chunk) map when UID migration is enabled; the store the row's INTERNET gate reads from may move. setNetPermForUids alone: the pre-T branch calls a logging wrapper instead of netd directly; the T-and-later map writes are unchanged (same API and enforcement point as row 1)",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 2,
+   "entry": "D9-X01",
+   "ref": "lineage-24.0",
+   "class": "unit_changed_bears",
+   "reason": "getNetPermForUid gains a branch that reads a UID's INTERNET bit from a different (chunk) map when UID migration is enabled; the store the row's INTERNET gate reads from may move. setNetPermForUids alone: the pre-T branch calls a logging wrapper instead of netd directly; the T-and-later map writes are unchanged (same API and enforcement point as row 1)",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 3,
+   "entry": "D9-X01",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_changed_no_bearing",
+   "reason": "executeCommand: the calling pid, uid and sid are still set from the kernel's tr.sender_pid/sender_euid/secctx on BR_TRANSACTION; the edits are a dead-target error path (UNKNOWN_TRANSACTION instead of dispatch to a null binder) and how a frozen-state notice is read; getCallingUid: mCallingUid became optional with getuid() as the fallback; clearCaller now resets it, which yields the same getuid() the old code stored; enforceInterface: only the text of an error log changed; transact's callee waitForResponse: the frozen-reply error code and a fatal on a null reply buffer; identity and dispatch untouched",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 3,
+   "entry": "D9-X01",
+   "ref": "lineage-24.0",
+   "class": "unit_changed_no_bearing",
+   "reason": "executeCommand: the calling pid, uid and sid are still set from the kernel's tr.sender_pid/sender_euid/secctx on BR_TRANSACTION; the edits are a dead-target error path (UNKNOWN_TRANSACTION instead of dispatch to a null binder) and how a frozen-state notice is read; getCallingUid: mCallingUid became optional with getuid() as the fallback; clearCaller now resets it, which yields the same getuid() the old code stored; enforceInterface: only the text of an error log changed; transact's callee waitForResponse: the frozen-reply error code and a fatal on a null reply buffer; identity and dispatch untouched",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 4,
+   "entry": "D9-X01",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_changed_bears",
+   "reason": "both receiver skip checks now pass the association type and the intent's extras to the association check, and the manifest-receiver path takes the receiver uid from activityInfo.getUid() instead of applicationInfo.uid; either can change which receivers are skipped",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 4,
+   "entry": "D9-X01",
+   "ref": "lineage-24.0",
+   "class": "unit_changed_bears",
+   "reason": "both receiver skip checks now pass the association type and the intent's extras to the association check, and the manifest-receiver path takes the receiver uid from activityInfo.getUid() instead of applicationInfo.uid; either can change which receivers are skipped",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 5,
+   "entry": "D9-X01",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_same",
+   "reason": "ClipboardService and AppOpsManager changed; every unit is byte-identical. The out-of-unit diff touches clipboard statistics only",
+   "mark": "READ",
+   "scriptClass": "unit_same"
+  },
+  {
+   "row": 5,
+   "entry": "D9-X01",
+   "ref": "lineage-24.0",
+   "class": "unit_same",
+   "reason": "ClipboardService and AppOpsManager changed; every unit is byte-identical. The out-of-unit diff touches clipboard statistics only",
+   "mark": "READ",
+   "scriptClass": "unit_same"
+  },
+  {
+   "row": 6,
+   "entry": "D9-X01",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_same",
+   "reason": "ContentProvider changed; Transport.call and validateIncomingAuthority are byte-identical",
+   "mark": "READ",
+   "scriptClass": "unit_same"
+  },
+  {
+   "row": 6,
+   "entry": "D9-X01",
+   "ref": "lineage-24.0",
+   "class": "unit_same",
+   "reason": "ContentProvider changed; Transport.call and validateIncomingAuthority are byte-identical",
+   "mark": "READ",
+   "scriptClass": "unit_same"
+  },
+  {
+   "row": 7,
+   "entry": "D9-X02",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_changed_no_bearing",
+   "reason": "ContextImpl and open.cpp units unchanged; app.te sandbox rules: adds -pcc_component to the rule's subject set; the grant to ordinary app domains is as it was (a reader who counts Private Compute Core components inside the row's scope would call this bearing)",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 7,
+   "entry": "D9-X02",
+   "ref": "lineage-24.0",
+   "class": "unit_changed_no_bearing",
+   "reason": "ContextImpl and open.cpp units unchanged; app.te sandbox rules: adds -pcc_component to the rule's subject set; the grant to ordinary app domains is as it was (a reader who counts Private Compute Core components inside the row's scope would call this bearing)",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 8,
+   "entry": "D9-X02",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_changed_no_bearing",
+   "reason": "app.te: adds -pcc_component to the rule's subject set; read and write through open fds for ordinary app domains is as it was; adds -pcc_component to the rule's subject set; the grant to ordinary app domains is as it was (a reader who counts Private Compute Core components inside the row's scope would call this bearing)",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 8,
+   "entry": "D9-X02",
+   "ref": "lineage-24.0",
+   "class": "unit_changed_no_bearing",
+   "reason": "app.te: adds -pcc_component to the rule's subject set; read and write through open fds for ordinary app domains is as it was; adds -pcc_component to the rule's subject set; the grant to ordinary app domains is as it was (a reader who counts Private Compute Core components inside the row's scope would call this bearing)",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 9,
+   "entry": "D9-X02",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_same",
+   "reason": "ContentProvider and MediaProvider changed; every unit is byte-identical. The out-of-unit additions are WRITE_MEDIA_STORAGE checks in new AppSearch methods, off the insert path",
+   "mark": "READ",
+   "scriptClass": "unit_same"
+  },
+  {
+   "row": 9,
+   "entry": "D9-X02",
+   "ref": "lineage-24.0",
+   "class": "unit_same",
+   "reason": "ContentProvider and MediaProvider changed; every unit is byte-identical. The out-of-unit additions are WRITE_MEDIA_STORAGE checks in new AppSearch methods, off the insert path",
+   "mark": "READ",
+   "scriptClass": "unit_same"
+  },
+  {
+   "row": 10,
+   "entry": "D9-X02",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_changed_bears",
+   "reason": "checkHoldingPermissionsInternalUnlocked gains a Private Compute Core branch (write denied to non-PCC providers, reads allowed through the host app's permissions), and MediaProvider's redaction decision on open now takes the open options; either changes what a checked open yields for some callers",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 10,
+   "entry": "D9-X02",
+   "ref": "lineage-24.0",
+   "class": "unit_changed_bears",
+   "reason": "checkHoldingPermissionsInternalUnlocked gains a Private Compute Core branch (write denied to non-PCC providers, reads allowed through the host app's permissions), and MediaProvider's redaction decision on open now takes the open options; either changes what a checked open yields for some callers",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 11,
+   "entry": "D9-X03",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_changed_bears",
+   "reason": "SensorEventConnection::hasSensorAccess adds a condition (the client pid is not frozen) and the connection now carries the pid; the row lists admission, rates and UID activity, and this adds a delivery condition it does not list",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 11,
+   "entry": "D9-X03",
+   "ref": "lineage-24.0",
+   "class": "unit_changed_bears",
+   "reason": "SensorEventConnection::hasSensorAccess adds a condition (the client pid is not frozen) and the connection now carries the pid; the row lists admission, rates and UID activity, and this adds a delivery condition it does not list",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 12,
+   "entry": "D9-X03",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_changed_bears",
+   "reason": "SensorEventConnection::hasSensorAccess adds a condition (the client pid is not frozen); a delivery condition the row does not list",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 12,
+   "entry": "D9-X03",
+   "ref": "lineage-24.0",
+   "class": "unit_changed_bears",
+   "reason": "SensorEventConnection::hasSensorAccess adds a condition (the client pid is not frozen); a delivery condition the row does not list",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 13,
+   "entry": "D9-X03",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_changed_bears",
+   "reason": "held: listed in held.json by row only; no description here; the operator decides",
+   "held": true,
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 13,
+   "entry": "D9-X03",
+   "ref": "lineage-24.0",
+   "class": "unit_changed_bears",
+   "reason": "held: listed in held.json by row only; no description here; the operator decides",
+   "held": true,
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 14,
+   "entry": "D9-X03",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_same",
+   "reason": "AudioPolicyInterfaceImpl.cpp changed; checkPermissionForInput, getInputForAttr and startInput are byte-identical; PermissionChecker.java is unchanged",
+   "mark": "READ",
+   "scriptClass": "unit_same"
+  },
+  {
+   "row": 14,
+   "entry": "D9-X03",
+   "ref": "lineage-24.0",
+   "class": "unit_same",
+   "reason": "AudioPolicyInterfaceImpl.cpp changed; checkPermissionForInput, getInputForAttr and startInput are byte-identical; PermissionChecker.java is unchanged",
+   "mark": "READ",
+   "scriptClass": "unit_same"
+  },
+  {
+   "row": 15,
+   "entry": "D9-X04",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_moved_or_gone",
+   "reason": "held: listed in held.json by row only; no description here; the operator decides",
+   "held": true,
+   "mark": "READ (moved), INFERRED (bearing)",
+   "scriptClass": "unit_moved_or_gone"
+  },
+  {
+   "row": 15,
+   "entry": "D9-X04",
+   "ref": "lineage-24.0",
+   "class": "unit_moved_or_gone",
+   "reason": "held: listed in held.json by row only; no description here; the operator decides",
+   "held": true,
+   "mark": "READ (moved), INFERRED (bearing)",
+   "scriptClass": "unit_moved_or_gone"
+  },
+  {
+   "row": 16,
+   "entry": "D9-X04",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_changed_bears",
+   "reason": "held: listed in held.json by row only; no description here; the operator decides",
+   "held": true,
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 16,
+   "entry": "D9-X04",
+   "ref": "lineage-24.0",
+   "class": "unit_changed_bears",
+   "reason": "held: listed in held.json by row only; no description here; the operator decides",
+   "held": true,
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 17,
+   "entry": "D9-X05",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_changed_bears",
+   "reason": "held: listed in held.json by row only; no description here; the operator decides",
+   "held": true,
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 17,
+   "entry": "D9-X05",
+   "ref": "lineage-24.0",
+   "class": "unit_changed_bears",
+   "reason": "held: listed in held.json by row only; no description here; the operator decides",
+   "held": true,
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 18,
+   "entry": "D9-X05",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_changed_bears",
+   "reason": "setPermissionGrantState drops dpeBasedOnAsyncApisEnabled() from the condition that selects the policy-engine path, so the coexistence path runs under one flag instead of two; the admin-type checks are refactored onto mDeviceAdmins with the same three owner kinds. The callee isRootOrSystemUid: isRootOrSystemUid now calls a new isRootOrSystemAppId with the same two app ids; same truth table",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 18,
+   "entry": "D9-X05",
+   "ref": "lineage-24.0",
+   "class": "unit_changed_bears",
+   "reason": "as at android-17.0.0_r1; LineageOS also adds, inside the unit, an argument check that grantState is GRANTED, DENIED or DEFAULT (stricter)",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 19,
+   "entry": "D9-X06",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_same",
+   "reason": "AMS.cancelIntentSender and PendingIntentRecord.sendInner are byte-identical. The script flags sendInner's callee getBackgroundStartPrivilegesForActivitySender, which changed; it decides background-start privileges on send and does not take part in cancellation, so no unit the row's claim rests on changed (a reader who counts send-time authority inside a cancel row would disagree)",
+   "mark": "READ",
+   "scriptClass": "review"
+  },
+  {
+   "row": 19,
+   "entry": "D9-X06",
+   "ref": "lineage-24.0",
+   "class": "unit_same",
+   "reason": "AMS.cancelIntentSender and PendingIntentRecord.sendInner are byte-identical. The script flags sendInner's callee getBackgroundStartPrivilegesForActivitySender, which changed; it decides background-start privileges on send and does not take part in cancellation, so no unit the row's claim rests on changed (a reader who counts send-time authority inside a cancel row would disagree)",
+   "mark": "READ",
+   "scriptClass": "review"
+  },
+  {
+   "row": 20,
+   "entry": "D9-X06",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_changed_bears",
+   "reason": "revokeUriPermission's caller test goes through checkHoldingPermissionsInternalUnlocked, which gains a Private Compute Core branch; who may revoke can change for those callers",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 20,
+   "entry": "D9-X06",
+   "ref": "lineage-24.0",
+   "class": "unit_changed_bears",
+   "reason": "revokeUriPermission's caller test goes through checkHoldingPermissionsInternalUnlocked, which gains a Private Compute Core branch; who may revoke can change for those callers",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 21,
+   "entry": "D9-X06",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_changed_no_bearing",
+   "reason": "revokeRuntimePermission (both files) and setRuntimePermissionGranted are byte-identical; their callee isRootOrSystemUid: isRootOrSystemUid now calls a new isRootOrSystemAppId with the same two app ids; same truth table",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 21,
+   "entry": "D9-X06",
+   "ref": "lineage-24.0",
+   "class": "unit_changed_no_bearing",
+   "reason": "revokeRuntimePermission (both files) and setRuntimePermissionGranted are byte-identical; their callee isRootOrSystemUid: isRootOrSystemUid now calls a new isRootOrSystemAppId with the same two app ids; same truth table",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 22,
+   "entry": "D9-X07",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_changed_no_bearing",
+   "reason": "openFileInput and makeFilename unchanged; app.te sandbox rules: adds -pcc_component to the rule's subject set; the grant to ordinary app domains is as it was (a reader who counts Private Compute Core components inside the row's scope would call this bearing)",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 22,
+   "entry": "D9-X07",
+   "ref": "lineage-24.0",
+   "class": "unit_changed_no_bearing",
+   "reason": "openFileInput and makeFilename unchanged; app.te sandbox rules: adds -pcc_component to the rule's subject set; the grant to ordinary app domains is as it was (a reader who counts Private Compute Core components inside the row's scope would call this bearing)",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 23,
+   "entry": "D9-X07",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_changed_no_bearing",
+   "reason": "app.te: adds -pcc_component to the rule's subject set; read and write through open fds for ordinary app domains is as it was; adds -pcc_component to the rule's subject set; the grant to ordinary app domains is as it was (a reader who counts Private Compute Core components inside the row's scope would call this bearing)",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 23,
+   "entry": "D9-X07",
+   "ref": "lineage-24.0",
+   "class": "unit_changed_no_bearing",
+   "reason": "app.te: adds -pcc_component to the rule's subject set; read and write through open fds for ordinary app domains is as it was; adds -pcc_component to the rule's subject set; the grant to ordinary app domains is as it was (a reader who counts Private Compute Core components inside the row's scope would call this bearing)",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 24,
+   "entry": "D9-X07",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_changed_bears",
+   "reason": "the read check reaches checkHoldingPermissionsInternalUnlocked, which gains a Private Compute Core branch letting a PCC uid read with its host app's permissions",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 24,
+   "entry": "D9-X07",
+   "ref": "lineage-24.0",
+   "class": "unit_changed_bears",
+   "reason": "the read check reaches checkHoldingPermissionsInternalUnlocked, which gains a Private Compute Core branch letting a PCC uid read with its host app's permissions",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 25,
+   "entry": "D9-X07",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_changed_no_bearing",
+   "reason": "clipboardAccessAllowed and getIntendingUserId unchanged; getPrimaryClip: the access decision and OP_READ_CLIPBOARD are unchanged; showAccessNotificationLocked's result now feeds a statistics call",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 25,
+   "entry": "D9-X07",
+   "ref": "lineage-24.0",
+   "class": "unit_changed_no_bearing",
+   "reason": "clipboardAccessAllowed and getIntendingUserId unchanged; getPrimaryClip: the access decision and OP_READ_CLIPBOARD are unchanged; showAccessNotificationLocked's result now feeds a statistics call",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 26,
+   "entry": "D9-X08",
+   "ref": "android-17.0.0_r1",
+   "class": "no_enforcement_point",
+   "reason": "the row records that no Android gate implements this contract; outside the Q2 classes and outside the measure",
+   "mark": "READ",
+   "scriptClass": "no_unit"
+  },
+  {
+   "row": 26,
+   "entry": "D9-X08",
+   "ref": "lineage-24.0",
+   "class": "no_enforcement_point",
+   "reason": "the row records that no Android gate implements this contract; outside the Q2 classes and outside the measure",
+   "mark": "READ",
+   "scriptClass": "no_unit"
+  },
+  {
+   "row": 27,
+   "entry": "D9-X09",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_same",
+   "reason": "the one unit (ashmem execute rule) is byte-identical",
+   "missedByUnits": true,
+   "miss": "MISSED BY THE UNITS: app.te at android-17.0.0_r1 adds rules that close ashmem_libcutils_device open to platform_app, priv_app and untrusted_app (apps targeting SDK 37 and later, per the file's comment) and add memfd ioctl and memfd_file rules; SharedMemory#create's backing primitive moves for those apps, and nothing in the located unit changed. A reader must re-read this row",
+   "mark": "READ (units); INFERRED (miss)",
+   "scriptClass": "unit_same"
+  },
+  {
+   "row": 27,
+   "entry": "D9-X09",
+   "ref": "lineage-24.0",
+   "class": "unit_same",
+   "reason": "the one unit (ashmem execute rule) is byte-identical",
+   "missedByUnits": true,
+   "miss": "MISSED BY THE UNITS: app.te at android-17.0.0_r1 adds rules that close ashmem_libcutils_device open to platform_app, priv_app and untrusted_app (apps targeting SDK 37 and later, per the file's comment) and add memfd ioctl and memfd_file rules; SharedMemory#create's backing primitive moves for those apps, and nothing in the located unit changed. A reader must re-read this row",
+   "mark": "READ (units); INFERRED (miss)",
+   "scriptClass": "unit_same"
+  },
+  {
+   "row": 28,
+   "entry": "D9-X09",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_changed_no_bearing",
+   "reason": "open.cpp unchanged; app.te: adds -pcc_component to the rule's subject set; the grant to ordinary app domains is as it was (a reader who counts Private Compute Core components inside the row's scope would call this bearing)",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 28,
+   "entry": "D9-X09",
+   "ref": "lineage-24.0",
+   "class": "unit_changed_no_bearing",
+   "reason": "open.cpp unchanged; app.te: adds -pcc_component to the rule's subject set; the grant to ordinary app domains is as it was (a reader who counts Private Compute Core components inside the row's scope would call this bearing)",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 29,
+   "entry": "D9-X10",
+   "ref": "android-17.0.0_r1",
+   "class": "no_enforcement_point",
+   "reason": "the row records that no Android gate implements this contract; outside the Q2 classes and outside the measure",
+   "mark": "READ",
+   "scriptClass": "no_unit"
+  },
+  {
+   "row": 29,
+   "entry": "D9-X10",
+   "ref": "lineage-24.0",
+   "class": "no_enforcement_point",
+   "reason": "the row records that no Android gate implements this contract; outside the Q2 classes and outside the measure",
+   "mark": "READ",
+   "scriptClass": "no_unit"
+  },
+  {
+   "row": 30,
+   "entry": "D9-X11",
+   "ref": "android-17.0.0_r1",
+   "class": "no_enforcement_point",
+   "reason": "the row records that no Android gate implements this contract; outside the Q2 classes and outside the measure",
+   "mark": "READ",
+   "scriptClass": "no_unit"
+  },
+  {
+   "row": 30,
+   "entry": "D9-X11",
+   "ref": "lineage-24.0",
+   "class": "no_enforcement_point",
+   "reason": "the row records that no Android gate implements this contract; outside the Q2 classes and outside the measure",
+   "mark": "READ",
+   "scriptClass": "no_unit"
+  },
+  {
+   "row": 31,
+   "entry": "D9-X12",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_same",
+   "reason": "BpfNetMaps changed; setUidRule and replaceUidChain are byte-identical. The kernel xt_owner match, the row's primary enforcement, is outside the tree and unread",
+   "mark": "READ",
+   "scriptClass": "unit_same"
+  },
+  {
+   "row": 31,
+   "entry": "D9-X12",
+   "ref": "lineage-24.0",
+   "class": "unit_same",
+   "reason": "BpfNetMaps changed; setUidRule and replaceUidChain are byte-identical. The kernel xt_owner match, the row's primary enforcement, is outside the tree and unread",
+   "mark": "READ",
+   "scriptClass": "unit_same"
+  },
+  {
+   "row": 32,
+   "entry": "D9-X12",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_same",
+   "reason": "the ashmem execute and execmem rules are byte-identical",
+   "missedByUnits": true,
+   "miss": "MISSED BY THE UNITS: the same app.te additions as row 27 (ashmem closed to SDK-37 platform, priv and untrusted apps; ashmem ioctls allowed on memfds for older apps) bear on SharedMemory#setProtect, whose protection change rides an ashmem ioctl or memfd seals. A reader must re-read this row",
+   "mark": "READ (units); INFERRED (miss)",
+   "scriptClass": "unit_same"
+  },
+  {
+   "row": 32,
+   "entry": "D9-X12",
+   "ref": "lineage-24.0",
+   "class": "unit_same",
+   "reason": "the ashmem execute and execmem rules are byte-identical",
+   "missedByUnits": true,
+   "miss": "MISSED BY THE UNITS: the same app.te additions as row 27 (ashmem closed to SDK-37 platform, priv and untrusted apps; ashmem ioctls allowed on memfds for older apps) bear on SharedMemory#setProtect, whose protection change rides an ashmem ioctl or memfd seals. A reader must re-read this row",
+   "mark": "READ (units); INFERRED (miss)",
+   "scriptClass": "unit_same"
+  },
+  {
+   "row": 33,
+   "entry": "D9-X13",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_changed_bears",
+   "reason": "checkGrantUriPermissionUnlocked throws when a write grant targets a Private Compute Core uid and the provider is neither PCC nor trusted; a new denial the row's grant authorization does not record",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 33,
+   "entry": "D9-X13",
+   "ref": "lineage-24.0",
+   "class": "unit_changed_bears",
+   "reason": "checkGrantUriPermissionUnlocked throws when a write grant targets a Private Compute Core uid and the provider is neither PCC nor trusted; a new denial the row's grant authorization does not record",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 34,
+   "entry": "D9-X13",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_same",
+   "reason": "the Parcel fd units and both binder_call rules are byte-identical. The out-of-unit app.te diff adds fd use with aoad and the ContextHub HAL: more peers, the same delegation semantics the row records (a reader who counts new fd peers as bearing would disagree)",
+   "mark": "READ",
+   "scriptClass": "unit_same"
+  },
+  {
+   "row": 34,
+   "entry": "D9-X13",
+   "ref": "lineage-24.0",
+   "class": "unit_same",
+   "reason": "the Parcel fd units and both binder_call rules are byte-identical. The out-of-unit app.te diff adds fd use with aoad and the ContextHub HAL: more peers, the same delegation semantics the row records (a reader who counts new fd peers as bearing would disagree)",
+   "mark": "READ",
+   "scriptClass": "unit_same"
+  },
+  {
+   "row": 35,
+   "entry": "D9-X14",
+   "ref": "android-17.0.0_r1",
+   "class": "no_enforcement_point",
+   "reason": "the row records that no Android gate implements this contract; outside the Q2 classes and outside the measure",
+   "mark": "READ",
+   "scriptClass": "no_unit"
+  },
+  {
+   "row": 35,
+   "entry": "D9-X14",
+   "ref": "lineage-24.0",
+   "class": "no_enforcement_point",
+   "reason": "the row records that no Android gate implements this contract; outside the Q2 classes and outside the measure",
+   "mark": "READ",
+   "scriptClass": "no_unit"
+  },
+  {
+   "row": 36,
+   "entry": "D9-X15",
+   "ref": "android-17.0.0_r1",
+   "class": "no_enforcement_point",
+   "reason": "the row records that no Android gate implements this contract; outside the Q2 classes and outside the measure",
+   "mark": "READ",
+   "scriptClass": "no_unit"
+  },
+  {
+   "row": 36,
+   "entry": "D9-X15",
+   "ref": "lineage-24.0",
+   "class": "no_enforcement_point",
+   "reason": "the row records that no Android gate implements this contract; outside the Q2 classes and outside the measure",
+   "mark": "READ",
+   "scriptClass": "no_unit"
+  },
+  {
+   "row": 37,
+   "entry": "D9-X16",
+   "ref": "android-17.0.0_r1",
+   "class": "no_enforcement_point",
+   "reason": "the row records that no Android gate implements this contract; outside the Q2 classes and outside the measure",
+   "mark": "READ",
+   "scriptClass": "no_unit"
+  },
+  {
+   "row": 37,
+   "entry": "D9-X16",
+   "ref": "lineage-24.0",
+   "class": "no_enforcement_point",
+   "reason": "the row records that no Android gate implements this contract; outside the Q2 classes and outside the measure",
+   "mark": "READ",
+   "scriptClass": "no_unit"
+  },
+  {
+   "row": 38,
+   "entry": "D9-X17",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_changed_no_bearing",
+   "reason": "the provider units are unchanged; create_operation: the key entry is loaded with BOTH bits instead of KM so the attestation flag and algorithm can be logged; check_key_permission and enforcements.authorize_create are unchanged (a reader who treats a new load failure mode as bearing would disagree)",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 38,
+   "entry": "D9-X17",
+   "ref": "lineage-24.0",
+   "class": "unit_changed_no_bearing",
+   "reason": "the provider units are unchanged; create_operation: the key entry is loaded with BOTH bits instead of KM so the attestation flag and algorithm can be logged; check_key_permission and enforcements.authorize_create are unchanged (a reader who treats a new load failure mode as bearing would disagree)",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 39,
+   "entry": "D9-X18",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_changed_no_bearing",
+   "reason": "the provider units are unchanged; create_operation: the key entry is loaded with BOTH bits instead of KM so the attestation flag and algorithm can be logged; check_key_permission and enforcements.authorize_create are unchanged (a reader who treats a new load failure mode as bearing would disagree) (same API and enforcement point as row 38)",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 39,
+   "entry": "D9-X18",
+   "ref": "lineage-24.0",
+   "class": "unit_changed_no_bearing",
+   "reason": "the provider units are unchanged; create_operation: the key entry is loaded with BOTH bits instead of KM so the attestation flag and algorithm can be logged; check_key_permission and enforcements.authorize_create are unchanged (a reader who treats a new load failure mode as bearing would disagree) (same API and enforcement point as row 38)",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 40,
+   "entry": "D9-X19",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_changed_no_bearing",
+   "reason": "engineSign: app-supplied entropy is no longer mixed into the keystore RNG before signing; key authorization and the operation are unchanged (a reader who counts RNG input as part of the signing contract would disagree); ensureKeystoreOperationInitialized: the key is passed to addAlgorithmSpecificParametersToBegin; the operation is still created through keystore2 with the same authorization path; create_operation: the key entry is loaded with BOTH bits instead of KM so the attestation flag and algorithm can be logged; check_key_permission and enforcements.authorize_create are unchanged (a reader who treats a new load failure mode as bearing would disagree)",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 40,
+   "entry": "D9-X19",
+   "ref": "lineage-24.0",
+   "class": "unit_changed_no_bearing",
+   "reason": "engineSign: app-supplied entropy is no longer mixed into the keystore RNG before signing; key authorization and the operation are unchanged (a reader who counts RNG input as part of the signing contract would disagree); ensureKeystoreOperationInitialized: the key is passed to addAlgorithmSpecificParametersToBegin; the operation is still created through keystore2 with the same authorization path; create_operation: the key entry is loaded with BOTH bits instead of KM so the attestation flag and algorithm can be logged; check_key_permission and enforcements.authorize_create are unchanged (a reader who treats a new load failure mode as bearing would disagree)",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 41,
+   "entry": "D9-X20",
+   "ref": "android-17.0.0_r1",
+   "class": "no_enforcement_point",
+   "reason": "the row records that no Android gate implements this contract; outside the Q2 classes and outside the measure",
+   "mark": "READ",
+   "scriptClass": "no_unit"
+  },
+  {
+   "row": 41,
+   "entry": "D9-X20",
+   "ref": "lineage-24.0",
+   "class": "no_enforcement_point",
+   "reason": "the row records that no Android gate implements this contract; outside the Q2 classes and outside the measure",
+   "mark": "READ",
+   "scriptClass": "no_unit"
+  },
+  {
+   "row": 42,
+   "entry": "D9-X21",
+   "ref": "android-17.0.0_r1",
+   "class": "no_enforcement_point",
+   "reason": "the row records that no Android gate implements this contract; outside the Q2 classes and outside the measure",
+   "mark": "READ",
+   "scriptClass": "no_unit"
+  },
+  {
+   "row": 42,
+   "entry": "D9-X21",
+   "ref": "lineage-24.0",
+   "class": "no_enforcement_point",
+   "reason": "the row records that no Android gate implements this contract; outside the Q2 classes and outside the measure",
+   "mark": "READ",
+   "scriptClass": "no_unit"
+  },
+  {
+   "row": 43,
+   "entry": "D9-X22",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_changed_no_bearing",
+   "reason": "app.te: adds -pcc_component to the rule's subject set; the grant to ordinary app domains is as it was (a reader who counts Private Compute Core components inside the row's scope would call this bearing)",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 43,
+   "entry": "D9-X22",
+   "ref": "lineage-24.0",
+   "class": "unit_changed_no_bearing",
+   "reason": "app.te: adds -pcc_component to the rule's subject set; the grant to ordinary app domains is as it was (a reader who counts Private Compute Core components inside the row's scope would call this bearing)",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 44,
+   "entry": "D9-X22",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_changed_bears",
+   "reason": "deleteInternal matches the uri with a photo-picker flag and gains a PICKER_INTERNAL_V2 case that hands the delete to PickerUriResolverV2.delete, a new path with its own checks",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 44,
+   "entry": "D9-X22",
+   "ref": "lineage-24.0",
+   "class": "unit_changed_bears",
+   "reason": "deleteInternal matches the uri with a photo-picker flag and gains a PICKER_INTERNAL_V2 case that hands the delete to PickerUriResolverV2.delete, a new path with its own checks",
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 45,
+   "entry": "D9-X23",
+   "ref": "android-17.0.0_r1",
+   "class": "no_enforcement_point",
+   "reason": "the row records that no Android gate implements this contract; outside the Q2 classes and outside the measure",
+   "mark": "READ",
+   "scriptClass": "no_unit"
+  },
+  {
+   "row": 45,
+   "entry": "D9-X23",
+   "ref": "lineage-24.0",
+   "class": "no_enforcement_point",
+   "reason": "the row records that no Android gate implements this contract; outside the Q2 classes and outside the measure",
+   "mark": "READ",
+   "scriptClass": "no_unit"
+  },
+  {
+   "row": 46,
+   "entry": "D9-X24",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_moved_or_gone",
+   "reason": "verifyAndGetBypass's six-argument form is gone; it is at line 5116 with a new isProxyTrusted parameter, and an untrusted proxy no longer validates the attribution tag; SDK-sandbox uid handling moved to resolveSpecialUidIfNeeded. checkUidPermission denies a Private Compute Core uid any permission outside the PCC allowlist, and noteOperationUnchecked returns IGNORED for ops restricted by package suspension. Must be re-read",
+   "where": "AppOpsService.java verifyAndGetBypass(int uid, String packageName, @Nullable String attributionTag, int proxyUid, @Nullable String proxyPackageName, boolean isProxyTrusted, boolean suppressErrorLogs), line 5116 at android-17.0.0_r1",
+   "mark": "READ (moved), INFERRED (bearing)",
+   "scriptClass": "unit_moved_or_gone"
+  },
+  {
+   "row": 46,
+   "entry": "D9-X24",
+   "ref": "lineage-24.0",
+   "class": "unit_moved_or_gone",
+   "reason": "verifyAndGetBypass's six-argument form is gone; it is at line 5116 with a new isProxyTrusted parameter, and an untrusted proxy no longer validates the attribution tag; SDK-sandbox uid handling moved to resolveSpecialUidIfNeeded. checkUidPermission denies a Private Compute Core uid any permission outside the PCC allowlist, and noteOperationUnchecked returns IGNORED for ops restricted by package suspension. Must be re-read",
+   "where": "AppOpsService.java verifyAndGetBypass(int uid, String packageName, @Nullable String attributionTag, int proxyUid, @Nullable String proxyPackageName, boolean isProxyTrusted, boolean suppressErrorLogs), line 5116 at android-17.0.0_r1",
+   "mark": "READ (moved), INFERRED (bearing)",
+   "scriptClass": "unit_moved_or_gone"
+  },
+  {
+   "row": 47,
+   "entry": "D9-X24",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_moved_or_gone",
+   "reason": "verifyAndGetBypass moved as in row 46 (new isProxyTrusted parameter); noteOperationUnchecked returns IGNORED for ops restricted by package suspension and passes proxy trust. Must be re-read",
+   "where": "AppOpsService.java line 5116 at android-17.0.0_r1, one parameter added",
+   "mark": "READ (moved), INFERRED (bearing)",
+   "scriptClass": "unit_moved_or_gone"
+  },
+  {
+   "row": 47,
+   "entry": "D9-X24",
+   "ref": "lineage-24.0",
+   "class": "unit_moved_or_gone",
+   "reason": "verifyAndGetBypass moved as in row 46 (new isProxyTrusted parameter); noteOperationUnchecked returns IGNORED for ops restricted by package suspension and passes proxy trust. Must be re-read",
+   "where": "AppOpsService.java line 5116 at android-17.0.0_r1, one parameter added",
+   "mark": "READ (moved), INFERRED (bearing)",
+   "scriptClass": "unit_moved_or_gone"
+  },
+  {
+   "row": 48,
+   "entry": "D9-X25",
+   "ref": "android-17.0.0_r1",
+   "class": "file_same",
+   "reason": "Signature.java has the same hash at both refs",
+   "mark": "READ",
+   "scriptClass": "file_same"
+  },
+  {
+   "row": 48,
+   "entry": "D9-X25",
+   "ref": "lineage-24.0",
+   "class": "file_same",
+   "reason": "Signature.java has the same hash at both refs",
+   "mark": "READ",
+   "scriptClass": "file_same"
+  },
+  {
+   "row": 49,
+   "entry": "D9-X26",
+   "ref": "android-17.0.0_r1",
+   "class": "no_enforcement_point",
+   "reason": "the row records that no Android gate implements this contract; outside the Q2 classes and outside the measure",
+   "mark": "READ",
+   "scriptClass": "no_unit"
+  },
+  {
+   "row": 49,
+   "entry": "D9-X26",
+   "ref": "lineage-24.0",
+   "class": "no_enforcement_point",
+   "reason": "the row records that no Android gate implements this contract; outside the Q2 classes and outside the measure",
+   "mark": "READ",
+   "scriptClass": "no_unit"
+  },
+  {
+   "row": 50,
+   "entry": "D9-X26",
+   "ref": "android-17.0.0_r1",
+   "class": "no_enforcement_point",
+   "reason": "the row records that no Android gate implements this contract; outside the Q2 classes and outside the measure",
+   "mark": "READ",
+   "scriptClass": "no_unit"
+  },
+  {
+   "row": 50,
+   "entry": "D9-X26",
+   "ref": "lineage-24.0",
+   "class": "no_enforcement_point",
+   "reason": "the row records that no Android gate implements this contract; outside the Q2 classes and outside the measure",
+   "mark": "READ",
+   "scriptClass": "no_unit"
+  },
+  {
+   "row": 51,
+   "entry": "D9-X27",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_moved_or_gone",
+   "reason": "held: listed in held.json by row only; no description here; the operator decides",
+   "held": true,
+   "mark": "READ (moved), INFERRED (bearing)",
+   "scriptClass": "unit_moved_or_gone"
+  },
+  {
+   "row": 51,
+   "entry": "D9-X27",
+   "ref": "lineage-24.0",
+   "class": "unit_moved_or_gone",
+   "reason": "held: listed in held.json by row only; no description here; the operator decides",
+   "held": true,
+   "mark": "READ (moved), INFERRED (bearing)",
+   "scriptClass": "unit_moved_or_gone"
+  },
+  {
+   "row": 52,
+   "entry": "D9-X27",
+   "ref": "android-17.0.0_r1",
+   "class": "unit_changed_bears",
+   "reason": "held: listed in held.json by row only; no description here; the operator decides",
+   "held": true,
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  },
+  {
+   "row": 52,
+   "entry": "D9-X27",
+   "ref": "lineage-24.0",
+   "class": "unit_changed_bears",
+   "reason": "held: listed in held.json by row only; no description here; the operator decides",
+   "held": true,
+   "mark": "INFERRED",
+   "scriptClass": "review"
+  }
+ ]
+}
