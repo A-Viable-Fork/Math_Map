@@ -1,0 +1,1231 @@
+{
+  "mark": "GENERATED",
+  "baseline": "android-16.0.0_r4",
+  "fileScope": "Named enforcement-point files. Supplemental call-path units inform bearing.",
+  "rows": [
+    {
+      "row": 1,
+      "entry": "D9-X01",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_changed_bears",
+      "reason": "The BPF UID-permission dispatch changed, and the named SELinux passage covers a particular socket owner. The generic packet gate remains unlocated.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 2,
+      "entry": "D9-X01",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_changed_bears",
+      "reason": "The BPF UID-permission dispatch changed, and the named SELinux passage covers a particular socket owner. The generic packet gate remains unlocated.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 3,
+      "entry": "D9-X01",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_changed_bears",
+      "reason": "Binder caller-UID retrieval and native parcel object handling changed. Equivalence across the recorded transports remains uncertain.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 4,
+      "entry": "D9-X01",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_changed_bears",
+      "reason": "Broadcast association and receiver identity handling changed in the checks that govern delivery.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 5,
+      "entry": "D9-X01",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_same",
+      "reason": "All located units in the changed enforcement files are byte-identical.",
+      "mark": "READ",
+      "fileChanged": true,
+      "mechanicalClass": "unit_same"
+    },
+    {
+      "row": 6,
+      "entry": "D9-X01",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_same",
+      "reason": "All located units in the changed enforcement files are byte-identical.",
+      "mark": "READ",
+      "fileChanged": true,
+      "mechanicalClass": "unit_same"
+    },
+    {
+      "row": 7,
+      "entry": "D9-X02",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_changed_bears",
+      "reason": "The app-data rules changed their app-domain scope. The private file path and open mode alone cannot settle the resulting boundary.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 8,
+      "entry": "D9-X02",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_changed_bears",
+      "reason": "The matched policy for already-open app-data descriptors changed its subject set.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 9,
+      "entry": "D9-X02",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_same",
+      "reason": "All located units in the changed enforcement files are byte-identical.",
+      "mark": "READ",
+      "fileChanged": true,
+      "mechanicalClass": "unit_same"
+    },
+    {
+      "row": 10,
+      "entry": "D9-X02",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_changed_bears",
+      "reason": "Review queued. Binding ordinal appears in held.json.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 11,
+      "entry": "D9-X03",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_changed_bears",
+      "reason": "Native event delivery gained another process-state eligibility decision. Registration and the steady-state data channel must be reviewed together.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 12,
+      "entry": "D9-X03",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_changed_bears",
+      "reason": "Native event delivery gained another process-state eligibility decision. Native registration reaches the changed delivery policy.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 13,
+      "entry": "D9-X03",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_changed_bears",
+      "reason": "Review queued. Binding ordinal appears in held.json.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 14,
+      "entry": "D9-X03",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_same",
+      "reason": "All located units in the changed enforcement files are byte-identical.",
+      "mark": "READ",
+      "fileChanged": true,
+      "mechanicalClass": "unit_same"
+    },
+    {
+      "row": 15,
+      "entry": "D9-X04",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_changed_bears",
+      "reason": "Profile capacity and user-type handling changed. The target-SDK app-label rule also has a successor with a different domain assignment.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "unit_moved_or_gone"
+    },
+    {
+      "row": 16,
+      "entry": "D9-X04",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_changed_bears",
+      "reason": "Review queued. Binding ordinal appears in held.json.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 17,
+      "entry": "D9-X05",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_same",
+      "reason": "All located units in the changed enforcement files are byte-identical.",
+      "mark": "READ",
+      "fileChanged": true,
+      "mechanicalClass": "unit_same"
+    },
+    {
+      "row": 18,
+      "entry": "D9-X05",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_changed_bears",
+      "reason": "Review queued. Binding ordinal appears in held.json.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 19,
+      "entry": "D9-X06",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_changed_bears",
+      "reason": "The actual PendingIntent controller replaced its caller-to-owning-package verification path. The named ActivityManager wrapper is byte-identical.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 20,
+      "entry": "D9-X06",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_changed_bears",
+      "reason": "Review queued. Binding ordinal appears in held.json.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 21,
+      "entry": "D9-X06",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_same",
+      "reason": "All located units in the changed enforcement files are byte-identical.",
+      "mark": "READ",
+      "fileChanged": true,
+      "mechanicalClass": "unit_same"
+    },
+    {
+      "row": 22,
+      "entry": "D9-X07",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_changed_bears",
+      "reason": "Private app-data policy changed which subjects qualify for the matched directory and file rules.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 23,
+      "entry": "D9-X07",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_changed_bears",
+      "reason": "The matched policy for already-open app-data descriptors changed its subject set.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 24,
+      "entry": "D9-X07",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_changed_bears",
+      "reason": "Review queued. Binding ordinal appears in held.json.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 25,
+      "entry": "D9-X07",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_changed_no_bearing",
+      "reason": "The clipboard read changes move package verification to the cached package manager and add notification statistics after authorization. The same UID and user go to the ownership check, and the app-op, focus, lock and returned clip decisions match.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 26,
+      "entry": "D9-X08",
+      "ref": "android-17.0.0_r1",
+      "class": "not_applicable",
+      "reason": "The binding identifies no Android enforcement path for the abstract contract.",
+      "mark": "READ",
+      "fileChanged": false,
+      "mechanicalClass": "not_applicable"
+    },
+    {
+      "row": 27,
+      "entry": "D9-X09",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_changed_bears",
+      "reason": "The named policy file changed and the region creation decision remains unlocated within it. JNI shows the call out to backing storage.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 28,
+      "entry": "D9-X09",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_changed_bears",
+      "reason": "The app sandbox directory and file rule scope changed. Bionic still passes the open flags to the kernel.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 29,
+      "entry": "D9-X10",
+      "ref": "android-17.0.0_r1",
+      "class": "not_applicable",
+      "reason": "The binding identifies no Android enforcement path for the abstract contract.",
+      "mark": "READ",
+      "fileChanged": false,
+      "mechanicalClass": "not_applicable"
+    },
+    {
+      "row": 30,
+      "entry": "D9-X11",
+      "ref": "android-17.0.0_r1",
+      "class": "not_applicable",
+      "reason": "The binding identifies no Android enforcement path for the abstract contract.",
+      "mark": "READ",
+      "fileChanged": false,
+      "mechanicalClass": "not_applicable"
+    },
+    {
+      "row": 31,
+      "entry": "D9-X12",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_changed_bears",
+      "reason": "The listed BPF chain units are byte-identical. The separately described kernel owner match remains outside the project pins and the changed file cannot settle this row.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "unit_same"
+    },
+    {
+      "row": 32,
+      "entry": "D9-X12",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_changed_bears",
+      "reason": "The named policy file changed and the protection-mask decision remains unlocated within it. JNI shows the call out to backing storage.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 33,
+      "entry": "D9-X13",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_changed_bears",
+      "reason": "Review queued. Binding ordinal appears in held.json.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 34,
+      "entry": "D9-X13",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_same",
+      "reason": "All located units in the changed enforcement files are byte-identical.",
+      "mark": "READ",
+      "fileChanged": true,
+      "mechanicalClass": "unit_same"
+    },
+    {
+      "row": 35,
+      "entry": "D9-X14",
+      "ref": "android-17.0.0_r1",
+      "class": "not_applicable",
+      "reason": "The binding identifies no Android enforcement path for the abstract contract.",
+      "mark": "READ",
+      "fileChanged": false,
+      "mechanicalClass": "not_applicable"
+    },
+    {
+      "row": 36,
+      "entry": "D9-X15",
+      "ref": "android-17.0.0_r1",
+      "class": "not_applicable",
+      "reason": "The binding identifies no Android enforcement path for the abstract contract.",
+      "mark": "READ",
+      "fileChanged": false,
+      "mechanicalClass": "not_applicable"
+    },
+    {
+      "row": 37,
+      "entry": "D9-X16",
+      "ref": "android-17.0.0_r1",
+      "class": "not_applicable",
+      "reason": "The binding identifies no Android enforcement path for the abstract contract.",
+      "mark": "READ",
+      "fileChanged": false,
+      "mechanicalClass": "not_applicable"
+    },
+    {
+      "row": 38,
+      "entry": "D9-X17",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_changed_bears",
+      "reason": "Keystore operation creation reads additional key-entry metadata. The pinned call path leaves open whether that can change operation initialization outcomes.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 39,
+      "entry": "D9-X18",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_changed_bears",
+      "reason": "Keystore operation creation reads additional key-entry metadata. The pinned call path leaves open whether that can change operation initialization outcomes.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 40,
+      "entry": "D9-X19",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_changed_bears",
+      "reason": "Signing initialization and finalization changed along with the keystore operation path. Equivalence of permitted signing outcomes remains open.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 41,
+      "entry": "D9-X20",
+      "ref": "android-17.0.0_r1",
+      "class": "not_applicable",
+      "reason": "The binding identifies no Android enforcement path for the abstract contract.",
+      "mark": "READ",
+      "fileChanged": false,
+      "mechanicalClass": "not_applicable"
+    },
+    {
+      "row": 42,
+      "entry": "D9-X21",
+      "ref": "android-17.0.0_r1",
+      "class": "not_applicable",
+      "reason": "The binding identifies no Android enforcement path for the abstract contract.",
+      "mark": "READ",
+      "fileChanged": false,
+      "mechanicalClass": "not_applicable"
+    },
+    {
+      "row": 43,
+      "entry": "D9-X22",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_changed_bears",
+      "reason": "The published app-data rule changed its subject set. An unlink decision still depends on the actual directory and kernel filesystem.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 44,
+      "entry": "D9-X22",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_changed_bears",
+      "reason": "Provider deletion changed URI routing and the set of deletion routes that can run.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 45,
+      "entry": "D9-X23",
+      "ref": "android-17.0.0_r1",
+      "class": "not_applicable",
+      "reason": "The binding identifies no Android enforcement path for the abstract contract.",
+      "mark": "READ",
+      "fileChanged": false,
+      "mechanicalClass": "not_applicable"
+    },
+    {
+      "row": 46,
+      "entry": "D9-X24",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_changed_bears",
+      "reason": "AppOps note and start evaluation changed. Attribution delivery outcomes need review through the separate permission-checker Binder service.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 47,
+      "entry": "D9-X24",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_changed_bears",
+      "reason": "AppOps changed caller and package verification and the path to the returned operation mode.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 48,
+      "entry": "D9-X25",
+      "ref": "android-17.0.0_r1",
+      "class": "file_same",
+      "reason": "The cited signature verification file is byte-identical. The statement covers the predicate component of the proposed adapter.",
+      "mark": "READ",
+      "fileChanged": false,
+      "mechanicalClass": "file_same"
+    },
+    {
+      "row": 49,
+      "entry": "D9-X26",
+      "ref": "android-17.0.0_r1",
+      "class": "not_applicable",
+      "reason": "The binding identifies no Android enforcement path for the abstract contract.",
+      "mark": "READ",
+      "fileChanged": false,
+      "mechanicalClass": "not_applicable"
+    },
+    {
+      "row": 50,
+      "entry": "D9-X26",
+      "ref": "android-17.0.0_r1",
+      "class": "not_applicable",
+      "reason": "The binding identifies no Android enforcement path for the abstract contract.",
+      "mark": "READ",
+      "fileChanged": false,
+      "mechanicalClass": "not_applicable"
+    },
+    {
+      "row": 51,
+      "entry": "D9-X27",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_changed_bears",
+      "reason": "Review queued. Binding ordinal appears in held.json.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "unit_moved_or_gone"
+    },
+    {
+      "row": 52,
+      "entry": "D9-X27",
+      "ref": "android-17.0.0_r1",
+      "class": "unit_changed_bears",
+      "reason": "Review queued. Binding ordinal appears in held.json.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 1,
+      "entry": "D9-X01",
+      "ref": "lineage-24.0",
+      "class": "unit_changed_bears",
+      "reason": "The BPF UID-permission dispatch changed, and the named SELinux passage covers a particular socket owner. The generic packet gate remains unlocated.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 2,
+      "entry": "D9-X01",
+      "ref": "lineage-24.0",
+      "class": "unit_changed_bears",
+      "reason": "The BPF UID-permission dispatch changed, and the named SELinux passage covers a particular socket owner. The generic packet gate remains unlocated.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 3,
+      "entry": "D9-X01",
+      "ref": "lineage-24.0",
+      "class": "unit_changed_bears",
+      "reason": "Binder caller-UID retrieval and native parcel object handling changed. Equivalence across the recorded transports remains uncertain.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 4,
+      "entry": "D9-X01",
+      "ref": "lineage-24.0",
+      "class": "unit_changed_bears",
+      "reason": "Broadcast association and receiver identity handling changed in the checks that govern delivery.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 5,
+      "entry": "D9-X01",
+      "ref": "lineage-24.0",
+      "class": "unit_same",
+      "reason": "All located units in the changed enforcement files are byte-identical.",
+      "mark": "READ",
+      "fileChanged": true,
+      "mechanicalClass": "unit_same"
+    },
+    {
+      "row": 6,
+      "entry": "D9-X01",
+      "ref": "lineage-24.0",
+      "class": "unit_same",
+      "reason": "All located units in the changed enforcement files are byte-identical.",
+      "mark": "READ",
+      "fileChanged": true,
+      "mechanicalClass": "unit_same"
+    },
+    {
+      "row": 7,
+      "entry": "D9-X02",
+      "ref": "lineage-24.0",
+      "class": "unit_changed_bears",
+      "reason": "The app-data rules changed their app-domain scope. The private file path and open mode alone cannot settle the resulting boundary.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 8,
+      "entry": "D9-X02",
+      "ref": "lineage-24.0",
+      "class": "unit_changed_bears",
+      "reason": "The matched policy for already-open app-data descriptors changed its subject set.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 9,
+      "entry": "D9-X02",
+      "ref": "lineage-24.0",
+      "class": "unit_changed_bears",
+      "reason": "The fork changed restricted-column handling in the shared provider query builder used by insert. The effect across insert routes remains uncertain.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 10,
+      "entry": "D9-X02",
+      "ref": "lineage-24.0",
+      "class": "unit_changed_bears",
+      "reason": "Review queued. Binding ordinal appears in held.json.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 11,
+      "entry": "D9-X03",
+      "ref": "lineage-24.0",
+      "class": "unit_changed_bears",
+      "reason": "Native event delivery gained another process-state eligibility decision. Registration and the steady-state data channel must be reviewed together.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 12,
+      "entry": "D9-X03",
+      "ref": "lineage-24.0",
+      "class": "unit_changed_bears",
+      "reason": "Native event delivery gained another process-state eligibility decision. Native registration reaches the changed delivery policy.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 13,
+      "entry": "D9-X03",
+      "ref": "lineage-24.0",
+      "class": "unit_changed_bears",
+      "reason": "Review queued. Binding ordinal appears in held.json.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 14,
+      "entry": "D9-X03",
+      "ref": "lineage-24.0",
+      "class": "unit_same",
+      "reason": "All located units in the changed enforcement files are byte-identical.",
+      "mark": "READ",
+      "fileChanged": true,
+      "mechanicalClass": "unit_same"
+    },
+    {
+      "row": 15,
+      "entry": "D9-X04",
+      "ref": "lineage-24.0",
+      "class": "unit_changed_bears",
+      "reason": "Profile capacity and user-type handling changed relative to Android 16, along with the app-label rule. The fork also passes additional policy data through the profile creation internals.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "unit_moved_or_gone"
+    },
+    {
+      "row": 16,
+      "entry": "D9-X04",
+      "ref": "lineage-24.0",
+      "class": "unit_changed_bears",
+      "reason": "Review queued. Binding ordinal appears in held.json.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 17,
+      "entry": "D9-X05",
+      "ref": "lineage-24.0",
+      "class": "unit_same",
+      "reason": "All located units in the changed enforcement files are byte-identical.",
+      "mark": "READ",
+      "fileChanged": true,
+      "mechanicalClass": "unit_same"
+    },
+    {
+      "row": 18,
+      "entry": "D9-X05",
+      "ref": "lineage-24.0",
+      "class": "unit_changed_bears",
+      "reason": "Review queued. Binding ordinal appears in held.json.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 19,
+      "entry": "D9-X06",
+      "ref": "lineage-24.0",
+      "class": "unit_changed_bears",
+      "reason": "The actual PendingIntent controller replaced its caller-to-owning-package verification path. The named ActivityManager wrapper is byte-identical.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 20,
+      "entry": "D9-X06",
+      "ref": "lineage-24.0",
+      "class": "unit_changed_bears",
+      "reason": "Review queued. Binding ordinal appears in held.json.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 21,
+      "entry": "D9-X06",
+      "ref": "lineage-24.0",
+      "class": "unit_same",
+      "reason": "All located units in the changed enforcement files are byte-identical.",
+      "mark": "READ",
+      "fileChanged": true,
+      "mechanicalClass": "unit_same"
+    },
+    {
+      "row": 22,
+      "entry": "D9-X07",
+      "ref": "lineage-24.0",
+      "class": "unit_changed_bears",
+      "reason": "Private app-data policy changed which subjects qualify for the matched directory and file rules.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 23,
+      "entry": "D9-X07",
+      "ref": "lineage-24.0",
+      "class": "unit_changed_bears",
+      "reason": "The matched policy for already-open app-data descriptors changed its subject set.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 24,
+      "entry": "D9-X07",
+      "ref": "lineage-24.0",
+      "class": "unit_changed_bears",
+      "reason": "Review queued. Binding ordinal appears in held.json.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 25,
+      "entry": "D9-X07",
+      "ref": "lineage-24.0",
+      "class": "unit_changed_no_bearing",
+      "reason": "The clipboard read changes move package verification to the cached package manager and add notification statistics after authorization. The same UID and user go to the ownership check, and the app-op, focus, lock and returned clip decisions match.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 26,
+      "entry": "D9-X08",
+      "ref": "lineage-24.0",
+      "class": "not_applicable",
+      "reason": "The binding identifies no Android enforcement path for the abstract contract.",
+      "mark": "READ",
+      "fileChanged": false,
+      "mechanicalClass": "not_applicable"
+    },
+    {
+      "row": 27,
+      "entry": "D9-X09",
+      "ref": "lineage-24.0",
+      "class": "unit_changed_bears",
+      "reason": "The named policy file changed and the region creation decision remains unlocated within it. JNI shows the call out to backing storage.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 28,
+      "entry": "D9-X09",
+      "ref": "lineage-24.0",
+      "class": "unit_changed_bears",
+      "reason": "The app sandbox directory and file rule scope changed. Bionic still passes the open flags to the kernel.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 29,
+      "entry": "D9-X10",
+      "ref": "lineage-24.0",
+      "class": "not_applicable",
+      "reason": "The binding identifies no Android enforcement path for the abstract contract.",
+      "mark": "READ",
+      "fileChanged": false,
+      "mechanicalClass": "not_applicable"
+    },
+    {
+      "row": 30,
+      "entry": "D9-X11",
+      "ref": "lineage-24.0",
+      "class": "not_applicable",
+      "reason": "The binding identifies no Android enforcement path for the abstract contract.",
+      "mark": "READ",
+      "fileChanged": false,
+      "mechanicalClass": "not_applicable"
+    },
+    {
+      "row": 31,
+      "entry": "D9-X12",
+      "ref": "lineage-24.0",
+      "class": "unit_changed_bears",
+      "reason": "The listed BPF chain units are byte-identical. The separately described kernel owner match remains outside the project pins and the changed file cannot settle this row.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "unit_same"
+    },
+    {
+      "row": 32,
+      "entry": "D9-X12",
+      "ref": "lineage-24.0",
+      "class": "unit_changed_bears",
+      "reason": "The named policy file changed and the protection-mask decision remains unlocated within it. JNI shows the call out to backing storage.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 33,
+      "entry": "D9-X13",
+      "ref": "lineage-24.0",
+      "class": "unit_changed_bears",
+      "reason": "Review queued. Binding ordinal appears in held.json.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 34,
+      "entry": "D9-X13",
+      "ref": "lineage-24.0",
+      "class": "unit_same",
+      "reason": "All located units in the changed enforcement files are byte-identical.",
+      "mark": "READ",
+      "fileChanged": true,
+      "mechanicalClass": "unit_same"
+    },
+    {
+      "row": 35,
+      "entry": "D9-X14",
+      "ref": "lineage-24.0",
+      "class": "not_applicable",
+      "reason": "The binding identifies no Android enforcement path for the abstract contract.",
+      "mark": "READ",
+      "fileChanged": false,
+      "mechanicalClass": "not_applicable"
+    },
+    {
+      "row": 36,
+      "entry": "D9-X15",
+      "ref": "lineage-24.0",
+      "class": "not_applicable",
+      "reason": "The binding identifies no Android enforcement path for the abstract contract.",
+      "mark": "READ",
+      "fileChanged": false,
+      "mechanicalClass": "not_applicable"
+    },
+    {
+      "row": 37,
+      "entry": "D9-X16",
+      "ref": "lineage-24.0",
+      "class": "not_applicable",
+      "reason": "The binding identifies no Android enforcement path for the abstract contract.",
+      "mark": "READ",
+      "fileChanged": false,
+      "mechanicalClass": "not_applicable"
+    },
+    {
+      "row": 38,
+      "entry": "D9-X17",
+      "ref": "lineage-24.0",
+      "class": "unit_changed_bears",
+      "reason": "Keystore operation creation reads additional key-entry metadata. The pinned call path leaves open whether that can change operation initialization outcomes.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 39,
+      "entry": "D9-X18",
+      "ref": "lineage-24.0",
+      "class": "unit_changed_bears",
+      "reason": "Keystore operation creation reads additional key-entry metadata. The pinned call path leaves open whether that can change operation initialization outcomes.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 40,
+      "entry": "D9-X19",
+      "ref": "lineage-24.0",
+      "class": "unit_changed_bears",
+      "reason": "Signing initialization and finalization changed along with the keystore operation path. Equivalence of permitted signing outcomes remains open.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 41,
+      "entry": "D9-X20",
+      "ref": "lineage-24.0",
+      "class": "not_applicable",
+      "reason": "The binding identifies no Android enforcement path for the abstract contract.",
+      "mark": "READ",
+      "fileChanged": false,
+      "mechanicalClass": "not_applicable"
+    },
+    {
+      "row": 42,
+      "entry": "D9-X21",
+      "ref": "lineage-24.0",
+      "class": "not_applicable",
+      "reason": "The binding identifies no Android enforcement path for the abstract contract.",
+      "mark": "READ",
+      "fileChanged": false,
+      "mechanicalClass": "not_applicable"
+    },
+    {
+      "row": 43,
+      "entry": "D9-X22",
+      "ref": "lineage-24.0",
+      "class": "unit_changed_bears",
+      "reason": "The published app-data rule changed its subject set. An unlink decision still depends on the actual directory and kernel filesystem.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 44,
+      "entry": "D9-X22",
+      "ref": "lineage-24.0",
+      "class": "unit_changed_bears",
+      "reason": "Deletion URI routing changed relative to Android 16. The fork also changed restricted-column handling in the shared query builder used by delete.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 45,
+      "entry": "D9-X23",
+      "ref": "lineage-24.0",
+      "class": "not_applicable",
+      "reason": "The binding identifies no Android enforcement path for the abstract contract.",
+      "mark": "READ",
+      "fileChanged": false,
+      "mechanicalClass": "not_applicable"
+    },
+    {
+      "row": 46,
+      "entry": "D9-X24",
+      "ref": "lineage-24.0",
+      "class": "unit_changed_bears",
+      "reason": "AppOps note and start evaluation changed. Attribution delivery outcomes need review through the separate permission-checker Binder service.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 47,
+      "entry": "D9-X24",
+      "ref": "lineage-24.0",
+      "class": "unit_changed_bears",
+      "reason": "AppOps changed caller and package verification and the path to the returned operation mode.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    },
+    {
+      "row": 48,
+      "entry": "D9-X25",
+      "ref": "lineage-24.0",
+      "class": "file_same",
+      "reason": "The cited signature verification file is byte-identical. The statement covers the predicate component of the proposed adapter.",
+      "mark": "READ",
+      "fileChanged": false,
+      "mechanicalClass": "file_same"
+    },
+    {
+      "row": 49,
+      "entry": "D9-X26",
+      "ref": "lineage-24.0",
+      "class": "not_applicable",
+      "reason": "The binding identifies no Android enforcement path for the abstract contract.",
+      "mark": "READ",
+      "fileChanged": false,
+      "mechanicalClass": "not_applicable"
+    },
+    {
+      "row": 50,
+      "entry": "D9-X26",
+      "ref": "lineage-24.0",
+      "class": "not_applicable",
+      "reason": "The binding identifies no Android enforcement path for the abstract contract.",
+      "mark": "READ",
+      "fileChanged": false,
+      "mechanicalClass": "not_applicable"
+    },
+    {
+      "row": 51,
+      "entry": "D9-X27",
+      "ref": "lineage-24.0",
+      "class": "unit_changed_bears",
+      "reason": "Review queued. Binding ordinal appears in held.json.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "unit_moved_or_gone"
+    },
+    {
+      "row": 52,
+      "entry": "D9-X27",
+      "ref": "lineage-24.0",
+      "class": "unit_changed_bears",
+      "reason": "Review queued. Binding ordinal appears in held.json.",
+      "mark": "INFERRED",
+      "fileChanged": true,
+      "mechanicalClass": "review"
+    }
+  ],
+  "totals": {
+    "android-17.0.0_r1": {
+      "classes": {
+        "unit_changed_bears": 32,
+        "unit_same": 7,
+        "unit_changed_no_bearing": 1,
+        "not_applicable": 11,
+        "file_same": 1
+      },
+      "fileChanged": 40,
+      "saved": 8,
+      "share": 0.2,
+      "bearing": 32,
+      "reviewQueue": 32
+    },
+    "lineage-24.0": {
+      "classes": {
+        "unit_changed_bears": 33,
+        "unit_same": 6,
+        "unit_changed_no_bearing": 1,
+        "not_applicable": 11,
+        "file_same": 1
+      },
+      "fileChanged": 40,
+      "saved": 7,
+      "share": 0.175,
+      "bearing": 33,
+      "reviewQueue": 33
+    }
+  },
+  "forkDifferentPathSubsetFromAndroid16": {
+    "classes": {
+      "unit_changed_bears": 11,
+      "unit_same": 2,
+      "unit_changed_no_bearing": 1
+    },
+    "fileChanged": 14,
+    "saved": 3,
+    "share": 0.21428571428571427,
+    "bearing": 11,
+    "reviewQueue": 11
+  },
+  "forkOnlyFromAndroid17": {
+    "rows": [
+      {
+        "row": 4,
+        "entry": "D9-X01",
+        "ref": "lineage-24.0",
+        "from": "android-17.0.0_r1",
+        "class": "unit_same",
+        "reason": "The units in the fork-different files are byte-identical to AOSP 17.",
+        "mark": "READ"
+      },
+      {
+        "row": 5,
+        "entry": "D9-X01",
+        "ref": "lineage-24.0",
+        "from": "android-17.0.0_r1",
+        "class": "unit_same",
+        "reason": "The units in the fork-different files are byte-identical to AOSP 17.",
+        "mark": "READ"
+      },
+      {
+        "row": 7,
+        "entry": "D9-X02",
+        "ref": "lineage-24.0",
+        "from": "android-17.0.0_r1",
+        "class": "unit_same",
+        "reason": "The units in the fork-different files are byte-identical to AOSP 17.",
+        "mark": "READ"
+      },
+      {
+        "row": 9,
+        "entry": "D9-X02",
+        "ref": "lineage-24.0",
+        "from": "android-17.0.0_r1",
+        "class": "unit_changed_bears",
+        "reason": "Fork-specific restricted-column handling changed in the shared MediaProvider query builder.",
+        "mark": "INFERRED"
+      },
+      {
+        "row": 10,
+        "entry": "D9-X02",
+        "ref": "lineage-24.0",
+        "from": "android-17.0.0_r1",
+        "class": "unit_same",
+        "reason": "The units in the fork-different files are byte-identical to AOSP 17.",
+        "mark": "READ"
+      },
+      {
+        "row": 15,
+        "entry": "D9-X04",
+        "ref": "lineage-24.0",
+        "from": "android-17.0.0_r1",
+        "class": "unit_changed_no_bearing",
+        "reason": "The profile API passes null for the fork-added device-policy restriction argument. The profile caller permission and ordinary path remain the same in this fork-only comparison.",
+        "mark": "INFERRED"
+      },
+      {
+        "row": 16,
+        "entry": "D9-X04",
+        "ref": "lineage-24.0",
+        "from": "android-17.0.0_r1",
+        "class": "unit_same",
+        "reason": "The units in the fork-different files are byte-identical to AOSP 17.",
+        "mark": "READ"
+      },
+      {
+        "row": 17,
+        "entry": "D9-X05",
+        "ref": "lineage-24.0",
+        "from": "android-17.0.0_r1",
+        "class": "unit_same",
+        "reason": "The units in the fork-different files are byte-identical to AOSP 17.",
+        "mark": "READ"
+      },
+      {
+        "row": 18,
+        "entry": "D9-X05",
+        "ref": "lineage-24.0",
+        "from": "android-17.0.0_r1",
+        "class": "unit_changed_bears",
+        "reason": "Review queued. Binding ordinal appears in held.json.",
+        "mark": "INFERRED"
+      },
+      {
+        "row": 19,
+        "entry": "D9-X06",
+        "ref": "lineage-24.0",
+        "from": "android-17.0.0_r1",
+        "class": "unit_same",
+        "reason": "The units in the fork-different files are byte-identical to AOSP 17.",
+        "mark": "READ"
+      },
+      {
+        "row": 22,
+        "entry": "D9-X07",
+        "ref": "lineage-24.0",
+        "from": "android-17.0.0_r1",
+        "class": "unit_same",
+        "reason": "The units in the fork-different files are byte-identical to AOSP 17.",
+        "mark": "READ"
+      },
+      {
+        "row": 25,
+        "entry": "D9-X07",
+        "ref": "lineage-24.0",
+        "from": "android-17.0.0_r1",
+        "class": "unit_same",
+        "reason": "The units in the fork-different files are byte-identical to AOSP 17.",
+        "mark": "READ"
+      },
+      {
+        "row": 44,
+        "entry": "D9-X22",
+        "ref": "lineage-24.0",
+        "from": "android-17.0.0_r1",
+        "class": "unit_changed_bears",
+        "reason": "Fork-specific restricted-column handling changed in the shared MediaProvider query builder.",
+        "mark": "INFERRED"
+      },
+      {
+        "row": 52,
+        "entry": "D9-X27",
+        "ref": "lineage-24.0",
+        "from": "android-17.0.0_r1",
+        "class": "unit_same",
+        "reason": "The units in the fork-different files are byte-identical to AOSP 17.",
+        "mark": "READ"
+      }
+    ],
+    "totals": {
+      "classes": {
+        "unit_same": 10,
+        "unit_changed_bears": 3,
+        "unit_changed_no_bearing": 1
+      },
+      "fileChanged": 14,
+      "saved": 11,
+      "share": 0.7857142857142857,
+      "bearing": 3,
+      "reviewQueue": 3
+    }
+  }
+}
