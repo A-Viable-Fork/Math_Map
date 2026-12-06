@@ -1,0 +1,10 @@
+[
+  {
+    "device": "dodge",
+    "field": "rollback_floor"
+  },
+  {
+    "device": "pista",
+    "field": "rollback_floor"
+  }
+]
