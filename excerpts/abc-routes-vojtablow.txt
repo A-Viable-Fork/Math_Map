@@ -1,0 +1,8 @@
+Excerpts, verbatim, from: Vojta’s conjecture on multiple blowups of P² and the abc conjecture (arxiv:1601.03825)
+URL: https://arxiv.org/pdf/1601.03825v1
+Fetched: 2026-12-09. SHA-256 of the PDF bytes as fetched: add31b8e050ad25745a21654db1f5cbb039092edb716a4bd05bc0cc2816aaaf3
+Only the windows below are kept. Each occurs in the PDF text extracted by pdftotext -layout, with whitespace normalized and PDF control characters dropped.
+
+Conjecture 5 (abc conjecture for number fields). Let k be a number field and let S be a finite set of places including all archimedean ones. For ǫ > 0, there exists a constant C such that for all x ∈ P1 (k) X (2) λ(1) (1) (1) v ((0), x) + λv ((1), x) + λv ((∞), x) ≥ (1 − ǫ)h(x) + C. v ∈S /
+
+obtaining the new exceptional divisor En . Further, let us assume that at least one blowup occurs at a point outside of Lf1 . Then Vojta’s conjecture for such an Xn with respect to the divisor f1 + L L f2 + L f3 + E ] f1 + · · · + En−1 + En implies the abc conjecture for subsets of the following special form: for a number field k, a finite set S of places, {(a, b, c) : a ∈ k, |a|′S = 1, b = 1 − a, c = 1}. An a satisfying |a|′S = 1 is called an S-unit. Since every algebraic number becomes an S-unit for a large enough S, Theorem 2 says that the abc conjecture is in a sense the “uniform limit” of Vojta’s conjecture on these surfaces as S is

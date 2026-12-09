@@ -6,10 +6,12 @@
 //   match), --kind Transformer, --text quotient (searches name, description, types and invariants),
 //   --stubs, --origin fill|clone|map|dangling, --limit N, --full. --landed queries the map as landed,
 //   without the fill layer. Exit 1 if the parse disagrees with the map's declared counts or a fill is bad.
-//   Exports parse() (overlaid), parseLanded(), isStub(), anchorable() and check().
+//   `--selftest` checks that an entry's domain is read from its id up to the hyphen (D10-X01 in D10, not D1).
+//   Exports parse() (overlaid), parseLanded(), isStub(), anchorable(), domainOf(), inDomain() and check().
 // Invariant: read-only over the corpus. Corrections live in mapfill/ and are applied in memory; every
 //   entry carries its origin (map, fill, clone:<home id>, clone-dangling) so nothing authored passes as landed.
 import { readFileSync, writeFileSync } from "node:fs";
+import { createHash } from "node:crypto";
 import { createRequire } from "node:module";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -41,6 +43,19 @@ export function parseLanded() {
   return { declared, vocab, entries };
 }
 
+// An entry's domain is its id up to the first hyphen: D1-001 is D1, D10-X01 is D10. Reading the first two
+// characters read D10 as D1.
+export const domainOf = (id) => String(id).split("-")[0];
+export const inDomain = (id, d) => domainOf(id) === d;
+export function selftestDomains(P = parse()) {
+  const F = [];
+  const cases = [["D1-001", "D1"], ["D9-X01", "D9"], ["D10-X01", "D10"], ["D10-X66", "D10"], ["D12-X01", "D12"]];
+  for (const [id, d] of cases) if (domainOf(id) !== d) F.push(`domainOf(${id}) is ${domainOf(id)}, not ${d}`);
+  if (inDomain("D10-X01", "D1")) F.push("D10-X01 counted in D1");
+  for (const e of P.entries) if (e.domain !== domainOf(e.id)) F.push(`${e.id} parsed into domain ${e.domain}`);
+  for (const e of P.entries.filter((x) => x.id.startsWith("D10-"))) if (e.domain !== "D10") F.push(`${e.id} is not in D10`);
+  return F;
+}
 export const isStub = (e) => e.unknown || (!e.input && !e.output && !e.preserved && !e.broken && e.description.replace(/\.$/, "").trim().toLowerCase() === e.name.trim().toLowerCase());
 export const anchorable = (e) => !e.unknown && !e.flag && !!e.input && !!e.output && !!(e.preserved || e.broken);
 // A pointer is text that names another entry instead of stating content: "See D6", "See Domain 6 home
@@ -134,10 +149,10 @@ export function parse() {
     if (e.flag && FIELDS.concat("description").every((k) => c.fields[k])) { e.flagResolved = e.flag; delete e.flag; }
   }
   const { ADDITIONS } = require("../mapfill/additions.js");
-  for (const a of ADDITIONS) out.push({ ...a, domain: a.id.slice(0, 2), heading: a.name, status: "Added / receipted (mapfill/additions.js)", iso: "", origin: "added", reading: null, unknown: false, ptr: {} });
+  for (const a of ADDITIONS) out.push({ ...a, domain: domainOf(a.id), heading: a.name, status: "Added / receipted (mapfill/additions.js)", iso: "", origin: "added", reading: null, unknown: false, ptr: {} });
   // Generated entries: a graded generation round's design contracts, at their own tier (mapfill/generated.js).
   const { ROUNDS, GENERATED } = require("../mapfill/generated.js");
-  for (const g of GENERATED) out.push({ ...g, domain: g.id.slice(0, 2), heading: g.name, status: `Generated / graded (mapfill/generated.js, round ${g.round})`, iso: "", origin: "generated", reading: null, unknown: false, ptr: {} });
+  for (const g of GENERATED) out.push({ ...g, ...("statement" in g ? { knownStatus: g.status } : {}), domain: domainOf(g.id), heading: g.name, status: `Generated / graded (mapfill/generated.js, round ${g.round})`, iso: "", origin: "generated", reading: null, unknown: false, ptr: {} });
   const { CONDITIONS } = require("../mapfill/conditions.js");
   const outById2 = Object.fromEntries(out.map((e) => [e.id, e]));
   for (const c of CONDITIONS) { const e = outById2[c.id]; if (e) { e.conditions = c.conditions; e.counterexamples = c.counterexamples || []; e.conditionReceipts = c.receipts; } }
@@ -153,6 +168,39 @@ export function parse() {
   const { DOMAINS, TAGS } = require("../mapfill/domains.js");
   const domains = { ...P.declared, ...Object.fromEntries(DOMAINS.map((d) => [d.id, { name: d.name, added: true }])) };
   return { ...P, domains, addedDomains: DOMAINS, addedTags: TAGS, rounds: ROUNDS, generated: GENERATED, entries: out, fills: FILLS, flags: FLAGS, additions: ADDITIONS, conditions: CONDITIONS, corrections: CORRECTIONS, vocabulary: V, formal: { mathlib: MATHLIB, links: FORMAL }, landed };
+}
+
+// Entries that carry a statement (D10, mapfill/d10-abc.js): known status, obstacle, relations, sources, receipts,
+// conflicts, and the provenance of a merged entry.
+const receiptIn = (r) => { if (!/^(excerpts|source)\//.test(r.file)) return `receipt must point into excerpts/ or source/`; let t = ""; try { t = readFileSync(join(ROOT, r.file), "utf8"); } catch { return `missing receipt file ${r.file}`; } const n = (x) => x.replace(/\s+/g, " "); return n(t).includes(n(r.quote)) ? null : `receipt quote not in ${r.file}: "${r.quote.slice(0, 50)}"`; };
+function checkStatement(g, P) {
+  const D = require("../mapfill/d10-abc.js"), F = [];
+  const ids = new Set(P.generated.map((x) => x.id)), rounds = new Set(P.rounds.map((r) => r.id));
+  for (const k of ["statement", "hypotheses", "status"]) if (!g[k] || !String(g[k]).trim()) F.push(`lacks ${k}`);
+  if (!(g.status in D.STATUS)) F.push(`status ${g.status} is not one of ${Object.keys(D.STATUS).join(", ")} (mapfill/d10-abc.js)`);
+  if (D.BLOCKING.includes(g.status) && !g.obstacle) F.push(`a ${g.status} entry names what blocks it (obstacle)`);
+  for (const l of g.relations || []) {
+    if (!D.RELATIONS.includes(l.kind)) F.push(`relation ${l.kind} is not a relation kind`);
+    if (!ids.has(l.to)) F.push(`relation to ${l.to}, no such entry`);
+    if (l.to === g.id) F.push(`relation to itself`);
+  }
+  if (!(g.sources || []).length && !g.unsourced) F.push(`needs sources, or unsourced with the reason`);
+  for (const s of g.sources || []) {
+    if (!/^(doi|arxiv|url|mathlib|recalled):\S+$/.test(s.ref || "")) F.push(`source ref ${s.ref} malformed`);
+    if (!D.CHECKS.includes(s.check)) F.push(`source check ${s.check} is not one of ${D.CHECKS.join(", ")}`);
+    if (!s.cite || !s.at) F.push(`source ${s.ref} needs cite and at`);
+    if ((s.check === "recalled") !== s.ref.startsWith("recalled:")) F.push(`source ${s.ref}: a recalled source, and only one, has a recalled: ref`);
+  }
+  for (const r of g.receipts || []) {
+    if (!D.RECEIPT_FIELDS.includes(r.field)) F.push(`receipt field ${r.field} unknown`);
+    if (!["field", "part"].includes(r.states)) F.push(`receipt states must be field or part`);
+    if (r.against && r.states !== "part") F.push(`a receipt written against the reading not kept states part`);
+    if (r.round && !rounds.has(r.round)) F.push(`receipt names unknown round ${r.round}`);
+    const m = receiptIn(r); if (m) F.push(m);
+  }
+  for (const c of g.conflicts || []) { if (!D.RECEIPT_FIELDS.includes(c.field)) F.push(`conflict on unknown field ${c.field}`); if (!c.note) F.push(`conflict on ${c.field} needs a note`); }
+  for (const [r, id] of Object.entries(g.from || {})) if (!rounds.has(r) || !/^D10-X\d{2}$/.test(id)) F.push(`from names ${r} ${id}`);
+  return F;
 }
 
 export function check(P = parse()) {
@@ -205,9 +253,9 @@ export function check(P = parse()) {
     const at = `generated ${g.id}`;
     if (!/^D\d+-X\d{2}$/.test(g.id)) F.push(`${at}: id must be D<n>-X<nn>`);
     if (gids.has(g.id) || P.landed.some((e) => e.id === g.id) || P.additions.some((a) => a.id === g.id)) F.push(`${at}: id is not unique`); gids.add(g.id);
-    if (!P.domains[g.id.slice(0, 2)]?.added) F.push(`${at}: must belong to an added domain`);
+    if (!P.domains[domainOf(g.id)]?.added) F.push(`${at}: must belong to an added domain`);
     for (const k of ["name", "kind", "description", ...FIELDS]) if (!g[k] || !String(g[k]).trim()) F.push(`${at}: lacks ${k}`);
-    const ok = new Set([...P.vocab, ...P.addedTags.filter((t) => t.domain === g.id.slice(0, 2)).map((t) => t.tag)]);
+    const ok = new Set([...P.vocab, ...P.addedTags.filter((t) => t.domain === domainOf(g.id)).map((t) => t.tag)]);
     if (!(g.tags || []).length) F.push(`${at}: needs tags`);
     for (const t of g.tags || []) if (!ok.has(t)) F.push(`${at}: tag ${t} is in neither the map's vocabulary nor its domain's tags`);
     const r = rounds[g.round];
@@ -217,7 +265,14 @@ export function check(P = parse()) {
     for (const f of ["preserved", "broken", "output"]) for (const v of inv[f] || []) if (!vocIds.has(v)) F.push(`${at}: ${f} names unknown invariant ${v}`);
     for (const v of inv.preserved || []) if ((inv.broken || []).includes(v)) F.push(`${at}: ${v} is both preserved and broken`);
     for (const k of [...(g.actsOn?.input || []), ...(g.actsOn?.output || [])]) if (!(k in P.vocabulary.CARRIERS)) F.push(`${at}: unknown carrier ${k}`);
+    if ("statement" in g) F.push(...checkStatement(g, P).map((m) => `${at}: ${m}`));
   }
+  // A round whose candidate is a file in its directory is pinned by that file's hash.
+  for (const r of P.rounds.filter((x) => /\.(json|js)$/.test(x.file))) {
+    let t = null; try { t = readFileSync(join(ROOT, r.dir, r.file)); } catch { F.push(`round ${r.id}: missing candidate file ${r.file}`); continue; }
+    if (createHash("sha256").update(t).digest("hex") !== r.sha256) F.push(`round ${r.id}: ${r.file} no longer hashes to the recorded sha256`);
+  }
+  for (const r of P.rounds) for (const x of [...(r.sources || []), ...(r.mergedInto ? [r.mergedInto] : [])]) if (!rounds[x]) F.push(`round ${r.id}: names unknown round ${x}`);
   if (P.vocab.length < 20) F.push(`the controlled vocabulary parsed to only ${P.vocab.length} tags`);
   for (const e of P.landed) if (!e.name || !e.kind) F.push(`${e.id}: missing name or operation kind`);
   const landedById = Object.fromEntries(P.landed.map((e) => [e.id, e]));
@@ -429,6 +484,12 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const F = check(P);
   if (F.length) { for (const f of F) console.log("FAIL", f); console.log(`mathmap: ${F.length} failure(s)`); process.exit(1); }
   const a = process.argv.slice(2);
+  if (a.includes("--selftest")) {
+    const T = selftestDomains(P);
+    if (T.length) { for (const f of T) console.log("FAIL", f); process.exit(1); }
+    console.log("mathmap selftest: PASS (domain read from the id prefix up to the hyphen)");
+    process.exit(0);
+  }
   const all = (k) => a.flatMap((x, i) => (x === k ? [a[i + 1]] : []));
   const one = (k) => all(k)[0];
   const query = ["--id", "--domain", "--facet", "--tag", "--kind", "--text", "--stubs", "--origin"].some((k) => a.includes(k));

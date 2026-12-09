@@ -1,0 +1,26 @@
+Excerpts, verbatim, from: A more general ABC conjecture (arxiv:math/9806171)
+URL: https://arxiv.org/pdf/math/9806171v1
+Fetched: 2026-12-09. SHA-256 of the PDF bytes as fetched: 00213c6a22b4232ce58bc739557584bfba855a90996087aed15fa5307e3b46d9
+Only the windows below are kept. Each occurs in the PDF text extracted by pdftotext -layout, with whitespace normalized and PDF control characters dropped.
+
+For S = Mk , we define deg D = degMk D . If f ∈ k× , then the Artin-Whaples product formula implies that deg(f ) = 0 . Thus the degree deg L of a line sheaf L on Mk is well defined, via the corresponding divisor class.
+
+on P2 , which in fact lies on the line x0 + x1 + x2 = 0 . The height of this point is hO(1),Q (P ) = h(P ) = log max{|a|, |b|, |c|} (since (a, b, c) = 1 ). The relative primeness
+
+[E : k] Let S be a finite set of places of Mk containing the archimedean places, and let T = {w ∈ ME w | v for some v ∈ S } . Then we may split hO(D),k (P ) into two terms: hO(D),k (P ) = mk,S (D, P ) + Nk,S (D, P ) ,
+
+(1) 1 X Nk,S (D, P ) = min{1, nv } · µ(K(v)) [k(P ) : k] w∈Mk(P ) w∤S for effective Cartier divisors D on X (i.e., Cartier divisors such that Dna is effective) and for points P ∈ X(k̄) \ Supp D . The truncated counting function is not necessarily additive or functorial in D .
+
+For P ∈ X(k̄) , we define dk (P ) = dk (k(P )) and dk,S (P ) = dk,S (k(P )) . Let X be a smooth variety. A normal crossings divisor on X is a divisor that, for
+
+6 PAUL VOJTA Conjecture 2.1. Let X be a smooth complete variety over k , let D be a normal crossings divisor on X , let K denote the canonical line sheaf on X , let A be a big line sheaf on X , let r ∈ Z>0 , and let ǫ > 0 . Then there exists a proper Zariski-closed subset Z = Z(k, S, X, D, A , r, ǫ) $ X such that (2.1.1) hK (P ) + m(D, P ) ≤ dk (P ) + ǫ hA (P ) + O(1) for all P ∈ X(k̄) \ Z with [k(P ) : k] ≤ r .
+
+become apparent that the inequality may be true without this factor.) Since hO(D) (P ) = m(D, P ) + N (D, P ) + O(1) , (2.1.1) is equivalent to (2.2) N (D, P ) + dk (P ) ≥ hK (D) (P ) − ǫ hA (P ) − O(1) .
+
+Conjecture 2.3. Conjecture 2.1 holds with (2.1.1) replaced by (2.3.1) N (1) (D, P ) + dk (P ) ≥ hK (D) (P ) − ǫ hA (P ) − O(1) . We always have N (1) (D, P ) ≤ N (D, P ) , so Conjecture 2.3 is obviously stronger
+
+d(P ) = 0 for all P . Thus, it follows that the abc conjecture coincides with the special case of Conjec- ture 2.3 when k = Q , S = {∞} , X = P1 , D consists of three distinct points, and r = 1 . Conjecture 2.3 can therefore be viewed as doing for the abc conjecture what
+
+or (with a different ǫ ) (2.5) (1 − ǫ)h(P ) ≤ N (1) (D, P ) + Oǫ (1) for all P ∈ P2 (Q) lying on the line x0 + x1 + x2 = 0 . Let X be this line. Its canonical line sheaf is K ∼ = O(−2) , and D X consists of three distinct points, so K (D) ∼ = O(1) ; hence h(P ) = hK (D) (P ) + O(1) . Also let A = O(1) ; then (2.5) becomes N (1) (D, P ) ≥ hK (D) (P ) − ǫ hA (P ) − Oǫ (1) , which coincides with (2.3.1) since we are dealing with rational points and therefore d(P ) = 0 for all P .
+
+Theorem 3.1. Conjecture 2.1 implies Conjecture 2.3. The general strategy of the proof is to start with the data X , D , etc. for which one wants to derive (2.3.1), determine a large integer e depending on these data, and construct a cover X ′ of X , ramified to order ≥ e everywhere above D and unramified elsewhere. Then a point P ∈ X(k̄) of bounded degree will lift to a point P ′ ∈ X ′ (k̄) of bounded (but larger) degree, and the ramification of k(P ′ ) over k(P ) will occur only

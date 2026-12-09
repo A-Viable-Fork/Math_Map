@@ -1,0 +1,6 @@
+Excerpts, verbatim, from: Wikipedia, Siegel zero (page source, revision 1289705027 of 2025-05-10; CC BY-SA)
+URL: https://en.wikipedia.org/w/index.php?action=raw&oldid=1289705027
+Fetched: 2026-12-09. SHA-256 of the page source as fetched: c30fddaa08e7300d143269387c544259214b96b3129c32b4791a79fbda9ad661
+Only the windows below are kept; each was checked to occur verbatim in the page source.
+
+Using this, Granville and Stark showed that a certain uniform formulation of the [[abc conjecture]] for number fields implies "no Siegel zeros" for negative discriminants.

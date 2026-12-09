@@ -1,0 +1,12 @@
+Excerpts, verbatim, from: Wikipedia, Szpiro's conjecture (page source, revision 1228062331 of 2024-06-09; CC BY-SA)
+URL: https://en.wikipedia.org/w/index.php?action=raw&oldid=1228062331
+Fetched: 2026-12-09. SHA-256 of the page source as fetched: 53e5b8abddf91c23dfae1338573b0db1a8b9a50860e08467eece49d35eaf7fe2
+Only the windows below are kept; each was checked to occur verbatim in the page source.
+
+The conjecture states that: given &epsilon; &gt; 0, there exists a constant ''C''(&epsilon;) such that for any elliptic curve ''E'' defined over '''Q''' with minimal discriminant &Delta; and conductor ''f'',
+
+<math> \vert\Delta\vert \leq C(\varepsilon ) \cdot f^{6+\varepsilon }. </math>
+
+In a slightly modified form, it is equivalent to the well-known [[abc conjecture|''abc'' conjecture]].
+
+<math> \max\{\vert c_4\vert^3,\vert c_6\vert^2\} \leq C(\varepsilon )\cdot f^{6+\varepsilon }. </math>

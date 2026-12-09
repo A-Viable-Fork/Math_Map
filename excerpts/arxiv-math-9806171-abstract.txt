@@ -1,0 +1,12 @@
+Excerpts, verbatim, from: arXiv:math/9806171 abstract page: Paul Vojta, A more general abc conjecture (1998)
+URL: https://export.arxiv.org/abs/math/9806171
+Fetched: 2026-12-09. SHA-256 of the page source as fetched: 47dc5520a2136b00b27a35d0c18a7cb74605643b4308eafbc3f7031ed5c2c4dc
+Only the windows below are kept; each was checked to occur verbatim in the page source.
+
+This note formulates a conjecture generalizing both the abc conjecture of Masser-Oesterlé and the author&#39;s diophantine conjecture for algebraic points of bounded degree.
+
+It also shows that the new conjecture is implied by the earlier conjecture.
+
+in this case it corresponds to a Second Main Theorem in Nevanlinna theory with truncated counting functions.
+
+The original abc conjecture of Masser and Oesterlé corresponds to the Second Main Theorem with truncated counting functions on P^1 for the divisor [0]+[1]+[\infty].

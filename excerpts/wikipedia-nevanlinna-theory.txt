@@ -1,0 +1,6 @@
+Excerpts, verbatim, from: Wikipedia, Nevanlinna theory (page source, revision 1282087870 of 2025-03-24; CC BY-SA)
+URL: https://en.wikipedia.org/w/index.php?action=raw&oldid=1282087870
+Fetched: 2026-12-09. SHA-256 of the page source as fetched: ef177dea7e0d993f4f0aaced7b7002a9b8c468204b5617cd3ae241de86bd2a94
+Only the windows below are kept; each was checked to occur verbatim in the page source.
+
+based on a deep analogy with number theory discovered by Charles Osgood and [[Paul Vojta]]. According to this analogy, 2 is the exponent in the [[Thue–Siegel–Roth theorem]].

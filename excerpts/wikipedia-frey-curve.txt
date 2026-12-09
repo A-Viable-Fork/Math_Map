@@ -1,0 +1,8 @@
+Excerpts, verbatim, from: Wikipedia, Frey curve (page source, revision 1285061625 of 2025-04-11; CC BY-SA)
+URL: https://en.wikipedia.org/w/index.php?action=raw&oldid=1285061625
+Fetched: 2026-12-09. SHA-256 of the page source as fetched: a4a3cf727c69d898bf7012904957159ed48c7532ccfafce258d1d64ed043d42d
+Only the windows below are kept; each was checked to occur verbatim in the page source.
+
+<math display="block"> y^2 = x(x - \alpha)(x + \beta)</math>
+
+associated with an ABC triple <math> \alpha+\beta=\gamma </math>.

@@ -1,0 +1,6 @@
+Excerpts, verbatim, from: An explicit André-Oort type result for P¹(C) × G_m(C) based on logarithmic forms (arxiv:1403.2949)
+URL: https://arxiv.org/pdf/1403.2949v1
+Fetched: 2026-12-09. SHA-256 of the PDF bytes as fetched: cf6e86dea18a3dd27f568bff61756f4db20b936f36756c802fd5df4fe5b6030b
+Only the windows below are kept. Each occurs in the PDF text extracted by pdftotext -layout, with whitespace normalized and PDF control characters dropped.
+
+Theorem 2.1 (Baker, Wüstholz). Let α1 , . . . , αn ∈ C\{0, 1} be algebraic numbers, with fixed determinations of logarithms log α1 , . . . , log αn . The degree of the field extension Q(α1 , . . . , αn )/Q is denoted by d. Let L(z1 , . . . , zn ) = b1 z1 + · · · + bn zn be a linear form, where b1 , . . . , bn are integers such that at least one bi is nonzero. We use the notation h′ (αi ) = max(h(αi ), d1 | log αi |, d1 ) (which depends on the choice of log αi ) and h′ (L) = max(h(L), d1 ), where h(L) is the absolute logarithmic Weil n−1 height of (b1 : . . . : bn ) in PQ . If Λ = L(log α1 , . . . , log αn ) 6= 0, then log |Λ| > −C(n, d)h′ (α1 ) · · · h′ (αn )h′ (L), where C(n, d) = 18(n + 1)!nn+1 (32d)n+2 log(2nd).

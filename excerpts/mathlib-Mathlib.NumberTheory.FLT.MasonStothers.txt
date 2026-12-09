@@ -1,0 +1,13 @@
+Excerpts, verbatim, from: Mathlib, Mathlib/NumberTheory/FLT/MasonStothers.lean
+URL: https://github.com/leanprover-community/mathlib4/blob/380f2aafb622cb2c1c93dac545b6389083c68c51/Mathlib/NumberTheory/FLT/MasonStothers.lean
+Commit: 380f2aafb622cb2c1c93dac545b6389083c68c51. SHA-256 of the file at that commit: 970e75851b17dad444c49c817005bc1139fb2b8b8a1780863ab5f36d729a4d90
+Only the declaration statements below are kept (proofs omitted); each was checked to occur verbatim in the file. Mathlib is licensed under Apache 2.0.
+
+-- Polynomial.abc (line 55)
+protected theorem Polynomial.abc
+    {a b c : k[X]} (ha : a ≠ 0) (hb : b ≠ 0) (hc : c ≠ 0)
+    (hab : IsCoprime a b) (hsum : a + b + c = 0) :
+    (natDegree a + 1 ≤ (radical (a * b * c)).natDegree ∧
+      natDegree b + 1 ≤ (radical (a * b * c)).natDegree ∧
+      natDegree c + 1 ≤ (radical (a * b * c)).natDegree) ∨
+      derivative a = 0 ∧ derivative b = 0 ∧ derivative c = 0

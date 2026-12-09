@@ -1,0 +1,6 @@
+Excerpts, verbatim, from: Inter-universal Teichmüller Theory III: Canonical Splittings of the Log-Theta-Lattice (doi:10.4171/prims/57-1-3)
+URL: https://www.kurims.kyoto-u.ac.jp/~motizuki/Inter-universal%20Teichmuller%20Theory%20III.pdf
+Fetched: 2026-12-09. SHA-256 of the PDF bytes as fetched: 9a7ee3c77b1c7717210c0613eb39b6844649d0040dc3d9e1be7d544f8f91a0b9
+Only the windows below are kept. Each occurs in the PDF text extracted by pdftotext -layout, with whitespace normalized and PDF control characters dropped.
+
+Corollary 3.12. (Log-volume Estimates for Θ-Pilot Objects) Suppose that we are in the situation of Theorem 3.11. Write − |log(Θ)| ∈ R {+∞} for the procession-normalized mono-analytic log-volume [i.e., where the av-

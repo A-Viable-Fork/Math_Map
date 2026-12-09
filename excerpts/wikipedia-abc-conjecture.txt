@@ -1,0 +1,50 @@
+Excerpts, verbatim, from: Wikipedia, abc conjecture (page source, revision 1293185350 of 2025-05-31; CC BY-SA)
+URL: https://en.wikipedia.org/w/index.php?action=raw&oldid=1293185350
+Fetched: 2026-12-09. SHA-256 of the page source as fetched: 8817c606ae90fe5a65ab47fbac39e8aab181162e280a4a583fd4ee4f1f7edba0
+Only the windows below are kept; each was checked to occur verbatim in the page source.
+
+The ''abc'' conjecture was shown to be equivalent to the modified Szpiro's conjecture.
+
+Various attempts to prove the ''abc'' conjecture have been made, but none have gained broad acceptance.
+
+[[Shinichi Mochizuki]] claimed to have a proof in 2012, but the conjecture is still regarded as unproven by the mainstream mathematical community.
+
+For every positive [[real number]] ''ε'', there exist only finitely many triples (''a'', ''b'', ''c'') of coprime positive integers, with ''a'' + ''b'' = ''c'', such that
+
+<math>c > \operatorname{rad}(abc)^{1+\varepsilon}.</math>
+
+* The [[Faltings's theorem|Mordell conjecture]] (already proven in general by [[Gerd Faltings]]).
+
+* [[Roth's theorem]] on [[Diophantine approximation]] of [[algebraic number]]s.
+
+* As equivalent, [[Vojta's conjecture]] in dimension 1.
+
+has no [[Siegel zero]], given a uniform version of the ''abc'' conjecture in [[number field]]s, not just the ''abc'' conjecture as formulated above for rational integers.
+
+* As equivalent, the modified [[Szpiro conjecture]], which would yield a bound of rad(''abc'')<sup>1.2+''ε''</sup>.
+
+<math>c < \exp{ \left(K_1 \operatorname{rad}(abc)^{15}\right) } </math> {{harv|Stewart|Tijdeman|1986}},
+
+<math>c < \exp{ \left(K_2 \operatorname{rad}(abc)^{\frac{2}{3} + \varepsilon}\right) } </math> {{harv|Stewart|Yu|1991}}, and
+
+<math>c < \exp{ \left(K_3 \operatorname{rad}(abc)^{\frac{1}{3}}\left(\log(\operatorname{rad}(abc)\right)^3\right) } </math> {{harv|Stewart|Yu|2001}}.
+
+In these bounds, ''K''<sub>1</sub> and ''K''<sub>3</sub> are [[Constant (mathematics)|constants]] that do not depend on ''a'', ''b'', or ''c'', and ''K''<sub>2</sub> is a constant that depends on ''ε'' (in an [[effectively computable]] way) but not on ''a'', ''b'', or ''c''.
+
+showed that there are infinitely many triples (''a'', ''b'', ''c'') of coprime integers with ''a'' + ''b'' = ''c'' and
+
+<math>c > \operatorname{rad}(abc) \exp{ \left(k \sqrt{\log c}/\log\log c \right) } </math>
+
+The ''abc'' conjecture is an integer analogue of the [[Mason–Stothers theorem]] for polynomials.
+
+[[Lucien Szpiro]] proposed a solution in 2007, but it was found to be incorrect shortly afterwards.
+
+Since August 2012, [[Shinichi Mochizuki]] has claimed a proof of Szpiro's conjecture and therefore the ''abc'' conjecture.
+
+The conjecture that 2 is such an upper bound suffices for a very short proof of Fermat's Last Theorem for <math>n \ge 6</math>.
+
+Mochizuki claimed that they misunderstood vital aspects of the theory and made invalid simplifications.
+
+* An effective version of [[Siegel's theorem on integral points|Siegel's theorem about integral points on algebraic curves]].
+
+{{Harvtxt|Robert|Stewart|Tenenbaum|2014}} proposed a more precise inequality based on {{Harvtxt|Robert|Tenenbaum|2013}}.

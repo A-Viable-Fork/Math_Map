@@ -23,7 +23,7 @@ import { fileURLToPath } from "node:url";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const require = createRequire(import.meta.url);
 const { MATHLIB, FORMAL } = require("../mapfill/formal.js");
-const FIELDS = ["description", "input", "output", "preserved", "broken"];
+const FIELDS = ["description", "input", "output", "preserved", "broken", "statement"];
 export const MATCHES = {
   exact: "Mathlib states the entry's claim as written.",
   general: "Mathlib states a more general result that implies the claim.",

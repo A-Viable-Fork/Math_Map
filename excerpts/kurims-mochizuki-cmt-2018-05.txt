@@ -1,0 +1,10 @@
+Excerpts, verbatim as extracted, from: Shinichi Mochizuki, Comments on the manuscript by Scholze-Stix concerning Inter-Universal Teichmüller Theory (IUTch) (July 2018)
+URL: https://www.kurims.kyoto-u.ac.jp/~motizuki/Cmt2018-05.pdf
+Fetched: 2026-12-09. SHA-256 of the PDF as fetched: d71c38308322bdb403b11c6f450f8f67797600c5c9ac7c28505c8d1c43c1f53b
+Text extracted with pdftotext (poppler), which keeps ligatures ("ﬀ", "ﬁ"). Whitespace in each window is collapsed to single spaces. Only the windows below are kept; each was checked to occur in the extracted text.
+
+the argument discussed in §2.2 is a radically diﬀerent argument from the argument that is actually given in the proof of [IUTchIII], Corollary 3.12.
+
+the ring structures on either side of the Θ-link are distinguished
+
+a fundamentally qualitatively diﬀerent phenomenon from the phenomenon of a gap, or ﬂaw, in the logical structure of the argument.

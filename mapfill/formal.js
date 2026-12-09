@@ -1,7 +1,8 @@
 // Role: the formal layer's data. Links from map entries to Mathlib declarations at one pinned commit.
 // Contract: exports MATHLIB = { commit }, FORMAL = [{ entry, field, decl, file, match, note }] and LANDED (the
 //   landed review's links, a part of FORMAL listed apart so its report can count them). field is
-//   the entry field the declaration bears on (description, input, output, preserved, broken); decl is the
+//   the entry field the declaration bears on (description, input, output, preserved, broken; statement for D10's
+//   statement-bearing entries); decl is the
 //   full Lean name; file is its path in mathlib4; match grades how the statement bears on the claim
 //   (exact, general, special, related, ingredient, conflicts; see scripts/formal.mjs). Optional: whole
 //   (an exact link that states the whole field, not one claim in it), invariant (the named invariant, in
@@ -507,5 +508,9 @@ const LANDED = [
   K("D2-192", "preserved", "PrimeSpectrum.zeroLocus_radical", "Mathlib/RingTheory/Spectrum/Prime/Basic.lean", "exact", "The zero locus of rad(I) in the prime spectrum is that of I."),
   K("D2-194", "description", "CategoryTheory.ComposableArrows.Exact", "Mathlib/Algebra/Homology/ExactSequence.lean", "general", "A sequence of composable arrows is exact when it is a complex and each two consecutive arrows form an exact short complex, in a category with zero morphisms."),
 ];
+
+// D10, routes to the abc conjecture: both abc rounds' links, renumbered and merged by round ABC-MERGE-001
+// (mapfill/d10-abc.js, generation/2026-12-09-abc-merge). Each keeps the round it came from.
+for (const k of require("./d10-abc.js").LINKS) FORMAL.push(K(k.entry, k.field, k.decl, k.file, k.match, `${k.note} (round ${k.round})`, k.whole ? { whole: true } : {}));
 
 module.exports = { MATHLIB, FORMAL: [...FORMAL, ...LANDED], LANDED };
