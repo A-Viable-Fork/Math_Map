@@ -28,6 +28,7 @@ const sha = (t) => createHash("sha256").update(t).digest("hex");
 // authored (a fill, unreviewed), generated (a graded generation round's design contract, unreviewed field by
 // field). Links to Mathlib (mapfill/formal.js) are a separate axis, reported per claim.
 const FIELDS6 = ["name", "description", "input", "output", "preserved", "broken"];
+const ROUTE_FIELDS = ["statement", "hypotheses", "status"];
 const worst = (g) => { const vs = FIELDS6.map((f) => g.fields[f].verdict); return vs.includes("wrong") ? "wrong" : vs.includes("imprecise") ? "imprecise" : vs.every((v) => v === "confirmed") ? "confirmed" : "partly unsupported"; };
 
 // The landed ISO / DEP / CS field, three parts: an isomorphism cluster (with a note), a departure note, and a clone
@@ -90,7 +91,13 @@ export function build() {
     if (e.unknown) o.unknown = true;
     if (e.flag) o.flag = { kind: e.flag.kind, evidence: e.flag.evidence };
     if (e.pointer) o.landedAs = e.pointer;
-    if (e.receipts) o.receipts = e.receipts.map((r) => ({ file: r.file, quote: r.quote }));
+    if (e.receipts) o.receipts = e.receipts.map((r) => ({ ...(r.field ? { field: r.field, states: r.states, round: r.round, ...(r.source ? { source: r.source, locator: r.locator } : {}), ...(r.against ? { against: r.against } : {}) } : {}), file: r.file, quote: r.quote }));
+    // A statement-bearing generated entry (D10, mapfill/d10-abc.js): its statement, hypotheses, known status,
+    // relations, sources and obstacle, the merge's provenance, and evidence for the three claim fields.
+    if (e.origin === "generated" && "statement" in e) o.route = { status: e.knownStatus, statement: e.statement, hypotheses: e.hypotheses, relations: e.relations, sources: e.sources,
+      ...(e.unsourced ? { unsourced: e.unsourced } : {}), ...(e.obstacle ? { obstacle: e.obstacle } : {}), round: e.round, from: e.from, kept: e.kept, basis: e.basis, fieldFrom: e.fieldFrom,
+      ...(e.otherReading ? { otherReading: e.otherReading } : {}), ...(e.conflicts ? { conflicts: e.conflicts } : {}), ...(e.relationText ? { relationText: e.relationText } : {}),
+      evidence: Object.fromEntries(ROUTE_FIELDS.map((f) => [f, E.field(e, f).level])) };
     if (e.invariants) o.invariants = e.invariants;
     if (e.actsOn) o.actsOn = e.actsOn;
     if (e.facets?.length > 1) o.facets = e.facets;
@@ -119,11 +126,12 @@ export function build() {
     targeted: TARGETED, fillReview: require("../audit/fill-review-0_1.js").REVIEW, landedReview: require("../audit/landed-review-0_1.js").REVIEW };
   const files = {};
   const map = { about: "A typed map of mathematical transformations: input, output, preserved and broken invariants, functional tags. Landed entries, an authored fill layer, and receipted additions; every entry states its origin.",
-    builtFrom: { commit }, domains: P.domains, vocabulary: P.vocab, invariants: { carriers: P.vocabulary.CARRIERS, terms: P.vocabulary.INVARIANTS, relations: P.vocabulary.RELATIONS, receiptedLinks: P.vocabulary.LINKS.filter((l) => l.receipts) },
-    origins: { map: "as landed", fill: "authored from standard mathematics, not reviewed against sources", "clone:<id>": "a pointer resolved to its home entry", added: "an entry the map lacked, each claim receipted by a verbatim quote (receipts)" },
+    builtFrom: { commit }, domains: P.domains, vocabulary: P.vocab, domainTags: P.addedTags, invariants: { carriers: P.vocabulary.CARRIERS, terms: P.vocabulary.INVARIANTS, relations: P.vocabulary.RELATIONS, receiptedLinks: P.vocabulary.LINKS.filter((l) => l.receipts) },
+    origins: { map: "as landed", fill: "authored from standard mathematics, not reviewed against sources", "clone:<id>": "a pointer resolved to its home entry", added: "an entry the map lacked, each claim receipted by a verbatim quote (receipts)", generated: "an entry from a graded generation round, its claims unchecked unless a round receipt states the whole field (route, for D10)" },
     counts: { entries: entries.length, anchorable: entries.filter((e) => e.anchorable).length, byOrigin: entries.reduce((a, e) => { const k = e.origin.startsWith("clone:") ? "clone" : e.origin; a[k] = (a[k] || 0) + 1; return a; }, {}),
       byTier: entries.reduce((a, e) => { a[e.tier] = (a[e.tier] || 0) + 1; return a; }, {}), withConditions: entries.filter((e) => e.conditions).length, corrected: entries.filter((e) => e.corrected).length,
       fieldEvidence: Object.fromEntries(LEVELS.map((l) => [l, entries.reduce((n, e) => n + FIELDS6.filter((f) => e.evidence[f] === l).length, 0)])),
+      routeFieldEvidence: Object.fromEntries(LEVELS.map((l) => [l, entries.reduce((n, e) => n + (e.route ? ROUTE_FIELDS.filter((f) => e.route.evidence[f] === l).length : 0), 0)])),
       lean: { toolchain: LA?.toolchain, claims: LC.length, entries: new Set(LC.map((c) => c.entry)).size, definitions: LD.length,
         proved: LC.filter((c) => LA?.decls?.[c.decl]?.status === "proved").length, stated: LC.filter((c) => LA?.decls?.[c.decl]?.status === "stated").length },
       claimEvidence: Object.fromEntries(LEVELS.map((l) => [l, entries.reduce((n, e) => n + (e.claims || []).filter((c) => c.level === l).length, 0)])),
@@ -154,7 +162,20 @@ export function build() {
       for (const k of e.hypothesisCounterexamples || []) L.push(`- without ${k.drops}: ${k.witness}`);
       if (e.relation) L.push(`- relation (landed, unchecked): ${[e.relation.cluster && `cluster ${e.relation.cluster}${e.relation.clusterNote ? ` (${e.relation.clusterNote})` : ""}`, e.relation.iso, e.relation.departure && `departure: ${e.relation.departure}`, e.relation.cloneStatus, e.relation.note].filter(Boolean).join("; ")}`);
       if (e.reading) L.push(`- reading: ${e.reading}`);
-      if (e.receipts) for (const r of e.receipts) L.push(`- receipt (${r.file}): "${r.quote}"`);
+      if (e.route) {
+        const R = e.route;
+        L.push(`- status: ${R.status}`, `- statement: ${R.statement}`, `- hypotheses: ${R.hypotheses}`);
+        if (R.obstacle) L.push(`- obstacle: ${R.obstacle}`);
+        L.push(`- route evidence: ${Object.entries(R.evidence).map(([f, l]) => `${f} ${l}`).join(", ")}`);
+        L.push(`- merged (${R.round}) from ${Object.entries(R.from).map(([r, id]) => `${r} ${id}`).join(" and ")}; text kept from ${R.kept}${Object.keys(R.from).length > 1 ? `, ${R.basis}` : ""}`);
+        for (const c of R.conflicts || []) L.push(`- conflict on ${c.field}${c.settledBy ? ` (settled by ${c.settledBy})` : " (unsettled; the field stays unchecked)"}: ${c.note}`);
+        if (R.otherReading) for (const [f, t] of Object.entries(R.otherReading.fields)) L.push(`- other reading (${R.otherReading.round} ${R.otherReading.id}, ${f}): ${t}`);
+        if (R.relations.length) L.push(`- relations: ${R.relations.map((r) => `${r.kind} ${r.to}`).join("; ")}`);
+        if (R.relationText) L.push(`- relation prose (ABC-ROUTES-001, ids renumbered): ${R.relationText}`);
+        for (const s of R.sources) L.push(`- source (${s.check}): ${s.cite}; at ${s.at} [${s.ref}]`);
+        if (R.unsourced) L.push(`- sources: none (${R.unsourced})`);
+      }
+      if (e.receipts) for (const r of e.receipts) L.push(`- receipt${r.field ? ` (${r.field}, ${r.states === "field" ? "states the field" : "states part"}${r.against ? `, written against ${r.against}'s reading` : ""}; ${r.round}${r.source ? `, ${r.source} ${r.locator}` : ""})` : ""} (${r.file}): "${r.quote}"`);
       L.push("");
     }
     files[`domains/${d}.md`] = L.join("\n");
@@ -207,7 +228,7 @@ export function build() {
     "The schema survey (`docs/schema-survey-second/SURVEY.md`) ranks every kind of data the map could keep, judged against its consumers and the theory atlas, each verdict naming its basis: a pilot on real entries, a consumer's need, prior art, or generation alone. It lands them in order. Hypothesis rows came first. Next in its order: binder alignment, a lead report on hypotheses a Mathlib declaration states and an entry omits; a contract hash per entry, so a consumer that pins an entry learns when it changed; commuting squares, which carry intertwinings and commuting pairs, with receipts quoted or computed; inverses with the carrier they invert on; then charts as declared objects, transition maps between them with their conventions, and the cocycle check on overlaps, one region at a time from graphs, matroids and matrices. That last step is the theory atlas proper.", "",
     "Two rulings wait for those rows. A rerunnable computation is evidence at its own level, **tested**, above imprecise and below sourced, and a failing run is contradicted. Evidence carried along a chain is capped at its weakest link unless the caller chooses otherwise [rulings: operator, 2026-11-15]. Both apply from the first square and the first transition.", "",
     "## Generation", "",
-    "New content that is generated, by a model or by a script, lands only through a graded round. `generation/` holds one directory per round: its record, the generators' reports and its grading; `prompts/` holds the prompts that started them. Rounds so far design systems contracts and their platform bindings, turn the typed map's gaps into questions, extend the Mathlib ingest, and run computations under controls registered before the run: the deformation rounds ask whether exact Lie algebra deformation, applied in historical order, selects the successor physical theory (`deform*.mjs`). A round's entries carry origin generated and their round.", "",
+    "New content that is generated, by a model or by a script, lands only through a graded round. `generation/` holds one directory per round: its record, the generators' reports and its grading; `prompts/` holds the prompts that started them. Rounds so far design systems contracts and their platform bindings, turn the typed map's gaps into questions, extend the Mathlib ingest, and run computations under controls registered before the run: the deformation rounds ask whether exact Lie algebra deformation, applied in historical order, selects the successor physical theory (`deform*.mjs`). A round's entries carry origin generated and their round. D10, the routes to the abc conjecture, was written twice, independently, by rounds ABC-CLAUDE-001 and ABC-ROUTES-001, and joined by round ABC-MERGE-001 (`generation/2026-12-09-abc-merge`): its entries carry a statement, hypotheses, a known status, typed relations and sources, the round each came from, and, where the two rounds read a field differently, both readings.", "",
     "## Layout", "",
     "Sources, edited by hand and checked:", "",
     "- `source/math_map.md`: the map as landed, verbatim. `source/Category_Theory_Transformation_Enumeration.pdf`: the report the D7 names come from.",
@@ -249,6 +270,7 @@ export function build() {
     `| Origin | ${kv(map.counts.byOrigin)} |`,
     `| Tier | ${kv(map.counts.byTier)} |`,
     `| Field evidence | ${LEVELS.map((l) => `${l} ${map.counts.fieldEvidence[l]}`).join(", ")} |`,
+    `| D10 claim fields (statement, hypotheses, status) | ${LEVELS.map((l) => `${l} ${map.counts.routeFieldEvidence[l]}`).join(", ")} |`,
     `| Invariant-claim evidence | ${LEVELS.map((l) => `${l} ${map.counts.claimEvidence[l]}`).join(", ")} |`, "",
     `Conditions: ${map.counts.withConditions} entries. Corrections: ${map.counts.corrected} entries. Flags: ${FL.length} recorded, ${entries.filter((e) => e.flagResolved).length} resolved by corrections, ${entries.filter((e) => e.flag).length} still withheld.`, "",
     `Named invariants: ${P.vocabulary.INVARIANTS.length} in the vocabulary, linked to ${new Set(P.vocabulary.LINKS.map((l) => l.entry)).size} entries.`, "",

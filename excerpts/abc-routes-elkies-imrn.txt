@@ -1,0 +1,8 @@
+Excerpts, verbatim, from: ABC implies Mordell (doi:10.1155/S1073792891000144)
+URL: https://people.math.harvard.edu/~elkies/abc.pdf
+Fetched: 2026-12-09. SHA-256 of the PDF bytes as fetched: ca67265e08f52684019e2d924713e3360a9803ba27b2858428ff94a9aa67a87e
+Only the windows below are kept. Each occurs in the PDF text extracted by pdftotext -layout, with whitespace normalized and PDF control characters dropped.
+
+In this note we show that the the truth of the ABC conjecture in any number eld K implies Mordell's conjecture for any curve C over K . At present, this is of little use: Mordell's conjecture is now proved, and in several di erent
+
+Mordell's conjecture (see [Se]) asserts that any curve of genus at least 2 over a number eld K has only nitely many K -rational points. Several di erent proofs have recently been given for this conjecture [Fa1, Fa2, Vo2, Bo], but they are all \ine ective", in that they do not give an upper bound on the size (\height") of

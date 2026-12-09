@@ -1,0 +1,8 @@
+Excerpts, verbatim, from: arXiv:math/0106212 abstract page: Fedor Bogomolov, Ludmil Katzarkov, Tony Pantev, Hyperelliptic Szpiro inequality (2001); J. Differential Geom. 61 (2002) 51-80, doi:10.4310/jdg/1090351320
+URL: https://export.arxiv.org/abs/math/0106212
+Fetched: 2026-12-09. SHA-256 of the page source as fetched: e93c6b721dd3005495d279e2b9021896e727c6dfb559debab199f7c89013445e
+Only the windows below are kept; each was checked to occur verbatim in the page source.
+
+We generalize the classical Szpiro inequality to the case of a semistable family of hyperelliptic curves.
+
+the number $N$ of non-separating vanishing cycles and the number $D$ of singular fibers satisfy the inequality $N \leq (4g+2)D$.

@@ -1,0 +1,8 @@
+Excerpts, verbatim, from: Inter-universal Teichmüller Theory IV: Log-Volume Computations and Set-Theoretic Foundations (doi:10.4171/prims/57-1-4)
+URL: https://www.kurims.kyoto-u.ac.jp/~motizuki/Inter-universal%20Teichmuller%20Theory%20IV.pdf
+Fetched: 2026-12-09. SHA-256 of the PDF bytes as fetched: 5bf4b1e0a8c2686562a6859e5009d301335044cfb5efec5d3a9edf764e4af87f
+Only the windows below are kept. Each occurs in the PDF text extracted by pdftotext -layout, with whitespace normalized and PDF control characters dropped.
+
+Thus, Theorem A asserts an inequality concerning the canonical height [i.e., “htωX (D) ”], the logarithmic diﬀerent [i.e., “log-diﬀX ”], and the logarithmic conduc- tor [i.e., “log-condD ”] of points of the curve UX valued in number ﬁelds whose extension degree over Q is ≤ d . In particular, the so-called Vojta Conjecture for hyperbolic curves, the ABC Conjecture, and the Szpiro Conjecture for elliptic curves all follow as special cases of Theorem A. We refer to [Vjt] for a detailed
+
+Corollary 2.3. (Diophantine Inequalities) Let X be a smooth, proper, def geometrically connected curve over a number ﬁeld; D ⊆ X a reduced divisor; UX = X\D; d a positive integer; ∈ R>0 a positive real number. Write ωX for the canonical sheaf on X. Suppose that UX is a hyperbolic curve, i.e., that the degree of the line bundle ωX (D) is positive. Then, relative to the notation reviewed above, one has an inequality of “bounded discrepancy classes” htωX (D) (1 + )(log-diﬀX + log-condD ) of functions on UX (Q)≤d — i.e., the function (1 + )(log-diﬀX + log-condD ) − htωX (D) is bounded below by a constant on UX (Q)≤d [cf. [GenEll], Deﬁnition 1.2, (ii), as well as Remark 2.3.1, (ii), below].

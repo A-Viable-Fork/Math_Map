@@ -1,0 +1,8 @@
+Excerpts, verbatim, from: arXiv:math/0408168 abstract page: Andrea Surroca, Siegel's theorem and the abc conjecture (2004)
+URL: https://export.arxiv.org/abs/math/0408168
+Fetched: 2026-12-09. SHA-256 of the page source as fetched: 3d541a1c5f86a8fd21e85fc51595bb8a75c85490bdbde86851d8993cd3ce10b9
+Only the windows below are kept; each was checked to occur verbatim in the page source.
+
+we show that the abc conjecture of Masser-Oesterle implies an effective version of Siegel&#39;s theorem about integral points on algebraic curves, i.e. an upper bound for the S-integral points where the dependence on S is explicit.
+
+For both results, the main geometric tool is a theorem of G.V. Belyi.

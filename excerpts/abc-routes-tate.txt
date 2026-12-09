@@ -1,0 +1,6 @@
+Excerpts, verbatim, from: Big line bundles over arithmetic varieties (arxiv:math/0612424)
+URL: https://arxiv.org/pdf/math/0612424v1
+Fetched: 2026-12-09. SHA-256 of the PDF bytes as fetched: be55ae79e486d6a8f3cdb6e5a906bfd8a4d5a654e8ccd8106eefb0d761020f1b
+Only the windows below are kept. Each occurs in the PDF text extracted by pdftotext -layout, with whitespace normalized and PDF control characters dropped.
+
+1. Abelian varieties. When X is an abelian variety and φ = [2] is multiplication by 2, we get a dynamical system. A point is preperiodic if and only if it is torsion. The canonical height is exactly the Neron-Tate height, and the canonical probability

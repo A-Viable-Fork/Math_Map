@@ -1,0 +1,8 @@
+Excerpts, verbatim, from: Wikipedia, Roth's theorem (page source, revision 1262581936 of 2024-12-12; CC BY-SA)
+URL: https://en.wikipedia.org/w/index.php?action=raw&oldid=1262581936
+Fetched: 2026-12-09. SHA-256 of the page source as fetched: 912b781f8a76344578787519f8e80aaefa568e2c472785e870fc461ad164127f
+Only the windows below are kept; each was checked to occur verbatim in the page source.
+
+Roth's theorem states that every [[Irrational number|irrational]] algebraic number <math>\alpha</math> has [[approximation exponent]] equal to 2.
+
+The theorem is not currently [[Effective results in number theory|effective]]: that is, there is no [[upper and lower bounds|bound]] known on the possible values of ''p'',''q'' given <math>\alpha</math>.

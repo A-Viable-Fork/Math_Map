@@ -4,11 +4,14 @@
 //   invariant), grades }. Levels, weakest first: contradicted (a check found it wrong: an audit grade of wrong
 //   or a Mathlib conflict, not since corrected), unsupported (checked; no source supports it), unchecked
 //   (landed or authored, never checked), imprecise (right idea, a detail wrong), sourced (a verbatim quote
-//   supports it: an audit grade of confirmed, an addition's or a correction's receipts, a receipted link),
+//   supports it: an audit grade of confirmed, an addition's or a correction's receipts, a generated entry's
+//   receipts marked as stating the whole field (D10), a receipted link),
 //   formal (Mathlib states it: an exact link covering the whole field or naming the invariant, or a general
 //   link whose premise field is itself formal; or lean/ proves it: an exact claim in mapfill/lean.js naming the
 //   invariant, or the whole-field claims, all proved according to lean/AUDIT.json, over receipted definitions). A
-//   field of the fill review read again under the strict rule takes the strict reading's verdict (strictReadings). A relation between invariants passes evidence along at the
+//   field of the fill review read again under the strict rule takes the strict reading's verdict (strictReadings).
+//   A D10 field on which the two merged rounds' readings conflict (e.conflicts) is unchecked until a receipt
+//   settles it or Mathlib states it whole. A relation between invariants passes evidence along at the
 //   weaker of the claim's level and the relation's (receipts: sourced; a definitional basis: formal).
 // Invariant: read-only. A level summarizes recorded evidence; it is never raised by argument alone.
 import { createRequire } from "node:module";
@@ -50,6 +53,8 @@ export function evidence(P) {
     const corrected = (e.corrected || []).includes(f) || (f === "name" && !!e.flagResolved);
     let level = "unchecked";
     if (e.origin === "added") { level = "sourced"; basis.push("addition receipts"); }
+    // A generated entry's field is sourced when its round's receipts marked "field" together state the whole field.
+    if (e.origin === "generated" && (e.receipts || []).some((r) => r.field === f && r.states === "field")) { level = "sourced"; basis.push("round receipts stating the field"); }
     const st = strict.get(`${e.id}.${f}`);
     const g = st ? { verdict: st } : grades[e.id]?.fields?.[f];
     if (st) basis.push("strict reading");
@@ -59,6 +64,8 @@ export function evidence(P) {
     if (level !== "contradicted") for (const k of links.filter((k) => k.entry === e.id && k.field === f && k.whole && k.match === "exact")) { level = "formal"; basis.push(`Mathlib ${k.decl}`); }
     const whole = LC.filter((c) => c.entry === e.id && c.field === f && c.whole);
     if (level !== "contradicted" && whole.length && whole.every(proved)) { level = "formal"; basis.push(...whole.map((c) => `Lean ${c.decl}`)); }
+    const open = (e.conflicts || []).filter((c) => c.field === f && !c.settledBy);
+    if (open.length && level !== "formal" && level !== "contradicted") { level = "unchecked"; basis.push("the merged rounds' readings conflict"); }
     return { level, basis };
   };
   const claim = (e, f, inv) => {

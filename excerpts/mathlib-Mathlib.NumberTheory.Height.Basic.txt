@@ -1,0 +1,7 @@
+Excerpts, verbatim, from: Mathlib, Mathlib/NumberTheory/Height/Basic.lean
+URL: https://github.com/leanprover-community/mathlib4/blob/380f2aafb622cb2c1c93dac545b6389083c68c51/Mathlib/NumberTheory/Height/Basic.lean
+Commit: 380f2aafb622cb2c1c93dac545b6389083c68c51. SHA-256 of the file at that commit: 3205f1c7f9dea6d6b045312296cafb225cad596384db0c5ecca76f1c539f0c04
+Only the declaration statements below are kept (proofs omitted); each was checked to occur verbatim in the file. Mathlib is licensed under Apache 2.0.
+
+-- Height.logHeight (line 271)
+def logHeight (x : ι → K) : ℝ := log (mulHeight x)

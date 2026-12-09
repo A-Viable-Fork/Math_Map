@@ -1,0 +1,18 @@
+Excerpts, verbatim, from: Formalizing Mason-Stothers theorem and its corollaries in Lean 4 (arxiv:2408.15180)
+URL: https://arxiv.org/pdf/2408.15180v1
+Fetched: 2026-12-09. SHA-256 of the PDF bytes as fetched: da25b29ad3c7479dbba71459d26e8f778365ab2b4e29c71a21a3c9767218df90
+Only the windows below are kept. Each occurs in the PDF text extracted by pdftotext -layout, with whitespace normalized and PDF control characters dropped.
+
+[3] for detailed surveys). Also, Roth’s theorem [17] and Faltings’ theorem [8] both follow from the ABC conjecture [23]; note that the proof of each theorem
+
+Theorem 1 (Mason–Stothers). Let k be any field and a, b, c ∈ k[t] be non- zero, pairwise coprime polynomials satisfying a + b + c = 0. Then we either have a′ = b′ = c′ = 0 where f ′ denotes the (formal) derivative of f ∈ k[t] by t, or max{deg(a), deg(b), deg(c)} < deg(rad(abc)). Mason and Stothers proved the theorem using algebro-geometric methods,
+
+Definition 1. Let k be any field. For any nonzero f ∈ k[X], define the radical rad(f ) of f as the product of all irreducible monic factors of f not counting multiplicity.
+
+The pairwise coprime polynomials a/rad(a), b/rad(b), and c/rad(c) all divide W . So their product abc/rad(abc) should also divide W . This is the key step
+
+Now assume W 6= 0. Then abc/rad(abc) dividing W implies abc deg(a) + deg(b) + deg(c) − deg(rad(abc)) = deg rad(abc) ≤ deg W = deg W (a, b) < deg(a) + deg(b). The first inequality follows from divisibility, and the second inequality follows from the definition of Wronskian and a 6= 0. Hence we have deg(c) < deg rad(abc). The same argument with W = W (b, c) and W = W (c, a) gives max{deg(a), deg(b), deg(c)} + 1 ≤ deg(rad(abc)).
+
+From a + b + c = 0 we can check that the values W (a, b), W (b, c), and W (c, a) are all equal. Denote the common value as W .
+
+If k has characteristic zero, the condition a′ = b′ = c′ = 0 in Theorem 1 is equivalent to a, b, c being constants. If k has characteristic p > 0, then the condition f ′ = 0 for f = a, b, c is equivalent to f (t) = f0 (tp ) being a polynomial of tp . Indeed, (a, b, c) = (−1, −xp , 1 + xp ) = (−1, −xp , (1 + x)p ) is an example satisfying a + b + c = 0 and a′ = b′ = c′ = 0, but max{deg(a), deg(b), deg(c)} + 1 = p + 1 > 2 = deg(rad(abc)).

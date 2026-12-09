@@ -18,7 +18,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const MAP = JSON.parse(readFileSync(join(ROOT, "map.json"), "utf8"));
 const BY_ID = Object.fromEntries(MAP.entries.map((e) => [e.id, e]));
 const VERSION = { builtFrom: MAP.builtFrom.commit, repo: "https://github.com/A-Viable-Fork/Math_Map" };
-const CAVEAT = "Tiers, strongest evidence first: flagged (known wrong; do not use), audited (graded against sources; auditVerdict is the worst field), receipted (every claim quoted), landed (as written, unreviewed), authored (a fill, unreviewed), generated (a graded generation round's design contract; claims unchecked). Cite the entry id and builtFrom commit.";
+const CAVEAT = "Tiers, strongest evidence first: flagged (known wrong; do not use), audited (graded against sources; auditVerdict is the worst field), receipted (every claim quoted), landed (as written, unreviewed), authored (a fill, unreviewed), generated (a graded generation round's entry; claims unchecked unless a round receipt states the whole field). Cite the entry id and builtFrom commit.";
 
 const str = (description) => ({ type: "string", description });
 const TOOLS = [
@@ -49,7 +49,7 @@ const short = (e) => ({ id: e.id, name: e.name, domain: e.domain, ...(e.facets?.
 const sub = (k, c, C) => { for (let x = k; x; x = C[x]) if (x === c) return true; return false; };
 
 const HANDLERS = {
-  map_info: () => ({ about: MAP.about, ...VERSION, domains: MAP.domains, counts: MAP.counts, origins: MAP.origins, tiers: CAVEAT, tags: MAP.vocabulary }),
+  map_info: () => ({ about: MAP.about, ...VERSION, domains: MAP.domains, counts: MAP.counts, origins: MAP.origins, tiers: CAVEAT, tags: MAP.vocabulary, domainTags: MAP.domainTags }),
   search_entries: (a) => {
     let es = MAP.entries;
     if (a.domain) es = es.filter((e) => e.domain === a.domain);
