@@ -205,6 +205,7 @@
 | `docs/inbound/2026-11-14-finite-game-hodge-decomposition.md` | A dated proposal from another repository or session; a lead, not a change. |
 | `docs/inbound/2026-11-14-finite-game-hodge.md` | Proposed finite cochain and finite-game decomposition entries, existing-entry reuse and Mathlib ingredients at the pin; mathematical intake only. |
 | `docs/inbound/2026-11-29-signed-graphs-and-partitions-from-thermodynamic-trap.md` | A dated proposal from another repository or session; a lead, not a change. |
+| `docs/inbound/2026-11-30-sign-units-and-box-hull-from-thermodynamic-trap.md` | A dated proposal from another repository or session; a lead, not a change. |
 | `docs/rounds/2026-12-08_abc_routes_chatgpt.md` | The chatgpt runner report for ABC-ROUTES-001, landed verbatim. |
 | `docs/schema-survey-second/01-reading.md` | Phase 1: per consumer, what it reads from the map, what it keeps outside it and what it asked for, with the atlas passages of The_Smell_of_Knowledge quoted; every claim marked read, measured or inferred. |
 | `docs/schema-survey-second/02-generation.md` | Phase 2, a generation record (SCHEMA-001): sixty-seven candidate data kinds across six axes, each with the arrows it serves, the function it enables, its day-one reader, its evidence story and its cost; written before any prior-art search. |
