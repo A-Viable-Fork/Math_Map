@@ -90,7 +90,11 @@ export function build() {
     if (e.unknown) o.unknown = true;
     if (e.flag) o.flag = { kind: e.flag.kind, evidence: e.flag.evidence };
     if (e.pointer) o.landedAs = e.pointer;
-    if (e.receipts) o.receipts = e.receipts.map((r) => ({ file: r.file, quote: r.quote }));
+    if (e.receipts) o.receipts = e.receipts.map((r) => ({ ...(r.field ? { field: r.field, states: r.states } : {}), file: r.file, quote: r.quote }));
+    // A statement-bearing generated entry (D10, mapfill/d10-abc.js): its statement, hypotheses, known status,
+    // relations, sources and obstacle, with evidence for the three claim fields beside the six.
+    if (e.origin === "generated" && "statement" in e) o.route = { status: e.knownStatus, statement: e.statement, hypotheses: e.hypotheses, relations: e.relations, sources: e.sources,
+      ...(e.obstacle ? { obstacle: e.obstacle } : {}), evidence: Object.fromEntries(["statement", "hypotheses", "status"].map((f) => [f, E.field(e, f).level])) };
     if (e.invariants) o.invariants = e.invariants;
     if (e.actsOn) o.actsOn = e.actsOn;
     if (e.facets?.length > 1) o.facets = e.facets;
@@ -154,7 +158,15 @@ export function build() {
       for (const k of e.hypothesisCounterexamples || []) L.push(`- without ${k.drops}: ${k.witness}`);
       if (e.relation) L.push(`- relation (landed, unchecked): ${[e.relation.cluster && `cluster ${e.relation.cluster}${e.relation.clusterNote ? ` (${e.relation.clusterNote})` : ""}`, e.relation.iso, e.relation.departure && `departure: ${e.relation.departure}`, e.relation.cloneStatus, e.relation.note].filter(Boolean).join("; ")}`);
       if (e.reading) L.push(`- reading: ${e.reading}`);
-      if (e.receipts) for (const r of e.receipts) L.push(`- receipt (${r.file}): "${r.quote}"`);
+      if (e.route) {
+        const R = e.route;
+        L.push(`- status: ${R.status}`, `- statement: ${R.statement}`, `- hypotheses: ${R.hypotheses}`);
+        if (R.obstacle) L.push(`- obstacle: ${R.obstacle}`);
+        L.push(`- route evidence: ${Object.entries(R.evidence).map(([f, l]) => `${f} ${l}`).join(", ")}`);
+        if (R.relations.length) L.push(`- relations: ${R.relations.map((r) => `${r.kind} ${r.to}`).join("; ")}`);
+        for (const s of R.sources) L.push(`- source (${s.check}): ${s.cite}; at ${s.at} [${s.ref}]`);
+      }
+      if (e.receipts) for (const r of e.receipts) L.push(`- receipt${r.field ? ` (${r.field}, ${r.states === "field" ? "states the field" : "states part"})` : ""} (${r.file}): "${r.quote}"`);
       L.push("");
     }
     files[`domains/${d}.md`] = L.join("\n");
@@ -207,7 +219,7 @@ export function build() {
     "The schema survey (`docs/schema-survey-second/SURVEY.md`) ranks every kind of data the map could keep, judged against its consumers and the theory atlas, each verdict naming its basis: a pilot on real entries, a consumer's need, prior art, or generation alone. It lands them in order. Hypothesis rows came first. Next in its order: binder alignment, a lead report on hypotheses a Mathlib declaration states and an entry omits; a contract hash per entry, so a consumer that pins an entry learns when it changed; commuting squares, which carry intertwinings and commuting pairs, with receipts quoted or computed; inverses with the carrier they invert on; then charts as declared objects, transition maps between them with their conventions, and the cocycle check on overlaps, one region at a time from graphs, matroids and matrices. That last step is the theory atlas proper.", "",
     "Two rulings wait for those rows. A rerunnable computation is evidence at its own level, **tested**, above imprecise and below sourced, and a failing run is contradicted. Evidence carried along a chain is capped at its weakest link unless the caller chooses otherwise [rulings: operator, 2026-11-15]. Both apply from the first square and the first transition.", "",
     "## Generation", "",
-    "New content that is generated, by a model or by a script, lands only through a graded round. `generation/` holds one directory per round: its record, the generators' reports and its grading; `prompts/` holds the prompts that started them. Rounds so far design systems contracts and their platform bindings, turn the typed map's gaps into questions, extend the Mathlib ingest, and run computations under controls registered before the run: the deformation rounds ask whether exact Lie algebra deformation, applied in historical order, selects the successor physical theory (`deform*.mjs`). A round's entries carry origin generated and their round.", "",
+    "New content that is generated, by a model or by a script, lands only through a graded round. `generation/` holds one directory per round: its record, the generators' reports and its grading; `prompts/` holds the prompts that started them. Rounds so far design systems contracts and their platform bindings, turn the typed map's gaps into questions, extend the Mathlib ingest, and run computations under controls registered before the run: the deformation rounds ask whether exact Lie algebra deformation, applied in historical order, selects the successor physical theory (`deform*.mjs`). A round's entries carry origin generated and their round. Round ABC-CLAUDE-001 (D10) types the known routes to the abc conjecture as statements with a known status, hypotheses, relations to other entries and sources, each source marked as checked at Crossref, windowed in an excerpt, or recalled.", "",
     "## Layout", "",
     "Sources, edited by hand and checked:", "",
     "- `source/math_map.md`: the map as landed, verbatim. `source/Category_Theory_Transformation_Enumeration.pdf`: the report the D7 names come from.",

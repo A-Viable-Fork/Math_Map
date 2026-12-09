@@ -1,0 +1,8 @@
+Excerpts, verbatim, from: Mathlib, Mathlib/RingTheory/Polynomial/Wronskian.lean
+URL: https://github.com/leanprover-community/mathlib4/blob/380f2aafb622cb2c1c93dac545b6389083c68c51/Mathlib/RingTheory/Polynomial/Wronskian.lean
+Commit: 380f2aafb622cb2c1c93dac545b6389083c68c51. SHA-256 of the file at that commit: b1e2c805fa0879d3adf32484a5e61746fa239dc6d0878cbab50ef1df4d41819a
+Only the declaration statements below are kept (proofs omitted); each was checked to occur verbatim in the file. Mathlib is licensed under Apache 2.0.
+
+-- Polynomial.wronskian (line 43)
+def wronskian (a b : R[X]) : R[X] :=
+  a * (derivative b) - (derivative a) * b

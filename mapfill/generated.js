@@ -386,4 +386,9 @@ const GENERATED = [
     generatorVerdict: "PLAUSIBLE", obstacle: "A principal the platform restarts at once (a persistent service) is stopped only momentarily; termination says nothing about the next run.", round: "UN-001" },
 ]);
 
+// D10, routes to the abc conjecture: round ABC-CLAUDE-001, kept in its own file with its extra fields.
+const D10 = require("./d10-abc.js");
+ROUNDS.push(D10.ROUND);
+GENERATED.push(...D10.ENTRIES);
+
 module.exports = { ROUNDS, GENERATED };

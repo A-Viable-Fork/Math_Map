@@ -68,6 +68,17 @@ const CARRIERS = {
   "page": "data-value",
   "presentation-rule": "data-value",
   "principal": null,
+  // D10, routes to the abc conjecture (generation/2026-12-09-abc-claude-001): the objects its statements and
+  // implications act on. A statement taken as hypothesis or conclusion is a formula.
+  "number-field": "algebraic-field",
+  "abelian-variety": "variety",
+  "elliptic-curve": "curve",
+  "arithmetic-surface": "scheme",
+  "divisor": null,
+  "height-function": "function",
+  "meromorphic-function": "function",
+  "integer-triple": null,
+  "linear-form": null,
 };
 
 const I = (id, name, kind, carrier, definition, cls) => ({ id, name, kind, carrier, definition, class: cls || (carrier === "operation" ? "step" : "state") });

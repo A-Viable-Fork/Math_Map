@@ -1,0 +1,14 @@
+Excerpts, verbatim as extracted, from: Joseph Oesterlé, Nouvelles approches du "théorème" de Fermat, Séminaire Bourbaki exp. 694 (1987-1988), Astérisque 161-162 (1988) 165-186 (Numdam scan)
+URL: http://www.numdam.org/item/SB_1987-1988__30__165_0.pdf
+Fetched: 2026-12-09. SHA-256 of the PDF as fetched: db8c7f0b3a0870b5e71947ca9f6fa57c9fd8a20201ce15d78539b3d09b75e225
+Text extracted with pdftotext (poppler), from the scan's OCR layer, which garbles formulas; only clean spans are kept. Whitespace in each window is collapsed to single spaces. Only the windows below are kept; each was checked to occur in the extracted text.
+
+est née d’une discussion entre Masser et l’auteur de cet
+
+L’analogue de la conjecture 3 pour les corps de fonctions est connu, et très utile à l’étude des équations diophantiennes sur ces corps
+
+Démontrons que la conjecture 3 équivaut aux deux conjectures suivantes sur les courbes elliptiques
+
+Il semble que Frey ait été le premier à deviner l’existence d’un lien entre
+
+établit un lien entre le théorème de Fermât et une conjecture de Szpiro.

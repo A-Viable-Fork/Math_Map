@@ -1,0 +1,11 @@
+Excerpts, verbatim, from: Mathlib, Mathlib/NumberTheory/FLT/Polynomial.lean
+URL: https://github.com/leanprover-community/mathlib4/blob/380f2aafb622cb2c1c93dac545b6389083c68c51/Mathlib/NumberTheory/FLT/Polynomial.lean
+Commit: 380f2aafb622cb2c1c93dac545b6389083c68c51. SHA-256 of the file at that commit: 08fb305881fc0a46a0faea5b063e77d49dec34f534eedc3e592398c13879aef5
+Only the declaration statements below are kept (proofs omitted); each was checked to occur verbatim in the file. Mathlib is licensed under Apache 2.0.
+
+-- Polynomial.flt (line 218)
+theorem Polynomial.flt
+    {n : ℕ} (hn : 3 ≤ n) (chn : (n : k) ≠ 0)
+    {a b c : k[X]} (ha : a ≠ 0) (hb : b ≠ 0) (hc : c ≠ 0)
+    (hab : IsCoprime a b) (heq : a ^ n + b ^ n = c ^ n) :
+    a.natDegree = 0 ∧ b.natDegree = 0 ∧ c.natDegree = 0

@@ -1,0 +1,8 @@
+Excerpts, verbatim, from: Wikipedia, Néron–Tate height (page source, revision 1292674948 of 2025-05-28; CC BY-SA)
+URL: https://en.wikipedia.org/w/index.php?action=raw&oldid=1292674948
+Fetched: 2026-12-09. SHA-256 of the page source as fetched: b04cced93c514d6987ecfee9952d24a773876aa128d868e512f78a79e4304298
+Only the windows below are kept; each was checked to occur verbatim in the page source.
+
+is a [[quadratic form]] on the [[Mordell–Weil group]] of [[rational points]] of an [[abelian variety]] defined over a [[global field]].
+
+the Néron–Tate height is positive definite in the sense that it vanishes only on torsion elements of the Mordell–Weil group <math>A(K)</math>.

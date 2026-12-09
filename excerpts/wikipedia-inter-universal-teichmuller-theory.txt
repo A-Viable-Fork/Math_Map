@@ -1,0 +1,12 @@
+Excerpts, verbatim, from: Wikipedia, Inter-universal Teichmüller theory (page source, revision 1275959853 of 2025-02-16; CC BY-SA)
+URL: https://en.wikipedia.org/w/index.php?action=raw&oldid=1275959853
+Fetched: 2026-12-09. SHA-256 of the page source as fetched: c0225deee36ae160026026d28ce4f898b84b31292008b4da52aeedf553222cee
+Only the windows below are kept; each was checked to occur verbatim in the page source.
+
+pointed to a specific point which they could not understand, near the end of the proof of Corollary 3.12, in paper three of four.
+
+maintaining that the gap is the result of their simplifications, and that there is no gap in his theory.
+
+Mochizuki published his work in a series of four journal papers in 2021, in the journal ''Publications of the Research Institute for Mathematical Sciences, Kyoto University'',
+
+[[Szpiro's conjecture]] on elliptic curves and [[Vojta's conjecture]] for curves.

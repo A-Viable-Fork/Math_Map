@@ -1,0 +1,12 @@
+Excerpts, verbatim, from: Wikipedia, Arakelov theory (page source, revision 1277825548 of 2025-02-26; CC BY-SA)
+URL: https://en.wikipedia.org/w/index.php?action=raw&oldid=1277825548
+Fetched: 2026-12-09. SHA-256 of the page source as fetched: 818aebde1ed1c50a72209d09febe7553e62073dd22fd542fab591e27bf4a108a
+Only the windows below are kept; each was checked to occur verbatim in the page source.
+
+defined an [[intersection theory]] on the [[arithmetic surface]]s attached to smooth projective curves over number fields, with the aim of proving certain results, known in the case of function fields,
+
+extended Arakelov's work by establishing results such as a Riemann-Roch theorem, a [[Noether formula]], a Hodge index theorem and the nonnegativity of the self-intersection of the dualizing sheaf in this context.
+
+Arakelov theory was used by [[Paul Vojta]] (1991) to give a new proof of the [[Mordell conjecture]]
+
+Gillet and Soulé defined an intersection pairing on an arithmetic variety.

@@ -420,6 +420,25 @@ const FORMAL = [
   K("D7-402", "description", "LieAlgebra.hasTrivialRadical_iff_isKilling", "Mathlib/Algebra/Lie/CartanCriterion.lean", "exact", "Cartan's criterion over a characteristic-zero principal ideal domain, for L free and Noetherian: trivial solvable radical, the semisimplicity the fill names, iff the Killing form is non-degenerate."),
   K("D7-406", "description", "LinearMap.bijective_or_eq_zero", "Mathlib/RingTheory/SimpleModule/Basic.lean", "exact", "Schur's lemma: a linear map between simple modules is bijective or zero. The scalar form over algebraically closed fields is not linked here."),
   K("D7-465", "description", "IncidenceAlgebra.moebius_inversion_top", "Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean", "exact", "Moebius inversion on a locally finite order with a top: if g is the upward sum of f, f is recovered through mu. The fill's poset reading."),
+  // D10 Arithmetic: routes to the abc conjecture (round ABC-CLAUDE-001)
+  K("D10-X62", "description", "Polynomial.abc", "Mathlib/NumberTheory/FLT/MasonStothers.lean", "exact",
+    "Mason-Stothers over a field, in Mathlib's form: a + b + c = 0, a coprime to b, all nonzero; either each degree plus one is at most the degree of rad(abc), or all three derivatives vanish. The entry's description restates this declaration.", { whole: true }),
+  K("D10-X62", "statement", "Polynomial.abc", "Mathlib/NumberTheory/FLT/MasonStothers.lean", "general",
+    "The statement's form (a + b = c, max degree at most deg rad - 1, not all derivatives zero) follows from Mathlib's by replacing c with -c; the sign change is not a Mathlib declaration."),
+  K("D10-X65", "statement", "Polynomial.flt", "Mathlib/NumberTheory/FLT/Polynomial.lean", "exact",
+    "Fermat for polynomials: n >= 3, n nonzero in k, a, b, c nonzero, a coprime to b, a^n + b^n = c^n gives natDegree zero for all three. The entry's statement restates this declaration.", { whole: true }),
+  K("D10-X01", "output", "Height.logHeight", "Mathlib/NumberTheory/Height/Basic.lean", "related",
+    "Mathlib's logarithmic height of a tuple over a field with admissible absolute values: the relative (not absolute, degree-normalized) Weil height of the point the tuple represents."),
+  K("D10-X02", "output", "NumberField.finite_setOfPred_logHeight₁_le", "Mathlib/NumberTheory/Height/NumberField.lean", "special",
+    "Northcott inside one number field K: finitely many elements of K of bounded height. The entry's statement over all fields of bounded degree is not in Mathlib at the pin."),
+  K("D10-X04", "description", "WeierstrassCurve.Affine.approx_parallelogram_law", "Mathlib/NumberTheory/Height/EllipticCurve.lean", "ingredient",
+    "The naive height on an elliptic curve satisfies the parallelogram law up to a bounded error: the input to Tate's limit. The canonical height itself is not in Mathlib at the pin."),
+  K("D10-X08", "statement", "Nat.radical_eq_prod_primeFactors", "Mathlib/RingTheory/Radical/NatInt.lean", "exact",
+    "rad(n) is the product of the distinct primes dividing n: the statement's first sentence. Its counting-function form is not in Mathlib."),
+  K("D10-X20", "description", "Liouville.exists_pos_real_of_irrational_root", "Mathlib/NumberTheory/Transcendental/Liouville/Basic.lean", "related",
+    "Liouville's inequality: an irrational root of a degree-d integer polynomial has approximation exponent at most d. Roth's exponent 2 is not in Mathlib at the pin."),
+  K("D10-X63", "statement", "Polynomial.wronskian", "Mathlib/RingTheory/Polynomial/Wronskian.lean", "ingredient",
+    "The Wronskian a b' - a' b, the object Snyder's proof turns on."),
 ];
 
 // The landed review (audit/landed-review-0_1.js): links made where Mathlib states, generalizes, specializes or

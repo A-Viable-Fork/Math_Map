@@ -1,0 +1,7 @@
+Excerpts, verbatim, from: Mathlib, Mathlib/RingTheory/Radical/NatInt.lean
+URL: https://github.com/leanprover-community/mathlib4/blob/380f2aafb622cb2c1c93dac545b6389083c68c51/Mathlib/RingTheory/Radical/NatInt.lean
+Commit: 380f2aafb622cb2c1c93dac545b6389083c68c51. SHA-256 of the file at that commit: 5d367f045dc6794710c3cf62afb892b36246a17eaf6b502ee3bd2281f55da58a
+Only the declaration statements below are kept (proofs omitted); each was checked to occur verbatim in the file. Mathlib is licensed under Apache 2.0.
+
+-- Nat.radical_eq_prod_primeFactors (line 49)
+lemma radical_eq_prod_primeFactors : radical n = ∏ p ∈ n.primeFactors, p

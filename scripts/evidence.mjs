@@ -4,7 +4,7 @@
 //   invariant), grades }. Levels, weakest first: contradicted (a check found it wrong: an audit grade of wrong
 //   or a Mathlib conflict, not since corrected), unsupported (checked; no source supports it), unchecked
 //   (landed or authored, never checked), imprecise (right idea, a detail wrong), sourced (a verbatim quote
-//   supports it: an audit grade of confirmed, an addition's or a correction's receipts, a receipted link),
+//   supports it: an audit grade of confirmed, an addition's or a correction's receipts, a generated entry's receipts marked as stating the whole field, a receipted link),
 //   formal (Mathlib states it: an exact link covering the whole field or naming the invariant, or a general
 //   link whose premise field is itself formal; or lean/ proves it: an exact claim in mapfill/lean.js naming the
 //   invariant, or the whole-field claims, all proved according to lean/AUDIT.json, over receipted definitions). A
@@ -50,6 +50,8 @@ export function evidence(P) {
     const corrected = (e.corrected || []).includes(f) || (f === "name" && !!e.flagResolved);
     let level = "unchecked";
     if (e.origin === "added") { level = "sourced"; basis.push("addition receipts"); }
+    // A generated entry's field is sourced when its round landed receipts that together state the whole field.
+    if (e.origin === "generated" && (e.receipts || []).some((r) => r.field === f && r.states === "field")) { level = "sourced"; basis.push("round receipts"); }
     const st = strict.get(`${e.id}.${f}`);
     const g = st ? { verdict: st } : grades[e.id]?.fields?.[f];
     if (st) basis.push("strict reading");

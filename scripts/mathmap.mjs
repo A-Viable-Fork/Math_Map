@@ -137,7 +137,7 @@ export function parse() {
   for (const a of ADDITIONS) out.push({ ...a, domain: a.id.split("-")[0], heading: a.name, status: "Added / receipted (mapfill/additions.js)", iso: "", origin: "added", reading: null, unknown: false, ptr: {} });
   // Generated entries: a graded generation round's design contracts, at their own tier (mapfill/generated.js).
   const { ROUNDS, GENERATED } = require("../mapfill/generated.js");
-  for (const g of GENERATED) out.push({ ...g, domain: g.id.split("-")[0], heading: g.name, status: `Generated / graded (mapfill/generated.js, round ${g.round})`, iso: "", origin: "generated", reading: null, unknown: false, ptr: {} });
+  for (const g of GENERATED) out.push({ ...g, ...(g.status ? { knownStatus: g.status } : {}), domain: g.id.split("-")[0], heading: g.name, status: `Generated / graded (mapfill/generated.js, round ${g.round})`, iso: "", origin: "generated", reading: null, unknown: false, ptr: {} });
   const { CONDITIONS } = require("../mapfill/conditions.js");
   const outById2 = Object.fromEntries(out.map((e) => [e.id, e]));
   for (const c of CONDITIONS) { const e = outById2[c.id]; if (e) { e.conditions = c.conditions; e.counterexamples = c.counterexamples || []; e.conditionReceipts = c.receipts; } }
@@ -201,6 +201,7 @@ export function check(P = parse()) {
     for (const x of b.sources || []) if (!nkeys.has(x)) F.push(`${at}: source ${x} is not a hashed source`);
     for (const v of [...Object.keys(b.invariantAssurance || {}), ...(b.breaks || []), ...(b.unestablished || [])]) if (!vocIds.has(v)) F.push(`${at}: unknown invariant ${v}`);
   }
+  const inFile = (r) => { if (!/^(excerpts|source)\//.test(r.file)) return `receipt must point into excerpts/ or source/`; let t = ""; try { t = readFileSync(join(ROOT, r.file), "utf8"); } catch { return `missing receipt file ${r.file}`; } const n = (x) => x.replace(/\s+/g, " "); return n(t).includes(n(r.quote)) ? null : `receipt quote not in ${r.file}: "${r.quote.slice(0, 50)}"`; };
   for (const g of P.generated) {
     const at = `generated ${g.id}`;
     if (!/^D\d+-X\d{2}$/.test(g.id)) F.push(`${at}: id must be D<n>-X<nn>`);
@@ -217,6 +218,17 @@ export function check(P = parse()) {
     for (const f of ["preserved", "broken", "output"]) for (const v of inv[f] || []) if (!vocIds.has(v)) F.push(`${at}: ${f} names unknown invariant ${v}`);
     for (const v of inv.preserved || []) if ((inv.broken || []).includes(v)) F.push(`${at}: ${v} is both preserved and broken`);
     for (const k of [...(g.actsOn?.input || []), ...(g.actsOn?.output || [])]) if (!(k in P.vocabulary.CARRIERS)) F.push(`${at}: unknown carrier ${k}`);
+    // Entries that carry a statement (the D10 round, mapfill/d10-abc.js): status, relations, sources and receipts.
+    if ("statement" in g) {
+      const D = require("../mapfill/d10-abc.js");
+      for (const k of ["statement", "hypotheses", "status"]) if (!g[k] || !String(g[k]).trim()) F.push(`${at}: lacks ${k}`);
+      if (!D.STATUS.includes(g.status)) F.push(`${at}: status ${g.status} is not one of ${D.STATUS.join(", ")}`);
+      if (["open", "obstruction", "failed"].includes(g.status) && !g.obstacle) F.push(`${at}: a ${g.status} entry names what blocks it (obstacle)`);
+      for (const l of g.relations || []) { if (!D.RELATIONS.includes(l.kind)) F.push(`${at}: relation ${l.kind} is not a relation kind`); if (!P.generated.some((x) => x.id === l.to)) F.push(`${at}: relation to ${l.to}, no such entry`); if (l.to === g.id) F.push(`${at}: relation to itself`); }
+      if (!(g.sources || []).length) F.push(`${at}: needs sources`);
+      for (const s of g.sources || []) { if (!/^(doi|arxiv|url|mathlib|recalled):\S+$/.test(s.ref || "")) F.push(`${at}: source ref ${s.ref} malformed`); if (!D.CHECKS.includes(s.check)) F.push(`${at}: source check ${s.check} is not one of ${D.CHECKS.join(", ")}`); if (!s.cite || !s.at) F.push(`${at}: source ${s.ref} needs cite and at`); if ((s.check === "recalled") !== s.ref.startsWith("recalled:")) F.push(`${at}: source ${s.ref}: a recalled source, and only one, has a recalled: ref`); }
+      for (const r of g.receipts || []) { if (!["statement", "hypotheses", "status", "description", ...FIELDS, "obstacle"].includes(r.field)) F.push(`${at}: receipt field ${r.field} unknown`); if (!["field", "part"].includes(r.states)) F.push(`${at}: receipt states must be field or part`); const m = inFile(r); if (m) F.push(`${at}: ${m}`); }
+    }
   }
   if (P.vocab.length < 20) F.push(`the controlled vocabulary parsed to only ${P.vocab.length} tags`);
   for (const e of P.landed) if (!e.name || !e.kind) F.push(`${e.id}: missing name or operation kind`);
@@ -255,7 +267,7 @@ export function check(P = parse()) {
     }
   }
   const byIdAll = Object.fromEntries(P.entries.map((e) => [e.id, e])), cids = new Set();
-  const inFile = (r) => { if (!/^(excerpts|source)\//.test(r.file)) return `receipt must point into excerpts/ or source/`; let t = ""; try { t = readFileSync(join(ROOT, r.file), "utf8"); } catch { return `missing receipt file ${r.file}`; } const n = (x) => x.replace(/\s+/g, " "); return n(t).includes(n(r.quote)) ? null : `receipt quote not in ${r.file}: "${r.quote.slice(0, 50)}"`; };
+  const inFile0 = (r) => { if (!/^(excerpts|source)\//.test(r.file)) return `receipt must point into excerpts/ or source/`; let t = ""; try { t = readFileSync(join(ROOT, r.file), "utf8"); } catch { return `missing receipt file ${r.file}`; } const n = (x) => x.replace(/\s+/g, " "); return n(t).includes(n(r.quote)) ? null : `receipt quote not in ${r.file}: "${r.quote.slice(0, 50)}"`; };
   for (const c of P.conditions) {
     const e = byIdAll[c.id];
     if (!e) { F.push(`${c.id}: conditions name no entry`); continue; }
