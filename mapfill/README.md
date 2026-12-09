@@ -43,9 +43,11 @@ The D7 mapper report (`source/Category_Theory_Transformation_Enumeration.pdf`) g
 
 ## Added domains and generated entries
 
-`domains.js` declares domains the landed map lacks (D9, systems and effects) with the tags their entries use. `generated.js` holds entries landed from a graded generation round (`generation/`): design contracts written by a generator, checked here for consistency (known invariants and carriers, nothing both kept and broken, tags in the vocabulary, a round with a grading) and carried at their own tier, **generated**, with every claim starting unchecked. A generated entry becomes an addition only when its claims are receipted.
+`domains.js` declares added domains and their tags. `generated.js` registers entries from graded rounds in `generation/`. The parser checks the vocabulary, carriers, invariants and round grading. Each entry keeps the **generated** tier, and a receipt covering a whole field can source that field.
 
 The D9 entries carry one context label in `invariants.js`, `compartment-context`, for the per-process contamination rule the operator ruled for the Phone (a process that has read a compartment's data emits as that compartment until reset): raised by the entries that bring labeled data in, forbidden at every entry that may break E9-NOEGRESS, cleared by none. It is coarse on purpose and catches what explicit-flow checkers miss, a decision taken on the data.
+
+D10 records the historical routes to abc and their obstructions. Its `mathStatus` uses the vocabulary in `domains.js`. Each receipt names its round and marks the fields it covers in whole or in part. Each relation carries a typed target or a round's prose with its entry references. The merge records both original ID namespaces, the choice of wording for each field, and parallel readings in the notes. [D10 merge record](../generation/2026-12-09-abc-merge/record.md)
 
 ## Android bindings
 

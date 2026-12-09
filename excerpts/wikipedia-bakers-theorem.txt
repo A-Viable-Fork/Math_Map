@@ -1,0 +1,10 @@
+Excerpts, verbatim, from: Wikipedia, Baker's theorem (page source, revision 1292546009 of 2025-05-27; CC BY-SA)
+URL: https://en.wikipedia.org/w/index.php?action=raw&oldid=1292546009
+Fetched: 2026-12-09. SHA-256 of the page source as fetched: 9afd0c346a2416cad0250feb4f79860c3efa7f2e3f7cae614b508e3789b518df
+Only the windows below are kept; each was checked to occur verbatim in the page source.
+
+'''Baker's theorem''' gives a lower bound for the absolute value of [[linear combination]]s of [[logarithm]]s of [[algebraic number]]s.
+
+An explicit result by Baker and [[Gisbert Wüstholz|Wüstholz]] for a linear form Λ with integer coefficients yields a lower bound of the form
+
+where ''H'' is the maximum of the [[height function|heights]] of <math>\beta_i</math> and ''C'' is an [[Effective results in number theory|effectively computable]] number depending on ''n'', <math>\lambda_i</math> and the maximum ''d'' of the degrees of <math>\beta_i.</math>

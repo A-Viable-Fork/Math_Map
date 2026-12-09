@@ -1,0 +1,20 @@
+Excerpts, verbatim, from: Wikipedia, Mason–Stothers theorem (page source, revision 1262797724 of 2024-12-13; CC BY-SA)
+URL: https://en.wikipedia.org/w/index.php?action=raw&oldid=1262797724
+Fetched: 2026-12-09. SHA-256 of the page source as fetched: 2f8cc8638af04edd27a7169104af4039e9d331d06a0e4fe36c376b9e8c025781
+Only the windows below are kept; each was checked to occur verbatim in the page source.
+
+Let {{math|''a''(''t'')}}, {{math|''b''(''t'')}}, and {{math|''c''(''t'')}} be [[relatively prime polynomials]] over a field such that {{math|1=''a'' + ''b'' = ''c''}} and such that not all of them have vanishing derivative. Then
+
+<math>\max\{\deg(a),\deg(b),\deg(c)\} \le \deg(\operatorname{rad}(abc))-1.</math>
+
+Over fields of characteristic {{math|''p'' > 0}} it is not enough to assume that they are not all constant.
+
+gives an example where the maximum degree of the three polynomials ({{mvar|a}} and {{mvar|b}} as the summands on the left hand side, and {{mvar|c}} as the right hand side) is {{mvar|p}}, but the degree of the radical is only&nbsp;{{math|2}}.
+
+{{harvtxt|Snyder|2000}} gave the following elementary proof of the Mason–Stothers theorem.
+
+Step 1. The condition {{math|1=''a'' + ''b'' + ''c'' = 0}} implies that the [[Wronskian]]s
+
+It is named after [[Walter Wilson Stothers]], who published it in 1981,
+
+A corollary of the Mason–Stothers theorem is the analog of [[Fermat's Last Theorem]] for function fields

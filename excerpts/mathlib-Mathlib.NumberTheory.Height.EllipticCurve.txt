@@ -1,0 +1,12 @@
+Excerpts, verbatim, from: Mathlib, Mathlib/NumberTheory/Height/EllipticCurve.lean
+URL: https://github.com/leanprover-community/mathlib4/blob/380f2aafb622cb2c1c93dac545b6389083c68c51/Mathlib/NumberTheory/Height/EllipticCurve.lean
+Commit: 380f2aafb622cb2c1c93dac545b6389083c68c51. SHA-256 of the file at that commit: 23402bf85450c916135f44965b6bfaf6d082270136fceb19401bc67ab0afb3d9
+Only the declaration statements below are kept (proofs omitted); each was checked to occur verbatim in the file. Mathlib is licensed under Apache 2.0.
+
+-- WeierstrassCurve.Affine.approx_parallelogram_law (line 80)
+theorem approx_parallelogram_law [DecidableEq F] :
+    ∃ C, ∀ (P Q : W.Point),
+      |(P + Q).naiveHeight + (P - Q).naiveHeight - 2 * (P.naiveHeight + Q.naiveHeight)| ≤ C
+
+-- WeierstrassCurve.Affine.Point.naiveHeight_eq_logHeight (line 40)
+lemma Point.naiveHeight_eq_logHeight (P : W.Point) : P.naiveHeight = logHeight P.xRep

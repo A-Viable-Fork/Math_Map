@@ -1,6 +1,6 @@
 // Role: generated entries. Entries landed from a graded generation round rather than from the landed map or a
 //   receipted source: design contracts written by a generator, checked for consistency and graded, and carried
-//   at their own tier ("generated") so no reader takes them for sourced claims. The first set is D9, Systems and
+//   at their own tier ("generated") with evidence assigned to individual fields. The first set is D9, Systems and
 //   effects (mapfill/domains.js), from the MM-DR-001 round.
 // Contract: exports ROUNDS = [{ id, dir, file, sha256, entries }] and GENERATED = [{ id, name, kind, tags,
 //   generatorTags, description, input, output, preserved, broken, complexity, primitive, invariants, actsOn,
@@ -385,5 +385,22 @@ const GENERATED = [
     actsOn: { input: ["system-state", "execution-trace", "principal", "capability"], output: ["system-state", "execution-trace", "principal"] },
     generatorVerdict: "PLAUSIBLE", obstacle: "A principal the platform restarts at once (a persistent service) is stopped only momentarily; termination says nothing about the next run.", round: "UN-001" },
 ]);
+
+// D10 lands once. The two independently graded rounds are its sources, with separate ID namespaces.
+const ABC_MERGE = {
+  id: "ABC-MERGE-001",
+  dir: "generation/2026-12-09-abc-merge",
+  file: "entries.json",
+  sha256: "a975394f9d948f16363d996c2649e9d811628fc70f2f72b6a010dee7767a24b5",
+  grading: "generation/2026-12-09-abc-merge/grading.md",
+  sources: [
+    { id: "ABC-CLAUDE-001", commit: "6c6386ad1db4c0aed274f533f3fa1fa24744d9f2", file: "mapfill/d10-abc.js",
+      grading: "generation/2026-12-09-abc-claude-001/grading.md" },
+    { id: "ABC-ROUTES-001", commit: "8e86b9d734b8c7b96d9507105850e68ffbf938f2", file: "generation/2026-12-08-abc-routes/entries.json",
+      grading: "generation/2026-12-08-abc-routes/grading.md" },
+  ],
+};
+ROUNDS.push(ABC_MERGE);
+GENERATED.push(...require("../generation/2026-12-09-abc-merge/entries.json").map((entry) => ({ ...entry, round: ABC_MERGE.id })));
 
 module.exports = { ROUNDS, GENERATED };

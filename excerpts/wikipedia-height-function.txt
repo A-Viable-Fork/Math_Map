@@ -1,0 +1,14 @@
+Excerpts, verbatim, from: Wikipedia, Height function (page source, revision 1284054531 of 2025-04-05; CC BY-SA)
+URL: https://en.wikipedia.org/w/index.php?action=raw&oldid=1284054531
+Fetched: 2026-12-09. SHA-256 of the page source as fetched: 1a221203a455a3c3f411537d5b420823fb9608b451ee8f101c9d9be342ad8763
+Only the windows below are kept; each was checked to occur verbatim in the page source.
+
+<math>h_L(p) := h(\phi(p))</math>, where ''h'' is the naive height on projective space.
+
+For fixed ''X'' and ''L'', choosing a different basis of global sections changes <math>h_L</math>, but only by a bounded function of ''p''.
+
+Heights in Diophantine geometry were initially developed by [[André Weil]] and [[Douglas Northcott]] beginning in the 1920s.
+
+The ''Faltings height'' of an [[abelian variety]] defined over a [[number field]] is a measure of its arithmetic complexity.
+
+It was introduced by {{harvs|txt|last=Faltings|authorlink=Gerd Faltings|year=1983}} in his proof of the [[Mordell conjecture]].

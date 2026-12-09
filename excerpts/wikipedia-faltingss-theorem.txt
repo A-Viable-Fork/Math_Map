@@ -1,0 +1,8 @@
+Excerpts, verbatim, from: Wikipedia, Faltings's theorem (page source, revision 1267500336 of 2025-01-05; CC BY-SA)
+URL: https://en.wikipedia.org/w/index.php?action=raw&oldid=1267500336
+Fetched: 2026-12-09. SHA-256 of the page source as fetched: bbc7e8b737ff88b5eddd6d741960187c2f0c1a6b21cf62ab4ee249313494c46e
+Only the windows below are kept; each was checked to occur verbatim in the page source.
+
+a curve of [[Genus (mathematics)|genus]] greater than 1 over the field <math>\mathbb{Q}</math> of [[rational number]]s has only finitely many [[rational point]]s.
+
+[[Paul Vojta]] gave a proof based on [[Diophantine approximation]].

@@ -1,0 +1,10 @@
+Excerpts, verbatim, from: Wikipedia, Bogomolov–Miyaoka–Yau inequality (page source, revision 1292420986 of 2025-05-26; CC BY-SA)
+URL: https://en.wikipedia.org/w/index.php?action=raw&oldid=1292420986
+Fetched: 2026-12-09. SHA-256 of the page source as fetched: 93f6ec3c5b46228bb86008c9f2e027c0b01c197c9fc8c2128f31b0524a3f1386
+Only the windows below are kept; each was checked to occur verbatim in the page source.
+
+<math> c_1^2 \le 3 c_2</math>
+
+between [[Chern number]]s  of [[compact space|compact]] [[algebraic surface|complex surfaces]] of [[surfaces of general type|general type]].
+
+Surfaces violating Bogomolov-Miyaoka-Yau in positive characteristic

@@ -1,0 +1,1017 @@
+[
+  {
+    "id": "D10-X01",
+    "name": "Product formula over a number field",
+    "kind": "Correspondence",
+    "tags": [
+      "height",
+      "ramification"
+    ],
+    "description": "The product of the normalized absolute values of a nonzero number-field element is 1.",
+    "input": "A number field K and x in K*, with local-degree weights included in the absolute values.",
+    "output": "The sum of the corresponding local logarithms is zero.",
+    "preserved": "Global cancellation across all places.",
+    "broken": "An individual local logarithm need not vanish.",
+    "mathStatus": "theorem",
+    "iso": "D10-X02 uses this to remove the scaling of homogeneous coordinates."
+  },
+  {
+    "id": "D10-X02",
+    "name": "Absolute logarithmic projective height",
+    "kind": "Constructor",
+    "tags": [
+      "height",
+      "ramification"
+    ],
+    "description": "The absolute logarithmic height sums local log maxima of homogeneous coordinates, with local degrees divided by the field degree.",
+    "input": "P = [x_0:...:x_n] in projective space over a number field containing the coordinates. Use absolute values extending the usual ones on Q.",
+    "output": "For primitive integral coordinates over Q, h(P) = log max_i abs(x_i).",
+    "preserved": "The height is independent of projective rescaling and of the chosen field of definition.",
+    "broken": "The local maxima depend on the coordinate representative.",
+    "mathStatus": "definition",
+    "iso": "D10-X01 supplies scaling invariance. D10-X03 pulls this height back along embeddings."
+  },
+  {
+    "id": "D10-X03",
+    "name": "Weil height machine",
+    "kind": "Transformer",
+    "tags": [
+      "height",
+      "approximation"
+    ],
+    "description": "The Weil height machine assigns a height modulo bounded functions to a line bundle on a projective variety over a number field.",
+    "input": "A projective variety X over a number field, with points over its algebraic closure and a line bundle L on X.",
+    "output": "A class h_L in real-valued functions modulo bounded functions, normalized by the projective height for O(1).",
+    "preserved": "Tensor products become addition modulo bounded functions.",
+    "broken": "An exact real value requires a choice of representative.",
+    "mathStatus": "theorem",
+    "iso": "D10-X02 supplies the normalization. D10-X04 supplies the pullback rule."
+  },
+  {
+    "id": "D10-X04",
+    "name": "Functoriality of Weil heights",
+    "kind": "Transformer",
+    "tags": [
+      "height",
+      "approximation"
+    ],
+    "description": "Pulling a line bundle back along a morphism composes its height with that morphism modulo a bounded function.",
+    "input": "A morphism f from X to Y between projective varieties over a number field and a line bundle L on Y.",
+    "output": "h_(f*L)(P) = h_L(f(P)) + O(1).",
+    "preserved": "Pullback preserves the height class modulo bounded error.",
+    "broken": "The comparison can retain an additive bounded error.",
+    "mathStatus": "theorem",
+    "iso": "D10-X03 supplies the height classes. D10-X20 uses the rule for a Belyi map."
+  },
+  {
+    "id": "D10-X05",
+    "name": "Northcott finiteness",
+    "kind": "Correspondence",
+    "tags": [
+      "height",
+      "effectivity"
+    ],
+    "description": "An ample height has finitely many algebraic points of bounded height and bounded field degree.",
+    "input": "A projective variety over a number field, an ample line bundle, and fixed height and degree bounds.",
+    "output": "A finite set of points satisfying both bounds.",
+    "preserved": "Finiteness is unchanged by a bounded shift in the height convention.",
+    "broken": "Dropping the degree bound allows all roots of unity on the projective line.",
+    "mathStatus": "theorem",
+    "iso": "D10-X21 uses this after obtaining a height bound. D10-X23 asks for a computable bound."
+  },
+  {
+    "id": "D10-X06",
+    "name": "Néron-Tate canonical height",
+    "kind": "Transformer",
+    "tags": [
+      "height",
+      "elliptic"
+    ],
+    "description": "For a symmetric line bundle on an abelian variety the canonical height is the limit of 4^(-n) h_L([2^n]P).",
+    "input": "An abelian variety A over a number field, a symmetric line bundle L, and an algebraic point P on A.",
+    "output": "A canonical height differing from h_L by a bounded function and satisfying the quadratic law under multiplication by integers.",
+    "preserved": "The bounded Weil height class and its tensor-product additivity.",
+    "broken": "The canonical representative can differ from a chosen Weil representative.",
+    "mathStatus": "theorem",
+    "iso": "D10-X03 gives h_L. D10-X40 uses canonical heights on a Jacobian."
+  },
+  {
+    "id": "D10-X07",
+    "name": "Counting distinct prime factors",
+    "kind": "Constructor",
+    "tags": [
+      "ramification",
+      "height"
+    ],
+    "description": "For a nonzero integer n, rad(n) is the product of the distinct primes dividing n.",
+    "input": "A nonzero integer n, allowing either sign.",
+    "output": "The squarefree positive integer rad(n), with log rad(n) = sum_(p dividing n) log p.",
+    "preserved": "Prime support.",
+    "broken": "Prime multiplicities and the sign.",
+    "mathStatus": "definition",
+    "iso": "D10-X08 uses rad(abc). D10-X13 gives its local-height form."
+  },
+  {
+    "id": "D10-X08",
+    "name": "Masser-Oesterlé abc conjecture",
+    "kind": "Correspondence",
+    "tags": [
+      "ramification",
+      "height"
+    ],
+    "description": "For each ε > 0 there is K_ε such that c ≤ K_ε rad(abc)^(1+ε) for every coprime positive a+b=c.",
+    "input": "Positive pairwise coprime integers a, b, c with a+b=c, and a fixed ε > 0.",
+    "output": "A constant K_ε uniform over the triples.",
+    "preserved": "The exponent approaches 1 as ε decreases, with ε-dependent constants.",
+    "broken": "Existence of the constant leaves computability unspecified.",
+    "mathStatus": "conjecture",
+    "iso": "D10-X17 gives the Vojta specialization. D10-X48 compares effective unconditional bounds."
+  },
+  {
+    "id": "D10-X09",
+    "name": "Number-field abc",
+    "kind": "Correspondence",
+    "tags": [
+      "ramification",
+      "height"
+    ],
+    "description": "Over a fixed number field the projective height of an abc point is bounded by (1+ε) times its reduced finite-place count plus a constant.",
+    "input": "A number field K, ε > 0, and t in K minus {0, 1}, regarded as [t:1] with punctures 0, 1 and infinity.",
+    "output": "h(t) ≤ (1+ε) N^(1)(0+1+∞,t) + O_(K,ε)(1).",
+    "preserved": "The fixed number field can enter the constant.",
+    "broken": "Uniformity in varying fields requires separate control of the discriminant.",
+    "mathStatus": "conjecture",
+    "iso": "D10-X17 specializes to Q. D10-X21 needs abc over the field of the curve."
+  },
+  {
+    "id": "D10-X10",
+    "name": "Nevanlinna and Diophantine dictionary",
+    "kind": "Correspondence",
+    "tags": [
+      "approximation",
+      "height"
+    ],
+    "description": "Vojta's dictionary pairs Nevanlinna characteristic, proximity and counting functions with arithmetic height, local proximity and finite-place counting.",
+    "input": "A divisor and a map into a complex variety on the analytic side, and a divisor and algebraic points on the arithmetic side.",
+    "output": "Corresponding First Main Theorem identities, of the form characteristic or height equals proximity plus counting up to bounded terms.",
+    "preserved": "The decomposition of global size into proximity and counting.",
+    "broken": "Analytic proofs and their error terms require separate arithmetic arguments.",
+    "mathStatus": "theorem",
+    "iso": "D10-X11 gives the arithmetic identity. D10-X15 uses the dictionary to formulate a conjecture."
+  },
+  {
+    "id": "D10-X11",
+    "name": "Local Weil functions and the counting identity",
+    "kind": "Transformer",
+    "tags": [
+      "approximation",
+      "ramification"
+    ],
+    "description": "Summing a divisor's local Weil functions over S and its complement gives h_D(P) = m_S(D,P) + N_S(D,P) + O(1).",
+    "input": "An effective divisor D on a smooth projective variety over a number field, an algebraic point off D, and a finite S containing the infinite places.",
+    "output": "The S-proximity and outside-S counting functions in a fixed normalization.",
+    "preserved": "Local contributions add to the divisor height modulo bounded functions.",
+    "broken": "Either summand alone omits the terms at the other places.",
+    "mathStatus": "theorem",
+    "iso": "D10-X12 accounts for the canonical divisor. D10-X13 caps the finite-place summands."
+  },
+  {
+    "id": "D10-X12",
+    "name": "Log-canonical height",
+    "kind": "Constructor",
+    "tags": [
+      "height",
+      "approximation"
+    ],
+    "description": "The log-canonical line bundle for a smooth pair (X,D) is O(K_X+D), whose height is h_K+h_D modulo O(1).",
+    "input": "A smooth projective variety X and a reduced normal crossings divisor D.",
+    "output": "A height class for K_X+D.",
+    "preserved": "Additivity of the Weil height class.",
+    "broken": "This height differs from the canonical-divisor height by the boundary contribution.",
+    "mathStatus": "definition",
+    "iso": "D10-X15 uses both height conventions. D10-X16 uses degree 1 on the thrice-punctured line."
+  },
+  {
+    "id": "D10-X13",
+    "name": "Truncated count at level one",
+    "kind": "Constructor",
+    "tags": [
+      "ramification",
+      "approximation"
+    ],
+    "description": "At a good finite place, truncate the nonnegative local intersection multiplicity with D at one before weighting it by the log norm.",
+    "input": "An algebraic point off an effective divisor D, an integral model outside a finite set S, and normalized finite-place weights.",
+    "output": "N_S^(1)(D,P), the reduced count, with 0 ≤ N_S^(1) ≤ N_S up to bounded model terms.",
+    "preserved": "Whether the point meets the support of D at a good place outside S.",
+    "broken": "Intersection orders above one.",
+    "mathStatus": "definition",
+    "iso": "D10-X11 gives N_S. D10-X17 identifies the truncated count with log rad(abc)."
+  },
+  {
+    "id": "D10-X14",
+    "name": "Discriminant term of an algebraic point",
+    "kind": "Constructor",
+    "tags": [
+      "ramification",
+      "height"
+    ],
+    "description": "The relative logarithmic discriminant term uses the field generated by the point.",
+    "input": "A number field k and an algebraic point P with residue field L=k(P).",
+    "output": "d_k(P) = log Norm_(k/Q)(D_(L/k)) / [L:Q], with D_(L/k) the relative discriminant ideal.",
+    "preserved": "The term depends on the residue-field extension and vanishes for k-rational points.",
+    "broken": "Relative normalization omits the base-field term from the absolute discriminant.",
+    "mathStatus": "definition",
+    "iso": "D10-X15 and D10-X16 use this term for bounded-degree points."
+  },
+  {
+    "id": "D10-X15",
+    "name": "Vojta's main conjecture",
+    "kind": "Correspondence",
+    "tags": [
+      "height",
+      "approximation",
+      "ramification"
+    ],
+    "description": "For points of bounded degree away from a proper exceptional subset, h_K(P)+m_S(D,P) ≤ d_k(P)+ε h_A(P)+O(1).",
+    "input": "A smooth projective variety over k, reduced normal crossings divisor D, canonical divisor K, big line bundle A, finite S containing the archimedean places, degree bound r and ε > 0.",
+    "output": "The stated inequality outside a proper Zariski-closed subset for [k(P):k] ≤ r.",
+    "preserved": "Via the counting identity it is equivalent to h_(K+D) ≤ N_S+d_k+ε h_A+O(1).",
+    "broken": "The exceptional subset can depend on r, ε and the geometric and arithmetic data.",
+    "mathStatus": "conjecture",
+    "iso": "D10-X11 changes the form of the inequality. D10-X18 describes the general implication to D10-X16."
+  },
+  {
+    "id": "D10-X16",
+    "name": "Vojta's truncated conjecture",
+    "kind": "Correspondence",
+    "tags": [
+      "height",
+      "approximation",
+      "ramification"
+    ],
+    "description": "The log-canonical height is bounded above by N_S^(1)(D,P)+d_k(P)+ε h_A(P)+O(1) outside a proper closed subset.",
+    "input": "The smooth pair, big line bundle, finite S, degree bound and ε of D10-X15.",
+    "output": "The stated height bound using the reduced count.",
+    "preserved": "The discriminant term and bounded-degree restriction.",
+    "broken": "Multiplicity beyond one is omitted from the right-hand side.",
+    "mathStatus": "conjecture",
+    "iso": "D10-X13 supplies truncation. Use X=P^1 and D=0+1+∞ in D10-X17."
+  },
+  {
+    "id": "D10-X17",
+    "name": "Vojta implies rational abc",
+    "kind": "Correspondence",
+    "tags": [
+      "height",
+      "ramification"
+    ],
+    "description": "Vojta's truncated conjecture for the three-point divisor on the rational projective line is equivalent to rational abc.",
+    "input": "Take X=P^1 over Q, S={∞}, D=0+1+∞, r=1 and A=O(1), and use t=a/c for positive coprime a+b=c.",
+    "output": "The truncated height inequality is (1-ε) log c ≤ log rad(abc)+O_ε(1).",
+    "preserved": "The log-canonical degree is 1 and d_Q(t)=0.",
+    "broken": "A proper closed exceptional subset on the line contributes at most finitely many rational points, absorbed by the constant.",
+    "mathStatus": "theorem",
+    "iso": "D10-X16 specializes to D10-X08. D10-X13 identifies the finite-place term."
+  },
+  {
+    "id": "D10-X18",
+    "name": "From ordinary to truncated Vojta",
+    "kind": "Correspondence",
+    "tags": [
+      "approximation",
+      "ramification"
+    ],
+    "description": "Vojta proves that the general form of Conjecture 2.1 implies the general form of Conjecture 2.3.",
+    "input": "Assume the ordinary conjecture for all varieties and data required by the covering argument, with the needed degree bounds.",
+    "output": "The corresponding general conjecture with level-one truncation.",
+    "preserved": "The geometric log height remains the quantity to be bounded.",
+    "broken": "A single application on the original pair still counts multiplicity.",
+    "mathStatus": "theorem",
+    "iso": "D10-X15 implies D10-X16 via auxiliary varieties, then D10-X17 applies."
+  },
+  {
+    "id": "D10-X19",
+    "name": "Belyi map for a number-field curve",
+    "kind": "Transformer",
+    "tags": [
+      "ramification",
+      "approximation"
+    ],
+    "description": "A smooth projective geometrically connected curve over a number field admits a finite morphism to P^1 branched only over 0, 1 and infinity.",
+    "input": "A smooth projective geometrically connected curve C over a number field K.",
+    "output": "A nonconstant morphism defined over K with all branch values among the three specified points.",
+    "preserved": "The source curve and its field of definition.",
+    "broken": "Away from the three fibers the map is étale. Over them, ramification may occur.",
+    "mathStatus": "theorem",
+    "iso": "D10-X20 applies Riemann-Hurwitz. D10-X21 uses the map in the abc argument."
+  },
+  {
+    "id": "D10-X20",
+    "name": "Reduced Belyi pullback and log degree",
+    "kind": "Transformer",
+    "tags": [
+      "ramification",
+      "height"
+    ],
+    "description": "For f of degree d as in Belyi's theorem and B the reduced preimage of the three branch values, K_C+B is linearly equivalent to f*(K_P^1+0+1+∞).",
+    "input": "A Belyi map in characteristic zero from a smooth projective curve C of genus g.",
+    "output": "deg(B)=d+2-2g, and h_(K_C+B)(P)=h_(O(1))(f(P))+O(1).",
+    "preserved": "The log-canonical height under pullback modulo O(1).",
+    "broken": "Passing from the pullback divisor to its support drops the ramification multiplicities.",
+    "mathStatus": "theorem",
+    "iso": "D10-X19 gives f. D10-X21 uses the strict degree deficit for g ≥ 2."
+  },
+  {
+    "id": "D10-X21",
+    "name": "Elkies's implication from abc to Mordell",
+    "kind": "Correspondence",
+    "tags": [
+      "ramification",
+      "height",
+      "effectivity"
+    ],
+    "description": "The Masser-Oesterlé ABC conjecture over a number field implies the Mordell conjecture for curves over that field.",
+    "input": "Assume abc over K and take a smooth projective geometrically connected curve C/K of genus at least 2.",
+    "output": "C(K) is finite.",
+    "preserved": "The same base field is used for the abc inequality and for rational points on C.",
+    "broken": "Existence of the height bound alone leaves its computability open.",
+    "mathStatus": "theorem",
+    "iso": "D10-X19 and D10-X20 control the radical term, and D10-X05 gives finiteness. D10-X24 records effectivity."
+  },
+  {
+    "id": "D10-X22",
+    "name": "Mordell-Faltings finiteness",
+    "kind": "Correspondence",
+    "tags": [
+      "height",
+      "effectivity"
+    ],
+    "description": "A smooth projective geometrically connected curve of genus at least two over a number field has finitely many rational points over that field.",
+    "input": "A number field K and a smooth projective geometrically connected C/K with genus at least 2.",
+    "output": "A finite set C(K).",
+    "preserved": "Finiteness is birationally invariant for smooth projective models.",
+    "broken": "Finiteness alone does not provide a computable height bound.",
+    "mathStatus": "theorem",
+    "iso": "D10-X21 gives a conditional alternative. D10-X23 asks for a height bound."
+  },
+  {
+    "id": "D10-X23",
+    "name": "Effective Mordell",
+    "kind": "Correspondence",
+    "tags": [
+      "height",
+      "effectivity",
+      "obstruction"
+    ],
+    "description": "The effective Mordell problem asks for a computable bound on the heights of all K-rational points on a curve of genus at least two.",
+    "input": "A number field K, equations for a smooth projective geometrically connected curve C/K of genus at least 2, and a specified projective embedding.",
+    "output": "A computable upper bound on h(P) for all P in C(K), sufficient for bounded-height enumeration over K.",
+    "preserved": "The quantifier covers every rational point on the given curve.",
+    "broken": "The finiteness theorem leaves the necessary height bound unavailable in general.",
+    "mathStatus": "open",
+    "iso": "D10-X22 gives finiteness. D10-X24 and D10-X40 are conditional avenues."
+  },
+  {
+    "id": "D10-X24",
+    "name": "Effective abc implies effective Mordell",
+    "kind": "Correspondence",
+    "tags": [
+      "height",
+      "effectivity"
+    ],
+    "description": "Elkies obtains an effective Mordell height bound assuming an effective form of abc over the same number field.",
+    "input": "A smooth projective geometrically connected curve of genus at least two over K and a computable fixed-field abc constant at the exponent needed by the chosen Belyi map.",
+    "output": "An effective height bound for C(K).",
+    "preserved": "Effectivity of the bound passes through the construction of the Belyi map and the height estimates.",
+    "broken": "An ineffective input constant leaves this derivation ineffective.",
+    "mathStatus": "theorem",
+    "iso": "D10-X21 gives the ordinary implication. D10-X28 specifies effective abc."
+  },
+  {
+    "id": "D10-X25",
+    "name": "Roth's approximation theorem",
+    "kind": "Correspondence",
+    "tags": [
+      "approximation",
+      "effectivity"
+    ],
+    "description": "For every real algebraic irrational α and ε > 0 there is C(α,ε) > 0 with abs(α-p/q) ≥ C(α,ε) q^(-2-ε) for all reduced p/q.",
+    "input": "Real algebraic irrational α, ε > 0, and coprime integers p,q with q > 0.",
+    "output": "The stated bound, or finiteness of approximations with error below q^(-2-ε).",
+    "preserved": "Exponent 2+ε over arbitrary rational approximants.",
+    "broken": "The usual proof does not give a computable C(α,ε) in general.",
+    "mathStatus": "theorem",
+    "iso": "D10-X26 recovers the exponent conditionally. D10-X27 supplies a conditional effective constant."
+  },
+  {
+    "id": "D10-X26",
+    "name": "abc implies Roth via binary forms",
+    "kind": "Correspondence",
+    "tags": [
+      "approximation",
+      "ramification"
+    ],
+    "description": "Rational abc implies a radical lower bound for squarefree binary forms, yielding Roth's exponent at a real algebraic irrational.",
+    "input": "Assume rational abc. Let F be a squarefree homogeneous integral form of degree d and (p,q) primitive with F(p,q) ≠ 0.",
+    "output": "rad(F(p,q)) ≥ C_(F,ε) max(abs(p),abs(q))^(d-2-ε). For the homogenized minimal polynomial this yields Roth's bound near a simple real root.",
+    "preserved": "The valuation support of polynomial values yields an archimedean approximation bound because abs(F) ≥ rad(F).",
+    "broken": "Any large powers in F(p,q) are discarded by the radical, which yields a stronger intermediate bound.",
+    "mathStatus": "theorem",
+    "iso": "D10-X08 is the input and D10-X25 is the consequence. D10-X27 tracks the constants."
+  },
+  {
+    "id": "D10-X27",
+    "name": "Conditional effective Roth",
+    "kind": "Correspondence",
+    "tags": [
+      "approximation",
+      "effectivity"
+    ],
+    "description": "Effective rational abc yields a computable constant in the Roth inequality by the binary-form argument.",
+    "input": "Assume a computable abc constant for each positive rational ε. Fix a real algebraic irrational by a polynomial and isolating data.",
+    "output": "An effective lower bound C(α,ε) q^(-2-ε) for every reduced rational p/q.",
+    "preserved": "Computability passes through an effective Belyi construction and explicit resultant and polynomial estimates.",
+    "broken": "This route needs stronger input than existence of abc constants.",
+    "mathStatus": "theorem",
+    "iso": "D10-X26 gives the qualitative argument. D10-X28 provides the effective premise."
+  },
+  {
+    "id": "D10-X28",
+    "name": "Effective abc",
+    "kind": "Correspondence",
+    "tags": [
+      "effectivity",
+      "ramification"
+    ],
+    "description": "The effective form asks for a computable choice of the uniform abc constant for each positive rational ε.",
+    "input": "Fix Q or a specified number field K, along with the normalization and ε.",
+    "output": "An algorithm returning a usable constant for the corresponding abc inequality.",
+    "preserved": "The arbitrary ε in the exponent and the original reduced prime count.",
+    "broken": "An existential constant alone gives no algorithm for computing it.",
+    "mathStatus": "conjecture",
+    "iso": "D10-X08 and D10-X09 are the qualitative versions. D10-X24 and D10-X27 use the effective form."
+  },
+  {
+    "id": "D10-X29",
+    "name": "Frey curve of an abc triple",
+    "kind": "Transformer",
+    "tags": [
+      "elliptic",
+      "ramification"
+    ],
+    "description": "A positive coprime triple a+b=c gives the elliptic curve y²=x(x-a)(x+b) with displayed discriminant 16(abc)².",
+    "input": "Nonzero pairwise coprime a,b,c with a+b=c, here over Q.",
+    "output": "An elliptic curve over Q with rational 2-torsion and discriminant comparable to (abc)² after minimization.",
+    "preserved": "At odd primes, the triple's prime support is the curve's bad-reduction support.",
+    "broken": "Minimization and reduction at 2 require separate treatment.",
+    "mathStatus": "theorem",
+    "iso": "D10-X30 computes the conductor behavior. D10-X32 uses the associated height."
+  },
+  {
+    "id": "D10-X30",
+    "name": "Frey conductor and multiplicative reduction",
+    "kind": "Correspondence",
+    "tags": [
+      "elliptic",
+      "ramification"
+    ],
+    "description": "The Frey curve is semistable away from 2 and its conductor is comparable to rad(abc).",
+    "input": "The Frey curve over Q of a positive primitive triple.",
+    "output": "At each odd prime p dividing abc there is multiplicative reduction and conductor exponent 1.",
+    "preserved": "Odd primes dividing the discriminant survive in the conductor.",
+    "broken": "Large odd discriminant exponents become exponent one in the conductor.",
+    "mathStatus": "theorem",
+    "iso": "D10-X29 defines the curve. D10-X31 contrasts discriminant and conductor."
+  },
+  {
+    "id": "D10-X31",
+    "name": "Classical Szpiro discriminant conjecture",
+    "kind": "Correspondence",
+    "tags": [
+      "elliptic",
+      "ramification"
+    ],
+    "description": "For each ε > 0 the norm of the minimal discriminant is bounded by C_(K,ε) times the norm of the conductor to the power 6+ε.",
+    "input": "An elliptic curve over a fixed number field K, with its minimal discriminant and conductor ideals.",
+    "output": "Norm(Δ_E) ≤ C_(K,ε) Norm(N_E)^(6+ε).",
+    "preserved": "The curve varies while the implied constant depends on K and ε.",
+    "broken": "A conductor records reduced bad support in the semistable case, dropping discriminant multiplicities.",
+    "mathStatus": "conjecture",
+    "iso": "D10-X34 explains the loss in using the classical discriminant bound. D10-X33 gives the sharp abc equivalence with the modified form over Q."
+  },
+  {
+    "id": "D10-X32",
+    "name": "Modified Szpiro height conjecture",
+    "kind": "Correspondence",
+    "tags": [
+      "elliptic",
+      "height",
+      "ramification"
+    ],
+    "description": "The modified sharp bound over Q is max(abs(c4)^3,c6²) ≤ C_ε N_E^(6+ε).",
+    "input": "An elliptic curve over Q with invariants of a global minimal Weierstrass model and conductor N_E.",
+    "output": "A bound controlling the two invariants individually.",
+    "preserved": "It also controls the discriminant via c4³-c6²=1728Δ.",
+    "broken": "Controlling the difference alone permits cancellation and gives weaker size information.",
+    "mathStatus": "conjecture",
+    "iso": "D10-X33 proves the equivalence with D10-X08. D10-X37 gives a Faltings height route."
+  },
+  {
+    "id": "D10-X33",
+    "name": "abc and modified Szpiro equivalence over Q",
+    "kind": "Correspondence",
+    "tags": [
+      "elliptic",
+      "height",
+      "ramification"
+    ],
+    "description": "Rational abc is equivalent to the sharp modified Szpiro bound in terms of max(abs(c4)^3,c6²).",
+    "input": "Use all elliptic curves over Q with global minimal invariants for one direction and Frey curves of primitive positive abc triples for the other.",
+    "output": "Sharp abc follows from the modified bound, and sharp abc implies that bound.",
+    "preserved": "The conductors control the relevant prime support after removing common factors with local minimality estimates.",
+    "broken": "The reverse application needs the individual invariant sizes, since the classical discriminant-only calculation gives a weaker exponent.",
+    "mathStatus": "theorem",
+    "iso": "D10-X29 and D10-X32 supply the forward construction to D10-X08. D10-X34 records the weaker direct classical estimate."
+  },
+  {
+    "id": "D10-X34",
+    "name": "Classical Szpiro comparison gap",
+    "kind": "Correspondence",
+    "tags": [
+      "elliptic",
+      "ramification",
+      "obstruction"
+    ],
+    "description": "On Frey curves the classical exponent 6+ε bounds abs(abc) by a constant times rad(abc)^(3+ε/2), giving a weak exponent for c.",
+    "input": "Assume D10-X31 and use the discriminant and conductor comparison for Frey curves over Q.",
+    "output": "Since c-1 ≤ ab and c ≥ 2, the direct argument gives c ≪_ε rad(abc)^(3/2+ε/4).",
+    "preserved": "The abc prime support controls the conductor.",
+    "broken": "The direct discriminant estimate loses the exponent needed for strong abc. Bounding a height comparable to c^6 closes this calculation.",
+    "mathStatus": "blocked",
+    "iso": "D10-X30 gives the conductor. D10-X32 supplies the height refinement."
+  },
+  {
+    "id": "D10-X35",
+    "name": "Modular parametrization and modular degree",
+    "kind": "Constructor",
+    "tags": [
+      "elliptic",
+      "height"
+    ],
+    "description": "For a modular elliptic curve over Q the classical modular degree is the least degree of a nonconstant morphism X_0(N_E) → E over Q.",
+    "input": "An elliptic curve E over Q with conductor N_E. To work with the optimal quotient, take the strong Weil curve of its isogeny class.",
+    "output": "A positive integer modular degree. On the optimal curve this is the degree of the optimal parametrization.",
+    "preserved": "The conductor and weight-two newform are attached to the isogeny class.",
+    "broken": "The degree for a chosen target can change with the isogeny.",
+    "mathStatus": "definition",
+    "iso": "D10-X36 posits a uniform bound. D10-X37 uses the optimal quotient."
+  },
+  {
+    "id": "D10-X36",
+    "name": "Modular degree conjecture",
+    "kind": "Correspondence",
+    "tags": [
+      "elliptic",
+      "height",
+      "obstruction"
+    ],
+    "description": "The classical modular-degree conjecture asks for log deg(φ_E) ≪ log N_E uniformly as E varies over optimal elliptic curves over Q.",
+    "input": "Optimal modular parametrizations from X_0(N_E) over Q.",
+    "output": "A uniform polynomial upper bound for the modular degree in the conductor.",
+    "preserved": "A power bound on degree becomes a logarithmic bound on its logarithm.",
+    "broken": "Modularity gives the parametrization, while control of its degree relative to the conductor is an additional open estimate.",
+    "mathStatus": "conjecture",
+    "iso": "D10-X35 defines the degree. D10-X37 compares it with Faltings height. D10-X38 extends the route."
+  },
+  {
+    "id": "D10-X37",
+    "name": "Modular degree to Faltings height",
+    "kind": "Correspondence",
+    "tags": [
+      "elliptic",
+      "height"
+    ],
+    "description": "Pullback of the Néron differential by the optimal modular parametrization gives a relation between modular degree, the Manin constant, the Petersson norm and the Faltings height.",
+    "input": "An elliptic curve E over Q, its optimal isogenous curve E_0, an associated normalized weight-two newform f, and the nonstable Faltings height in Pasten's convention.",
+    "output": "In that convention h_F(E) ≤ (1/2) log deg(φ_(E_0))+9, and log abs(Δ_E) ≤ 12 h_F(E)+16.",
+    "preserved": "A polynomial modular-degree estimate would give h_F(E) ≪ log N_E and a weak Szpiro bound.",
+    "broken": "The upper estimate alone gives no sharp constant for the strong abc exponent.",
+    "mathStatus": "theorem",
+    "iso": "D10-X36 supplies the missing estimate. D10-X39 gives the height scale needed for the stronger route."
+  },
+  {
+    "id": "D10-X38",
+    "name": "Shimura-curve modular route over totally real fields",
+    "kind": "Correspondence",
+    "tags": [
+      "elliptic",
+      "height",
+      "obstruction"
+    ],
+    "description": "Pasten relates suitable conjectural bounds for Shimura modular degrees of modular elliptic curves over totally real fields to Szpiro-type bounds.",
+    "input": "A modular elliptic curve over a totally real field in the scope of the numerical hypotheses of Pasten's Section 18.",
+    "output": "A reduction to bounding a modular degree or its intrinsically defined counterpart, with a conditional result over real quadratic fields.",
+    "preserved": "The quantity to be controlled is still the Faltings height relative to the conductor.",
+    "broken": "The needed uniform degree estimate remains conjectural. The result also depends on the field and level hypotheses.",
+    "mathStatus": "open",
+    "iso": "D10-X36 gives the classical Q case. D10-X37 is the height comparison over Q."
+  },
+  {
+    "id": "D10-X39",
+    "name": "Faltings height and the sharp conductor slope",
+    "kind": "Correspondence",
+    "tags": [
+      "arakelov",
+      "height",
+      "elliptic",
+      "obstruction"
+    ],
+    "description": "A sharp upper bound h_F(E) ≤ (1/2+ε) log N_E + O_ε(1) for semistable E/Q would yield sharp abc using semistable Frey curves and the invariant size comparison.",
+    "input": "Use a semistable Frey model, with bounded local changes at 2, and use the stable Faltings height over Q.",
+    "output": "A coefficient of 6+ε after converting 12 h_F to log max(abs(c4)^3,c6²), with ε renamed.",
+    "preserved": "At this scale the comparison to the j-height and discriminant can absorb an O(log(2+h(j))) error into ε.",
+    "broken": "Existing height upper bounds or an unspecified slope in O(log N_E) do not give the needed coefficient.",
+    "mathStatus": "open",
+    "iso": "D10-X32 gives the sharp modified Szpiro target. D10-X37 gives the modular approach. D10-X41 defines the height."
+  },
+  {
+    "id": "D10-X40",
+    "name": "Small points and effective Mordell",
+    "kind": "Correspondence",
+    "tags": [
+      "arakelov",
+      "height",
+      "effectivity"
+    ],
+    "description": "Szpiro's effective two-small-points conjecture for the Néron-Tate height implies an effective form of Mordell.",
+    "input": "A smooth projective geometrically connected curve of genus at least two over a number field. Assume the small-points bound with effective constants as in the conjecture.",
+    "output": "An effective height bound for the rational points as in the small-points argument.",
+    "preserved": "The conditional result retains effectivity of constants.",
+    "broken": "An upper bound valid only in special families leaves the general case open.",
+    "mathStatus": "theorem",
+    "iso": "D10-X06 provides the canonical height on the Jacobian. D10-X42 and D10-X45 give arithmetic intersection inputs."
+  },
+  {
+    "id": "D10-X41",
+    "name": "Faltings height of an abelian variety",
+    "kind": "Constructor",
+    "tags": [
+      "arakelov",
+      "elliptic",
+      "height"
+    ],
+    "description": "The Faltings height is the normalized Arakelov degree of the determinant of invariant differentials with its archimedean metrics.",
+    "input": "An abelian variety over a number field, its Néron model, and the (L^2) metrics on the determinant at infinity.",
+    "output": "A real height. The stable height is computed after an extension giving semistable reduction.",
+    "preserved": "The stable version is invariant under further finite base extension.",
+    "broken": "Without semistability the unqualified base-field height can change under finite extension.",
+    "mathStatus": "definition",
+    "iso": "D10-X37 uses the base-field normalization. D10-X39 uses the stable version."
+  },
+  {
+    "id": "D10-X42",
+    "name": "Arakelov intersection on arithmetic surfaces",
+    "kind": "Transformer",
+    "tags": [
+      "arakelov",
+      "height"
+    ],
+    "description": "The intersection pairing combines finite intersection multiplicities weighted by log residue-field size with archimedean Green function terms.",
+    "input": "A regular proper arithmetic surface over the ring of integers of a number field, with metrized divisors or Hermitian line bundles.",
+    "output": "A real arithmetic intersection number, including a self-intersection for the metrized dualizing sheaf.",
+    "preserved": "The pairing is bilinear on arithmetic divisor classes with the specified metrics.",
+    "broken": "The nonarchimedean intersection sum alone omits the metric term.",
+    "mathStatus": "theorem",
+    "iso": "D10-X43 uses the pairing in adjunction. D10-X45 asks for a uniform inequality."
+  },
+  {
+    "id": "D10-X43",
+    "name": "Arakelov adjunction for a section",
+    "kind": "Transformer",
+    "tags": [
+      "arakelov",
+      "height"
+    ],
+    "description": "For a rational section x of a semistable regular arithmetic surface, Arakelov adjunction gives (ω,x)=-(x,x) in the relative convention with the Arakelov metric.",
+    "input": "A semistable arithmetic surface X over O_K with relative dualizing sheaf ω and a section x induced by a K-rational point.",
+    "output": "The dualizing height of the point expressed as the negative of the section's self-intersection.",
+    "preserved": "The archimedean normalization is used on both sides.",
+    "broken": "Changing the base or using an absolute dualizing sheaf requires the corresponding discriminant term.",
+    "mathStatus": "theorem",
+    "iso": "D10-X42 defines the pairing. D10-X40 applies small bounds in the effective Mordell route."
+  },
+  {
+    "id": "D10-X44",
+    "name": "Geometric Bogomolov-Miyaoka-Yau inequality",
+    "kind": "Correspondence",
+    "tags": [
+      "arakelov",
+      "function-field"
+    ],
+    "description": "For a smooth complex projective minimal surface of general type, c1² ≤ 3c2.",
+    "input": "A smooth minimal projective surface of general type over C.",
+    "output": "The stated inequality of Chern numbers.",
+    "preserved": "The left side is the self-intersection of the canonical divisor.",
+    "broken": "The geometric Chern numbers omit finite arithmetic places and metrized archimedean terms.",
+    "mathStatus": "theorem",
+    "iso": "D10-X45 asks for an arithmetic counterpart. D10-X54 uses a different geometric mechanism."
+  },
+  {
+    "id": "D10-X45",
+    "name": "Arithmetic Bogomolov-Miyaoka-Yau route",
+    "kind": "Correspondence",
+    "tags": [
+      "arakelov",
+      "height",
+      "obstruction"
+    ],
+    "description": "The arithmetic route seeks a uniform upper bound for the metrized relative dualizing self-intersection in terms of bad fibers and the base discriminant.",
+    "input": "Semistable regular arithmetic surfaces attached to curves of fixed genus, with specified metrics and the normalization of the proposed inequality.",
+    "output": "A uniform bound of the required logarithmic scale for families, usable in effective Mordell arguments with controlled field dependence.",
+    "preserved": "Finite bad fibers and infinite metrics both enter the proposed bound.",
+    "broken": "The needed general upper bound is unresolved. Bounds for selected families do not yield the required uniformity over the arithmetic surfaces in a Belyi construction.",
+    "mathStatus": "open",
+    "iso": "D10-X42 supplies the arithmetic pairing. D10-X40 and D10-X58 explain effectivity and the kind of uniformity required."
+  },
+  {
+    "id": "D10-X46",
+    "name": "Baker lower bounds for linear forms in logarithms",
+    "kind": "Correspondence",
+    "tags": [
+      "approximation",
+      "effectivity"
+    ],
+    "description": "A nonzero integer linear form in fixed logarithms of nonzero algebraic numbers has an effective lower bound in terms of coefficient size and arithmetic data of the numbers.",
+    "input": "Fixed nonzero algebraic α_i, specified logarithms, integer coefficients b_i, and Λ=sum b_i log α_i ≠ 0.",
+    "output": "A bound of the form log abs(Λ) ≥ -C log B for B ≥ max(3, abs(b_i)), with C effectively depending on the logarithms and algebraic data.",
+    "preserved": "Dependence on log of the exponents for a fixed collection of logarithms.",
+    "broken": "The constant can grow as the number and heights of the algebraic numbers vary.",
+    "mathStatus": "theorem",
+    "iso": "D10-X47 applies logarithmic forms to S-units. D10-X51 records the varying-support bottleneck."
+  },
+  {
+    "id": "D10-X47",
+    "name": "Effective bounds for the S-unit equation",
+    "kind": "Correspondence",
+    "tags": [
+      "approximation",
+      "effectivity",
+      "ramification"
+    ],
+    "description": "Effective logarithmic forms give height bounds for solutions to x+y=1 in S-units of a fixed number field.",
+    "input": "A number field K and a fixed finite set S of places containing the archimedean ones.",
+    "output": "An effective height bound for all pairs x,y of S-units satisfying x+y=1.",
+    "preserved": "Effectivity is uniform over solutions with the specified S.",
+    "broken": "The bound depends on S and lacks the sharp uniform dependence on rad(abc).",
+    "mathStatus": "theorem",
+    "iso": "D10-X46 provides archimedean tools and nonarchimedean analogues enter effective estimates. D10-X51 compares this with abc."
+  },
+  {
+    "id": "D10-X48",
+    "name": "Stewart-Tijdeman effective abc bound",
+    "kind": "Correspondence",
+    "tags": [
+      "ramification",
+      "effectivity"
+    ],
+    "description": "Stewart and Tijdeman give an effective bound log c ≪_ε rad(abc)^(15+ε).",
+    "input": "A positive primitive triple a+b=c and any ε > 0.",
+    "output": "A uniform effective exponential bound on c in terms of rad(abc).",
+    "preserved": "The radical is the only triple-dependent input to this upper bound.",
+    "broken": "The bound on log c is polynomial in the radical, above the logarithmic scale required by abc.",
+    "mathStatus": "theorem",
+    "iso": "D10-X49 and D10-X50 improve the exponent. D10-X51 locates the remaining gap."
+  },
+  {
+    "id": "D10-X49",
+    "name": "Stewart-Yu 1991 effective abc bound",
+    "kind": "Correspondence",
+    "tags": [
+      "ramification",
+      "effectivity"
+    ],
+    "description": "Stewart and Yu give an effective bound log c ≪_ε rad(abc)^(2/3+ε).",
+    "input": "A positive primitive triple a+b=c and any ε > 0.",
+    "output": "An effective upper bound on log c with radical exponent 2/3+ε.",
+    "preserved": "Uniformity over positive primitive triples.",
+    "broken": "The bound on c remains exponential in a positive power of the radical.",
+    "mathStatus": "theorem",
+    "iso": "D10-X48 is the earlier bound. D10-X50 is the later improvement."
+  },
+  {
+    "id": "D10-X50",
+    "name": "Stewart-Yu 2001 effective abc bound",
+    "kind": "Correspondence",
+    "tags": [
+      "ramification",
+      "effectivity"
+    ],
+    "description": "Stewart and Yu give an effective bound log c ≪_ε rad(abc)^(1/3+ε).",
+    "input": "A positive primitive triple a+b=c and any ε > 0.",
+    "output": "An effective upper bound on log c with radical exponent 1/3+ε.",
+    "preserved": "Uniformity over positive primitive triples.",
+    "broken": "The linear-in-log-radical estimate of abc remains beyond this bound.",
+    "mathStatus": "theorem",
+    "iso": "D10-X49 precedes this estimate. D10-X51 states the obstacle."
+  },
+  {
+    "id": "D10-X51",
+    "name": "Varying prime support in logarithmic forms",
+    "kind": "Correspondence",
+    "tags": [
+      "approximation",
+      "effectivity",
+      "obstruction"
+    ],
+    "description": "A fixed-S effective estimate does not give abc when S varies with the triple, because its constant depends on the size and arithmetic of S.",
+    "input": "Express a/c+b/c=1 with prime support inside the primes dividing abc.",
+    "output": "Effective estimates including D10-X50 give an upper bound at a scale larger than (1+ε) log rad(abc)+O_ε(1).",
+    "preserved": "The same equation encodes the original triple.",
+    "broken": "The required dependence on S is stronger than the available logarithmic-form estimates in this route.",
+    "mathStatus": "blocked",
+    "iso": "D10-X46 and D10-X47 explain the fixed-support inputs. D10-X08 is the target."
+  },
+  {
+    "id": "D10-X52",
+    "name": "Inter-universal Teichmüller route",
+    "kind": "Correspondence",
+    "tags": [
+      "elliptic",
+      "ramification",
+      "obstruction"
+    ],
+    "description": "Mochizuki's papers claim log-volume estimates leading to Diophantine inequalities for hyperbolic curves, including forms of abc and Szpiro.",
+    "input": "The specific initial Θ-data and system of Hodge theaters of IUT, and the comparison used in IUT III Corollary 3.12 and IUT IV.",
+    "output": "The claimed arithmetic inequalities are presented as consequences of the log-volume comparison.",
+    "preserved": "The route retains the goal of bounding arithmetic height by discriminant and conductor terms.",
+    "broken": "The justification of the comparison is disputed.",
+    "mathStatus": "disputed",
+    "iso": "D10-X53 locates the objection to IUT III and gives the response. D10-X08 is among the claimed consequences."
+  },
+  {
+    "id": "D10-X53",
+    "name": "Scholze-Stix objection to IUT III",
+    "kind": "Correspondence",
+    "tags": [
+      "height",
+      "ramification",
+      "obstruction"
+    ],
+    "description": "Scholze and Stix locate a gap in the proof of IUT III Corollary 3.12 at the comparison of log-volume quantities.",
+    "input": "Their reconstruction of the comparisons between different copies of the real line attached to the Θ- and q-pilot objects.",
+    "output": "They argue that the identifications needed for the claimed inequality are incompatible with the j² rescaling. Mochizuki rejects their identifications and the simplification from which the objection follows.",
+    "preserved": "Both accounts focus on the comparison required by Corollary 3.12.",
+    "broken": "The disagreement concerns the validity of that comparison and is a block on treating the route as an accepted proof.",
+    "mathStatus": "disputed",
+    "iso": "D10-X52 uses the disputed comparison. D10-X08 is the target of the route."
+  },
+  {
+    "id": "D10-X54",
+    "name": "Mason-Stothers polynomial abc",
+    "kind": "Correspondence",
+    "tags": [
+      "function-field",
+      "ramification"
+    ],
+    "description": "For nonzero pairwise coprime polynomials a+b+c=0 over any field, either all three derivatives vanish or max(deg a,deg b,deg c) < deg rad(abc).",
+    "input": "A field k and nonzero pairwise coprime a,b,c in k[t] with a+b+c=0.",
+    "output": "If a derivative is nonzero, the maximum degree is at most deg rad(abc)-1.",
+    "preserved": "The radical counts each monic irreducible factor of abc once.",
+    "broken": "Differentiation in positive characteristic can annihilate nonconstant polynomials.",
+    "mathStatus": "theorem",
+    "iso": "D10-X55 gives the Wronskian proof ingredient. D10-X56 addresses the zero-derivative case."
+  },
+  {
+    "id": "D10-X55",
+    "name": "Wronskian proof ingredient",
+    "kind": "Transformer",
+    "tags": [
+      "function-field",
+      "ramification"
+    ],
+    "description": "The common Wronskian from a+b+c=0 is divisible by the product of repeated-factor parts of a,b,c.",
+    "input": "Pairwise coprime nonzero polynomials with sum zero, with W=a'b-ab' nonzero.",
+    "output": "The inequality deg(abc)-deg rad(abc) ≤ deg W ≤ deg a+deg b-1, and the rotated inequalities.",
+    "preserved": "The Wronskian is the same for the cyclic pairs with consistent sign.",
+    "broken": "Differentiation lowers degree by at least one for each nonzero derivative.",
+    "mathStatus": "theorem",
+    "iso": "D10-X54 follows by cancellation of degrees. D10-X57 records the number-field obstruction."
+  },
+  {
+    "id": "D10-X56",
+    "name": "Frobenius obstruction in polynomial abc",
+    "kind": "Correspondence",
+    "tags": [
+      "function-field",
+      "ramification",
+      "obstruction"
+    ],
+    "description": "In characteristic p, the derivative kills k[t^p], so polynomial abc needs the zero-derivative exception.",
+    "input": "A field k of characteristic p>0, and the coprime triple (-1,-t^p,1+t^p).",
+    "output": "All three derivatives vanish while the radical degree is 2 and the maximum degree is p.",
+    "preserved": "Frobenius powers preserve irreducible support in this example.",
+    "broken": "Frobenius increases degrees without increasing the radical degree, invalidating the unconditional strict inequality.",
+    "mathStatus": "theorem",
+    "iso": "D10-X54 includes the exception. D10-X55 requires a nonzero Wronskian."
+  },
+  {
+    "id": "D10-X57",
+    "name": "Why the polynomial Wronskian proof does not transfer",
+    "kind": "Correspondence",
+    "tags": [
+      "function-field",
+      "ramification",
+      "obstruction"
+    ],
+    "description": "Every derivation of Q or of a number field into itself is zero, so the polynomial Wronskian argument cannot be applied with the arithmetic ring as its domain.",
+    "input": "Try replacing k[t] by the ring of integers of a number field and using a derivation into that field.",
+    "output": "The derivation kills 1 and hence Q, then kills algebraic elements by differentiating their separable minimal polynomials.",
+    "preserved": "The analogy still pairs degree with logarithmic height and polynomial radical with the finite-prime count.",
+    "broken": "There is no nonzero Wronskian from that derivation, nor a degree-drop estimate of the kind used in the polynomial proof.",
+    "mathStatus": "blocked",
+    "iso": "D10-X55 supplies the missing operation and D10-X08 remains the number-field target."
+  },
+  {
+    "id": "D10-X58",
+    "name": "Uniform abc and discriminant dependence",
+    "kind": "Correspondence",
+    "tags": [
+      "height",
+      "ramification",
+      "effectivity"
+    ],
+    "description": "A uniform bounded-degree version of abc keeps the field discriminant as an explicit term instead of using a separate uncontrolled constant for every field.",
+    "input": "Fix a degree bound for L/Q, use the absolute normalized height, and allow abc points defined over L.",
+    "output": "An inequality of the form h(t) ≤ N_L^(1)(0+1+∞,t) + d_Q(t) + ε h(t) + O(1), with the constant uniform in bounded degree and the radical normalized as in D10-X13.",
+    "preserved": "The error may depend on the degree bound and ε.",
+    "broken": "Fixed-field abc cannot supply this uniformity merely by absorbing each fixed discriminant into its constant.",
+    "mathStatus": "conjecture",
+    "iso": "D10-X14 gives d_Q. D10-X16 on the three-point line supplies this formulation. D10-X45 needs comparable field control in the reverse direction."
+  },
+  {
+    "id": "D10-X59",
+    "name": "Effective Siegel from abc",
+    "kind": "Correspondence",
+    "tags": [
+      "approximation",
+      "effectivity"
+    ],
+    "description": "An effective form of abc gives effective height bounds for S-integral points on a hyperbolic affine curve, with explicit dependence on the primes in S.",
+    "input": "A fixed number field, a smooth affine curve with 2g-2+r>0 for r geometric points at infinity, a fixed integral model and finite S, and an effective abc hypothesis as used by Surroca.",
+    "output": "The corresponding effective upper bound on heights of S-integral points.",
+    "preserved": "The omitted points at infinity strengthen the Belyi radical estimate for integral points.",
+    "broken": "The conditional bound inherits any ineffectivity of the relevant abc constant.",
+    "mathStatus": "theorem",
+    "iso": "D10-X19 is the map ingredient. D10-X24 treats rational points on projective curves."
+  },
+  {
+    "id": "D10-X60",
+    "name": "Drawing consequences from the function-field second main inequality",
+    "kind": "Correspondence",
+    "tags": [
+      "function-field",
+      "ramification"
+    ],
+    "description": "A separable nonconstant map of smooth projective curves to P^1 over an algebraically closed field of characteristic zero satisfies deg f ≤ 2g-2 + number of points over 0, 1 and infinity.",
+    "input": "A smooth projective connected curve C of genus g and a nonconstant morphism f:C→P^1 in characteristic zero.",
+    "output": "The function-field abc inequality from Riemann-Hurwitz by retaining the ramification over the three marked points.",
+    "preserved": "Ramification over the marked fibers is counted by deg f minus the number of points in each fiber.",
+    "broken": "Omitting ramification outside the three fibers changes the equality into an inequality.",
+    "mathStatus": "theorem",
+    "iso": "D10-X20 gives equality when every branch value is marked. D10-X54 is the polynomial version."
+  },
+  {
+    "id": "D10-X61",
+    "name": "Arithmetic Chern class estimate with a norm term",
+    "kind": "Correspondence",
+    "tags": [
+      "arakelov",
+      "height",
+      "obstruction"
+    ],
+    "description": "Nakashima and Takeda's arithmetic Miyaoka-Yau comparison requires an auxiliary cohomology class of small norm to deduce the conjectural sign under their additional hypotheses.",
+    "input": "A canonical arithmetic variety satisfying the hypotheses in their Proposition 4.2 and a nontorsion class in H^1(X,T_(X/Z)).",
+    "output": "A conditional route from an arithmetic Chern class estimate to the sign of the conjectural Chern class combination.",
+    "preserved": "The archimedean norm enters on the same footing as the arithmetic intersection terms.",
+    "broken": "The source leaves the existence of a sufficiently small class and removal of the restrictive hypotheses unresolved.",
+    "mathStatus": "open",
+    "iso": "D10-X45 is the related arithmetic surface route. D10-X44 is the geometric inequality."
+  },
+  {
+    "id": "D10-X62",
+    "name": "Vojta on rational surfaces and restricted abc",
+    "kind": "Correspondence",
+    "tags": [
+      "approximation",
+      "ramification",
+      "obstruction"
+    ],
+    "description": "Yasufuku derives a fixed-S special case of abc from Vojta for specified iterated blowups of P² with their boundary divisors.",
+    "input": "Use the blowup sequence of Yasufuku's Theorem 2, with at least one center off the given strict transform of the initial line, and a fixed finite set S.",
+    "output": "The abc inequality for normalized (a,1-a,1) with a an S-unit under the theorem's hypotheses.",
+    "preserved": "The boundary and exceptional divisors carry the valuation data.",
+    "broken": "Allowing S to grow needs uniform constants to recover unrestricted abc.",
+    "mathStatus": "theorem",
+    "iso": "D10-X15 is the conjectural input. D10-X08 requires uniformity without the fixed-S restriction."
+  }
+]

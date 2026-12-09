@@ -90,7 +90,15 @@ export function build() {
     if (e.unknown) o.unknown = true;
     if (e.flag) o.flag = { kind: e.flag.kind, evidence: e.flag.evidence };
     if (e.pointer) o.landedAs = e.pointer;
-    if (e.receipts) o.receipts = e.receipts.map((r) => ({ file: r.file, quote: r.quote }));
+    if (e.receipts) o.receipts = e.mathStatus ? e.receipts : e.receipts.map((r) => ({ file: r.file, quote: r.quote }));
+    if (e.mathStatus) {
+      o.mathStatus = e.mathStatus;
+      o.round = e.round;
+      for (const field of ["statement", "obstacle", "relations", "sources", "sourceIds", "fieldSources", "notes"]) {
+        if (field in e) o[field] = e[field];
+      }
+      if (e.hypotheses) o.routeHypotheses = e.hypotheses;
+    }
     if (e.invariants) o.invariants = e.invariants;
     if (e.actsOn) o.actsOn = e.actsOn;
     if (e.facets?.length > 1) o.facets = e.facets;
@@ -98,7 +106,8 @@ export function build() {
     if (ab.length) o.android = { tag: ANDROID.PIN.tag, bindings: ab.map((b) => ({ api: b.api, path: b.path, platformAssurance: b.platformAssurance, contractAssurance: b.contractAssurance, breaks: b.breaks, note: b.note })) };
     const nb = NIXOS.BINDINGS.filter((b) => b.entry === e.id);
     if (nb.length) o.nixos = { nixpkgs: NIXOS.PIN.nixpkgs, bindings: nb.map((b) => ({ variant: b.variant, mechanism: b.mechanism, options: b.nixosOptions, path: b.path, platformAssurance: b.platformAssurance, contractAssurance: b.contractAssurance, breaks: b.breaks, verdict: b.verdict, note: b.note })) };
-    o.evidence = Object.fromEntries(FIELDS6.map((f) => [f, E.field(e, f).level]));
+    const routeFields = e.mathStatus ? ["mathStatus", "relation", ...["statement", "hypotheses", "obstacle"].filter((f) => f in e)] : [];
+    o.evidence = Object.fromEntries([...FIELDS6, ...routeFields].map((f) => [f, E.field(e, f).level]));
     if (e.invariants) o.claims = ["preserved", "broken", "output"].flatMap((f) => e.invariants[f].map((v) => ({ field: f, invariant: v, ...E.claim(e, f, v) })));
     if (e.corrected) o.corrected = { fields: e.corrected, landed: e.landedFields, reason: e.correction.reason, receipts: e.correction.receipts };
     if (e.flagResolved) o.flagResolved = { kind: e.flagResolved.kind, evidence: e.flagResolved.evidence };
@@ -119,11 +128,11 @@ export function build() {
     targeted: TARGETED, fillReview: require("../audit/fill-review-0_1.js").REVIEW, landedReview: require("../audit/landed-review-0_1.js").REVIEW };
   const files = {};
   const map = { about: "A typed map of mathematical transformations: input, output, preserved and broken invariants, functional tags. Landed entries, an authored fill layer, and receipted additions; every entry states its origin.",
-    builtFrom: { commit }, domains: P.domains, vocabulary: P.vocab, invariants: { carriers: P.vocabulary.CARRIERS, terms: P.vocabulary.INVARIANTS, relations: P.vocabulary.RELATIONS, receiptedLinks: P.vocabulary.LINKS.filter((l) => l.receipts) },
+    builtFrom: { commit }, domains: P.domains, vocabulary: P.vocab, domainTags: P.addedTags, invariants: { carriers: P.vocabulary.CARRIERS, terms: P.vocabulary.INVARIANTS, relations: P.vocabulary.RELATIONS, receiptedLinks: P.vocabulary.LINKS.filter((l) => l.receipts) },
     origins: { map: "as landed", fill: "authored from standard mathematics, not reviewed against sources", "clone:<id>": "a pointer resolved to its home entry", added: "an entry the map lacked, each claim receipted by a verbatim quote (receipts)" },
     counts: { entries: entries.length, anchorable: entries.filter((e) => e.anchorable).length, byOrigin: entries.reduce((a, e) => { const k = e.origin.startsWith("clone:") ? "clone" : e.origin; a[k] = (a[k] || 0) + 1; return a; }, {}),
       byTier: entries.reduce((a, e) => { a[e.tier] = (a[e.tier] || 0) + 1; return a; }, {}), withConditions: entries.filter((e) => e.conditions).length, corrected: entries.filter((e) => e.corrected).length,
-      fieldEvidence: Object.fromEntries(LEVELS.map((l) => [l, entries.reduce((n, e) => n + FIELDS6.filter((f) => e.evidence[f] === l).length, 0)])),
+      fieldEvidence: Object.fromEntries(LEVELS.map((l) => [l, entries.reduce((n, e) => n + Object.values(e.evidence).filter((level) => level === l).length, 0)])),
       lean: { toolchain: LA?.toolchain, claims: LC.length, entries: new Set(LC.map((c) => c.entry)).size, definitions: LD.length,
         proved: LC.filter((c) => LA?.decls?.[c.decl]?.status === "proved").length, stated: LC.filter((c) => LA?.decls?.[c.decl]?.status === "stated").length },
       claimEvidence: Object.fromEntries(LEVELS.map((l) => [l, entries.reduce((n, e) => n + (e.claims || []).filter((c) => c.level === l).length, 0)])),
@@ -144,7 +153,20 @@ export function build() {
         `- input: ${e.input ?? "-"}`, `- output: ${e.output ?? "-"}`, `- preserved: ${e.preserved ?? "-"}`, `- broken: ${e.broken ?? "-"}`, `- complexity: ${e.complexity ?? "-"}`);
       if (e.actsOn) L.push(`- acts on: ${e.actsOn.input.join(", ")} to ${e.actsOn.output.join(", ")}`);
       if (e.invariants) L.push(`- named invariants: preserved ${e.invariants.preserved.join(", ") || "none"}; broken ${e.invariants.broken.join(", ") || "none"}${e.invariants.output.length ? `; produced ${e.invariants.output.join(", ")}` : ""}`);
-      L.push(`- evidence: ${FIELDS6.map((f) => `${f} ${e.evidence[f]}`).join(", ")}`);
+      if (e.mathStatus) {
+        L.push(`- mathematical status: ${e.mathStatus} (round ${e.round})`);
+        if (e.statement) L.push(`- statement: ${e.statement}`);
+        if (e.routeHypotheses) L.push(`- route hypotheses: ${e.routeHypotheses}`);
+        if (e.obstacle) L.push(`- obstacle: ${e.obstacle}`);
+        for (const r of e.relations) L.push(`- relation (${r.round}, unchecked): ${r.note || `${r.kind} ${r.to}`}`);
+        for (const s of e.sources) L.push(`- source (${s.check}, ${s.round}): ${s.cite}, ${s.at} [${s.ref}]`);
+        for (const note of e.notes || []) {
+          if (note.decision) L.push(`- merge note (${note.field}): ${note.decision}`);
+          else L.push(`- round readings (${note.field})`);
+          for (const [round, reading] of Object.entries(note.readings || {})) L.push(`  - ${note.field}, ${round}: ${reading}`);
+        }
+      }
+      L.push(`- evidence: ${Object.entries(e.evidence).map(([f, level]) => `${f} ${level}`).join(", ")}`);
       if (e.corrected) L.push(`- corrected: ${e.corrected.fields.join(", ")}. ${e.corrected.reason} Landed: ${e.corrected.fields.map((f) => `${f} "${e.corrected.landed[f]}"`).join("; ")}.`);
       if (e.conditions) L.push(`- conditions: ${e.conditions}`);
       for (const k of e.lean || []) L.push(`- Lean (${k.match}, ${k.status}, on ${k.field}${k.invariant ? `: ${k.invariant}` : ""}): \`${k.decl}\` in \`${k.file}\`. ${k.note}`);
@@ -154,7 +176,10 @@ export function build() {
       for (const k of e.hypothesisCounterexamples || []) L.push(`- without ${k.drops}: ${k.witness}`);
       if (e.relation) L.push(`- relation (landed, unchecked): ${[e.relation.cluster && `cluster ${e.relation.cluster}${e.relation.clusterNote ? ` (${e.relation.clusterNote})` : ""}`, e.relation.iso, e.relation.departure && `departure: ${e.relation.departure}`, e.relation.cloneStatus, e.relation.note].filter(Boolean).join("; ")}`);
       if (e.reading) L.push(`- reading: ${e.reading}`);
-      if (e.receipts) for (const r of e.receipts) L.push(`- receipt (${r.file}): "${r.quote}"`);
+      if (e.receipts) for (const r of e.receipts) {
+        const at = r.claims ? [r.round, ...Object.entries(r.claims).map(([f, coverage]) => `${f} (${coverage})`), r.source, r.locator, r.file].filter(Boolean).join(", ") : r.file;
+        L.push(`- receipt (${at}): "${r.quote}"`);
+      }
       L.push("");
     }
     files[`domains/${d}.md`] = L.join("\n");

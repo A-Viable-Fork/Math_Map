@@ -10,6 +10,7 @@
 // Invariant: read-only over the corpus. Corrections live in mapfill/ and are applied in memory; every
 //   entry carries its origin (map, fill, clone:<home id>, clone-dangling) so nothing authored passes as landed.
 import { readFileSync, writeFileSync } from "node:fs";
+import { createHash } from "node:crypto";
 import { createRequire } from "node:module";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -19,6 +20,8 @@ const require = createRequire(import.meta.url);
 const FILE = "source/math_map.md";
 const text = readFileSync(join(ROOT, FILE), "utf8");
 const FIELDS = ["input", "output", "preserved", "broken"];
+const ROUTE_FIELDS = ["name", "description", ...FIELDS, "mathStatus", "relation", "statement", "hypotheses", "obstacle"];
+const ROUTE_RELATIONS = new Set(["implies", "implied-by", "equivalent", "uses", "instance-of", "generalizes", "analogue", "refines", "disputes", "blocks", "blocked-by"]);
 
 export const domainOf = (id) => id.split("-", 1)[0];
 
@@ -150,7 +153,7 @@ export function parse() {
   for (const e of out) e.facets = [e.domain];
   for (const f of FACETS) { const e = outById2[f.entry]; if (e && !e.facets.includes(f.facet)) e.facets.push(f.facet); }
   const { MATHLIB, FORMAL } = require("../mapfill/formal.js");
-  for (const k of FORMAL) { const e = outById2[k.entry]; if (e) (e.formal ||= []).push({ field: k.field, decl: k.decl, file: k.file, match: k.match, note: k.note, ...(k.twin ? { twin: k.twin } : {}) }); }
+  for (const k of FORMAL) { const e = outById2[k.entry]; if (e) (e.formal ||= []).push({ field: k.field, decl: k.decl, file: k.file, match: k.match, note: k.note, ...(k.twin ? { twin: k.twin } : {}), ...(k.rounds ? { rounds: k.rounds } : {}), ...(k.rounds && k.whole ? { whole: true } : {}) }); }
   // The landed map's eight domains, plus the domains added in mapfill/domains.js.
   const { DOMAINS, TAGS } = require("../mapfill/domains.js");
   const domains = { ...P.declared, ...Object.fromEntries(DOMAINS.map((d) => [d.id, { name: d.name, added: true }])) };
@@ -173,6 +176,16 @@ export function check(P = parse()) {
   for (const t of P.addedTags) { if (P.vocab.includes(t.tag)) F.push(`added tag ${t.tag}: already in the map's vocabulary`); if (!P.domains[t.domain] || !t.definition) F.push(`added tag ${t.tag}: needs a known domain and a definition`); }
   // Generated entries: well-formed, traceable to a landed round, and typed only in the vocabulary.
   const rounds = Object.fromEntries(P.rounds.map((r) => [r.id, r])), gids = new Set();
+  for (const r of P.rounds.filter((round) => round.file.endsWith(".json"))) {
+    try {
+      const candidate = readFileSync(join(ROOT, r.dir, r.file));
+      if (createHash("sha256").update(candidate).digest("hex") !== r.sha256) F.push(`round ${r.id}: candidate hash differs`);
+    } catch { F.push(`round ${r.id}: missing candidate file ${r.file}`); }
+    for (const source of r.sources || []) {
+      try { readFileSync(join(ROOT, source.grading)); }
+      catch { F.push(`round ${r.id}: missing source grading ${source.grading}`); }
+    }
+  }
   const vocIds = new Set(P.vocabulary.INVARIANTS.map((v) => v.id));
   // The Android binding layer (mapfill/android.js): pinned, hashed, and typed only in the vocabulary.
   const A = require("../mapfill/android.js"), ASSURANCE = ["enforced", "monitored", "unknown", "not observable"];
@@ -258,6 +271,32 @@ export function check(P = parse()) {
   }
   const byIdAll = Object.fromEntries(P.entries.map((e) => [e.id, e])), cids = new Set();
   const inFile = (r) => { if (!/^(excerpts|source)\//.test(r.file)) return `receipt must point into excerpts/ or source/`; let t = ""; try { t = readFileSync(join(ROOT, r.file), "utf8"); } catch { return `missing receipt file ${r.file}`; } const n = (x) => x.replace(/\s+/g, " "); return n(t).includes(n(r.quote)) ? null : `receipt quote not in ${r.file}: "${r.quote.slice(0, 50)}"`; };
+  const { MATH_STATUS } = require("../mapfill/domains.js");
+  for (const g of P.generated.filter((entry) => entry.mathStatus !== undefined || rounds[entry.round]?.sources)) {
+    const at = `generated ${g.id}`;
+    if (!Object.hasOwn(MATH_STATUS, g.mathStatus)) F.push(`${at}: unknown mathematical status ${g.mathStatus}`);
+    if (["open", "blocked", "failed", "obstruction"].includes(g.mathStatus) && !g.obstacle?.trim()) F.push(`${at}: ${g.mathStatus} route needs an obstacle`);
+    const sourceRounds = new Set((rounds[g.round]?.sources || []).map((s) => s.id));
+    const sourceIds = Object.keys(g.sourceIds || {});
+    if (!sourceIds.length || sourceIds.some((r) => !sourceRounds.has(r))) F.push(`${at}: invalid source round IDs`);
+    for (const relation of g.relations || []) {
+      if (!sourceIds.includes(relation.round)) F.push(`${at}: relation needs a source round`);
+      const targets = relation.note ? [...new Set(relation.note.match(/\bD\d+-X\d{2}\b/g) || [])] : [relation.to];
+      if (relation.note) {
+        if (JSON.stringify(targets) !== JSON.stringify(relation.targets)) F.push(`${at}: relation targets differ from its note`);
+      } else if (!ROUTE_RELATIONS.has(relation.kind)) F.push(`${at}: unknown route relation ${relation.kind}`);
+      for (const id of targets) if (!byIdAll[id] || g.id === id) F.push(`${at}: invalid relation target ${id}`);
+    }
+    for (const r of g.receipts || []) {
+      if (!sourceIds.includes(r.round)) F.push(`${at}: receipt needs a source round`);
+      if (r.source && (!/^(arxiv|doi):\S+$/.test(r.source) || !r.locator?.trim())) F.push(`${at}: paper receipt needs an identifier and locator`);
+      const claims = Object.entries(r.claims || {});
+      if (!claims.length || claims.some(([field, states]) => !ROUTE_FIELDS.includes(field) || !["field", "part"].includes(states))) F.push(`${at}: invalid receipt field or coverage`);
+      if (claims.some(([field, states]) => states === "field" && !(field in g) && field !== "relation")) F.push(`${at}: a receipt cannot state an absent field`);
+      const error = r.quote?.trim() ? inFile(r) : "receipt needs a nonempty verbatim window";
+      if (error) F.push(`${at}: ${error}`);
+    }
+  }
   for (const c of P.conditions) {
     const e = byIdAll[c.id];
     if (!e) { F.push(`${c.id}: conditions name no entry`); continue; }
@@ -354,10 +393,10 @@ export function check(P = parse()) {
   return F;
 }
 
-function quality(es, vocab) {
+function quality(es, vocab, addedTags = []) {
   return {
     stubs: es.filter(isStub),
-    offVocab: es.flatMap((e) => e.tags.filter((t) => !vocab.includes(t)).map((t) => [e.id, t])),
+    offVocab: es.flatMap((e) => e.tags.filter((t) => !vocab.includes(t) && !addedTags.some((a) => a.domain === e.domain && a.tag === t)).map((t) => [e.id, t])),
     badTagCount: es.filter((e) => e.tags.length < 2 || e.tags.length > 4),
     noInvariants: es.filter((e) => !e.preserved && !e.broken),
     anchorable: es.filter(anchorable),
@@ -365,7 +404,7 @@ function quality(es, vocab) {
 }
 
 function render(P) {
-  const Q = quality(P.entries, P.vocab), L0 = quality(P.landed, P.vocab);
+  const Q = quality(P.entries, P.vocab, P.addedTags), L0 = quality(P.landed, P.vocab);
   const L = ["# The math map, version 0.2", "", `*Generated by \`scripts/mathmap.mjs\` from \`${FILE}\` (verbatim) and the fill layer \`mapfill/\`. Do not edit by hand.*`, ""];
   L.push("The structural layer: typed mathematical transformations (input, output, preserved and broken invariants, functional tags). Query with `node scripts/mathmap.mjs --tag compression --domain D4` and similar; `--landed` queries the map without the fill layer. See the script header.", "");
   L.push("## 1. Entries by domain", "", "Counts after the fill layer, with the landed count in brackets. *Anchorable*: has input, output and at least one invariant field, so it can anchor a composite (a chain of entries whose types meet).", "", "| Domain | Name | Entries | Name-only stubs | With invariants | Anchorable |", "|---|---|---|---|---|---|");
@@ -396,6 +435,7 @@ function render(P) {
   if (P.flags.length) L.push(`- **Flagged entries: ${P.flags.length}.** Landed content known to be wrong (\`mapfill/flags.js\`); withheld from anchoring until corrected.`, "", "| Entry | Name | Kind | Evidence | Status |", "|---|---|---|---|---|", ...P.flags.map((f) => `| ${f.id} | ${f.name} | ${f.kind} | ${f.evidence} | ${P.entries.find((e) => e.id === f.id)?.flagResolved ? "corrected" : "open"} |`), "");
   L.push("## 3. Functional tags", "", "| Tag | Entries |", "|---|---|");
   for (const t of P.vocab) L.push(`| \`${t}\` | ${P.entries.filter((e) => e.tags.includes(t)).length} |`);
+  for (const { tag, domain } of P.addedTags) L.push(`| \`${tag}\` (${domain}) | ${P.entries.filter((e) => e.domain === domain && e.tags.includes(tag)).length} |`);
   L.push("");
   const kinds = [...new Set(P.entries.map((e) => e.kind))];
   L.push("## 4. Operation kinds", "", ...kinds.map((k) => `- ${k}: ${P.entries.filter((e) => e.kind === k).length}`), "");
@@ -414,7 +454,15 @@ function show(e, full) {
   const origin = (e.origin === "map" ? "" : ` {${e.origin}${e.reading ? ", reading" : ""}}`) + (e.flag ? ` {FLAGGED: ${e.flag.kind}}` : "");
   const head = `${e.id} ${e.name} [${e.kind}; ${e.tags.join(", ")}]${isStub(e) ? " (stub)" : ""}${origin}`;
   if (!full) return `${head}\n  ${e.description}`;
-  const lines = [head, `  ${e.description}`, `  input: ${e.input ?? "-"}`, `  output: ${e.output ?? "-"}`, `  preserved: ${e.preserved ?? "-"}`, `  broken: ${e.broken ?? "-"}`, `  complexity: ${e.complexity}`, `  status: ${e.status}`];
+  const lines = [head, `  ${e.description}`, `  input: ${e.input ?? "-"}`, `  output: ${e.output ?? "-"}`, `  preserved: ${e.preserved ?? "-"}`, `  broken: ${e.broken ?? "-"}`, `  complexity: ${e.complexity ?? "-"}`, `  status: ${e.status}`];
+  if (e.mathStatus) {
+    lines.push(`  mathematical status: ${e.mathStatus}`);
+    if (e.statement) lines.push(`  statement: ${e.statement}`);
+    if (e.hypotheses) lines.push(`  route hypotheses: ${e.hypotheses}`);
+    if (e.obstacle) lines.push(`  obstacle: ${e.obstacle}`);
+    for (const r of e.relations) lines.push(`  relation: ${r.note || `${r.kind} ${r.to}`}`);
+    for (const r of e.receipts) lines.push(`  receipt (${Object.keys(r.claims).join(", ")}, ${r.file}): "${r.quote}"`);
+  }
   if (e.invariants) lines.push(`  invariants: preserved [${e.invariants.preserved.join(", ")}]; broken [${e.invariants.broken.join(", ")}]${e.invariants.output.length ? `; output [${e.invariants.output.join(", ")}]` : ""}`);
   if (e.conditions) lines.push(`  conditions: ${e.conditions}`);
   for (const k of e.formal || []) lines.push(`  mathlib (${k.match}, ${k.field}): ${k.decl}`);
@@ -450,6 +498,6 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     process.exit(0);
   }
   if (!a.includes("--check")) { writeFileSync(join(ROOT, "reports/MATHMAP.md"), render(P) + "\n"); console.log("wrote reports/MATHMAP.md"); }
-  const Q = quality(P.entries, P.vocab);
+  const Q = quality(P.entries, P.vocab, P.addedTags);
   console.log(`mathmap: PASS (${P.entries.length} entries in ${Object.keys(P.domains).length} domains; ${P.fills.length} fills; ${Q.stubs.length} stubs left; ${Q.anchorable.length} anchorable)`);
 }

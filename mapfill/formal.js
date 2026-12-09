@@ -18,6 +18,34 @@ const MATHLIB = { commit: "380f2aafb622cb2c1c93dac545b6389083c68c51" };
 const K = (entry, field, decl, file, match, note, opts = {}) => ({ entry, field, decl, file, match, note, ...opts });
 const ADJ = "Mathlib/CategoryTheory/Adjunction/Limits.lean";
 const FORMAL = [
+  // D10, from the two source rounds of ABC-MERGE-001.
+  K("D10-X62", "description", "Polynomial.abc", "Mathlib/NumberTheory/FLT/MasonStothers.lean", "exact",
+    "Mason-Stothers over a field, in Mathlib's form: a + b + c = 0, a coprime to b, all nonzero; either each degree plus one is at most the degree of rad(abc), or all three derivatives vanish. The entry's description restates this declaration.", { whole: true, rounds: ["ABC-CLAUDE-001", "ABC-ROUTES-001"] }),
+  K("D10-X62", "statement", "Polynomial.abc", "Mathlib/NumberTheory/FLT/MasonStothers.lean", "general",
+    "The statement's form (a + b = c, max degree at most deg rad - 1, not all derivatives zero) follows from Mathlib's by replacing c with -c; the sign change is not a Mathlib declaration.", { rounds: ["ABC-CLAUDE-001"] }),
+  K("D10-X65", "statement", "Polynomial.flt", "Mathlib/NumberTheory/FLT/Polynomial.lean", "exact",
+    "Fermat for polynomials: n >= 3, n nonzero in k, a, b, c nonzero, a coprime to b, a^n + b^n = c^n gives natDegree zero for all three. The entry's statement restates this declaration.", { whole: true, rounds: ["ABC-CLAUDE-001"] }),
+  K("D10-X01", "statement", "Height.logHeight", "Mathlib/NumberTheory/Height/Basic.lean", "related",
+    "Mathlib gives the relative height of the tuple. The statement also divides by the field degree.", { rounds: ["ABC-CLAUDE-001"] }),
+  K("D10-X02", "output", "NumberField.finite_setOfPred_logHeight₁_le", "Mathlib/NumberTheory/Height/NumberField.lean", "special",
+    "Mathlib proves height finiteness in a fixed number field. The entry allows bounded degree of the point.", { rounds: ["ABC-CLAUDE-001", "ABC-ROUTES-001"] }),
+  K("D10-X04", "description", "WeierstrassCurve.Affine.approx_parallelogram_law", "Mathlib/NumberTheory/Height/EllipticCurve.lean", "ingredient",
+    "The naive height on an elliptic curve satisfies the parallelogram law up to a bounded error: the input to Tate's limit. The canonical height itself is not in Mathlib at the pin.", { rounds: ["ABC-CLAUDE-001"] }),
+  K("D10-X08", "statement", "Nat.radical_eq_prod_primeFactors", "Mathlib/RingTheory/Radical/NatInt.lean", "exact",
+    "rad(n) is the product of the distinct primes dividing n: the statement's first sentence. Its counting-function form is not in Mathlib.", { rounds: ["ABC-CLAUDE-001"] }),
+  K("D10-X20", "description", "Liouville.exists_pos_real_of_irrational_root", "Mathlib/NumberTheory/Transcendental/Liouville/Basic.lean", "related",
+    "Liouville's inequality: an irrational root of a degree-d integer polynomial has approximation exponent at most d. Roth's exponent 2 is not in Mathlib at the pin.", { rounds: ["ABC-CLAUDE-001"] }),
+  K("D10-X63", "description", "Polynomial.wronskian", "Mathlib/RingTheory/Polynomial/Wronskian.lean", "ingredient",
+    "The Wronskian a b' - a' b, the object Snyder's proof turns on.", { rounds: ["ABC-CLAUDE-001"] }),
+  K("D10-X01", "description", "Projectivization.logHeight_mk", "Mathlib/NumberTheory/Height/Projectivization.lean", "ingredient",
+    "The projective height equals the tuple height of a representative. The entry also specifies absolute normalization over number fields.", { rounds: ["ABC-ROUTES-001"] }),
+  K("D10-X01", "output", "Rat.logHeight_eq_max_abs_of_gcd_eq_one", "Mathlib/NumberTheory/Height/NumberField.lean", "exact",
+    "For a nonzero primitive integer tuple, the logarithmic height is the logarithm of the maximum absolute coordinate.", { rounds: ["ABC-ROUTES-001"] }),
+  K("D10-X04", "description", "WeierstrassCurve.Affine.Point.naiveHeight_eq_logHeight", "Mathlib/NumberTheory/Height/EllipticCurve.lean", "ingredient",
+    "Identifies the naive height on an elliptic curve with the projective height of the x-coordinate. The canonical height requires the additional limiting construction.", { rounds: ["ABC-ROUTES-001"] }),
+  K("D10-X08", "description", "Int.radical_eq_prod_primeFactors", "Mathlib/RingTheory/Radical/NatInt.lean", "exact",
+    "The integer radical is the product of the primes dividing the absolute value.", { rounds: ["ABC-ROUTES-001"] }),
+
   // D1 Combinatorics
   K("D1-003", "output", "SimpleGraph.lineGraph", "Mathlib/Combinatorics/SimpleGraph/LineGraph.lean", "exact",
     "The line graph is a simple graph on G.edgeSet: its vertices are the edges of G, so edge count becomes vertex count by definition.", { whole: true }),

@@ -19,7 +19,8 @@ Counts after the fill layer, with the landed count in brackets. *Anchorable*: ha
 | D7 | CATEGORY THEORY AND ABSTRACT STRUCTURES | 487 | 1 [416] | 487 [0] | 486 [0] |
 | D8 | COMPUTATIONAL AND ALGORITHMIC METHODS | 255 | 1 [0] | 255 [77] | 239 [77] |
 | D9 | SYSTEMS AND EFFECTS | 44 | 0 [0] | 44 [0] | 44 [0] |
-| **all** | | **2066** | **2** [416] | **2066** [1118] | **2049** [1118] |
+| D10 | ARITHMETIC: ROUTES TO THE ABC CONJECTURE | 90 | 0 [0] | 90 [0] | 90 [0] |
+| **all** | | **2156** | **2** [416] | **2156** [1118] | **2139** [1118] |
 
 ## 2. The fill layer
 
@@ -56,7 +57,7 @@ Counts after the fill layer, with the landed count in brackets. *Anchorable*: ha
 
 - **Invariant vocabulary** (`mapfill/invariants.js`): 59 named invariants, 5 relations between them, 49 links from entries (20 entries; 5 receipted where the entry is silent), each justified by a phrase in the entry's own field or by a quoted source; 20 entries record what kinds of object they take and return. `node scripts/compose.mjs --chain ID,ID,...` reports what survives a chain.
 
-- **Mathlib links: 358** on 174 entries (`mapfill/formal.js`), pinned at 380f2aa; 5 record a conflict with the entry as written.
+- **Mathlib links: 371** on 182 entries (`mapfill/formal.js`), pinned at 380f2aa; 5 record a conflict with the entry as written.
 
 - **Conditions: 10** (`mapfill/conditions.js`): the hypotheses an entry's claims need, receipted. Counterexamples recorded: 2.
 
@@ -97,12 +98,12 @@ Counts after the fill layer, with the landed count in brackets. *Anchorable*: ha
 | `decomposition` | 167 |
 | `compression` | 93 |
 | `completion` | 31 |
-| `construction` | 729 |
+| `construction` | 734 |
 | `representation-change` | 576 |
 | `basis-change` | 5 |
 | `bijection` | 14 |
 | `involution` | 25 |
-| `projection` | 116 |
+| `projection` | 117 |
 | `embedding` | 17 |
 | `closure` | 14 |
 | `duality` | 31 |
@@ -111,21 +112,48 @@ Counts after the fill layer, with the landed count in brackets. *Anchorable*: ha
 | `coarsening` | 7 |
 | `expansion` | 47 |
 | `orientation` | 3 |
-| `parameterized` | 53 |
-| `algebra-bridge` | 55 |
-| `topology-bridge` | 9 |
+| `parameterized` | 54 |
+| `algebra-bridge` | 70 |
+| `topology-bridge` | 13 |
 | `computation-bridge` | 66 |
 | `local` | 52 |
 | `spectral` | 23 |
 | `iterative` | 64 |
-| `heuristic` | 3 |
-| `generative` | 30 |
+| `heuristic` | 4 |
+| `generative` | 33 |
+| `egress` (D9) | 4 |
+| `ingress` (D9) | 6 |
+| `storage` (D9) | 14 |
+| `isolation` (D9) | 5 |
+| `authority` (D9) | 12 |
+| `information-flow` (D9) | 3 |
+| `concurrency` (D9) | 2 |
+| `dispatch` (D9) | 2 |
+| `cryptography` (D9) | 5 |
+| `audit` (D9) | 3 |
+| `erasure` (D9) | 3 |
+| `freshness` (D9) | 1 |
+| `presentation` (D9) | 1 |
+| `transaction` (D9) | 4 |
+| `implication` (D10) | 19 |
+| `equivalence` (D10) | 2 |
+| `height` (D10) | 38 |
+| `approximation` (D10) | 35 |
+| `effective` (D10) | 16 |
+| `dictionary` (D10) | 8 |
+| `reduction` (D10) | 8 |
+| `obstruction` (D10) | 17 |
+| `ramification` (D10) | 36 |
+| `elliptic` (D10) | 14 |
+| `arakelov` (D10) | 8 |
+| `effectivity` (D10) | 17 |
+| `function-field` (D10) | 6 |
 
 ## 4. Operation kinds
 
-- Transformer: 1696
-- Constructor: 295
-- Correspondence: 74
+- Transformer: 1725
+- Constructor: 307
+- Correspondence: 123
 - Combinator: 1
 
 ## 5. Upward corrections still open
@@ -134,7 +162,7 @@ Findings for the map; the landed text is not repaired here.
 
 - **Name-only stubs after the fill layer: 2** (landed: 416).
 - **Entries without preserved or broken invariants: 0** (landed: 836).
-- **Off-vocabulary tags: 65.** egress, storage, ingress, isolation, authority, information-flow, concurrency, dispatch, cryptography, audit, erasure, freshness, transaction, presentation
-- **Entries outside the 2 to 4 tag rule: 1564.** Tags are the map's own and are not refilled here.
+- **Off-vocabulary tags: 0.**
+- **Entries outside the 2 to 4 tag rule: 1568.** Tags are the map's own and are not refilled here.
 - **Vocabulary count:** the map declares "14 primary + 6 effect + 3 bridge + 6 modifier = 29"; its tables list 28 tags (the modifier table has one fewer row than declared).
 

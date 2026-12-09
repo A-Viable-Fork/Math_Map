@@ -1,0 +1,10 @@
+Excerpts, verbatim, from: Siegel’s theorem and the abc conjecture (arxiv:math/0408168)
+URL: https://arxiv.org/pdf/math/0408168v1
+Fetched: 2026-12-09. SHA-256 of the PDF bytes as fetched: e89bb2739c9b360980fda60361feba5f31e178eff84fdb1777ec913cbf6b82bb
+Only the windows below are kept. Each occurs in the PDF text extracted by pdftotext -layout, with whitespace normalized and PDF control characters dropped.
+
+The proofs of theorem 1 and theorem 2 make use of a Belyı̆ function. Theorem 3 (Belyı̆) An algebraic projective curve C is defined over Q if and only if there exists a finite and surjective morphism f : C → P1 , unramified outside {0, 1, ∞}. Moreover, if Σ ⊂ C(Q), we can choose f such that f (Σ) ⊂ {0, 1, ∞}. The construction of such a function is completely explicit and if the curve C is defined over a number field K the same will be true for the function f . For the proof of theorem 2 the main idea is to put y = (a : c) ∈ P1 (K) and
+
+For curves of genus ≥ 2, Siegel’s theorem is supperseeded by Falting’s one (Mordell’s conjecture), which asserts that there are finitely many rational points on an algebraic projective curve of genus ≥ 2. However, there are
+
+Following the ideas proposed by Elkies in [El] (see also [MvF]) we show that (an effective version of) the abc conjecture implies an effective version of Siegel’s theorem i.e. an upper bound for the S-integral points where the dependence on S is explicit. (Cf. the last section for the proof.) Theorem 1 Let K be a number field, U an affine algebraic curve defined over K such that χ(U) < 0, S a finite set of absolute values of K and hU,K a height function on U(K) associated to a degree 1 divisor. Suppose the abc conjecture is true. For every ε ∈]0, −χ(U)[ and every S-integral point x on U, there exists a number γ depending on the number field K, on the curve U, on the choice of the height hU,K and on ε, but neither on the point x nor on the set S, such that X 1 hU,K (x) ≤ − log NK/Q (p) + γ. (1) ε + χ(U) p∈S Moreover, if the constant cε,K of the conjecture 1 were effective, the same would be true for γ.

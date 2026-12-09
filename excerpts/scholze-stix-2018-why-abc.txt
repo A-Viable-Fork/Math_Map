@@ -1,0 +1,22 @@
+Excerpts, verbatim as extracted, from: Peter Scholze, Jakob Stix, Why abc is still a conjecture (manuscript dated July 16, 2018; the copy on Scholze's web page)
+URL: https://www.math.uni-bonn.de/people/scholze/WhyABCisStillaConjecture.pdf
+Fetched: 2026-12-09. SHA-256 of the PDF as fetched: 4ec276246a2a92d2e211a0dae5afd073b5eae7e2b37e9bbabe3cb82c7e0b34a0
+Text extracted with pdftotext (poppler), which keeps ligatures and writes the superscript in j^2 as "j 2". Whitespace in each window is collapsed to single spaces. Only the windows below are kept; each was checked to occur in the extracted text.
+
+We, the authors of this note, came to the conclusion that there is no proof.
+
+a problem so severe that in our opinion small modifications will not rescue the proof strategy.
+
+We supplement our report by mentioning dissenting views from Prof. Mochizuki and Prof. Hoshi about the issues we raise with the proof and whether it constitutes a gap at all
+
+The abc-conjecture is a special case for the projective line P1Q with respect to the divisor D = 0 + 1 + ∞ of Vojta’s height inequality.
+
+Using Belyi maps as in [Belyi, Theorem 2.5] we may reduce Conjecture 3 to the moduli stack of elliptic curves Mell , i.e., to elliptic curves over number fields. In this case a form of the inequality is conjectured as Szpiro’s conjecture.
+
+More precisely, in [GenEll, Theorem 2.1 and §3, §4] Mochizuki describes a reduction for all fixed d ≥ 1 to an inequality for all number fields k of degree [k : Q] ≤ d and all elliptic curves E/k
+
+The uniform version of Vojta’s inequality with respect to the degree of the number field as stated in Conjecture 3 behaves well under branched covers
+
+and which is the main claim of [IUTT-3, Corollary 3.12]
+
+The conclusion of this discussion is that with consistent identifications of copies of real numbers, one must in (1.5) omit the scalars j 2 that appear, which leads to an empty inequality.

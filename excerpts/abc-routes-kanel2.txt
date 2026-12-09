@@ -1,0 +1,10 @@
+Excerpts, verbatim, from: Szpiro’s small points conjecture for cyclic covers (doi:10.4171/dm/475)
+URL: https://ems.press/content/serial-article-files/26254
+Fetched: 2026-12-09. SHA-256 of the PDF bytes as fetched: 2af180a9659eb47bfd55ee2b6e84d7761c863bd5dba401828bb7af624e10500b
+Only the windows below are kept. Each occurs in the PDF text extracted by pdftotext -layout, with whitespace normalized and PDF control characters dropped.
+
+we mention that Elkies [Elk91] used Belyi’s theorem to show that (effective) (abc) implies (effective) Mordell. However, it is not clear if Conjecture (sp) or Conjecture (sp)∗ follows from the effective version of the Mordell conjecture which Elkies deduces from an effective version of (abc).
+
+Conjecture (sp)∗ . Any curve X over K of genus g has two distinct points xi ∈ X(K̄), i = 1, 2, that satisfy hN T (xi ) ≤ c, where c is an effective constant which depends only on K, g and the geometry of the bad reduction of X. It follows for example from Lemma 4.5 below that Conjecture (sp) implies Conjecture (sp)∗ . An unconditional proof of the converse implication seems to be difficult. However, we point out that Szpiro’s arguments in [Szp90b, p.244] combined with Moret-Bailly’s proof of [MB90, Théorème 5.1] show that Conjecture (sp)∗ still implies an “effective Mordell conjecture”.
+
+number c provided that (D) is given. In 1984, Szpiro [Szp85a, p.101] formulated his small points conjecture in terms of the Arakelov self-intersection (x, x) of x. However, Arakelov’s adjunction formula (ω, x) = −(x, x) in [Ara74] shows that Szpiro’s small points conjecture coincides with the following conjecture.
