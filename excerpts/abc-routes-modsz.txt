@@ -1,0 +1,6 @@
+Excerpts, verbatim, from: Good elliptic curves with a specified torsion subgroup (arxiv:2012.12475)
+URL: https://arxiv.org/pdf/2012.12475v1
+Fetched: 2026-12-09. SHA-256 of the PDF bytes as fetched: 7abbabbfb1d97db2dbd0e2f3b86befc2b11b5aadbc412c35c81e84f1ead14099
+Only the windows below are kept. Each occurs in the PDF text extracted by pdftotext -layout, with whitespace normalized and PDF control characters dropped.
+
+In [16], Oesterlé proved that the ABC conjecture is equivalent to the modified Szpiro con- jecture, which states that for each > 0, there are finitely many elliptic curves E/Q such that NE6+ < max c34 , c26 where c4 and c6 are the invariants associated to a global minimal model of E and NE denotes the conductor of E. As with a good ABC triple, we define an elliptic

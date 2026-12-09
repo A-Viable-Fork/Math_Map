@@ -1,0 +1,16 @@
+Excerpts, verbatim, from: Wikipedia, Vojta's conjecture (page source, revision 1262798158 of 2024-12-13; CC BY-SA)
+URL: https://en.wikipedia.org/w/index.php?action=raw&oldid=1262798158
+Fetched: 2026-12-09. SHA-256 of the page source as fetched: c58e0929fc88af7b192eb299b2190bf89c510b46a761feed2fb62b96dac33879
+Only the windows below are kept; each was checked to occur verbatim in the page source.
+
+The conjecture was motivated by an analogy between [[diophantine approximation]] and [[Nevanlinna theory]] (value distribution theory) in [[complex analysis]].
+
+let <math>D</math> be an effective [[divisor (algebraic geometry)|divisor]] on <math>X</math> with at worst normal crossings, let <math>H</math> be an ample divisor on <math>X</math>, and let <math>K_X</math> be a canonical divisor on <math>X</math>.
+
+<math> \sum_{v\in S} \lambda_{D,v}(P) + h_{K_X}(P) \le \epsilon h_H(P) + C
+
+Then <math>K_X\sim -(N+1)H</math>, so Vojta's conjecture reads <math> \sum_{v\in S} \lambda_{D,v}(P) \le (N+1+\epsilon) h_H(P) + C</math> for all <math>P\in U(F)</math>.
+
+This last statement for varieties of general type is the [[Bombieri–Lang conjecture]].
+
+These versions of Vojta's conjecture provide natural higher-dimensional analogues of the [[ABC conjecture]].

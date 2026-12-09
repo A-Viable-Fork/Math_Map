@@ -9,7 +9,9 @@
 //   D9 tags of mapfill/domains.js, with the generator's own tags kept in generatorTags. Each entry's claims
 //   start at evidence level unchecked. A round with corrected set carries this repository's line-by-line
 //   correction of the generator's entries instead of their text (the grading file named there), and each of its
-//   entries names the generator's id in sourceId. Checked by scripts/mathmap.mjs.
+//   entries names the generator's id in sourceId. A merge round (ABC-MERGE-001, D10) names its source rounds in
+//   sources, and each source round names it in mergedInto; D10's statement-bearing fields are described in
+//   mapfill/d10-abc.js. Checked by scripts/mathmap.mjs.
 // Invariant: data only. A generated entry moves to additions.js only when its claims are receipted.
 "use strict";
 
@@ -385,5 +387,11 @@ const GENERATED = [
     actsOn: { input: ["system-state", "execution-trace", "principal", "capability"], output: ["system-state", "execution-trace", "principal"] },
     generatorVerdict: "PLAUSIBLE", obstacle: "A principal the platform restarts at once (a persistent service) is stopped only momentarily; termination says nothing about the next run.", round: "UN-001" },
 ]);
+
+// D10, routes to the abc conjecture: round ABC-MERGE-001, the merge of ABC-CLAUDE-001 and ABC-ROUTES-001, which
+// wrote D10 independently; the two source rounds are recorded beside it (mapfill/d10-abc.js).
+const D10 = require("./d10-abc.js");
+ROUNDS.push(...D10.ROUNDS);
+GENERATED.push(...D10.ENTRIES);
 
 module.exports = { ROUNDS, GENERATED };

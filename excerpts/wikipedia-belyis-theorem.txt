@@ -1,0 +1,6 @@
+Excerpts, verbatim, from: Wikipedia, Belyi's theorem (page source, revision 1263357584 of 2024-12-16; CC BY-SA)
+URL: https://en.wikipedia.org/w/index.php?action=raw&oldid=1263357584
+Fetched: 2026-12-09. SHA-256 of the page source as fetched: 15289c4f5f17412aa6252eea822d065653e8b36593e5e660679cab03b3f7e044
+Only the windows below are kept; each was checked to occur verbatim in the page source.
+
+'''Belyi's theorem''' on [[algebraic curve]]s states that any [[singular point of an algebraic variety|non-singular]] algebraic curve ''C'', defined by [[algebraic number]] coefficients, represents a [[compact space|compact]] [[Riemann surface]] which is a [[ramified covering]] of the [[Riemann sphere]], ramified at three points only.

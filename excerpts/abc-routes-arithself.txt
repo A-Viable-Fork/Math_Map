@@ -1,0 +1,8 @@
+Excerpts, verbatim, from: On the arithmetic self-intersection number of the dualizing sheaf on arithmetic surfaces (arxiv:0906.2056)
+URL: https://arxiv.org/pdf/0906.2056v1
+Fetched: 2026-12-09. SHA-256 of the PDF bytes as fetched: fb129be348be77b3aac094c07bc8a1adc1a53b6d5ec5710c285cfd66b6e3ce0e
+Only the windows below are kept. Each occurs in the PDF text extracted by pdftotext -layout, with whitespace normalized and PDF control characters dropped.
+
+arithmetic intersection number L.M of L and M is given by (3.2.1) L.M := (l.m)fin + (l.m)∞ ; here the contribution at the finite primes (l.m)fin is defined by Serre’s Tor-formula and the contribution at the infinite primes is given by a certain star product (l.m)∞ (cf. the special cases (3.3.1), (3.3.3) and (3.3.2) below). Two hermitian line bundles L, M on X −1 are isomorphic, if L ⊗ M ∼ = (OX , | · |). The arithmetic Picard group, denoted by Pic(X c ), is the group of isomorphy classes of hermitian line bundles L on X the group structure being given by the tensor product. The principal theorem in Arakelov theory is that the formula (3.2.1) induces a bilinear, symmetric pairing c ) × Pic(X
+
+of the arithmetic meaning of its arithmetic self-intersection number ω 2Ar are addressed in [Sz], [Ul] and [Zh]. In particular, certain conjectured upper bounds for algebraic families of arithmetic surfaces (see e.g. [La], p.166, or [Sz], p.244) would imply a effective version of Mordell’s conjecture (cf. [Pa], [MB2], or Vojta’s appendix in [La]). Thus such bounds are equivalent to the uniform abc-conjecture for number fields [Fr], which in turn has lots of different applications and consequences in number theory. Except for the discrete series of modular curves X0 (N ), there are only few results on

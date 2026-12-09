@@ -22,6 +22,7 @@
 | `catalogue/imports` | Paper lists imported from sibling repositories, bibliographic fields and reading status only. |
 | `docs` | Notes about the map that are neither data nor generated. |
 | `docs/inbound` | Dated proposals from other repositories and sessions, to verify and then fold in or decline. |
+| `docs/rounds` | Generators reports landed verbatim from rounds whose own branch kept them outside generation/; each is hashed in its round record. |
 | `docs/schema-survey` | The ranked schema design survey: readings, immutable generation, source verification and disposable pilots. |
 | `docs/schema-survey-second` | The second survey of the same question as docs/schema-survey, made independently and compared with it. The 2026-11-13 survey of every kind of data the map could keep: the reading of what consumers lack, the generation record, prior art, pilots and ranked verdicts. A design survey; nothing in it is map data. |
 | `docs/schema-survey-second/excerpts` | Verbatim windows from the prior-art sources the survey quotes, each with its URL and the hash of the page as fetched; made with scripts/excerpt.mjs. Receipts for the survey only, apart from the map's own excerpts/. |
@@ -45,6 +46,9 @@
 | `generation/2026-10-12-select-002` | The SELECT-002 round: the mixing form F5 tested with decoys on every menu, and iterated menus following the lowest-order path under conflicts in order, pre-registered. |
 | `generation/2026-10-23-poly-001` | The POLY-001 round: entries for the operations inside the polynomial ring (degree, coefficients, evaluation, derivative, roots and the rest), the questions fixed by Research_OS's Mathlib decomposition, graded against Mathlib at the pin and pre-registered. |
 | `generation/2026-10-23-un-001` | The UN-001 round: the logged effect tested in two shapes (D9-X40 landed), a host restyling a guest, a principal's lifecycle, and the per-UID firewall binding, from the Unattested inbound notes. |
+| `generation/2026-12-08-abc-routes` | The ABC-ROUTES-001 round (chatgpt runner): 62 D10 entries on routes to the abc conjecture, its receipts, record and grading, landed verbatim; merged into ABC-MERGE-001. |
+| `generation/2026-12-09-abc-claude-001` | The ABC-CLAUDE-001 round (claude runner): 66 D10 entries on routes to the abc conjecture, its report, record, grading and Crossref readings, landed verbatim; merged into ABC-MERGE-001. |
+| `generation/2026-12-09-abc-merge` | The ABC-MERGE-001 round: the two abc rounds matched by concept and merged into one D10 of 88 entries, with the match table, the id map, the decisions, the record and the grading. |
 | `lean` | A Lean 4 project on the pinned Mathlib that states and proves claims Mathlib does not cover. |
 | `lean/MathMap` | The Lean sources, one file per topic, each naming the entries it bears on. |
 | `mapfill` | The fill layer the parser applies over the landed map: clone resolution, fills, additions, conditions, corrections, invariants and formal links. |
@@ -107,11 +111,15 @@
 | `docs/schema-survey/pilots/run_pilots.py` | disposable experiments for the schema survey, with bounded claims and explicit negative controls. |
 | `docs/schema-survey/verify_survey.py` | checks the survey's frozen generation, complete rankings, receipts, bounded results and edit scope. |
 | `generation/2026-10-23-un-001/test-both.mjs` | the UN-001 round's test of both shapes for a logged effect, on the flows that found the gap. |
+| `generation/2026-12-09-abc-claude-001/entries.js` | D10, routes to the abc conjecture. |
+| `generation/2026-12-09-abc-merge/decisions.js` | the merge's authored decisions for D10 (round ABC-MERGE-001): which entries of ABC-CLAUDE-001 and ABC-ROUTES-001 state the same concept, why, the order of the merged region, the conflicts this merge found between paired readings, and the graded whole-or-part reading of each ABC-ROUTES-001 receipt. |
+| `generation/2026-12-09-abc-merge/merge.mjs` | the D10 merge (round ABC-MERGE-001). |
 | `mapfill/additions.js` | additions. |
 | `mapfill/alignment.js` | the reading ledger for misalignment leads (scripts/misalign.mjs). |
 | `mapfill/android.js` | the Android binding layer. |
 | `mapfill/conditions.js` | conditions and counterexamples. |
 | `mapfill/corrections.js` | receipted corrections. |
+| `mapfill/d10-abc.js` | D10, routes to the abc conjecture. |
 | `mapfill/d7-a.js` | authored fills for the math map's D7 stubs, part A (D7-001 to D7-090): the categorical core. |
 | `mapfill/d7-b.js` | authored fills for the math map's D7 stubs, part B (D7-091 to D7-174): universal algebra, rings, fields, groups and rewriting. |
 | `mapfill/d7-c.js` | authored fills for the math map's D7 stubs, part C (D7-175 to D7-278): order and lattices, homological algebra, spectral sequences, derived categories. |
@@ -197,6 +205,7 @@
 | `docs/inbound/2026-11-14-finite-game-hodge-decomposition.md` | A dated proposal from another repository or session; a lead, not a change. |
 | `docs/inbound/2026-11-14-finite-game-hodge.md` | Proposed finite cochain and finite-game decomposition entries, existing-entry reuse and Mathlib ingredients at the pin; mathematical intake only. |
 | `docs/inbound/2026-11-29-signed-graphs-and-partitions-from-thermodynamic-trap.md` | A dated proposal from another repository or session; a lead, not a change. |
+| `docs/rounds/2026-12-08_abc_routes_chatgpt.md` | The chatgpt runner report for ABC-ROUTES-001, landed verbatim. |
 | `docs/schema-survey-second/01-reading.md` | Phase 1: per consumer, what it reads from the map, what it keeps outside it and what it asked for, with the atlas passages of The_Smell_of_Knowledge quoted; every claim marked read, measured or inferred. |
 | `docs/schema-survey-second/02-generation.md` | Phase 2, a generation record (SCHEMA-001): sixty-seven candidate data kinds across six axes, each with the arrows it serves, the function it enables, its day-one reader, its evidence story and its cost; written before any prior-art search. |
 | `docs/schema-survey-second/03-prior-art.md` | Phase 3: how existing systems keep each candidate kind (Mathlib, the nLab, OEIS, the LMFDB, Wikidata, MMT and OMDoc, transport and univalence, ontology alignment), every quotation receipted in excerpts/, with what could not be fetched marked unknown. |
@@ -315,6 +324,7 @@
 | `docs/schema-survey/receipts/PS09.txt` | One pinned primary source window used by a survey pilot, fetched with scripts/excerpt.mjs. |
 | `docs/schema-survey/verdicts.json` | All 64 ranked design judgments, joined to their generated readers, receipt rules, costs and prior-art matches. |
 | `domains/D1.md` | One domain of the map, readable (generated by scripts/build.mjs). |
+| `domains/D10.md` | One domain of the map, readable (generated by scripts/build.mjs). |
 | `domains/D2.md` | One domain of the map, readable (generated by scripts/build.mjs). |
 | `domains/D3.md` | One domain of the map, readable (generated by scripts/build.mjs). |
 | `domains/D4.md` | One domain of the map, readable (generated by scripts/build.mjs). |
@@ -323,6 +333,24 @@
 | `domains/D7.md` | One domain of the map, readable (generated by scripts/build.mjs). |
 | `domains/D8.md` | One domain of the map, readable (generated by scripts/build.mjs). |
 | `domains/D9.md` | One domain of the map, readable (generated by scripts/build.mjs). |
+| `excerpts/abc-routes-abcnew.txt` | Verbatim windows from a primary abc-route paper PDF (pdftotext, whitespace normalized), with the PDF hash as fetched; made in round ABC-ROUTES-001. |
+| `excerpts/abc-routes-arithself.txt` | Verbatim windows from a primary abc-route paper PDF (pdftotext, whitespace normalized), with the PDF hash as fetched; made in round ABC-ROUTES-001. |
+| `excerpts/abc-routes-deep.txt` | Verbatim windows from a primary abc-route paper PDF (pdftotext, whitespace normalized), with the PDF hash as fetched; made in round ABC-ROUTES-001. |
+| `excerpts/abc-routes-elkies-imrn.txt` | Verbatim windows from a primary abc-route paper PDF (pdftotext, whitespace normalized), with the PDF hash as fetched; made in round ABC-ROUTES-001. |
+| `excerpts/abc-routes-iut.txt` | Verbatim windows from a primary abc-route paper PDF (pdftotext, whitespace normalized), with the PDF hash as fetched; made in round ABC-ROUTES-001. |
+| `excerpts/abc-routes-iut4.txt` | Verbatim windows from a primary abc-route paper PDF (pdftotext, whitespace normalized), with the PDF hash as fetched; made in round ABC-ROUTES-001. |
+| `excerpts/abc-routes-kanel.txt` | Verbatim windows from a primary abc-route paper PDF (pdftotext, whitespace normalized), with the PDF hash as fetched; made in round ABC-ROUTES-001. |
+| `excerpts/abc-routes-kanel2.txt` | Verbatim windows from a primary abc-route paper PDF (pdftotext, whitespace normalized), with the PDF hash as fetched; made in round ABC-ROUTES-001. |
+| `excerpts/abc-routes-khheight.txt` | Verbatim windows from a primary abc-route paper PDF (pdftotext, whitespace normalized), with the PDF hash as fetched; made in round ABC-ROUTES-001. |
+| `excerpts/abc-routes-logforms.txt` | Verbatim windows from a primary abc-route paper PDF (pdftotext, whitespace normalized), with the PDF hash as fetched; made in round ABC-ROUTES-001. |
+| `excerpts/abc-routes-mason.txt` | Verbatim windows from a primary abc-route paper PDF (pdftotext, whitespace normalized), with the PDF hash as fetched; made in round ABC-ROUTES-001. |
+| `excerpts/abc-routes-modsz.txt` | Verbatim windows from a primary abc-route paper PDF (pdftotext, whitespace normalized), with the PDF hash as fetched; made in round ABC-ROUTES-001. |
+| `excerpts/abc-routes-mori.txt` | Verbatim windows from a primary abc-route paper PDF (pdftotext, whitespace normalized), with the PDF hash as fetched; made in round ABC-ROUTES-001. |
+| `excerpts/abc-routes-shimura.txt` | Verbatim windows from a primary abc-route paper PDF (pdftotext, whitespace normalized), with the PDF hash as fetched; made in round ABC-ROUTES-001. |
+| `excerpts/abc-routes-surroca.txt` | Verbatim windows from a primary abc-route paper PDF (pdftotext, whitespace normalized), with the PDF hash as fetched; made in round ABC-ROUTES-001. |
+| `excerpts/abc-routes-tate.txt` | Verbatim windows from a primary abc-route paper PDF (pdftotext, whitespace normalized), with the PDF hash as fetched; made in round ABC-ROUTES-001. |
+| `excerpts/abc-routes-vojta-trunc.txt` | Verbatim windows from a primary abc-route paper PDF (pdftotext, whitespace normalized), with the PDF hash as fetched; made in round ABC-ROUTES-001. |
+| `excerpts/abc-routes-vojtablow.txt` | Verbatim windows from a primary abc-route paper PDF (pdftotext, whitespace normalized), with the PDF hash as fetched; made in round ABC-ROUTES-001. |
 | `excerpts/arxiv-1003.5944.txt` | Verbatim windows from an arXiv paper. |
 | `excerpts/arxiv-1112.3246.txt` | Verbatim windows from an arXiv paper. |
 | `excerpts/arxiv-1409.5531.txt` | Verbatim windows from an arXiv paper. |
@@ -339,7 +367,11 @@
 | `excerpts/arxiv-2104.11808.txt` | Verbatim windows from an arXiv paper. |
 | `excerpts/arxiv-alg-geom-9503025-abstract.txt` | Verbatim windows from an arXiv paper. |
 | `excerpts/arxiv-hep-th-0410212.txt` | Verbatim windows from an arXiv paper. |
+| `excerpts/arxiv-math-0106212-abstract.txt` | Verbatim windows from an arXiv paper. |
+| `excerpts/arxiv-math-0408168-abstract.txt` | Verbatim windows from an arXiv paper. |
+| `excerpts/arxiv-math-9806171-abstract.txt` | Verbatim windows from an arXiv paper. |
 | `excerpts/econometrica-jackson-1991.txt` | Verbatim windows from a journal article. |
+| `excerpts/kurims-mochizuki-cmt-2018-05.txt` | Verbatim windows from a PDF on the RIMS Kyoto web pages, with the PDF hash as fetched. |
 | `excerpts/mathlib-Mathlib.Algebra.Algebra.Subalgebra.Lattice.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
 | `excerpts/mathlib-Mathlib.Algebra.FiveLemma.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
 | `excerpts/mathlib-Mathlib.Algebra.Group.Subgroup.Basic.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
@@ -476,6 +508,13 @@
 | `excerpts/mathlib-Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
 | `excerpts/mathlib-Mathlib.ModelTheory.Fraisse.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
 | `excerpts/mathlib-Mathlib.ModelTheory.Ultraproducts.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
+| `excerpts/mathlib-Mathlib.NumberTheory.FLT.MasonStothers.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
+| `excerpts/mathlib-Mathlib.NumberTheory.FLT.Polynomial.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
+| `excerpts/mathlib-Mathlib.NumberTheory.Height.Basic.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
+| `excerpts/mathlib-Mathlib.NumberTheory.Height.EllipticCurve.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
+| `excerpts/mathlib-Mathlib.NumberTheory.Height.NumberField.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
+| `excerpts/mathlib-Mathlib.NumberTheory.Height.Projectivization.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
+| `excerpts/mathlib-Mathlib.NumberTheory.Transcendental.Liouville.Basic.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
 | `excerpts/mathlib-Mathlib.Order.Closure.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
 | `excerpts/mathlib-Mathlib.Order.Completion.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
 | `excerpts/mathlib-Mathlib.Order.GaloisConnection.Defs.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
@@ -503,6 +542,8 @@
 | `excerpts/mathlib-Mathlib.RingTheory.Polynomial.Basic.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
 | `excerpts/mathlib-Mathlib.RingTheory.Polynomial.Resultant.Basic.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
 | `excerpts/mathlib-Mathlib.RingTheory.Polynomial.UniqueFactorization.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
+| `excerpts/mathlib-Mathlib.RingTheory.Polynomial.Wronskian.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
+| `excerpts/mathlib-Mathlib.RingTheory.Radical.NatInt.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
 | `excerpts/mathlib-Mathlib.RingTheory.SimpleModule.Basic.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
 | `excerpts/mathlib-Mathlib.RingTheory.Spectrum.Prime.Basic.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
 | `excerpts/mathlib-Mathlib.RingTheory.Spectrum.Prime.Topology.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
@@ -696,6 +737,7 @@
 | `excerpts/nlab-whiskering.txt` | Verbatim windows from an nLab page. |
 | `excerpts/nlab-yoneda-embedding.txt` | Verbatim windows from an nLab page. |
 | `excerpts/nlab-zero-object.txt` | Verbatim windows from an nLab page. |
+| `excerpts/numdam-oesterle-1988-bourbaki-694.txt` | Verbatim windows from a Numdam PDF, with the PDF hash as fetched. |
 | `excerpts/openai-math-OAI.Computability.UniqueGames.Analysis.MatrixEnergy.txt` | Lean declaration statements from openai/math at commit fd4aeeb (its Unique Games formalization), proofs omitted, with each file's hash (Apache 2.0). |
 | `excerpts/openai-math-OAI.Computability.UniqueGames.Decoding.ActualMatrixContradiction.txt` | Lean declaration statements from openai/math at commit fd4aeeb (its Unique Games formalization), proofs omitted, with each file's hash (Apache 2.0). |
 | `excerpts/openai-math-OAI.Computability.UniqueGames.Decoding.ActualProjectedTransfer.txt` | Lean declaration statements from openai/math at commit fd4aeeb (its Unique Games formalization), proofs omitted, with each file's hash (Apache 2.0). |
@@ -753,8 +795,10 @@
 | `excerpts/openai-math-OAI.Computability.UniqueGames.Theorem.txt` | Lean declaration statements from openai/math at commit fd4aeeb (its Unique Games formalization), proofs omitted, with each file's hash (Apache 2.0). |
 | `excerpts/openai-math-unique-games-paper-introduction.txt` | Verbatim windows from the Unique Games preprint's TeX source in openai/math at commit fd4aeeb. |
 | `excerpts/pos-ffp14-210.txt` | Verbatim windows from a Proceedings of Science paper. |
+| `excerpts/scholze-stix-2018-why-abc.txt` | Verbatim windows from a manuscript on a mathematician web page, with the PDF hash as fetched. |
 | `excerpts/wikipedia-3d-projection.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-a-infinity.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
+| `excerpts/wikipedia-abc-conjecture.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-absolute-galois-group.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-absorption-law.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-abstract-rewriting-system.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
@@ -774,10 +818,13 @@
 | `excerpts/wikipedia-antichain.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-apomorphism.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-approximation-preserving-reduction.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
+| `excerpts/wikipedia-arakelov-theory.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-arity.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-atiyah-hirzebruch-spectral-sequence.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-automatic-differentiation.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
+| `excerpts/wikipedia-bakers-theorem.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-bar-construction.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
+| `excerpts/wikipedia-belyis-theorem.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-bergmans-diamond-lemma.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-bessel-process.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-betti-number.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
@@ -789,6 +836,7 @@
 | `excerpts/wikipedia-block-lu-decomposition.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-blowing-up.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-bockstein-spectral-sequence.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
+| `excerpts/wikipedia-bogomolov-miyaoka-yau-inequality.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-boolean-prime-ideal-theorem.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-borel-subalgebra.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-bousfield-localization.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
@@ -887,6 +935,7 @@
 | `excerpts/wikipedia-ext-functor.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-exterior-algebra.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-factorization-homology.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
+| `excerpts/wikipedia-faltingss-theorem.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-fiber-product-of-schemes.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-fibration-of-simplicial-sets.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-fibred-category.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
@@ -907,6 +956,7 @@
 | `excerpts/wikipedia-fraisse-limit.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-free-object.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-freudenthal-magic-square.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
+| `excerpts/wikipedia-frey-curve.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-frobenius-normal-form.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-frobenius-reciprocity.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-fubini-study-metric.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
@@ -932,6 +982,7 @@
 | `excerpts/wikipedia-ham-sandwich-theorem.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-hamiltonian-mechanics-1833.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-hasse-diagram.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
+| `excerpts/wikipedia-height-function.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-heisenberg-picture.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-helmholtz-decomposition.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-henselian-ring.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
@@ -970,6 +1021,7 @@
 | `excerpts/wikipedia-infinitesimal-generator.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-institution-computer-science.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-integral-element.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
+| `excerpts/wikipedia-inter-universal-teichmuller-theory.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-interior-algebra.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-inverse-gaussian.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-inverse-image-functor.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
@@ -1031,6 +1083,7 @@
 | `excerpts/wikipedia-marching-triangles.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-marginal-distribution.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-maskin-monotonicity.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
+| `excerpts/wikipedia-mason-stothers-theorem.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-matrix-decomposition.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-matrix-ring.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-matrix-similarity.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
@@ -1056,8 +1109,10 @@
 | `excerpts/wikipedia-nash-equilibrium.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-natural-transformation.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-negative-pedal-curve.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
+| `excerpts/wikipedia-neron-tate-height.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-nerve-complex.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-nerve.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
+| `excerpts/wikipedia-nevanlinna-theory.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-newmans-lemma.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-newton-cartan-theory.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-nilpotent-group.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
@@ -1130,6 +1185,7 @@
 | `excerpts/wikipedia-root-system-decomposition.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-rotation-mathematics.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-rotation-matrix.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
+| `excerpts/wikipedia-roths-theorem.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-scaling-geometry.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-schreier-refinement-theorem.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-schrodinger-equation-galilean.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
@@ -1144,6 +1200,7 @@
 | `excerpts/wikipedia-serre-subcategory.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-sheaf-cohomology.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-shear-mapping.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
+| `excerpts/wikipedia-siegel-zero.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-simplex-graph.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-singular-value-decomposition.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-sinkhorns-theorem.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
@@ -1168,6 +1225,7 @@
 | `excerpts/wikipedia-sylvesters-law-history.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-symbolic-cholesky.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-symmetric-algebra.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
+| `excerpts/wikipedia-szpiros-conjecture.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-t-structure.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-takens-theorem.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-tensor-hom-adjunction.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
@@ -1200,6 +1258,7 @@
 | `excerpts/wikipedia-verdier-duality.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-verma-module.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-vietoris-rips-complex.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
+| `excerpts/wikipedia-vojtas-conjecture.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-voronoi-diagram.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-well-ordering-theorem.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-weyl-character-formula.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
@@ -1270,6 +1329,19 @@
 | `generation/2026-10-23-poly-001/record.md` | A generation record (kit template): the commission, seeds, candidates and handoff; expression, not evidence. |
 | `generation/2026-10-23-un-001/grading.md` | The grading of one generation round: each candidate checked against sources and code, with evidence marks and verdicts. |
 | `generation/2026-10-23-un-001/record.md` | A generation record (kit template): the commission, seeds, candidates and handoff; expression, not evidence. |
+| `generation/2026-12-08-abc-routes/entries.json` | ABC-ROUTES-001 entries as the round wrote them, landed verbatim; hashed in mapfill/d10-abc.js. |
+| `generation/2026-12-08-abc-routes/grading.md` | The grading of one generation round: each candidate checked against sources and code, with evidence marks and verdicts. |
+| `generation/2026-12-08-abc-routes/receipts.json` | ABC-ROUTES-001 receipts as the round wrote them, landed verbatim. |
+| `generation/2026-12-08-abc-routes/record.md` | A generation record (kit template): the commission, seeds, candidates and handoff; expression, not evidence. |
+| `generation/2026-12-09-abc-claude-001/2026-12-09_abc_routes_claude.md` | The claude runner report for ABC-CLAUDE-001, landed verbatim. |
+| `generation/2026-12-09-abc-claude-001/crossref.json` | The Crossref readings ABC-CLAUDE-001 made for its catalogue rows, landed verbatim. |
+| `generation/2026-12-09-abc-claude-001/grading.md` | The grading of one generation round: each candidate checked against sources and code, with evidence marks and verdicts. |
+| `generation/2026-12-09-abc-claude-001/record.md` | A generation record (kit template): the commission, seeds, candidates and handoff; expression, not evidence. |
+| `generation/2026-12-09-abc-merge/grading.md` | The grading of one generation round: each candidate checked against sources and code, with evidence marks and verdicts. |
+| `generation/2026-12-09-abc-merge/idmap.json` | Each round old D10 id mapped to its merged D10-X id (written by merge.mjs). |
+| `generation/2026-12-09-abc-merge/matches.md` | The match table: pairs, claude only, chatgpt only, conflicts and dropped links, one line each on why (written by merge.mjs). |
+| `generation/2026-12-09-abc-merge/merged.json` | The merged D10 entries and Mathlib links that mapfill/d10-abc.js loads (written by merge.mjs; hashed in the round row). |
+| `generation/2026-12-09-abc-merge/record.md` | A generation record (kit template): the commission, seeds, candidates and handoff; expression, not evidence. |
 | `infra.json` | Configuration of the vendored Repo-Infrastructure kit: which checks run. |
 | `infra.lock.json` | Pins the vendored kit in .infra/: upstream commit and the hash of every file. |
 | `lean/.gitignore` | Keeps Lake's build directory out of git. |
@@ -1292,6 +1364,8 @@
 | `lean/lean-toolchain` | The pinned Lean toolchain. |
 | `map.json` | Every entry, machine-readable (generated by scripts/build.mjs). |
 | `mapfill/README.md` | What the fill layer is, what it corrects in the landed map, and how fills are graded. |
+| `prompts/ABC-CLAUDE-001-abc-routes.md` | One prompt of the abc-routes rounds, as its runner received it. |
+| `prompts/ABC-ROUTES-001.md` | One prompt of the abc-routes rounds, as its runner received it. |
 | `prompts/MM-DR-001-d9-operations-and-effect-invariants.md` | One research prompt (MM-DR-NNN), in the shape of the PH-DR prompts in A-Viable-Fork/phone, with Scaffold Update Notes stripped before sending. |
 | `prompts/MM-DR-002-d9-android-bindings.md` | One research prompt (MM-DR-NNN), in the shape of the PH-DR prompts in A-Viable-Fork/phone, with Scaffold Update Notes stripped before sending. |
 | `prompts/MM-DR-003-d9-prior-art.md` | One research prompt (MM-DR-NNN), in the shape of the PH-DR prompts in A-Viable-Fork/phone, with Scaffold Update Notes stripped before sending. |
@@ -1535,6 +1609,8 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `CLAUDE.md` | names | `scripts/mathmap.mjs` |
 | `CLAUDE.md` | names | `SHA256SUMS` |
 | `CLAUDE.md` | names | `STATUS.md` |
+| `docs/rounds/2026-12-08_abc_routes_chatgpt.md` | names | `scripts/check-all.mjs` |
+| `docs/rounds/2026-12-08_abc_routes_chatgpt.md` | names | `scripts/mathmap.mjs` |
 | `docs/schema-survey-second/pilots/lib.mjs` | names | `map.json` |
 | `docs/schema-survey-second/pilots/lib.mjs` | names | `scripts/audit.mjs` |
 | `docs/schema-survey-second/pilots/p0-contract-hash.mjs` | imports | `docs/schema-survey-second/pilots/lib.mjs` |
@@ -1589,6 +1665,54 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `generation/2026-10-23-un-001/test-both.mjs` | imports | `scripts/compose.mjs` |
 | `generation/2026-10-23-un-001/test-both.mjs` | imports | `scripts/mathmap.mjs` |
 | `generation/2026-10-23-un-001/test-both.mjs` | names | `scripts/compose.mjs` |
+| `generation/2026-12-09-abc-claude-001/2026-12-09_abc_routes_claude.md` | names | `catalogue/papers.json` |
+| `generation/2026-12-09-abc-claude-001/2026-12-09_abc_routes_claude.md` | names | `domains/D10.md` |
+| `generation/2026-12-09-abc-claude-001/2026-12-09_abc_routes_claude.md` | names | `map.json` |
+| `generation/2026-12-09-abc-claude-001/2026-12-09_abc_routes_claude.md` | names | `mapfill/d10-abc.js` |
+| `generation/2026-12-09-abc-claude-001/2026-12-09_abc_routes_claude.md` | names | `mapfill/domains.js` |
+| `generation/2026-12-09-abc-claude-001/2026-12-09_abc_routes_claude.md` | names | `mapfill/generated.js` |
+| `generation/2026-12-09-abc-claude-001/2026-12-09_abc_routes_claude.md` | names | `mapfill/invariants.js` |
+| `generation/2026-12-09-abc-claude-001/2026-12-09_abc_routes_claude.md` | names | `scripts/build.mjs` |
+| `generation/2026-12-09-abc-claude-001/2026-12-09_abc_routes_claude.md` | names | `scripts/evidence.mjs` |
+| `generation/2026-12-09-abc-claude-001/2026-12-09_abc_routes_claude.md` | names | `scripts/formal.mjs` |
+| `generation/2026-12-09-abc-claude-001/2026-12-09_abc_routes_claude.md` | names | `scripts/mathmap.mjs` |
+| `generation/2026-12-09-abc-claude-001/entries.js` | names | `excerpts/arxiv-math-0106212-abstract.txt` |
+| `generation/2026-12-09-abc-claude-001/entries.js` | names | `excerpts/arxiv-math-0408168-abstract.txt` |
+| `generation/2026-12-09-abc-claude-001/entries.js` | names | `excerpts/arxiv-math-9806171-abstract.txt` |
+| `generation/2026-12-09-abc-claude-001/entries.js` | names | `excerpts/kurims-mochizuki-cmt-2018-05.txt` |
+| `generation/2026-12-09-abc-claude-001/entries.js` | names | `excerpts/numdam-oesterle-1988-bourbaki-694.txt` |
+| `generation/2026-12-09-abc-claude-001/entries.js` | names | `excerpts/scholze-stix-2018-why-abc.txt` |
+| `generation/2026-12-09-abc-claude-001/entries.js` | names | `excerpts/wikipedia-abc-conjecture.txt` |
+| `generation/2026-12-09-abc-claude-001/entries.js` | names | `excerpts/wikipedia-arakelov-theory.txt` |
+| `generation/2026-12-09-abc-claude-001/entries.js` | names | `excerpts/wikipedia-bakers-theorem.txt` |
+| `generation/2026-12-09-abc-claude-001/entries.js` | names | `excerpts/wikipedia-belyis-theorem.txt` |
+| `generation/2026-12-09-abc-claude-001/entries.js` | names | `excerpts/wikipedia-bogomolov-miyaoka-yau-inequality.txt` |
+| `generation/2026-12-09-abc-claude-001/entries.js` | names | `excerpts/wikipedia-faltingss-theorem.txt` |
+| `generation/2026-12-09-abc-claude-001/entries.js` | names | `excerpts/wikipedia-frey-curve.txt` |
+| `generation/2026-12-09-abc-claude-001/entries.js` | names | `excerpts/wikipedia-height-function.txt` |
+| `generation/2026-12-09-abc-claude-001/entries.js` | names | `excerpts/wikipedia-inter-universal-teichmuller-theory.txt` |
+| `generation/2026-12-09-abc-claude-001/entries.js` | names | `excerpts/wikipedia-mason-stothers-theorem.txt` |
+| `generation/2026-12-09-abc-claude-001/entries.js` | names | `excerpts/wikipedia-neron-tate-height.txt` |
+| `generation/2026-12-09-abc-claude-001/entries.js` | names | `excerpts/wikipedia-nevanlinna-theory.txt` |
+| `generation/2026-12-09-abc-claude-001/entries.js` | names | `excerpts/wikipedia-roths-theorem.txt` |
+| `generation/2026-12-09-abc-claude-001/entries.js` | names | `excerpts/wikipedia-siegel-zero.txt` |
+| `generation/2026-12-09-abc-claude-001/entries.js` | names | `excerpts/wikipedia-szpiros-conjecture.txt` |
+| `generation/2026-12-09-abc-claude-001/entries.js` | names | `excerpts/wikipedia-vojtas-conjecture.txt` |
+| `generation/2026-12-09-abc-claude-001/entries.js` | names | `generation/2026-12-09-abc-claude-001/grading.md` |
+| `generation/2026-12-09-abc-claude-001/entries.js` | names | `mapfill/generated.js` |
+| `generation/2026-12-09-abc-claude-001/entries.js` | names | `scripts/evidence.mjs` |
+| `generation/2026-12-09-abc-claude-001/entries.js` | names | `scripts/mathmap.mjs` |
+| `generation/2026-12-09-abc-merge/decisions.js` | names | `generation/2026-12-09-abc-merge/merge.mjs` |
+| `generation/2026-12-09-abc-merge/decisions.js` | names | `mapfill/d10-abc.js` |
+| `generation/2026-12-09-abc-merge/decisions.js` | names | `mapfill/formal.js` |
+| `generation/2026-12-09-abc-merge/matches.md` | names | `generation/2026-12-09-abc-merge/merge.mjs` |
+| `generation/2026-12-09-abc-merge/merge.mjs` | names | `catalogue/papers.json` |
+| `generation/2026-12-09-abc-merge/merge.mjs` | names | `generation/2026-12-08-abc-routes/entries.json` |
+| `generation/2026-12-09-abc-merge/merge.mjs` | names | `generation/2026-12-08-abc-routes/receipts.json` |
+| `generation/2026-12-09-abc-merge/merge.mjs` | names | `generation/2026-12-09-abc-claude-001/entries.js` |
+| `generation/2026-12-09-abc-merge/merge.mjs` | names | `generation/2026-12-09-abc-merge/idmap.json` |
+| `generation/2026-12-09-abc-merge/merge.mjs` | names | `generation/2026-12-09-abc-merge/matches.md` |
+| `generation/2026-12-09-abc-merge/merge.mjs` | names | `generation/2026-12-09-abc-merge/merged.json` |
 | `lean/WISHLIST.md` | names | `lean/MathMap/LawvereTierneyInternal.lean` |
 | `mapfill/additions.js` | names | `excerpts/arxiv-1003.5944.txt` |
 | `mapfill/additions.js` | names | `excerpts/arxiv-1603.04641.txt` |
@@ -1859,6 +1983,13 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `mapfill/corrections.js` | names | `lean/MathMap/StoneCech.lean` |
 | `mapfill/corrections.js` | names | `scripts/mathmap.mjs` |
 | `mapfill/corrections.js` | names | `source/math_map.md` |
+| `mapfill/d10-abc.js` | names | `generation/2026-12-08-abc-routes/grading.md` |
+| `mapfill/d10-abc.js` | names | `generation/2026-12-09-abc-claude-001/grading.md` |
+| `mapfill/d10-abc.js` | names | `generation/2026-12-09-abc-merge/merged.json` |
+| `mapfill/d10-abc.js` | names | `mapfill/formal.js` |
+| `mapfill/d10-abc.js` | names | `mapfill/generated.js` |
+| `mapfill/d10-abc.js` | names | `scripts/evidence.mjs` |
+| `mapfill/d10-abc.js` | names | `scripts/mathmap.mjs` |
 | `mapfill/d7-a.js` | imports | `mapfill/fill.js` |
 | `mapfill/d7-a.js` | names | `mapfill/README.md` |
 | `mapfill/d7-b.js` | imports | `mapfill/fill.js` |
@@ -1869,22 +2000,27 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `mapfill/d7-d.js` | names | `mapfill/README.md` |
 | `mapfill/d7-e.js` | imports | `mapfill/fill.js` |
 | `mapfill/d7-e.js` | names | `mapfill/README.md` |
+| `mapfill/domains.js` | names | `generation/2026-12-09-abc-merge/record.md` |
 | `mapfill/domains.js` | names | `scripts/mathmap.mjs` |
 | `mapfill/facets.js` | names | `scripts/mathmap.mjs` |
 | `mapfill/flags.js` | names | `docs/inbound/2026-11-06-from-formalization.md` |
 | `mapfill/flags.js` | names | `scripts/mathmap.mjs` |
 | `mapfill/flags.js` | names | `scripts/misalign.mjs` |
+| `mapfill/formal.js` | imports | `mapfill/d10-abc.js` |
 | `mapfill/formal.js` | names | `audit/fill-review-0_1.js` |
 | `mapfill/formal.js` | names | `audit/landed-review-0_1.js` |
 | `mapfill/formal.js` | names | `docs/inbound/2026-10-14-mathlib-algebra-leads.md` |
+| `mapfill/formal.js` | names | `mapfill/d10-abc.js` |
 | `mapfill/formal.js` | names | `mapfill/invariants.js` |
 | `mapfill/formal.js` | names | `scripts/formal.mjs` |
+| `mapfill/generated.js` | imports | `mapfill/d10-abc.js` |
 | `mapfill/generated.js` | names | `generation/2026-10-11-mm-dr-001/grading.md` |
 | `mapfill/generated.js` | names | `generation/2026-10-11-mm-dr-004/grading-part-b.md` |
 | `mapfill/generated.js` | names | `generation/2026-10-11-mm-dr-004/grading.md` |
 | `mapfill/generated.js` | names | `generation/2026-10-11-ro-bp-001/grading.md` |
 | `mapfill/generated.js` | names | `generation/2026-10-23-un-001/grading.md` |
 | `mapfill/generated.js` | names | `generation/2026-10-23-un-001/test-both.mjs` |
+| `mapfill/generated.js` | names | `mapfill/d10-abc.js` |
 | `mapfill/generated.js` | names | `mapfill/domains.js` |
 | `mapfill/generated.js` | names | `scripts/mathmap.mjs` |
 | `mapfill/homes.js` | imports | `mapfill/fill.js` |
@@ -1965,7 +2101,7 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `README.md` | names | `catalogue/papers.json` |
 | `README.md` | names | `docs/schema-survey-second/SURVEY.md` |
 | `README.md` | names | `domains/D1.md` |
-| `README.md` | names | `domains/D9.md` |
+| `README.md` | names | `domains/D10.md` |
 | `README.md` | names | `infra.json` |
 | `README.md` | names | `infra.lock.json` |
 | `README.md` | names | `lean/AUDIT.json` |
@@ -2016,6 +2152,24 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `reports/AUDIT.md` | names | `scripts/audit.mjs` |
 | `reports/AUDIT.md` | names | `scripts/compose.mjs` |
 | `reports/CATALOGUE.md` | names | `catalogue/papers.json` |
+| `reports/CATALOGUE.md` | names | `excerpts/abc-routes-abcnew.txt` |
+| `reports/CATALOGUE.md` | names | `excerpts/abc-routes-arithself.txt` |
+| `reports/CATALOGUE.md` | names | `excerpts/abc-routes-deep.txt` |
+| `reports/CATALOGUE.md` | names | `excerpts/abc-routes-elkies-imrn.txt` |
+| `reports/CATALOGUE.md` | names | `excerpts/abc-routes-iut.txt` |
+| `reports/CATALOGUE.md` | names | `excerpts/abc-routes-iut4.txt` |
+| `reports/CATALOGUE.md` | names | `excerpts/abc-routes-kanel.txt` |
+| `reports/CATALOGUE.md` | names | `excerpts/abc-routes-kanel2.txt` |
+| `reports/CATALOGUE.md` | names | `excerpts/abc-routes-khheight.txt` |
+| `reports/CATALOGUE.md` | names | `excerpts/abc-routes-logforms.txt` |
+| `reports/CATALOGUE.md` | names | `excerpts/abc-routes-mason.txt` |
+| `reports/CATALOGUE.md` | names | `excerpts/abc-routes-modsz.txt` |
+| `reports/CATALOGUE.md` | names | `excerpts/abc-routes-mori.txt` |
+| `reports/CATALOGUE.md` | names | `excerpts/abc-routes-shimura.txt` |
+| `reports/CATALOGUE.md` | names | `excerpts/abc-routes-surroca.txt` |
+| `reports/CATALOGUE.md` | names | `excerpts/abc-routes-tate.txt` |
+| `reports/CATALOGUE.md` | names | `excerpts/abc-routes-vojta-trunc.txt` |
+| `reports/CATALOGUE.md` | names | `excerpts/abc-routes-vojtablow.txt` |
 | `reports/CATALOGUE.md` | names | `excerpts/arxiv-1003.5944.txt` |
 | `reports/CATALOGUE.md` | names | `excerpts/arxiv-1112.3246.txt` |
 | `reports/CATALOGUE.md` | names | `excerpts/arxiv-1409.5531.txt` |
@@ -2032,9 +2186,16 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `reports/CATALOGUE.md` | names | `excerpts/arxiv-2104.11808.txt` |
 | `reports/CATALOGUE.md` | names | `excerpts/arxiv-alg-geom-9503025-abstract.txt` |
 | `reports/CATALOGUE.md` | names | `excerpts/arxiv-hep-th-0410212.txt` |
+| `reports/CATALOGUE.md` | names | `excerpts/arxiv-math-0106212-abstract.txt` |
+| `reports/CATALOGUE.md` | names | `excerpts/arxiv-math-0408168-abstract.txt` |
+| `reports/CATALOGUE.md` | names | `excerpts/arxiv-math-9806171-abstract.txt` |
 | `reports/CATALOGUE.md` | names | `excerpts/econometrica-jackson-1991.txt` |
+| `reports/CATALOGUE.md` | names | `excerpts/kurims-mochizuki-cmt-2018-05.txt` |
+| `reports/CATALOGUE.md` | names | `excerpts/numdam-oesterle-1988-bourbaki-694.txt` |
 | `reports/CATALOGUE.md` | names | `excerpts/openai-math-unique-games-paper-introduction.txt` |
 | `reports/CATALOGUE.md` | names | `excerpts/pos-ffp14-210.txt` |
+| `reports/CATALOGUE.md` | names | `excerpts/scholze-stix-2018-why-abc.txt` |
+| `reports/CATALOGUE.md` | names | `generation/2026-12-09-abc-claude-001/crossref.json` |
 | `reports/CATALOGUE.md` | names | `scripts/catalogue-import.mjs` |
 | `reports/CATALOGUE.md` | names | `scripts/catalogue.mjs` |
 | `reports/CATALOGUE.md` | names | `scripts/excerpt.mjs` |
@@ -2824,6 +2985,7 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `scripts/build.mjs` | names | `mapfill/android.js` |
 | `scripts/build.mjs` | names | `mapfill/conditions.js` |
 | `scripts/build.mjs` | names | `mapfill/corrections.js` |
+| `scripts/build.mjs` | names | `mapfill/d10-abc.js` |
 | `scripts/build.mjs` | names | `mapfill/domains.js` |
 | `scripts/build.mjs` | names | `mapfill/flags.js` |
 | `scripts/build.mjs` | names | `mapfill/formal.js` |
@@ -2861,6 +3023,7 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `scripts/catalogue.mjs` | names | `reports/CATALOGUE.md` |
 | `scripts/catalogue.mjs` | names | `scripts/catalogue-import.mjs` |
 | `scripts/check-all.mjs` | names | `.infra/run.mjs` |
+| `scripts/check-all.mjs` | names | `generation/2026-12-09-abc-merge/merge.mjs` |
 | `scripts/check-all.mjs` | names | `reports/AUDIT.md` |
 | `scripts/check-all.mjs` | names | `reports/FILL-REVIEW.md` |
 | `scripts/check-all.mjs` | names | `reports/GAPS.md` |
@@ -2993,6 +3156,7 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `scripts/mathmap.mjs` | imports | `mapfill/android.js` |
 | `scripts/mathmap.mjs` | imports | `mapfill/conditions.js` |
 | `scripts/mathmap.mjs` | imports | `mapfill/corrections.js` |
+| `scripts/mathmap.mjs` | imports | `mapfill/d10-abc.js` |
 | `scripts/mathmap.mjs` | imports | `mapfill/domains.js` |
 | `scripts/mathmap.mjs` | imports | `mapfill/facets.js` |
 | `scripts/mathmap.mjs` | imports | `mapfill/flags.js` |
@@ -3005,6 +3169,7 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `scripts/mathmap.mjs` | names | `mapfill/android.js` |
 | `scripts/mathmap.mjs` | names | `mapfill/conditions.js` |
 | `scripts/mathmap.mjs` | names | `mapfill/corrections.js` |
+| `scripts/mathmap.mjs` | names | `mapfill/d10-abc.js` |
 | `scripts/mathmap.mjs` | names | `mapfill/d7-a.js` |
 | `scripts/mathmap.mjs` | names | `mapfill/d7-b.js` |
 | `scripts/mathmap.mjs` | names | `mapfill/d7-c.js` |

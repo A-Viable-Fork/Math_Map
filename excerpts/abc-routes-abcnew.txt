@@ -1,0 +1,10 @@
+Excerpts, verbatim, from: On the abc and the abcd conjectures (arxiv:2406.05083)
+URL: https://arxiv.org/pdf/2406.05083v1
+Fetched: 2026-12-09. SHA-256 of the PDF bytes as fetched: 93f564016320f7f2577ed6a554f56e8601ff55aafd77f4ff0b9f68d642da99f6
+Only the windows below are kept. Each occurs in the PDF text extracted by pdftotext -layout, with whitespace normalized and PDF control characters dropped.
+
+1.1. The abc conjecture. For a non-zero integer n we let rad(n) be the largest positive squarefree divisor of it. Let us recall the celebrated abc conjecture of Masser and Oesterlé:
+
+Conjecture 1.1 (The abc conjecture). Let ϵ > 0. There is a number Kϵ > 0 depending only on ϵ such that the following holds: Given a, b, c coprime positive integers with a + b = c, we have c ≤ Kϵ · rad(abc)1+ϵ .
+
+Proof. Let ξ = b/c and choose ξj = pj for j = 1, ..., m as the different prime divisors of bc. Then 1 − ξ = a/c and h(ξ) = log c, and from Lemma 2.1 we obtain m

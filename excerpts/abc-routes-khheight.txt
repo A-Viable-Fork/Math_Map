@@ -1,0 +1,10 @@
+Excerpts, verbatim, from: Canonical heights on hyper-Kähler varieties and the Kawaguchi-Silverman conjecture (arxiv:1802.07388)
+URL: https://arxiv.org/pdf/1802.07388v1
+Fetched: 2026-12-09. SHA-256 of the PDF bytes as fetched: 36bef8896bdc8dc9273e6176968a9331c08f2a6cb511f64a80c5eae032409ec5
+Only the windows below are kept. Each occurs in the PDF text extracted by pdftotext -layout, with whitespace normalized and PDF control characters dropped.
+
+Proposition 3.18 (The Weil height machine, e.g. [22, Theorem B.3.6]). Let X be a projective variety defined over Q. There exists a unique map functions X(Q) → R Pic(X)R → bounded functions X(Q) → R with the following properties: (1) Normalization: if D is very ample, φD : X → Pn is the associated embedding, and h is the absolute logarithmic height [22, §B.2], then hD (P ) = h(φD (P )) + O(1).
+
+(2) Functoriality: if π : X → Y is a morphism, then hX,π∗ D (P ) = hY,D (π(P )) + O(1).
+
+It then follows from the Northcott theorem for the ample divisor A that there are only finitely many such P with [Q(P ) : Q] < M and hD (P ) < N, see Theorem B.3.2(g) and Remark B.3.2.1(i) of [22].

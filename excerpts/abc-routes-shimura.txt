@@ -1,0 +1,26 @@
+Excerpts, verbatim, from: Shimura curves and the abc conjecture (arxiv:1705.09251)
+URL: https://arxiv.org/pdf/1705.09251v1
+Fetched: 2026-12-09. SHA-256 of the PDF bytes as fetched: 34298d47f7dcfdd9b68fd79f393bf117fd1941dee7ad48f3a5d9a4c76b1b744a
+Only the windows below are kept. Each occurs in the PDF text extracted by pdftotext -layout, with whitespace normalized and PDF control characters dropped.
+
+An abc triple is a triple of positive integers (a, b, c) such that a, b, c are coprime and a+b = c. For each abc triple (a, b, c) the Frey curve Ea,b,c is defined by the affine equation y 2 = x(x − a)(x + b).
+
+The absolute value of the discriminant and the conductor of Ea,b,c satisfy ∆Ea,b,c ≍ (abc)2 and NEa,b,c ≍ rad(abc). Furthermore, Ea,b,c is semistable away from 2, see [59]. From here, it is clear that Conjecture 1.1 implies Conjecture 1.2 and that any partial result for Conjecture
+
+E. (AS usual, the word “optimal” means “with connected kernel”.) In this setting, the (D, M)-modular degree of E, denoted by δD,M is defined as follows: ∨ the dual map qD,M : AD,M → J0D (M) satisfies that qD,M qD,M ∨ ∈ End(E) is multiplication by a positive integer, and δD,M is defined to be this integer. For D = 1, we simply call δ1,N the 8
+
+Conjecture 3.1 (Modular degree conjecture). As E varies over elliptic curves over Q, we have log δ1,N (E) ≪ log NE .
+
+Frey [27] observed that by pulling-back the (1, 1)-form ωA1,N ∧ ω A1,N from A1,N to X0 (N), one obtains (3.2) log δ1,N (E) = 2 log(2πcf ) + 2 log(kf k2,Γ0 (N ) ) + 2h(A1,N ) where the Petersson norm of f is given by Z 2 kf k2,Γ0 (N ) := |f (z)|2 y 2 dµh (z). Γ0 (N )\h
+
+h(E) = − log ωE ∧ ωE . 2 2 E(C) Furthermore, by a formula of Silverman [69] we get (3.1) log ∆E ≤ 12h(E) + 16.
+
+Therefore by (3.2) we obtain 1 (3.3) h(E) ≤ h(A1,N ) + 3 ≤ log δ1,N + 9.
+
+conductor ideal NE satisfies some mild necessary conditions). It is possible to formulate a conjectural bound for the degree of such a modular parametrization, and we do so in Conjecture 18.11 which can be considered a number field version of the modular degree conjecture stated above. To be precise, Conjecture 18.11 actually concerns a more intrinsic quantity δE canonically attached to a modular elliptic curve E over a totally real number field F , and Theorem 18.4 relates δE to the degree of a modular parametrization in this context. 6
+
+included in Section 18, especially, see Theorem 18.13. The real quadratic case is particularly convenient because all elliptic curves over such fields are modular (cf. [26]) so that we don’t need to include modularity as an assumption. Theorem 1.10. If the bound for the modular degree proposed in Conjecture 18.11 holds for real quadratic fields and for their totally real quadratic extensions, then there are constants α, β such that the following holds: Let F be a real quadratic number field of and let dF be the absolute value of its discriminant. Let E be a semi-stable elliptic curve over F not having everywhere good reduction. Then h(E) < α log(dF NE ) and ∆E ≤ (dF NE )β . This theorem realizes the modular approach to the height conjecture and Szpiro’s conjec-
+
+Note that this is not the stable Faltings height, and, in general, it can change after enlarging L. However, when A is semi-stable over L then h(A) is invariant by base change to a finite extension of L.
+
+On the other hand, the strongest unconditional bounds for the abc conjecture are due to Stewart and Yu [73], after previous work by Stewart and Tijdeman [71] and Stewart and Yu [72]. For ǫ > 0 and an abc triple a, b, c, these bounds take the form (1.1) log(c) = Oǫ rad(abc)α+ǫ with an effective implicit constant, where α = 15 is obtained in [71], α = 2/3 is obtained in [72], and α = 1/3 is obtained in [73]. 2
