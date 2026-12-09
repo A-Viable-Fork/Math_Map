@@ -156,7 +156,7 @@ function renderReview(S, G) {
   };
   table("D7 stubs", REVIEW.filter((g) => pop(g) === "D7 stubs"));
   table("Homes", REVIEW.filter((g) => pop(g) === "homes"));
-  for (const d of [...new Set(REVIEW.filter((g) => pop(g) === "homes").map((g) => g.id.slice(0, 2)))].sort()) table(`Homes, ${d}`, REVIEW.filter((g) => pop(g) === "homes" && g.id.startsWith(d)));
+  for (const d of [...new Set(REVIEW.filter((g) => pop(g) === "homes").map((g) => g.id.split("-")[0]))].sort()) table(`Homes, ${d}`, REVIEW.filter((g) => pop(g) === "homes" && g.id.startsWith(d)));
   L.push(H("Recall against source"), "", "Per batch: fields a source settled (any verdict but unsupported), and how many of the reviewer's recalled expectations the source contradicted, in whole or in a detail.", "", "| Batch | Entries | Fields settled | Recall contradicted | Rate |", "|---|---|---|---|---|");
   const batches = [...new Set(REVIEW.map((g) => g.batch))].sort((a, b) => a - b);
   let ts = 0, tc = 0;
