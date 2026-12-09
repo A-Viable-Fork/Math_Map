@@ -149,6 +149,7 @@
 | `scripts/landed-review.mjs` | the landed review's check, blind draw and report, called by scripts/audit.mjs. |
 | `scripts/lean.mjs` | the Lean layer's gate. |
 | `scripts/mathmap.mjs` | the math map, made queryable. |
+| `scripts/mathmap.test.mjs` | regression checks for map entry identifiers. |
 | `scripts/mcp.mjs` | the map as a tool server. |
 | `scripts/misalign.mjs` | the misalignment lead finder. |
 | `scripts/predicates.mjs` | hypotheses as predicates, checked and applied. |
@@ -2881,6 +2882,7 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `scripts/check-all.mjs` | names | `scripts/gaps.mjs` |
 | `scripts/check-all.mjs` | names | `scripts/lean.mjs` |
 | `scripts/check-all.mjs` | names | `scripts/mathmap.mjs` |
+| `scripts/check-all.mjs` | names | `scripts/mathmap.test.mjs` |
 | `scripts/check-all.mjs` | names | `scripts/mcp.mjs` |
 | `scripts/check-all.mjs` | names | `scripts/misalign.mjs` |
 | `scripts/check-all.mjs` | names | `scripts/predicates.mjs` |
@@ -3024,6 +3026,7 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `scripts/mathmap.mjs` | names | `reports/MATHMAP.md` |
 | `scripts/mathmap.mjs` | names | `scripts/compose.mjs` |
 | `scripts/mathmap.mjs` | names | `source/math_map.md` |
+| `scripts/mathmap.test.mjs` | imports | `scripts/mathmap.mjs` |
 | `scripts/mcp.mjs` | imports | `scripts/compose.mjs` |
 | `scripts/mcp.mjs` | names | `map.json` |
 | `scripts/mcp.mjs` | names | `scripts/compose.mjs` |

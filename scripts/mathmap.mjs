@@ -20,6 +20,8 @@ const FILE = "source/math_map.md";
 const text = readFileSync(join(ROOT, FILE), "utf8");
 const FIELDS = ["input", "output", "preserved", "broken"];
 
+export const domainOf = (id) => id.split("-", 1)[0];
+
 export function parseLanded() {
   const declared = {};
   for (const m of text.matchAll(/^# DOMAIN (\d): ([^\n(]+?)\s*\n[\s\S]*?# Source: Domain \d Mapper Report \((\d+) entries\)/gm)) declared[`D${m[1]}`] = { name: m[2].trim(), count: Number(m[3]) };
@@ -134,10 +136,10 @@ export function parse() {
     if (e.flag && FIELDS.concat("description").every((k) => c.fields[k])) { e.flagResolved = e.flag; delete e.flag; }
   }
   const { ADDITIONS } = require("../mapfill/additions.js");
-  for (const a of ADDITIONS) out.push({ ...a, domain: a.id.slice(0, 2), heading: a.name, status: "Added / receipted (mapfill/additions.js)", iso: "", origin: "added", reading: null, unknown: false, ptr: {} });
+  for (const a of ADDITIONS) out.push({ ...a, domain: domainOf(a.id), heading: a.name, status: "Added / receipted (mapfill/additions.js)", iso: "", origin: "added", reading: null, unknown: false, ptr: {} });
   // Generated entries: a graded generation round's design contracts, at their own tier (mapfill/generated.js).
   const { ROUNDS, GENERATED } = require("../mapfill/generated.js");
-  for (const g of GENERATED) out.push({ ...g, domain: g.id.slice(0, 2), heading: g.name, status: `Generated / graded (mapfill/generated.js, round ${g.round})`, iso: "", origin: "generated", reading: null, unknown: false, ptr: {} });
+  for (const g of GENERATED) out.push({ ...g, domain: domainOf(g.id), heading: g.name, status: `Generated / graded (mapfill/generated.js, round ${g.round})`, iso: "", origin: "generated", reading: null, unknown: false, ptr: {} });
   const { CONDITIONS } = require("../mapfill/conditions.js");
   const outById2 = Object.fromEntries(out.map((e) => [e.id, e]));
   for (const c of CONDITIONS) { const e = outById2[c.id]; if (e) { e.conditions = c.conditions; e.counterexamples = c.counterexamples || []; e.conditionReceipts = c.receipts; } }
@@ -205,9 +207,9 @@ export function check(P = parse()) {
     const at = `generated ${g.id}`;
     if (!/^D\d+-X\d{2}$/.test(g.id)) F.push(`${at}: id must be D<n>-X<nn>`);
     if (gids.has(g.id) || P.landed.some((e) => e.id === g.id) || P.additions.some((a) => a.id === g.id)) F.push(`${at}: id is not unique`); gids.add(g.id);
-    if (!P.domains[g.id.slice(0, 2)]?.added) F.push(`${at}: must belong to an added domain`);
+    if (!P.domains[domainOf(g.id)]?.added) F.push(`${at}: must belong to an added domain`);
     for (const k of ["name", "kind", "description", ...FIELDS]) if (!g[k] || !String(g[k]).trim()) F.push(`${at}: lacks ${k}`);
-    const ok = new Set([...P.vocab, ...P.addedTags.filter((t) => t.domain === g.id.slice(0, 2)).map((t) => t.tag)]);
+    const ok = new Set([...P.vocab, ...P.addedTags.filter((t) => t.domain === domainOf(g.id)).map((t) => t.tag)]);
     if (!(g.tags || []).length) F.push(`${at}: needs tags`);
     for (const t of g.tags || []) if (!ok.has(t)) F.push(`${at}: tag ${t} is in neither the map's vocabulary nor its domain's tags`);
     const r = rounds[g.round];
