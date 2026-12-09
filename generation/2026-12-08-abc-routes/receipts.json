@@ -1,0 +1,706 @@
+{
+  "D10-X01": [
+    {
+      "file": "excerpts/abc-routes-vojta-trunc.txt",
+      "source": "arxiv:math/9806171",
+      "locator": "§1, p. 3",
+      "fields": [
+        "output"
+      ],
+      "quote": "For S = Mk , we define deg D = degMk D . If f ∈ k× , then the Artin-Whaples product formula implies that deg(f ) = 0 . Thus the degree deg L of a line sheaf L on Mk is well defined, via the corresponding divisor class."
+    }
+  ],
+  "D10-X02": [
+    {
+      "file": "excerpts/abc-routes-vojta-trunc.txt",
+      "source": "arxiv:math/9806171",
+      "locator": "§2, p. 6, after Conjecture 2.4",
+      "fields": [
+        "output"
+      ],
+      "quote": "on P2 , which in fact lies on the line x0 + x1 + x2 = 0 . The height of this point is hO(1),Q (P ) = h(P ) = log max{|a|, |b|, |c|} (since (a, b, c) = 1 ). The relative primeness"
+    }
+  ],
+  "D10-X03": [
+    {
+      "file": "excerpts/abc-routes-khheight.txt",
+      "source": "arxiv:1802.07388",
+      "locator": "Proposition 3.18, p. 11",
+      "fields": [
+        "description"
+      ],
+      "quote": "Proposition 3.18 (The Weil height machine, e.g. [22, Theorem B.3.6]). Let X be a projective variety defined over Q. There exists a unique map functions X(Q) → R Pic(X)R → bounded functions X(Q) → R with the following properties: (1) Normalization: if D is very ample, φD : X → Pn is the associated embedding, and h is the absolute logarithmic height [22, §B.2], then hD (P ) = h(φD (P )) + O(1)."
+    }
+  ],
+  "D10-X04": [
+    {
+      "file": "excerpts/abc-routes-khheight.txt",
+      "source": "arxiv:1802.07388",
+      "locator": "Proposition 3.18(2), p. 12",
+      "fields": [
+        "description",
+        "output"
+      ],
+      "quote": "(2) Functoriality: if π : X → Y is a morphism, then hX,π∗ D (P ) = hY,D (π(P )) + O(1)."
+    }
+  ],
+  "D10-X05": [
+    {
+      "file": "excerpts/abc-routes-khheight.txt",
+      "source": "arxiv:1802.07388",
+      "locator": "Lemma 3.19 and proof, p. 12",
+      "fields": [
+        "description"
+      ],
+      "quote": "It then follows from the Northcott theorem for the ample divisor A that there are only finitely many such P with [Q(P ) : Q] < M and hD (P ) < N, see Theorem B.3.2(g) and Remark B.3.2.1(i) of [22]."
+    }
+  ],
+  "D10-X06": [
+    {
+      "file": "excerpts/abc-routes-tate.txt",
+      "source": "arxiv:math/0612424",
+      "locator": "§0.1, pp. 2-3",
+      "fields": [
+        "name"
+      ],
+      "quote": "1. Abelian varieties. When X is an abelian variety and φ = [2] is multiplication by 2, we get a dynamical system. A point is preperiodic if and only if it is torsion. The canonical height is exactly the Neron-Tate height, and the canonical probability"
+    }
+  ],
+  "D10-X07": [
+    {
+      "file": "excerpts/abc-routes-abcnew.txt",
+      "source": "arxiv:2406.05083",
+      "locator": "§1.1, p. 1",
+      "fields": [
+        "description"
+      ],
+      "quote": "1.1. The abc conjecture. For a non-zero integer n we let rad(n) be the largest positive squarefree divisor of it. Let us recall the celebrated abc conjecture of Masser and Oesterlé:"
+    }
+  ],
+  "D10-X08": [
+    {
+      "file": "excerpts/abc-routes-abcnew.txt",
+      "source": "arxiv:2406.05083",
+      "locator": "Conjecture 1.1, p. 1",
+      "fields": [
+        "description",
+        "input",
+        "output",
+        "mathStatus"
+      ],
+      "quote": "Conjecture 1.1 (The abc conjecture). Let ϵ > 0. There is a number Kϵ > 0 depending only on ϵ such that the following holds: Given a, b, c coprime positive integers with a + b = c, we have c ≤ Kϵ · rad(abc)1+ϵ ."
+    }
+  ],
+  "D10-X09": [
+    {
+      "file": "excerpts/abc-routes-vojtablow.txt",
+      "source": "arxiv:1601.03825",
+      "locator": "Conjecture 5, pp. 5-6",
+      "fields": [
+        "description",
+        "output",
+        "mathStatus"
+      ],
+      "quote": "Conjecture 5 (abc conjecture for number fields). Let k be a number field and let S be a finite set of places including all archimedean ones. For ǫ > 0, there exists a constant C such that for all x ∈ P1 (k) X (2) λ(1) (1) (1) v ((0), x) + λv ((1), x) + λv ((∞), x) ≥ (1 − ǫ)h(x) + C. v ∈S /"
+    }
+  ],
+  "D10-X11": [
+    {
+      "file": "excerpts/abc-routes-vojta-trunc.txt",
+      "source": "arxiv:math/9806171",
+      "locator": "§1, pp. 3-4",
+      "fields": [
+        "description"
+      ],
+      "quote": "[E : k] Let S be a finite set of places of Mk containing the archimedean places, and let T = {w ∈ ME w | v for some v ∈ S } . Then we may split hO(D),k (P ) into two terms: hO(D),k (P ) = mk,S (D, P ) + Nk,S (D, P ) ,"
+    }
+  ],
+  "D10-X13": [
+    {
+      "file": "excerpts/abc-routes-vojta-trunc.txt",
+      "source": "arxiv:math/9806171",
+      "locator": "§1, p. 4",
+      "fields": [
+        "description"
+      ],
+      "quote": "(1) 1 X Nk,S (D, P ) = min{1, nv } · µ(K(v)) [k(P ) : k] w∈Mk(P ) w∤S for effective Cartier divisors D on X (i.e., Cartier divisors such that Dna is effective) and for points P ∈ X(k̄) \\ Supp D . The truncated counting function is not necessarily additive or functorial in D ."
+    }
+  ],
+  "D10-X14": [
+    {
+      "file": "excerpts/abc-routes-vojta-trunc.txt",
+      "source": "arxiv:math/9806171",
+      "locator": "§1, p. 5, item (i) and definition for P",
+      "fields": [
+        "description"
+      ],
+      "quote": "For P ∈ X(k̄) , we define dk (P ) = dk (k(P )) and dk,S (P ) = dk,S (k(P )) . Let X be a smooth variety. A normal crossings divisor on X is a divisor that, for"
+    }
+  ],
+  "D10-X15": [
+    {
+      "file": "excerpts/abc-routes-vojta-trunc.txt",
+      "source": "arxiv:math/9806171",
+      "locator": "Conjecture 2.1, p. 6",
+      "fields": [
+        "description",
+        "input",
+        "output",
+        "mathStatus"
+      ],
+      "quote": "6 PAUL VOJTA Conjecture 2.1. Let X be a smooth complete variety over k , let D be a normal crossings divisor on X , let K denote the canonical line sheaf on X , let A be a big line sheaf on X , let r ∈ Z>0 , and let ǫ > 0 . Then there exists a proper Zariski-closed subset Z = Z(k, S, X, D, A , r, ǫ) $ X such that (2.1.1) hK (P ) + m(D, P ) ≤ dk (P ) + ǫ hA (P ) + O(1) for all P ∈ X(k̄) \\ Z with [k(P ) : k] ≤ r ."
+    },
+    {
+      "file": "excerpts/abc-routes-vojta-trunc.txt",
+      "source": "arxiv:math/9806171",
+      "locator": "§2, p. 6, equation (2.2)",
+      "fields": [
+        "preserved"
+      ],
+      "quote": "become apparent that the inequality may be true without this factor.) Since hO(D) (P ) = m(D, P ) + N (D, P ) + O(1) , (2.1.1) is equivalent to (2.2) N (D, P ) + dk (P ) ≥ hK (D) (P ) − ǫ hA (P ) − O(1) ."
+    }
+  ],
+  "D10-X16": [
+    {
+      "file": "excerpts/abc-routes-vojta-trunc.txt",
+      "source": "arxiv:math/9806171",
+      "locator": "Conjecture 2.3, p. 6",
+      "fields": [
+        "description",
+        "output",
+        "mathStatus"
+      ],
+      "quote": "Conjecture 2.3. Conjecture 2.1 holds with (2.1.1) replaced by (2.3.1) N (1) (D, P ) + dk (P ) ≥ hK (D) (P ) − ǫ hA (P ) − O(1) . We always have N (1) (D, P ) ≤ N (D, P ) , so Conjecture 2.3 is obviously stronger"
+    }
+  ],
+  "D10-X17": [
+    {
+      "file": "excerpts/abc-routes-vojta-trunc.txt",
+      "source": "arxiv:math/9806171",
+      "locator": "§2, p. 7, after equation (2.5)",
+      "fields": [
+        "description",
+        "mathStatus"
+      ],
+      "quote": "d(P ) = 0 for all P . Thus, it follows that the abc conjecture coincides with the special case of Conjec- ture 2.3 when k = Q , S = {∞} , X = P1 , D consists of three distinct points, and r = 1 . Conjecture 2.3 can therefore be viewed as doing for the abc conjecture what"
+    },
+    {
+      "file": "excerpts/abc-routes-vojta-trunc.txt",
+      "source": "arxiv:math/9806171",
+      "locator": "§2, p. 7, equation (2.5)",
+      "fields": [
+        "output",
+        "preserved"
+      ],
+      "quote": "or (with a different ǫ ) (2.5) (1 − ǫ)h(P ) ≤ N (1) (D, P ) + Oǫ (1) for all P ∈ P2 (Q) lying on the line x0 + x1 + x2 = 0 . Let X be this line. Its canonical line sheaf is K ∼ = O(−2) , and D X consists of three distinct points, so K (D) ∼ = O(1) ; hence h(P ) = hK (D) (P ) + O(1) . Also let A = O(1) ; then (2.5) becomes N (1) (D, P ) ≥ hK (D) (P ) − ǫ hA (P ) − Oǫ (1) , which coincides with (2.3.1) since we are dealing with rational points and therefore d(P ) = 0 for all P ."
+    }
+  ],
+  "D10-X18": [
+    {
+      "file": "excerpts/abc-routes-vojta-trunc.txt",
+      "source": "arxiv:math/9806171",
+      "locator": "Theorem 3.1 and opening of proof, p. 9",
+      "fields": [
+        "description",
+        "mathStatus"
+      ],
+      "quote": "Theorem 3.1. Conjecture 2.1 implies Conjecture 2.3. The general strategy of the proof is to start with the data X , D , etc. for which one wants to derive (2.3.1), determine a large integer e depending on these data, and construct a cover X ′ of X , ramified to order ≥ e everywhere above D and unramified elsewhere. Then a point P ∈ X(k̄) of bounded degree will lift to a point P ′ ∈ X ′ (k̄) of bounded (but larger) degree, and the ramification of k(P ′ ) over k(P ) will occur only"
+    }
+  ],
+  "D10-X19": [
+    {
+      "file": "excerpts/abc-routes-surroca.txt",
+      "source": "arxiv:math/0408168",
+      "locator": "Theorem 3, p. 4",
+      "fields": [
+        "description",
+        "output",
+        "mathStatus"
+      ],
+      "quote": "The proofs of theorem 1 and theorem 2 make use of a Belyı̆ function. Theorem 3 (Belyı̆) An algebraic projective curve C is defined over Q if and only if there exists a finite and surjective morphism f : C → P1 , unramified outside {0, 1, ∞}. Moreover, if Σ ⊂ C(Q), we can choose f such that f (Σ) ⊂ {0, 1, ∞}. The construction of such a function is completely explicit and if the curve C is defined over a number field K the same will be true for the function f . For the proof of theorem 2 the main idea is to put y = (a : c) ∈ P1 (K) and"
+    }
+  ],
+  "D10-X21": [
+    {
+      "file": "excerpts/abc-routes-elkies-imrn.txt",
+      "source": "doi:10.1155/S1073792891000144",
+      "locator": "Introduction, p. 3 of author PDF",
+      "fields": [
+        "description",
+        "mathStatus"
+      ],
+      "quote": "In this note we show that the the truth of the ABC conjecture in any number eld K implies Mordell's conjecture for any curve C over K . At present, this is of little use: Mordell's conjecture is now proved, and in several di erent"
+    }
+  ],
+  "D10-X22": [
+    {
+      "file": "excerpts/abc-routes-surroca.txt",
+      "source": "arxiv:math/0408168",
+      "locator": "§1, p. 1",
+      "fields": [
+        "description",
+        "output",
+        "mathStatus"
+      ],
+      "quote": "For curves of genus ≥ 2, Siegel’s theorem is supperseeded by Falting’s one (Mordell’s conjecture), which asserts that there are finitely many rational points on an algebraic projective curve of genus ≥ 2. However, there are"
+    }
+  ],
+  "D10-X23": [
+    {
+      "file": "excerpts/abc-routes-elkies-imrn.txt",
+      "source": "doi:10.1155/S1073792891000144",
+      "locator": "Introduction, p. 2 of author PDF",
+      "fields": [
+        "broken"
+      ],
+      "quote": "Mordell's conjecture (see [Se]) asserts that any curve of genus at least 2 over a number eld K has only nitely many K -rational points. Several di erent proofs have recently been given for this conjecture [Fa1, Fa2, Vo2, Bo], but they are all \\ine ective\", in that they do not give an upper bound on the size (\\height\") of"
+    }
+  ],
+  "D10-X24": [
+    {
+      "file": "excerpts/abc-routes-kanel2.txt",
+      "source": "doi:10.4171/dm/475",
+      "locator": "§3, pp. 1090-1091, after Proposition 3.4",
+      "fields": [
+        "description",
+        "output",
+        "mathStatus"
+      ],
+      "quote": "we mention that Elkies [Elk91] used Belyi’s theorem to show that (effective) (abc) implies (effective) Mordell. However, it is not clear if Conjecture (sp) or Conjecture (sp)∗ follows from the effective version of the Mordell conjecture which Elkies deduces from an effective version of (abc)."
+    }
+  ],
+  "D10-X26": [
+    {
+      "file": "excerpts/abc-routes-mason.txt",
+      "source": "arxiv:2408.15180",
+      "locator": "§1, p. 1",
+      "fields": [
+        "mathStatus"
+      ],
+      "quote": "[3] for detailed surveys). Also, Roth’s theorem [17] and Faltings’ theorem [8] both follow from the ABC conjecture [23]; note that the proof of each theorem"
+    }
+  ],
+  "D10-X29": [
+    {
+      "file": "excerpts/abc-routes-shimura.txt",
+      "source": "arxiv:1705.09251",
+      "locator": "§3, p. 9",
+      "fields": [
+        "input"
+      ],
+      "quote": "An abc triple is a triple of positive integers (a, b, c) such that a, b, c are coprime and a+b = c. For each abc triple (a, b, c) the Frey curve Ea,b,c is defined by the affine equation y 2 = x(x − a)(x + b)."
+    }
+  ],
+  "D10-X30": [
+    {
+      "file": "excerpts/abc-routes-shimura.txt",
+      "source": "arxiv:1705.09251",
+      "locator": "§3, p. 9",
+      "fields": [
+        "description"
+      ],
+      "quote": "The absolute value of the discriminant and the conductor of Ea,b,c satisfy ∆Ea,b,c ≍ (abc)2 and NEa,b,c ≍ rad(abc). Furthermore, Ea,b,c is semistable away from 2, see [59]. From here, it is clear that Conjecture 1.1 implies Conjecture 1.2 and that any partial result for Conjecture"
+    }
+  ],
+  "D10-X31": [
+    {
+      "file": "excerpts/abc-routes-kanel.txt",
+      "source": "arxiv:1310.7980",
+      "locator": "Introduction, p. 1, equation (1.1)",
+      "fields": [
+        "input",
+        "mathStatus"
+      ],
+      "quote": "1 Introduction Let K be a number field and let E be an elliptic curve over K. We denote by ∆E and by NE the norm from K to Q of the minimal discriminant ideal and of the conductor ideal of E over K respectively. In 1982 Szpiro conjectured that there are constants c, κ, depending only on K, such that ∆E ≤ cNEκ . (1.1)"
+    }
+  ],
+  "D10-X32": [
+    {
+      "file": "excerpts/abc-routes-modsz.txt",
+      "source": "arxiv:2012.12475",
+      "locator": "§1, p. 1",
+      "fields": [
+        "description",
+        "input",
+        "output",
+        "mathStatus"
+      ],
+      "quote": "In [16], Oesterlé proved that the ABC conjecture is equivalent to the modified Szpiro con- jecture, which states that for each > 0, there are finitely many elliptic curves E/Q such that NE6+ < max c34 , c26 where c4 and c6 are the invariants associated to a global minimal model of E and NE denotes the conductor of E. As with a good ABC triple, we define an elliptic"
+    }
+  ],
+  "D10-X33": [
+    {
+      "file": "excerpts/abc-routes-modsz.txt",
+      "source": "arxiv:2012.12475",
+      "locator": "§1, p. 1",
+      "fields": [
+        "description",
+        "output",
+        "mathStatus"
+      ],
+      "quote": "In [16], Oesterlé proved that the ABC conjecture is equivalent to the modified Szpiro con- jecture, which states that for each > 0, there are finitely many elliptic curves E/Q such that NE6+ < max c34 , c26 where c4 and c6 are the invariants associated to a global minimal model of E and NE denotes the conductor of E. As with a good ABC triple, we define an elliptic"
+    }
+  ],
+  "D10-X35": [
+    {
+      "file": "excerpts/abc-routes-shimura.txt",
+      "source": "arxiv:1705.09251",
+      "locator": "§2, pp. 8-9",
+      "fields": [
+        "output"
+      ],
+      "quote": "E. (AS usual, the word “optimal” means “with connected kernel”.) In this setting, the (D, M)-modular degree of E, denoted by δD,M is defined as follows: ∨ the dual map qD,M : AD,M → J0D (M) satisfies that qD,M qD,M ∨ ∈ End(E) is multiplication by a positive integer, and δD,M is defined to be this integer. For D = 1, we simply call δ1,N the 8"
+    }
+  ],
+  "D10-X36": [
+    {
+      "file": "excerpts/abc-routes-shimura.txt",
+      "source": "arxiv:1705.09251",
+      "locator": "Conjecture 3.1, p. 10",
+      "fields": [
+        "description",
+        "output",
+        "mathStatus"
+      ],
+      "quote": "Conjecture 3.1 (Modular degree conjecture). As E varies over elliptic curves over Q, we have log δ1,N (E) ≪ log NE ."
+    }
+  ],
+  "D10-X37": [
+    {
+      "file": "excerpts/abc-routes-shimura.txt",
+      "source": "arxiv:1705.09251",
+      "locator": "§3, p. 10, equation (3.2)",
+      "fields": [
+        "description"
+      ],
+      "quote": "Frey [27] observed that by pulling-back the (1, 1)-form ωA1,N ∧ ω A1,N from A1,N to X0 (N), one obtains (3.2) log δ1,N (E) = 2 log(2πcf ) + 2 log(kf k2,Γ0 (N ) ) + 2h(A1,N ) where the Petersson norm of f is given by Z 2 kf k2,Γ0 (N ) := |f (z)|2 y 2 dµh (z). Γ0 (N )\\h"
+    },
+    {
+      "file": "excerpts/abc-routes-shimura.txt",
+      "source": "arxiv:1705.09251",
+      "locator": "§3, p. 9, equation (3.1)",
+      "fields": [
+        "output"
+      ],
+      "quote": "h(E) = − log ωE ∧ ωE . 2 2 E(C) Furthermore, by a formula of Silverman [69] we get (3.1) log ∆E ≤ 12h(E) + 16."
+    },
+    {
+      "file": "excerpts/abc-routes-shimura.txt",
+      "source": "arxiv:1705.09251",
+      "locator": "§3, p. 10, equation (3.3)",
+      "fields": [
+        "output"
+      ],
+      "quote": "Therefore by (3.2) we obtain 1 (3.3) h(E) ≤ h(A1,N ) + 3 ≤ log δ1,N + 9."
+    }
+  ],
+  "D10-X38": [
+    {
+      "file": "excerpts/abc-routes-shimura.txt",
+      "source": "arxiv:1705.09251",
+      "locator": "§1.3, pp. 5-6",
+      "fields": [
+        "description"
+      ],
+      "quote": "conductor ideal NE satisfies some mild necessary conditions). It is possible to formulate a conjectural bound for the degree of such a modular parametrization, and we do so in Conjecture 18.11 which can be considered a number field version of the modular degree conjecture stated above. To be precise, Conjecture 18.11 actually concerns a more intrinsic quantity δE canonically attached to a modular elliptic curve E over a totally real number field F , and Theorem 18.4 relates δE to the degree of a modular parametrization in this context. 6"
+    },
+    {
+      "file": "excerpts/abc-routes-shimura.txt",
+      "source": "arxiv:1705.09251",
+      "locator": "Theorem 1.10, p. 6",
+      "fields": [
+        "output"
+      ],
+      "quote": "included in Section 18, especially, see Theorem 18.13. The real quadratic case is particularly convenient because all elliptic curves over such fields are modular (cf. [26]) so that we don’t need to include modularity as an assumption. Theorem 1.10. If the bound for the modular degree proposed in Conjecture 18.11 holds for real quadratic fields and for their totally real quadratic extensions, then there are constants α, β such that the following holds: Let F be a real quadratic number field of and let dF be the absolute value of its discriminant. Let E be a semi-stable elliptic curve over F not having everywhere good reduction. Then h(E) < α log(dF NE ) and ∆E ≤ (dF NE )β . This theorem realizes the modular approach to the height conjecture and Szpiro’s conjec-"
+    }
+  ],
+  "D10-X40": [
+    {
+      "file": "excerpts/abc-routes-kanel2.txt",
+      "source": "doi:10.4171/dm/475",
+      "locator": "§2, Conjecture (sp)*, p. 1089",
+      "fields": [
+        "description",
+        "mathStatus"
+      ],
+      "quote": "Conjecture (sp)∗ . Any curve X over K of genus g has two distinct points xi ∈ X(K̄), i = 1, 2, that satisfy hN T (xi ) ≤ c, where c is an effective constant which depends only on K, g and the geometry of the bad reduction of X. It follows for example from Lemma 4.5 below that Conjecture (sp) implies Conjecture (sp)∗ . An unconditional proof of the converse implication seems to be difficult. However, we point out that Szpiro’s arguments in [Szp90b, p.244] combined with Moret-Bailly’s proof of [MB90, Théorème 5.1] show that Conjecture (sp)∗ still implies an “effective Mordell conjecture”."
+    }
+  ],
+  "D10-X41": [
+    {
+      "file": "excerpts/abc-routes-shimura.txt",
+      "source": "arxiv:1705.09251",
+      "locator": "§18.1, pp. 65-66",
+      "fields": [
+        "preserved",
+        "broken"
+      ],
+      "quote": "Note that this is not the stable Faltings height, and, in general, it can change after enlarging L. However, when A is semi-stable over L then h(A) is invariant by base change to a finite extension of L."
+    }
+  ],
+  "D10-X42": [
+    {
+      "file": "excerpts/abc-routes-arithself.txt",
+      "source": "arxiv:0906.2056",
+      "locator": "§3.2, p. 12",
+      "fields": [
+        "preserved"
+      ],
+      "quote": "arithmetic intersection number L.M of L and M is given by (3.2.1) L.M := (l.m)fin + (l.m)∞ ; here the contribution at the finite primes (l.m)fin is defined by Serre’s Tor-formula and the contribution at the infinite primes is given by a certain star product (l.m)∞ (cf. the special cases (3.3.1), (3.3.3) and (3.3.2) below). Two hermitian line bundles L, M on X −1 are isomorphic, if L ⊗ M ∼ = (OX , | · |). The arithmetic Picard group, denoted by Pic(X c ), is the group of isomorphy classes of hermitian line bundles L on X the group structure being given by the tensor product. The principal theorem in Arakelov theory is that the formula (3.2.1) induces a bilinear, symmetric pairing c ) × Pic(X"
+    }
+  ],
+  "D10-X43": [
+    {
+      "file": "excerpts/abc-routes-kanel2.txt",
+      "source": "doi:10.4171/dm/475",
+      "locator": "§2, p. 1088",
+      "fields": [
+        "description",
+        "output"
+      ],
+      "quote": "number c provided that (D) is given. In 1984, Szpiro [Szp85a, p.101] formulated his small points conjecture in terms of the Arakelov self-intersection (x, x) of x. However, Arakelov’s adjunction formula (ω, x) = −(x, x) in [Ara74] shows that Szpiro’s small points conjecture coincides with the following conjecture."
+    }
+  ],
+  "D10-X45": [
+    {
+      "file": "excerpts/abc-routes-arithself.txt",
+      "source": "arxiv:0906.2056",
+      "locator": "Introduction §0.1, p. 2",
+      "fields": [
+        "mathStatus"
+      ],
+      "quote": "of the arithmetic meaning of its arithmetic self-intersection number ω 2Ar are addressed in [Sz], [Ul] and [Zh]. In particular, certain conjectured upper bounds for algebraic families of arithmetic surfaces (see e.g. [La], p.166, or [Sz], p.244) would imply a effective version of Mordell’s conjecture (cf. [Pa], [MB2], or Vojta’s appendix in [La]). Thus such bounds are equivalent to the uniform abc-conjecture for number fields [Fr], which in turn has lots of different applications and consequences in number theory. Except for the discrete series of modular curves X0 (N ), there are only few results on"
+    }
+  ],
+  "D10-X46": [
+    {
+      "file": "excerpts/abc-routes-logforms.txt",
+      "source": "arxiv:1403.2949",
+      "locator": "Theorem 2.1, p. 4",
+      "fields": [
+        "description",
+        "output",
+        "mathStatus"
+      ],
+      "quote": "Theorem 2.1 (Baker, Wüstholz). Let α1 , . . . , αn ∈ C\\{0, 1} be algebraic numbers, with fixed determinations of logarithms log α1 , . . . , log αn . The degree of the field extension Q(α1 , . . . , αn )/Q is denoted by d. Let L(z1 , . . . , zn ) = b1 z1 + · · · + bn zn be a linear form, where b1 , . . . , bn are integers such that at least one bi is nonzero. We use the notation h′ (αi ) = max(h(αi ), d1 | log αi |, d1 ) (which depends on the choice of log αi ) and h′ (L) = max(h(L), d1 ), where h(L) is the absolute logarithmic Weil n−1 height of (b1 : . . . : bn ) in PQ . If Λ = L(log α1 , . . . , log αn ) 6= 0, then log |Λ| > −C(n, d)h′ (α1 ) · · · h′ (αn )h′ (L), where C(n, d) = 18(n + 1)!nn+1 (32d)n+2 log(2nd)."
+    }
+  ],
+  "D10-X47": [
+    {
+      "file": "excerpts/abc-routes-kanel.txt",
+      "source": "arxiv:1310.7980",
+      "locator": "§6 and Proposition 6.1(i), p. 24",
+      "fields": [
+        "description",
+        "output"
+      ],
+      "quote": "Let K be a number field and let T be a finite set of places of K. In this section we apply the theory of logarithmic forms to bound the height of solutions to T -unit equations in a finite extension L of K. We start with some notation. Let d be the degree of K over Q and let l be the relative degree of L over K. We denote by DK and DL the absolute value of the discriminant of K over Q and of L over Q respectively. Let U be the places of L which divide a finite place in T and let OU× be the U -units in L. As above we write h(λ) for the usual absolute logarithmic Weil height of λ ∈ L and we define µU = sup(h(λ), λ ∈ OU× and 1 − λ ∈ OU× ). Let S be a finite set of places of K such that L is unramified outside S. Let t be the Q cardinality of the finite places in T , let NT = Nv with the product taken over the finite places v in T and let s, NS be the corresponding quantities of S. Finally, we take n = ld and m = max(6, l). Proposition 6.1. Suppose r, ǫ > 1 are real numbers. Then the following statements hold. (i) There exists an effective constant k3 , depending only on r, l, d, such that if S ⊆ T , 3l/2 l/2 then it holds µU ≤ k3 NT (NT2n DK )r ."
+    }
+  ],
+  "D10-X48": [
+    {
+      "file": "excerpts/abc-routes-shimura.txt",
+      "source": "arxiv:1705.09251",
+      "locator": "Introduction, pp. 2-3, equation (1.1)",
+      "fields": [
+        "description",
+        "output",
+        "mathStatus"
+      ],
+      "quote": "On the other hand, the strongest unconditional bounds for the abc conjecture are due to Stewart and Yu [73], after previous work by Stewart and Tijdeman [71] and Stewart and Yu [72]. For ǫ > 0 and an abc triple a, b, c, these bounds take the form (1.1) log(c) = Oǫ rad(abc)α+ǫ with an effective implicit constant, where α = 15 is obtained in [71], α = 2/3 is obtained in [72], and α = 1/3 is obtained in [73]. 2"
+    }
+  ],
+  "D10-X49": [
+    {
+      "file": "excerpts/abc-routes-shimura.txt",
+      "source": "arxiv:1705.09251",
+      "locator": "Introduction, pp. 2-3, equation (1.1)",
+      "fields": [
+        "description",
+        "output",
+        "mathStatus"
+      ],
+      "quote": "On the other hand, the strongest unconditional bounds for the abc conjecture are due to Stewart and Yu [73], after previous work by Stewart and Tijdeman [71] and Stewart and Yu [72]. For ǫ > 0 and an abc triple a, b, c, these bounds take the form (1.1) log(c) = Oǫ rad(abc)α+ǫ with an effective implicit constant, where α = 15 is obtained in [71], α = 2/3 is obtained in [72], and α = 1/3 is obtained in [73]. 2"
+    }
+  ],
+  "D10-X50": [
+    {
+      "file": "excerpts/abc-routes-shimura.txt",
+      "source": "arxiv:1705.09251",
+      "locator": "Introduction, pp. 2-3, equation (1.1)",
+      "fields": [
+        "description",
+        "output",
+        "mathStatus"
+      ],
+      "quote": "On the other hand, the strongest unconditional bounds for the abc conjecture are due to Stewart and Yu [73], after previous work by Stewart and Tijdeman [71] and Stewart and Yu [72]. For ǫ > 0 and an abc triple a, b, c, these bounds take the form (1.1) log(c) = Oǫ rad(abc)α+ǫ with an effective implicit constant, where α = 15 is obtained in [71], α = 2/3 is obtained in [72], and α = 1/3 is obtained in [73]. 2"
+    }
+  ],
+  "D10-X51": [
+    {
+      "file": "excerpts/abc-routes-abcnew.txt",
+      "source": "arxiv:2406.05083",
+      "locator": "§2, Lemma 2.1 and proof of Theorem 2.2, p. 3",
+      "fields": [
+        "input"
+      ],
+      "quote": "Proof. Let ξ = b/c and choose ξj = pj for j = 1, ..., m as the different prime divisors of bc. Then 1 − ξ = a/c and h(ξ) = log c, and from Lemma 2.1 we obtain m"
+    }
+  ],
+  "D10-X52": [
+    {
+      "file": "excerpts/abc-routes-iut4.txt",
+      "source": "doi:10.4171/prims/57-1-4",
+      "locator": "Introduction, Theorem A, p. 3",
+      "fields": [
+        "description"
+      ],
+      "quote": "Thus, Theorem A asserts an inequality concerning the canonical height [i.e., “htωX (D) ”], the logarithmic diﬀerent [i.e., “log-diﬀX ”], and the logarithmic conduc- tor [i.e., “log-condD ”] of points of the curve UX valued in number ﬁelds whose extension degree over Q is ≤ d . In particular, the so-called Vojta Conjecture for hyperbolic curves, the ABC Conjecture, and the Szpiro Conjecture for elliptic curves all follow as special cases of Theorem A. We refer to [Vjt] for a detailed"
+    },
+    {
+      "file": "excerpts/abc-routes-iut.txt",
+      "source": "doi:10.4171/prims/57-1-3",
+      "locator": "§3, Corollary 3.12",
+      "fields": [
+        "description"
+      ],
+      "quote": "Corollary 3.12. (Log-volume Estimates for Θ-Pilot Objects) Suppose that we are in the situation of Theorem 3.11. Write − |log(Θ)| ∈ R {+∞} for the procession-normalized mono-analytic log-volume [i.e., where the av-"
+    },
+    {
+      "file": "excerpts/abc-routes-iut4.txt",
+      "source": "doi:10.4171/prims/57-1-4",
+      "locator": "§2, Corollary 2.3, p. 54 in author PDF",
+      "fields": [
+        "output"
+      ],
+      "quote": "Corollary 2.3. (Diophantine Inequalities) Let X be a smooth, proper, def geometrically connected curve over a number ﬁeld; D ⊆ X a reduced divisor; UX = X\\D; d a positive integer; ∈ R>0 a positive real number. Write ωX for the canonical sheaf on X. Suppose that UX is a hyperbolic curve, i.e., that the degree of the line bundle ωX (D) is positive. Then, relative to the notation reviewed above, one has an inequality of “bounded discrepancy classes” htωX (D) (1 + )(log-diﬀX + log-condD ) of functions on UX (Q)≤d — i.e., the function (1 + )(log-diﬀX + log-condD ) − htωX (D) is bounded below by a constant on UX (Q)≤d [cf. [GenEll], Deﬁnition 1.2, (ii), as well as Remark 2.3.1, (ii), below]."
+    }
+  ],
+  "D10-X53": [
+    {
+      "file": "excerpts/abc-routes-deep.txt",
+      "source": "arxiv:2210.16488",
+      "locator": "§4, p. 11 in preprint",
+      "fields": [
+        "description"
+      ],
+      "quote": "of gap which Scholze diagnosed in the proof of Corollary 3.12. Accompanied by a colleague, Jakob Stix, Scholze travelled to Kyoto in 2018 in an attempt to resolve the concerns with Corollary 3.12 in conversation with Mochizuki and his colleagues. However, Scholze and Stix came away convinced that there was no proof: “the suggested proof has a problem . . . so severe that in our opinion small modifications will not rescue the proof strategy”, as they write in their report of the meeting (Scholze and Stix 2018, 1). This relatively brief manuscript contains a fairly"
+    },
+    {
+      "file": "excerpts/abc-routes-deep.txt",
+      "source": "arxiv:2210.16488",
+      "locator": "§4, pp. 11-12 in preprint",
+      "fields": [
+        "output",
+        "mathStatus"
+      ],
+      "quote": "fication which Scholze and Stix claim (but Mochizuki denies) captures all the key points of Mochizuki’s argument. Ultimately they produce a diagram of relations be- tween various entities and assert that this must be inconsistent, which thereby vitiates Mochizuki’s whole project: “Mochizuki wanted to introduce scalars of j2 somewhere on the left part of this diagram . . . However, it is clear that this will result in the whole diagram having monodromy j2 , i.e., being inconsistent” (Scholze and Stix 2018, 10). At that point things collapse—at least on Scholze and Stix’s version of Mochizuki’s argument. In his reply, Mochizuki strongly rejects that conclusion: In some sense, the main assertion of SS underlying this argument in §2.2 concerning identifications of copies of R is the following: (Lin) the relationship between any two of these copies of R is a simple, straight- forward linear relationship, given by multiplication by some scalar, i.e., multiplication by some positive real number. 12 Andrew Aberdein Here, it should be stated clearly that this assertion (Lin), which underlies the argument of §2.2, is completely false (Mochizuki 2018a, 4; all emphases original in this and subsequent quotations from Mochizuki)."
+    }
+  ],
+  "D10-X54": [
+    {
+      "file": "excerpts/abc-routes-mason.txt",
+      "source": "arxiv:2408.15180",
+      "locator": "Theorem 1, p. 2, and §2, p. 3",
+      "fields": [
+        "description",
+        "input",
+        "output",
+        "mathStatus"
+      ],
+      "quote": "Theorem 1 (Mason–Stothers). Let k be any field and a, b, c ∈ k[t] be non- zero, pairwise coprime polynomials satisfying a + b + c = 0. Then we either have a′ = b′ = c′ = 0 where f ′ denotes the (formal) derivative of f ∈ k[t] by t, or max{deg(a), deg(b), deg(c)} < deg(rad(abc)). Mason and Stothers proved the theorem using algebro-geometric methods,"
+    },
+    {
+      "file": "excerpts/abc-routes-mason.txt",
+      "source": "arxiv:2408.15180",
+      "locator": "Definition 1, p. 2",
+      "fields": [
+        "preserved"
+      ],
+      "quote": "Definition 1. Let k be any field. For any nonzero f ∈ k[X], define the radical rad(f ) of f as the product of all irreducible monic factors of f not counting multiplicity."
+    }
+  ],
+  "D10-X55": [
+    {
+      "file": "excerpts/abc-routes-mason.txt",
+      "source": "arxiv:2408.15180",
+      "locator": "§3, p. 4, proof of Theorem 1",
+      "fields": [
+        "description"
+      ],
+      "quote": "The pairwise coprime polynomials a/rad(a), b/rad(b), and c/rad(c) all divide W . So their product abc/rad(abc) should also divide W . This is the key step"
+    },
+    {
+      "file": "excerpts/abc-routes-mason.txt",
+      "source": "arxiv:2408.15180",
+      "locator": "§3, p. 4, proof of Theorem 1",
+      "fields": [
+        "output"
+      ],
+      "quote": "Now assume W 6= 0. Then abc/rad(abc) dividing W implies abc deg(a) + deg(b) + deg(c) − deg(rad(abc)) = deg rad(abc) ≤ deg W = deg W (a, b) < deg(a) + deg(b). The first inequality follows from divisibility, and the second inequality follows from the definition of Wronskian and a 6= 0. Hence we have deg(c) < deg rad(abc). The same argument with W = W (b, c) and W = W (c, a) gives max{deg(a), deg(b), deg(c)} + 1 ≤ deg(rad(abc))."
+    },
+    {
+      "file": "excerpts/abc-routes-mason.txt",
+      "source": "arxiv:2408.15180",
+      "locator": "§3, p. 4",
+      "fields": [
+        "preserved"
+      ],
+      "quote": "From a + b + c = 0 we can check that the values W (a, b), W (b, c), and W (c, a) are all equal. Denote the common value as W ."
+    }
+  ],
+  "D10-X56": [
+    {
+      "file": "excerpts/abc-routes-mason.txt",
+      "source": "arxiv:2408.15180",
+      "locator": "§2, p. 3",
+      "fields": [
+        "description",
+        "input",
+        "output",
+        "mathStatus"
+      ],
+      "quote": "If k has characteristic zero, the condition a′ = b′ = c′ = 0 in Theorem 1 is equivalent to a, b, c being constants. If k has characteristic p > 0, then the condition f ′ = 0 for f = a, b, c is equivalent to f (t) = f0 (tp ) being a polynomial of tp . Indeed, (a, b, c) = (−1, −xp , 1 + xp ) = (−1, −xp , (1 + x)p ) is an example satisfying a + b + c = 0 and a′ = b′ = c′ = 0, but max{deg(a), deg(b), deg(c)} + 1 = p + 1 > 2 = deg(rad(abc))."
+    }
+  ],
+  "D10-X59": [
+    {
+      "file": "excerpts/abc-routes-surroca.txt",
+      "source": "arxiv:math/0408168",
+      "locator": "§3, Theorem 1, p. 3",
+      "fields": [
+        "description",
+        "output",
+        "mathStatus"
+      ],
+      "quote": "Following the ideas proposed by Elkies in [El] (see also [MvF]) we show that (an effective version of) the abc conjecture implies an effective version of Siegel’s theorem i.e. an upper bound for the S-integral points where the dependence on S is explicit. (Cf. the last section for the proof.) Theorem 1 Let K be a number field, U an affine algebraic curve defined over K such that χ(U) < 0, S a finite set of absolute values of K and hU,K a height function on U(K) associated to a degree 1 divisor. Suppose the abc conjecture is true. For every ε ∈]0, −χ(U)[ and every S-integral point x on U, there exists a number γ depending on the number field K, on the curve U, on the choice of the height hU,K and on ε, but neither on the point x nor on the set S, such that X 1 hU,K (x) ≤ − log NK/Q (p) + γ. (1) ε + χ(U) p∈S Moreover, if the constant cε,K of the conjecture 1 were effective, the same would be true for γ."
+    }
+  ],
+  "D10-X61": [
+    {
+      "file": "excerpts/abc-routes-mori.txt",
+      "source": "doi:10.2140/pjm.1996.176.205",
+      "locator": "§4, p. 215, after Proposition 4.2",
+      "fields": [
+        "description",
+        "broken",
+        "mathStatus"
+      ],
+      "quote": "It follows from the above proposition that under the assumptions (1) or (2), the existence of an element of small I/2-norm in /ί 1 (X,Tχ/z) would imply the Miyaoka-Yau inequality. It would be interesting to know whether we can remove such restrictive assumptions."
+    }
+  ],
+  "D10-X62": [
+    {
+      "file": "excerpts/abc-routes-vojtablow.txt",
+      "source": "arxiv:1601.03825",
+      "locator": "Theorem 2, p. 2",
+      "fields": [
+        "description",
+        "output",
+        "mathStatus",
+        "broken"
+      ],
+      "quote": "obtaining the new exceptional divisor En . Further, let us assume that at least one blowup occurs at a point outside of Lf1 . Then Vojta’s conjecture for such an Xn with respect to the divisor f1 + L L f2 + L f3 + E ] f1 + · · · + En−1 + En implies the abc conjecture for subsets of the following special form: for a number field k, a finite set S of places, {(a, b, c) : a ∈ k, |a|′S = 1, b = 1 − a, c = 1}. An a satisfying |a|′S = 1 is called an S-unit. Since every algebraic number becomes an S-unit for a large enough S, Theorem 2 says that the abc conjecture is in a sense the “uniform limit” of Vojta’s conjecture on these surfaces as S is"
+    }
+  ]
+}

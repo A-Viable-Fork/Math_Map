@@ -18,6 +18,20 @@ const MATHLIB = { commit: "380f2aafb622cb2c1c93dac545b6389083c68c51" };
 const K = (entry, field, decl, file, match, note, opts = {}) => ({ entry, field, decl, file, match, note, ...opts });
 const ADJ = "Mathlib/CategoryTheory/Adjunction/Limits.lean";
 const FORMAL = [
+  // D10 Diophantine geometry
+  K("D10-X02", "description", "Projectivization.logHeight_mk", "Mathlib/NumberTheory/Height/Projectivization.lean", "ingredient",
+    "The projective height equals the tuple height of a representative. The entry also specifies absolute normalization over number fields."),
+  K("D10-X02", "output", "Rat.logHeight_eq_max_abs_of_gcd_eq_one", "Mathlib/NumberTheory/Height/NumberField.lean", "exact",
+    "For a nonzero primitive integer tuple, the logarithmic height is the logarithm of the maximum absolute coordinate."),
+  K("D10-X05", "output", "NumberField.finite_setOfPred_logHeight₁_le", "Mathlib/NumberTheory/Height/NumberField.lean", "special",
+    "Height sublevel sets in a fixed number field are finite. The entry also allows varying fields of bounded degree and ample heights on projective varieties."),
+  K("D10-X06", "input", "WeierstrassCurve.Affine.Point.naiveHeight_eq_logHeight", "Mathlib/NumberTheory/Height/EllipticCurve.lean", "ingredient",
+    "Identifies the naive height on an elliptic curve with the projective height of the x-coordinate. The canonical height requires the additional limiting construction."),
+  K("D10-X07", "description", "Int.radical_eq_prod_primeFactors", "Mathlib/RingTheory/Radical/NatInt.lean", "exact",
+    "The integer radical is the product of the primes dividing the absolute value."),
+  K("D10-X54", "description", "Polynomial.abc", "Mathlib/NumberTheory/FLT/MasonStothers.lean", "exact",
+    "The three strict degree inequalities are equivalent to the maximum-degree bound. With a+b+c=0, coprimality of a and b implies pairwise coprimality."),
+
   // D1 Combinatorics
   K("D1-003", "output", "SimpleGraph.lineGraph", "Mathlib/Combinatorics/SimpleGraph/LineGraph.lean", "exact",
     "The line graph is a simple graph on G.edgeSet: its vertices are the edges of G, so edge count becomes vertex count by definition.", { whole: true }),

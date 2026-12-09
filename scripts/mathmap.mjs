@@ -10,6 +10,7 @@
 // Invariant: read-only over the corpus. Corrections live in mapfill/ and are applied in memory; every
 //   entry carries its origin (map, fill, clone:<home id>, clone-dangling) so nothing authored passes as landed.
 import { readFileSync, writeFileSync } from "node:fs";
+import { createHash } from "node:crypto";
 import { createRequire } from "node:module";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -135,9 +136,9 @@ export function parse() {
   }
   const { ADDITIONS } = require("../mapfill/additions.js");
   for (const a of ADDITIONS) out.push({ ...a, domain: a.id.slice(0, 2), heading: a.name, status: "Added / receipted (mapfill/additions.js)", iso: "", origin: "added", reading: null, unknown: false, ptr: {} });
-  // Generated entries: a graded generation round's design contracts, at their own tier (mapfill/generated.js).
+  // Generated entries: a graded generation round's entries, at their own tier (mapfill/generated.js).
   const { ROUNDS, GENERATED } = require("../mapfill/generated.js");
-  for (const g of GENERATED) out.push({ ...g, domain: g.id.slice(0, 2), heading: g.name, status: `Generated / graded (mapfill/generated.js, round ${g.round})`, iso: "", origin: "generated", reading: null, unknown: false, ptr: {} });
+  for (const g of GENERATED) out.push({ ...g, domain: g.id.split("-", 1)[0], heading: g.name, status: `Generated / graded (mapfill/generated.js, round ${g.round})`, iso: g.iso || "", origin: "generated", reading: null, unknown: false, ptr: {} });
   const { CONDITIONS } = require("../mapfill/conditions.js");
   const outById2 = Object.fromEntries(out.map((e) => [e.id, e]));
   for (const c of CONDITIONS) { const e = outById2[c.id]; if (e) { e.conditions = c.conditions; e.counterexamples = c.counterexamples || []; e.conditionReceipts = c.receipts; } }
@@ -171,6 +172,12 @@ export function check(P = parse()) {
   for (const t of P.addedTags) { if (P.vocab.includes(t.tag)) F.push(`added tag ${t.tag}: already in the map's vocabulary`); if (!P.domains[t.domain] || !t.definition) F.push(`added tag ${t.tag}: needs a known domain and a definition`); }
   // Generated entries: well-formed, traceable to a landed round, and typed only in the vocabulary.
   const rounds = Object.fromEntries(P.rounds.map((r) => [r.id, r])), gids = new Set();
+  for (const r of P.rounds.filter((round) => round.file.endsWith(".json"))) {
+    try {
+      const candidate = readFileSync(join(ROOT, r.dir, r.file));
+      if (createHash("sha256").update(candidate).digest("hex") !== r.sha256) F.push(`round ${r.id}: candidate hash differs`);
+    } catch { F.push(`round ${r.id}: missing candidate file ${r.file}`); }
+  }
   const vocIds = new Set(P.vocabulary.INVARIANTS.map((v) => v.id));
   // The Android binding layer (mapfill/android.js): pinned, hashed, and typed only in the vocabulary.
   const A = require("../mapfill/android.js"), ASSURANCE = ["enforced", "monitored", "unknown", "not observable"];
@@ -205,9 +212,9 @@ export function check(P = parse()) {
     const at = `generated ${g.id}`;
     if (!/^D\d+-X\d{2}$/.test(g.id)) F.push(`${at}: id must be D<n>-X<nn>`);
     if (gids.has(g.id) || P.landed.some((e) => e.id === g.id) || P.additions.some((a) => a.id === g.id)) F.push(`${at}: id is not unique`); gids.add(g.id);
-    if (!P.domains[g.id.slice(0, 2)]?.added) F.push(`${at}: must belong to an added domain`);
+    if (!P.domains[g.id.split("-", 1)[0]]?.added) F.push(`${at}: must belong to an added domain`);
     for (const k of ["name", "kind", "description", ...FIELDS]) if (!g[k] || !String(g[k]).trim()) F.push(`${at}: lacks ${k}`);
-    const ok = new Set([...P.vocab, ...P.addedTags.filter((t) => t.domain === g.id.slice(0, 2)).map((t) => t.tag)]);
+    const ok = new Set([...P.vocab, ...P.addedTags.filter((t) => t.domain === g.id.split("-", 1)[0]).map((t) => t.tag)]);
     if (!(g.tags || []).length) F.push(`${at}: needs tags`);
     for (const t of g.tags || []) if (!ok.has(t)) F.push(`${at}: tag ${t} is in neither the map's vocabulary nor its domain's tags`);
     const r = rounds[g.round];
@@ -256,6 +263,23 @@ export function check(P = parse()) {
   }
   const byIdAll = Object.fromEntries(P.entries.map((e) => [e.id, e])), cids = new Set();
   const inFile = (r) => { if (!/^(excerpts|source)\//.test(r.file)) return `receipt must point into excerpts/ or source/`; let t = ""; try { t = readFileSync(join(ROOT, r.file), "utf8"); } catch { return `missing receipt file ${r.file}`; } const n = (x) => x.replace(/\s+/g, " "); return n(t).includes(n(r.quote)) ? null : `receipt quote not in ${r.file}: "${r.quote.slice(0, 50)}"`; };
+  for (const g of P.generated) {
+    const at = `generated ${g.id}`;
+    if (g.mathStatus && !g.iso?.trim()) F.push(`${at}: missing mathematical relation`);
+    if (g.mathStatus && !["definition", "theorem", "conjecture", "open", "blocked", "disputed"].includes(g.mathStatus)) F.push(`${at}: unknown mathematical status ${g.mathStatus}`);
+    for (const id of (g.iso || "").match(/\bD\d+-X\d{2}\b/g) || []) {
+      if (!byIdAll[id] || id === g.id) F.push(`${at}: invalid relation target ${id}`);
+    }
+    for (const r of g.receipts || []) {
+      if (!r.quote?.trim() || !r.locator?.trim() || !/^(arxiv|doi):\S+$/.test(r.source || "")) {
+        F.push(`${at}: a receipt needs a verbatim quote, paper identifier and locator`);
+        continue;
+      }
+      if (!r.fields?.length || r.fields.some((f) => !["name", "description", ...FIELDS, "mathStatus", "relation"].includes(f))) F.push(`${at}: a receipt must name the field it supports`);
+      const x = inFile(r);
+      if (x) F.push(`${at}: ${x}`);
+    }
+  }
   for (const c of P.conditions) {
     const e = byIdAll[c.id];
     if (!e) { F.push(`${c.id}: conditions name no entry`); continue; }
@@ -412,8 +436,11 @@ function show(e, full) {
   const origin = (e.origin === "map" ? "" : ` {${e.origin}${e.reading ? ", reading" : ""}}`) + (e.flag ? ` {FLAGGED: ${e.flag.kind}}` : "");
   const head = `${e.id} ${e.name} [${e.kind}; ${e.tags.join(", ")}]${isStub(e) ? " (stub)" : ""}${origin}`;
   if (!full) return `${head}\n  ${e.description}`;
-  const lines = [head, `  ${e.description}`, `  input: ${e.input ?? "-"}`, `  output: ${e.output ?? "-"}`, `  preserved: ${e.preserved ?? "-"}`, `  broken: ${e.broken ?? "-"}`, `  complexity: ${e.complexity}`, `  status: ${e.status}`];
+  const lines = [head, `  ${e.description}`, `  input: ${e.input ?? "-"}`, `  output: ${e.output ?? "-"}`, `  preserved: ${e.preserved ?? "-"}`, `  broken: ${e.broken ?? "-"}`, `  complexity: ${e.complexity ?? "-"}`, `  status: ${e.status}`];
   if (e.invariants) lines.push(`  invariants: preserved [${e.invariants.preserved.join(", ")}]; broken [${e.invariants.broken.join(", ")}]${e.invariants.output.length ? `; output [${e.invariants.output.join(", ")}]` : ""}`);
+  if (e.mathStatus) lines.push(`  mathematical status: ${e.mathStatus}`);
+  if (e.iso && e.origin === "generated") lines.push(`  relation: ${e.iso}`);
+  if (e.origin === "generated") for (const r of e.receipts || []) lines.push(`  receipt (${r.fields.join(", ")}; ${r.source}, ${r.locator}): "${r.quote}" [${r.file}]`);
   if (e.conditions) lines.push(`  conditions: ${e.conditions}`);
   for (const k of e.formal || []) lines.push(`  mathlib (${k.match}, ${k.field}): ${k.decl}`);
   for (const k of e.counterexamples || []) lines.push(`  counterexample: ${k.case}`);
@@ -448,6 +475,6 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     process.exit(0);
   }
   if (!a.includes("--check")) { writeFileSync(join(ROOT, "reports/MATHMAP.md"), render(P) + "\n"); console.log("wrote reports/MATHMAP.md"); }
-  const Q = quality(P.entries, P.vocab);
+  const Q = quality(P.entries, [...P.vocab, ...P.addedTags.map((t) => t.tag)]);
   console.log(`mathmap: PASS (${P.entries.length} entries in ${Object.keys(P.domains).length} domains; ${P.fills.length} fills; ${Q.stubs.length} stubs left; ${Q.anchorable.length} anchorable)`);
 }

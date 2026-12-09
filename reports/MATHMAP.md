@@ -19,7 +19,8 @@ Counts after the fill layer, with the landed count in brackets. *Anchorable*: ha
 | D7 | CATEGORY THEORY AND ABSTRACT STRUCTURES | 487 | 1 [416] | 487 [0] | 486 [0] |
 | D8 | COMPUTATIONAL AND ALGORITHMIC METHODS | 255 | 1 [0] | 255 [77] | 239 [77] |
 | D9 | SYSTEMS AND EFFECTS | 44 | 0 [0] | 44 [0] | 44 [0] |
-| **all** | | **2066** | **2** [416] | **2066** [1118] | **2049** [1118] |
+| D10 | DIOPHANTINE GEOMETRY AND THE ABC CONJECTURE | 62 | 0 [0] | 62 [0] | 62 [0] |
+| **all** | | **2128** | **2** [416] | **2128** [1118] | **2111** [1118] |
 
 ## 2. The fill layer
 
@@ -56,7 +57,7 @@ Counts after the fill layer, with the landed count in brackets. *Anchorable*: ha
 
 - **Invariant vocabulary** (`mapfill/invariants.js`): 59 named invariants, 5 relations between them, 49 links from entries (20 entries; 5 receipted where the entry is silent), each justified by a phrase in the entry's own field or by a quoted source; 20 entries record what kinds of object they take and return. `node scripts/compose.mjs --chain ID,ID,...` reports what survives a chain.
 
-- **Mathlib links: 358** on 174 entries (`mapfill/formal.js`), pinned at 380f2aa; 5 record a conflict with the entry as written.
+- **Mathlib links: 364** on 179 entries (`mapfill/formal.js`), pinned at 380f2aa; 5 record a conflict with the entry as written.
 
 - **Conditions: 10** (`mapfill/conditions.js`): the hypotheses an entry's claims need, receipted. Counterexamples recorded: 2.
 
@@ -123,9 +124,9 @@ Counts after the fill layer, with the landed count in brackets. *Anchorable*: ha
 
 ## 4. Operation kinds
 
-- Transformer: 1696
-- Constructor: 295
-- Correspondence: 74
+- Transformer: 1706
+- Constructor: 302
+- Correspondence: 119
 - Combinator: 1
 
 ## 5. Upward corrections still open
@@ -134,7 +135,7 @@ Findings for the map; the landed text is not repaired here.
 
 - **Name-only stubs after the fill layer: 2** (landed: 416).
 - **Entries without preserved or broken invariants: 0** (landed: 836).
-- **Off-vocabulary tags: 65.** egress, storage, ingress, isolation, authority, information-flow, concurrency, dispatch, cryptography, audit, erasure, freshness, transaction, presentation
+- **Off-vocabulary tags: 212.** egress, storage, ingress, isolation, authority, information-flow, concurrency, dispatch, cryptography, audit, erasure, freshness, transaction, presentation, height, ramification, approximation, effectivity, elliptic, obstruction
 - **Entries outside the 2 to 4 tag rule: 1564.** Tags are the map's own and are not refilled here.
 - **Vocabulary count:** the map declares "14 primary + 6 effect + 3 bridge + 6 modifier = 29"; its tables list 28 tags (the modifier table has one fewer row than declared).
 

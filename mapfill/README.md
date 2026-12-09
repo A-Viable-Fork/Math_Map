@@ -43,7 +43,9 @@ The D7 mapper report (`source/Category_Theory_Transformation_Enumeration.pdf`) g
 
 ## Added domains and generated entries
 
-`domains.js` declares domains the landed map lacks (D9, systems and effects) with the tags their entries use. `generated.js` holds entries landed from a graded generation round (`generation/`): design contracts written by a generator, checked here for consistency (known invariants and carriers, nothing both kept and broken, tags in the vocabulary, a round with a grading) and carried at their own tier, **generated**, with every claim starting unchecked. A generated entry becomes an addition only when its claims are receipted.
+`domains.js` declares domains the landed map lacks (D9, systems and effects) with the tags their entries use. `generated.js` holds entries landed from a graded generation round (`generation/`): design contracts written by a generator, checked here for consistency (known invariants and carriers, nothing both kept and broken, tags in the vocabulary, a round with a grading) and carried at their own tier, **generated**, with every claim starting unchecked. A receipt can source a field while the entry stays at its generated tier. A generated entry becomes an addition only when its claims are receipted.
+
+D10 maps the routes to abc and their ingredients. Its round package holds the statements and hypotheses, mathematical status, and prospectively useful comparisons with other entries. The receipt ledger names each supported field and where the quotation occurs in its source.
 
 The D9 entries carry one context label in `invariants.js`, `compartment-context`, for the per-process contamination rule the operator ruled for the Phone (a process that has read a compartment's data emits as that compartment until reset): raised by the entries that bring labeled data in, forbidden at every entry that may break E9-NOEGRESS, cleared by none. It is coarse on purpose and catches what explicit-flow checkers miss, a decision taken on the data.
 

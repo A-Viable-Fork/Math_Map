@@ -50,6 +50,9 @@ export function evidence(P) {
     const corrected = (e.corrected || []).includes(f) || (f === "name" && !!e.flagResolved);
     let level = "unchecked";
     if (e.origin === "added") { level = "sourced"; basis.push("addition receipts"); }
+    if (e.origin === "generated") for (const r of e.receipts || []) {
+      if (r.fields.includes(f)) { level = "sourced"; basis.push(`${r.source}, ${r.locator}`); }
+    }
     const st = strict.get(`${e.id}.${f}`);
     const g = st ? { verdict: st } : grades[e.id]?.fields?.[f];
     if (st) basis.push("strict reading");

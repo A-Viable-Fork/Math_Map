@@ -25,8 +25,7 @@ const sha = (t) => createHash("sha256").update(t).digest("hex");
 
 // Trust tiers, strongest evidence first: flagged (known wrong), audited (graded field by field against
 // sources; its worst verdict is given), receipted (an addition, every claim quoted), landed (as written),
-// authored (a fill, unreviewed), generated (a graded generation round's design contract, unreviewed field by
-// field). Links to Mathlib (mapfill/formal.js) are a separate axis, reported per claim.
+// authored (a fill, unreviewed), generated (a graded round, with evidence per field). Links to Mathlib (mapfill/formal.js) are a separate axis, reported per claim.
 const FIELDS6 = ["name", "description", "input", "output", "preserved", "broken"];
 const worst = (g) => { const vs = FIELDS6.map((f) => g.fields[f].verdict); return vs.includes("wrong") ? "wrong" : vs.includes("imprecise") ? "imprecise" : vs.every((v) => v === "confirmed") ? "confirmed" : "partly unsupported"; };
 
@@ -85,12 +84,13 @@ export function build() {
       input: e.input, output: e.output, preserved: e.preserved, broken: e.broken, complexity: e.complexity || null,
       status: e.status || null, origin: e.origin, anchorable: anchorable(e) };
     if (e.reading) o.reading = e.reading;
+    if (e.mathStatus) { o.mathStatus = e.mathStatus; o.round = e.round; }
     const rel = relationOf(e.iso);
     if (rel) o.relation = rel;
     if (e.unknown) o.unknown = true;
     if (e.flag) o.flag = { kind: e.flag.kind, evidence: e.flag.evidence };
     if (e.pointer) o.landedAs = e.pointer;
-    if (e.receipts) o.receipts = e.receipts.map((r) => ({ file: r.file, quote: r.quote }));
+    if (e.receipts) o.receipts = e.origin === "generated" ? e.receipts : e.receipts.map(({ file, quote }) => ({ file, quote }));
     if (e.invariants) o.invariants = e.invariants;
     if (e.actsOn) o.actsOn = e.actsOn;
     if (e.facets?.length > 1) o.facets = e.facets;
@@ -98,7 +98,8 @@ export function build() {
     if (ab.length) o.android = { tag: ANDROID.PIN.tag, bindings: ab.map((b) => ({ api: b.api, path: b.path, platformAssurance: b.platformAssurance, contractAssurance: b.contractAssurance, breaks: b.breaks, note: b.note })) };
     const nb = NIXOS.BINDINGS.filter((b) => b.entry === e.id);
     if (nb.length) o.nixos = { nixpkgs: NIXOS.PIN.nixpkgs, bindings: nb.map((b) => ({ variant: b.variant, mechanism: b.mechanism, options: b.nixosOptions, path: b.path, platformAssurance: b.platformAssurance, contractAssurance: b.contractAssurance, breaks: b.breaks, verdict: b.verdict, note: b.note })) };
-    o.evidence = Object.fromEntries(FIELDS6.map((f) => [f, E.field(e, f).level]));
+    const fields = e.mathStatus ? [...FIELDS6, "mathStatus", "relation"] : FIELDS6;
+    o.evidence = Object.fromEntries(fields.map((f) => [f, E.field(e, f).level]));
     if (e.invariants) o.claims = ["preserved", "broken", "output"].flatMap((f) => e.invariants[f].map((v) => ({ field: f, invariant: v, ...E.claim(e, f, v) })));
     if (e.corrected) o.corrected = { fields: e.corrected, landed: e.landedFields, reason: e.correction.reason, receipts: e.correction.receipts };
     if (e.flagResolved) o.flagResolved = { kind: e.flagResolved.kind, evidence: e.flagResolved.evidence };
@@ -119,11 +120,11 @@ export function build() {
     targeted: TARGETED, fillReview: require("../audit/fill-review-0_1.js").REVIEW, landedReview: require("../audit/landed-review-0_1.js").REVIEW };
   const files = {};
   const map = { about: "A typed map of mathematical transformations: input, output, preserved and broken invariants, functional tags. Landed entries, an authored fill layer, and receipted additions; every entry states its origin.",
-    builtFrom: { commit }, domains: P.domains, vocabulary: P.vocab, invariants: { carriers: P.vocabulary.CARRIERS, terms: P.vocabulary.INVARIANTS, relations: P.vocabulary.RELATIONS, receiptedLinks: P.vocabulary.LINKS.filter((l) => l.receipts) },
-    origins: { map: "as landed", fill: "authored from standard mathematics, not reviewed against sources", "clone:<id>": "a pointer resolved to its home entry", added: "an entry the map lacked, each claim receipted by a verbatim quote (receipts)" },
+    builtFrom: { commit }, domains: P.domains, vocabulary: P.vocab, domainTags: P.addedTags, invariants: { carriers: P.vocabulary.CARRIERS, terms: P.vocabulary.INVARIANTS, relations: P.vocabulary.RELATIONS, receiptedLinks: P.vocabulary.LINKS.filter((l) => l.receipts) },
+    origins: { map: "as landed", fill: "authored from standard mathematics, not reviewed against sources", "clone:<id>": "a pointer resolved to its home entry", generated: "an entry from a graded round, with evidence per field", added: "an entry the map lacked, each claim receipted by a verbatim quote (receipts)" },
     counts: { entries: entries.length, anchorable: entries.filter((e) => e.anchorable).length, byOrigin: entries.reduce((a, e) => { const k = e.origin.startsWith("clone:") ? "clone" : e.origin; a[k] = (a[k] || 0) + 1; return a; }, {}),
       byTier: entries.reduce((a, e) => { a[e.tier] = (a[e.tier] || 0) + 1; return a; }, {}), withConditions: entries.filter((e) => e.conditions).length, corrected: entries.filter((e) => e.corrected).length,
-      fieldEvidence: Object.fromEntries(LEVELS.map((l) => [l, entries.reduce((n, e) => n + FIELDS6.filter((f) => e.evidence[f] === l).length, 0)])),
+      fieldEvidence: Object.fromEntries(LEVELS.map((l) => [l, entries.reduce((n, e) => n + Object.values(e.evidence).filter((v) => v === l).length, 0)])),
       lean: { toolchain: LA?.toolchain, claims: LC.length, entries: new Set(LC.map((c) => c.entry)).size, definitions: LD.length,
         proved: LC.filter((c) => LA?.decls?.[c.decl]?.status === "proved").length, stated: LC.filter((c) => LA?.decls?.[c.decl]?.status === "stated").length },
       claimEvidence: Object.fromEntries(LEVELS.map((l) => [l, entries.reduce((n, e) => n + (e.claims || []).filter((c) => c.level === l).length, 0)])),
@@ -138,13 +139,14 @@ export function build() {
   files["map.json"] = JSON.stringify(map, null, 1) + "\n";
   files["audit.json"] = JSON.stringify(audit, null, 1) + "\n";
   for (const d of Object.keys(P.domains)) {
-    const L = [`# ${d}: ${P.domains[d].name}`, "", `Built from commit ${commit}. Origins: map (as landed), fill (authored, unreviewed), clone:<id> (resolved pointer), added (receipted), generated (a graded generation round's design contract).`, ""];
+    const L = [`# ${d}: ${P.domains[d].name}`, "", `Built from commit ${commit}. Origins: map (as landed), fill (authored, unreviewed), clone:<id> (resolved pointer), added (receipted), generated (an entry from a graded generation round).`, ""];
     for (const e of entries.filter((x) => x.domain === d)) {
       L.push(`## ${e.id} ${e.name}`, "", `*${e.kind}; ${e.tags.join(", ")}; origin: ${e.origin}; tier: ${e.tier}${e.auditVerdict ? ` (${e.auditVerdict})` : ""}${e.flag ? `; flagged: ${e.flag.kind}` : ""}*`, "", e.description, "",
         `- input: ${e.input ?? "-"}`, `- output: ${e.output ?? "-"}`, `- preserved: ${e.preserved ?? "-"}`, `- broken: ${e.broken ?? "-"}`, `- complexity: ${e.complexity ?? "-"}`);
       if (e.actsOn) L.push(`- acts on: ${e.actsOn.input.join(", ")} to ${e.actsOn.output.join(", ")}`);
       if (e.invariants) L.push(`- named invariants: preserved ${e.invariants.preserved.join(", ") || "none"}; broken ${e.invariants.broken.join(", ") || "none"}${e.invariants.output.length ? `; produced ${e.invariants.output.join(", ")}` : ""}`);
-      L.push(`- evidence: ${FIELDS6.map((f) => `${f} ${e.evidence[f]}`).join(", ")}`);
+      if (e.mathStatus) L.push(`- mathematical status: ${e.mathStatus} (round ${e.round})`);
+      L.push(`- evidence: ${Object.entries(e.evidence).map(([f, level]) => `${f} ${level}`).join(", ")}`);
       if (e.corrected) L.push(`- corrected: ${e.corrected.fields.join(", ")}. ${e.corrected.reason} Landed: ${e.corrected.fields.map((f) => `${f} "${e.corrected.landed[f]}"`).join("; ")}.`);
       if (e.conditions) L.push(`- conditions: ${e.conditions}`);
       for (const k of e.lean || []) L.push(`- Lean (${k.match}, ${k.status}, on ${k.field}${k.invariant ? `: ${k.invariant}` : ""}): \`${k.decl}\` in \`${k.file}\`. ${k.note}`);
@@ -152,9 +154,9 @@ export function build() {
       for (const k of e.counterexamples || []) L.push(`- counterexample: ${k.case}`);
       if (e.hypotheses) L.push(`- hypotheses: ${["requires", "establishes", "keeps", "destroys", "silent"].map((role) => [role === "silent" ? "silent on" : role, e.hypotheses.filter((r) => r.role === role)]).filter(([, rs]) => rs.length).map(([role, rs]) => `${role} ${rs.map((r) => `${r.predicate} [${r.evidence}]${r.claim ? ` (for "${r.claim.phrase}")` : ""}`).join(", ")}`).join("; ")}`);
       for (const k of e.hypothesisCounterexamples || []) L.push(`- without ${k.drops}: ${k.witness}`);
-      if (e.relation) L.push(`- relation (landed, unchecked): ${[e.relation.cluster && `cluster ${e.relation.cluster}${e.relation.clusterNote ? ` (${e.relation.clusterNote})` : ""}`, e.relation.iso, e.relation.departure && `departure: ${e.relation.departure}`, e.relation.cloneStatus, e.relation.note].filter(Boolean).join("; ")}`);
+      if (e.relation) L.push(`- relation (${e.origin === "generated" ? e.evidence.relation : "landed, unchecked"}): ${[e.relation.cluster && `cluster ${e.relation.cluster}${e.relation.clusterNote ? ` (${e.relation.clusterNote})` : ""}`, e.relation.iso, e.relation.departure && `departure: ${e.relation.departure}`, e.relation.cloneStatus, e.relation.note].filter(Boolean).join("; ")}`);
       if (e.reading) L.push(`- reading: ${e.reading}`);
-      if (e.receipts) for (const r of e.receipts) L.push(`- receipt (${r.file}): "${r.quote}"`);
+      if (e.receipts) for (const r of e.receipts) L.push(`- receipt (${r.fields ? `${r.fields.join(", ")}; ${r.source}, ${r.locator}; ` : ""}${r.file}): "${r.quote}"`);
       L.push("");
     }
     files[`domains/${d}.md`] = L.join("\n");
@@ -179,9 +181,9 @@ export function build() {
     "- **fill**: authored from standard mathematics for entries the landed map left as names or broken pointers. Not reviewed against sources.",
     "- **clone:<id>**: the landed entry pointed at another entry; the pointer is resolved.",
     "- **added**: an entry the landed map lacked. Every weight-bearing claim is receipted by a verbatim quote in `excerpts/`.",
-    "- **generated**: a design contract from a graded generation round (`mapfill/generated.js`), landed at its own tier with the round recorded.", "",
+    "- **generated**: an entry from a graded generation round (`mapfill/generated.js`), landed at its own tier with the round recorded.", "",
     "## Trust tiers", "",
-    "Each entry carries a tier, strongest evidence first: **flagged** (known wrong, withheld from use), **audited** (graded field by field against cited sources; the worst verdict is shown), **receipted** (an addition whose every claim is quoted), **landed** (as written, not reviewed), **authored** (a fill, not reviewed), **generated** (from a graded generation round, not reviewed field by field; its claims start unchecked). A stronger tier is earned by evidence, never assigned. A flag withholds an entry from use and never rewrites it.", "",
+    "Each entry carries a tier, strongest evidence first: **flagged** (known wrong, withheld from use), **audited** (graded field by field against cited sources; the worst verdict is shown), **receipted** (an addition whose every claim is quoted), **landed** (as written, not reviewed), **authored** (a fill, not reviewed), **generated** (from a graded generation round, not reviewed field by field; its claims start unchecked and a field receipt can source an individual claim). A stronger tier is earned by evidence, never assigned. A flag withholds an entry from use and never rewrites it.", "",
     "Entries may also carry **conditions** (the hypotheses their claims need) and **counterexamples**, each receipted like an addition (`mapfill/conditions.js`).", "",
     "A condition is prose; a **hypothesis row** is the same thing in a form a chain can be checked against (`mapfill/predicates.js`). Over a declared vocabulary of predicates (compact, sigma-finite, a domain), a row says an entry requires a predicate of its input, or establishes, keeps or destroys it in its output, with one receipt: a verbatim window, a Mathlib declaration the entry is linked to, or the entry's own words, pinned by a hash of the field so that a changed field makes its rows stale. Implications among predicates carry holding forward and destruction backward. `scripts/compose.mjs` judges each step's requirements along a chain (met, unknown or violated), given what the caller says holds on entry (`--given`), and prints a counterexample beside the requirement it answers. The verdict is reported and changes nothing unless the caller asks (`--require-hypotheses` makes a violated requirement a failure; unknown stays a warning). Rows cover few entries, and a step without rows carries nothing forward: silence, never an absence of hypotheses.", "",
     "## Platform bindings", "",
@@ -263,7 +265,7 @@ export function build() {
     `Android: ${A.BINDINGS.length} bindings at AOSP \`${A.PIN.tag}\` (build ${A.PIN.buildId}), over ${A.SOURCES.length} hashed source files, from round ${A.PIN.round}.`, "",
     `NixOS: ${N.BINDINGS.length} bindings at nixpkgs \`${N.PIN.nixpkgs.slice(0, 7)}\` (${N.PIN.branch}, kernel ${N.PIN.kernel}, systemd ${N.PIN.systemd}), over ${N.SOURCES.length} hashed source files, from round ${N.PIN.round}.`, "",
     "## Owed", "",
-    `- ${map.counts.byTier.authored ?? 0} authored fills and ${map.counts.byTier.generated ?? 0} generated entries not yet reviewed against sources; ${map.counts.fieldEvidence.unchecked} fields unchecked.`,
+    `- ${map.counts.byTier.authored ?? 0} authored fills and ${map.counts.byTier.generated ?? 0} generated entries at their round tier; ${map.counts.fieldEvidence.unchecked} fields unchecked.`,
     `- ${map.counts.fieldEvidence.unsupported} fields unsupported and ${map.counts.fieldEvidence.imprecise} imprecise, awaiting a source or a correction.`,
     `- Misalignment leads: ${ML.filter((l) => l.state === "open").length} open, ${ML.filter((l) => l.state === "held").length} held (\`reports/MISALIGN.md\`).`,
     (() => { const R = require("../audit/fill-review-0_1.js").REVIEW, S = strictReadings(R), FF = ["name", "description", "input", "output", "preserved", "broken"];

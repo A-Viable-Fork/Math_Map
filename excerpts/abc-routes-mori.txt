@@ -1,0 +1,6 @@
+Excerpts, verbatim, from: Chern classes of vector bundles on arithmetic varieties (doi:10.2140/pjm.1996.176.205)
+URL: https://msp.org/pjm/1996/176-1/pjm-v176-n1-p11-s.pdf
+Fetched: 2026-12-09. SHA-256 of the PDF bytes as fetched: 8ad355bb7574d93d2e9d23489d6f96450c81021e5910afeaeca30948486099db
+Only the windows below are kept. Each occurs in the PDF text extracted by pdftotext -layout, with whitespace normalized and PDF control characters dropped.
+
+It follows from the above proposition that under the assumptions (1) or (2), the existence of an element of small I/2-norm in /ί 1 (X,Tχ/z) would imply the Miyaoka-Yau inequality. It would be interesting to know whether we can remove such restrictive assumptions.

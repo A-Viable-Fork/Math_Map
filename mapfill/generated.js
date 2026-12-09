@@ -9,9 +9,18 @@
 //   D9 tags of mapfill/domains.js, with the generator's own tags kept in generatorTags. Each entry's claims
 //   start at evidence level unchecked. A round with corrected set carries this repository's line-by-line
 //   correction of the generator's entries instead of their text (the grading file named there), and each of its
-//   entries names the generator's id in sourceId. Checked by scripts/mathmap.mjs.
+//   entries names the generator's id in sourceId. A literature round can give a mathematical status, a relation and
+//   field-specific receipts without raising its entry tier. Checked by scripts/mathmap.mjs.
 // Invariant: data only. A generated entry moves to additions.js only when its claims are receipted.
 "use strict";
+
+const ABC_ROUND = {
+  id: "ABC-ROUTES-001", dir: "generation/2026-12-08-abc-routes", file: "entries.json",
+  sha256: "5b1457accd4c10a223f0063e98981f57b4d994f4d88b45fe313c2b86b6b9caf0",
+  grading: "generation/2026-12-08-abc-routes/grading.md",
+};
+const abcEntries = require("../generation/2026-12-08-abc-routes/entries.json");
+const abcReceipts = require("../generation/2026-12-08-abc-routes/receipts.json");
 
 // The round each entry came from, and the landed file its text was taken from.
 const ROUNDS = [{ id: "MM-DR-001", dir: "generation/2026-10-11-mm-dr-001", file: "package-chatgpt.zip (d9-entries.json)",
@@ -27,7 +36,8 @@ const ROUNDS = [{ id: "MM-DR-001", dir: "generation/2026-10-11-mm-dr-001", file:
   // Authored in this repository's session on the operator's commission, from the Unattested inbound notes of
   // 2026-10-22; both shapes for the logged effect were tested (generation/2026-10-23-un-001/test-both.mjs).
   { id: "UN-001", dir: "generation/2026-10-23-un-001", file: "record.md",
-    sha256: "ec963f1ed9d4ed25ca1af9e8aeb5d5e226d7effc5a38e01bb804a777f6c90051", grading: "generation/2026-10-23-un-001/grading.md" }];
+    sha256: "ec963f1ed9d4ed25ca1af9e8aeb5d5e226d7effc5a38e01bb804a777f6c90051", grading: "generation/2026-10-23-un-001/grading.md" },
+  ABC_ROUND];
 
 const GENERATED = [
   { id: "D9-X01", name: "Send", kind: "Transformer", tags: ["egress"], generatorTags: ["communication","egress"],
@@ -385,5 +395,10 @@ const GENERATED = [
     actsOn: { input: ["system-state", "execution-trace", "principal", "capability"], output: ["system-state", "execution-trace", "principal"] },
     generatorVerdict: "PLAUSIBLE", obstacle: "A principal the platform restarts at once (a persistent service) is stopped only momentarily; termination says nothing about the next run.", round: "UN-001" },
 ]);
+
+for (const e of abcEntries) {
+  const receipts = abcReceipts[e.id];
+  GENERATED.push({ ...e, round: ABC_ROUND.id, ...(receipts ? { receipts } : {}) });
+}
 
 module.exports = { ROUNDS, GENERATED };
