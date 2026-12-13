@@ -11,16 +11,16 @@ Counts after the fill layer, with the landed count in brackets. *Anchorable*: ha
 | Domain | Name | Entries | Name-only stubs | With invariants | Anchorable |
 |---|---|---|---|---|---|
 | D1 | COMBINATORICS AND GRAPH THEORY | 124 | 0 [0] | 124 [119] | 124 [119] |
-| D2 | ALGEBRA AND ALGEBRAIC GEOMETRY | 205 | 0 [0] | 205 [167] | 205 [167] |
+| D2 | ALGEBRA AND ALGEBRAIC GEOMETRY | 207 | 0 [0] | 207 [167] | 207 [167] |
 | D3 | LOGIC AND PROOF THEORY | 189 | 0 [0] | 189 [147] | 189 [147] |
 | D4 | TOPOLOGY AND GEOMETRIC METHODS | 439 | 0 [0] | 439 [385] | 439 [385] |
-| D5 | PROBABILITY AND INFORMATION THEORY | 160 | 0 [0] | 160 [77] | 160 [77] |
+| D5 | PROBABILITY AND INFORMATION THEORY | 161 | 0 [0] | 161 [77] | 161 [77] |
 | D6 | ANALYSIS AND FUNCTIONAL ANALYSIS | 163 | 0 [0] | 163 [146] | 163 [146] |
 | D7 | CATEGORY THEORY AND ABSTRACT STRUCTURES | 487 | 1 [416] | 487 [0] | 486 [0] |
 | D8 | COMPUTATIONAL AND ALGORITHMIC METHODS | 255 | 1 [0] | 255 [77] | 239 [77] |
 | D9 | SYSTEMS AND EFFECTS | 44 | 0 [0] | 44 [0] | 44 [0] |
 | D10 | ARITHMETIC: ROUTES TO THE ABC CONJECTURE | 88 | 0 [0] | 88 [0] | 88 [0] |
-| **all** | | **2154** | **2** [416] | **2154** [1118] | **2137** [1118] |
+| **all** | | **2157** | **2** [416] | **2157** [1118] | **2140** [1118] |
 
 ## 2. The fill layer
 
@@ -53,15 +53,15 @@ Counts after the fill layer, with the landed count in brackets. *Anchorable*: ha
 | D8-155 | Poisson-Mellin-Newton cycle | Recorded from memory of the analytic-combinatorics literature. |
 | D8-202 | Square transform | Generic reading as the power transform with exponent 2. |
 
-- **Additions: 68** (`mapfill/additions.js`): entries the map lacks, written for a composite and receipted by verbatim windows in excerpts/. Counted in the domain totals above. D2-X01 Strict transform under a point blow-up; D7-X01 Aufhebung of a level; D6-X01 Littlewood-Paley dyadic decomposition; D6-X02 Duhamel propagation of a source; D5-X01 Kramers escape rate; D5-X02 First passage time of Brownian motion; D7-X02 Inclusion of a subtopos; D7-X03 Level of an essential inclusion; D4-X01 Face poset of a simplicial complex; D7-X04 Monoidal product of open games; D7-X05 Nash implementation (Maskin); D6-X03 Sampling a band-limited function; D4-X02 Delay embedding of a time series; D5-X03 Random walk on a graph; D5-X04 Markov process from its generator; D6-X04 Euler-Lagrange equations of an action; D7-X06 Least fixed point by Kleene iteration; D8-X01 Merkle hashing of a tree or acyclic graph; D8-X02 Topological sort of a directed acyclic graph; D7-X07 Chevalley-Eilenberg cohomology with adjoint coefficients; D7-X08 Infinitesimal deformation of a Lie algebra and its obstructions; D7-X09 Rigidity of a semisimple Lie algebra; D7-X10 Inonu-Wigner contraction; D7-X11 Cartan's criterion by the Killing form; D7-X12 Central extension of a Lie algebra by a 2-cocycle with trivial coefficients; D7-X13 Priority-filtered merge of definitions; D3-X01 Binary 3SAT formula syntax; D8-X03 Total parse and renaming of 3SAT bits; D8-X04 Table-driven PCP amplification to a clause gap; D8-X05 Clause gap to near-satisfiable three-variable parity equations; D8-X06 Hundredfold cloning of parity variables; D8-X07 Parity list as an incidence source; D1-X01 Explicit permutation constraint game; D1-X02 Occurrence value of a Unique Games instance; D8-X08 Unary serialization of a Unique Games instance; D8-X09 Gap reduction from binary 3SAT to translation Unique Games; D5-X05 Finite two-prover projection game; D2-X02 Quadratic block shift space over characteristic two; D2-X03 Recursive nonlinear stage iteration; D2-X04 Split gadget with a uniform rank threshold; D8-X10 Enumerated noise table of a gadget; D8-X11 Table-key matrix game from a parity source; D8-X12 Addressed single-orbit matrix output; D8-X13 Uniform copying of constraints; D1-X03 Four-edge subdivision of a constraint game; D1-X04 Simple bipartite instance as a two-prover game; D5-X06 Parallel repetition of a projection game; D8-X14 Padded tuple product of a simple bipartite game; D8-X15 Sequential composition of polynomial-time TM2 machines; D8-X16 Outer parameter selection before the matrix alphabet; D2-X05 Shortcode inverse principle; D5-X07 Matrix-noise acceptance to subspace acceptance; D5-X08 Good row advice from matrix acceptance; D5-X09 Sparse seed law to the uniform table law; D5-X10 Selected affine witness to local decoding; D5-X11 Clean upper bound on local decoding; D8-X17 Matrix gap parameters; D8-X18 Assembly of the 3SAT to Unique Games reduction; D8-X19 Largest-remainder rounding of constraint weights; D7-X14 Degree of a polynomial; D7-X15 Coefficient extraction; D7-X16 Leading coefficient of a polynomial; D7-X17 Change of coefficient ring; D7-X18 Evaluation of a polynomial; D7-X19 Formal derivative of a polynomial; D7-X20 Roots of a polynomial with multiplicity; D7-X21 Composition of polynomials; D7-X22 Splitting of a polynomial.
+- **Additions: 71** (`mapfill/additions.js`): entries the map lacks, written for a composite and receipted by verbatim windows in excerpts/. Counted in the domain totals above. D2-X01 Strict transform under a point blow-up; D7-X01 Aufhebung of a level; D6-X01 Littlewood-Paley dyadic decomposition; D6-X02 Duhamel propagation of a source; D5-X01 Kramers escape rate; D5-X02 First passage time of Brownian motion; D7-X02 Inclusion of a subtopos; D7-X03 Level of an essential inclusion; D4-X01 Face poset of a simplicial complex; D7-X04 Monoidal product of open games; D7-X05 Nash implementation (Maskin); D6-X03 Sampling a band-limited function; D4-X02 Delay embedding of a time series; D5-X03 Random walk on a graph; D5-X04 Markov process from its generator; D6-X04 Euler-Lagrange equations of an action; D7-X06 Least fixed point by Kleene iteration; D8-X01 Merkle hashing of a tree or acyclic graph; D8-X02 Topological sort of a directed acyclic graph; D7-X07 Chevalley-Eilenberg cohomology with adjoint coefficients; D7-X08 Infinitesimal deformation of a Lie algebra and its obstructions; D7-X09 Rigidity of a semisimple Lie algebra; D7-X10 Inonu-Wigner contraction; D7-X11 Cartan's criterion by the Killing form; D7-X12 Central extension of a Lie algebra by a 2-cocycle with trivial coefficients; D7-X13 Priority-filtered merge of definitions; D3-X01 Binary 3SAT formula syntax; D8-X03 Total parse and renaming of 3SAT bits; D8-X04 Table-driven PCP amplification to a clause gap; D8-X05 Clause gap to near-satisfiable three-variable parity equations; D8-X06 Hundredfold cloning of parity variables; D8-X07 Parity list as an incidence source; D1-X01 Explicit permutation constraint game; D1-X02 Occurrence value of a Unique Games instance; D8-X08 Unary serialization of a Unique Games instance; D8-X09 Gap reduction from binary 3SAT to translation Unique Games; D5-X05 Finite two-prover projection game; D2-X02 Quadratic block shift space over characteristic two; D2-X03 Recursive nonlinear stage iteration; D2-X04 Split gadget with a uniform rank threshold; D8-X10 Enumerated noise table of a gadget; D8-X11 Table-key matrix game from a parity source; D8-X12 Addressed single-orbit matrix output; D8-X13 Uniform copying of constraints; D1-X03 Four-edge subdivision of a constraint game; D1-X04 Simple bipartite instance as a two-prover game; D5-X06 Parallel repetition of a projection game; D8-X14 Padded tuple product of a simple bipartite game; D8-X15 Sequential composition of polynomial-time TM2 machines; D8-X16 Outer parameter selection before the matrix alphabet; D2-X05 Shortcode inverse principle; D5-X07 Matrix-noise acceptance to subspace acceptance; D5-X08 Good row advice from matrix acceptance; D5-X09 Sparse seed law to the uniform table law; D5-X10 Selected affine witness to local decoding; D5-X11 Clean upper bound on local decoding; D8-X17 Matrix gap parameters; D8-X18 Assembly of the 3SAT to Unique Games reduction; D8-X19 Largest-remainder rounding of constraint weights; D7-X14 Degree of a polynomial; D7-X15 Coefficient extraction; D7-X16 Leading coefficient of a polynomial; D7-X17 Change of coefficient ring; D7-X18 Evaluation of a polynomial; D7-X19 Formal derivative of a polynomial; D7-X20 Roots of a polynomial with multiplicity; D7-X21 Composition of polynomials; D7-X22 Splitting of a polynomial; D5-X12 Partial-transpose separability test, exact up to dimension six; D2-X06 Block-diagonal subgroup S(U(2)xU(3)) of SU(5); D2-X07 Anticommutation obstruction in odd dimension.
 
 - **Invariant vocabulary** (`mapfill/invariants.js`): 59 named invariants, 5 relations between them, 49 links from entries (20 entries; 5 receipted where the entry is silent), each justified by a phrase in the entry's own field or by a quoted source; 20 entries record what kinds of object they take and return. `node scripts/compose.mjs --chain ID,ID,...` reports what survives a chain.
 
-- **Mathlib links: 371** on 182 entries (`mapfill/formal.js`), pinned at 380f2aa; 5 record a conflict with the entry as written.
+- **Mathlib links: 378** on 186 entries (`mapfill/formal.js`), pinned at 380f2aa; 5 record a conflict with the entry as written.
 
 - **Conditions: 10** (`mapfill/conditions.js`): the hypotheses an entry's claims need, receipted. Counterexamples recorded: 2.
 
-- **Corrections: 123** (`mapfill/corrections.js`): landed fields a check found wrong or imprecise, replaced by receipted text (the landed text is kept on the entry). 200 fields in D1-099, D4-264, D2-117, D4-176, D2-118, D4-048, D4-075, D2-072, D2-168, D2-196, D3-035, D1-060, D2-051, D2-073, D4-373, D8-089, D8-125, D8-132, D8-133, D8-185, D8-186, D5-037, D7-001, D7-003, D7-004, D7-017, D7-024, D7-027, D7-043, D7-045, D7-061, D7-072, D7-086, D7-119, D7-211, D7-228, D7-310, D2-033, D3-167, D4-303, D8-155, D8-201, D5-072, D2-003, D2-004, D2-007, D2-008, D2-009, D2-010, D2-011, D2-037, D2-040, D2-041, D2-042, D2-043, D2-044, D2-045, D2-046, D2-047, D2-050, D2-052, D2-053, D2-056, D2-063, D2-064, D2-065, D2-068, D2-076, D2-081, D2-087, D2-099, D2-104, D2-106, D2-108, D2-111, D2-113, D2-114, D2-119, D2-122, D2-123, D2-125, D2-127, D2-128, D2-130, D2-133, D2-135, D2-136, D2-138, D2-140, D2-141, D2-143, D2-148, D2-149, D2-150, D2-155, D2-156, D2-157, D2-159, D2-160, D2-161, D2-163, D2-164, D2-169, D2-171, D2-174, D2-177, D2-005, D2-082, D2-100, D2-101, D2-132, D2-134, D2-178, D2-179, D2-181, D2-183, D2-184, D2-186, D2-187, D2-190, D2-192, D2-194, D2-197; 6 flags resolved.
+- **Corrections: 138** (`mapfill/corrections.js`): landed fields a check found wrong or imprecise, replaced by receipted text (the landed text is kept on the entry). 223 fields in D1-099, D4-264, D2-117, D4-176, D2-118, D4-048, D4-075, D2-072, D2-168, D2-196, D3-035, D1-060, D2-051, D2-073, D4-373, D8-089, D8-125, D8-132, D8-133, D8-185, D8-186, D5-037, D7-001, D7-003, D7-004, D7-017, D7-024, D7-027, D7-043, D7-045, D7-061, D7-072, D7-086, D7-119, D7-211, D7-228, D7-310, D2-033, D3-167, D4-303, D8-155, D8-201, D5-072, D2-003, D2-004, D2-007, D2-008, D2-009, D2-010, D2-011, D2-037, D2-040, D2-041, D2-042, D2-043, D2-044, D2-045, D2-046, D2-047, D2-050, D2-052, D2-053, D2-056, D2-063, D2-064, D2-065, D2-068, D2-076, D2-081, D2-087, D2-099, D2-104, D2-106, D2-108, D2-111, D2-113, D2-114, D2-119, D2-122, D2-123, D2-125, D2-127, D2-128, D2-130, D2-133, D2-135, D2-136, D2-138, D2-140, D2-141, D2-143, D2-148, D2-149, D2-150, D2-155, D2-156, D2-157, D2-159, D2-160, D2-161, D2-163, D2-164, D2-169, D2-171, D2-174, D2-177, D2-005, D2-082, D2-100, D2-101, D2-132, D2-134, D2-178, D2-179, D2-181, D2-183, D2-184, D2-186, D2-187, D2-190, D2-192, D2-194, D2-197, D4-002, D4-003, D4-005, D4-007, D4-008, D4-012, D4-013, D4-015, D4-016, D4-017, D4-018, D4-020, D4-025, D4-026, D4-027; 6 flags resolved.
 
 - **Flagged entries: 21.** Landed content known to be wrong (`mapfill/flags.js`); withheld from anchoring until corrected.
 
@@ -95,11 +95,11 @@ Counts after the fill layer, with the landed count in brackets. *Anchorable*: ha
 |---|---|
 | `surgery` | 236 |
 | `composition` | 77 |
-| `decomposition` | 167 |
+| `decomposition` | 168 |
 | `compression` | 93 |
 | `completion` | 31 |
 | `construction` | 734 |
-| `representation-change` | 576 |
+| `representation-change` | 577 |
 | `basis-change` | 5 |
 | `bijection` | 14 |
 | `involution` | 25 |
@@ -112,20 +112,20 @@ Counts after the fill layer, with the landed count in brackets. *Anchorable*: ha
 | `coarsening` | 7 |
 | `expansion` | 47 |
 | `orientation` | 3 |
-| `parameterized` | 54 |
-| `algebra-bridge` | 70 |
+| `parameterized` | 55 |
+| `algebra-bridge` | 71 |
 | `topology-bridge` | 13 |
 | `computation-bridge` | 66 |
 | `local` | 52 |
-| `spectral` | 23 |
+| `spectral` | 24 |
 | `iterative` | 64 |
 | `heuristic` | 4 |
 | `generative` | 33 |
 
 ## 4. Operation kinds
 
-- Transformer: 1718
-- Constructor: 306
+- Transformer: 1720
+- Constructor: 307
 - Correspondence: 129
 - Combinator: 1
 
@@ -136,6 +136,6 @@ Findings for the map; the landed text is not repaired here.
 - **Name-only stubs after the fill layer: 2** (landed: 416).
 - **Entries without preserved or broken invariants: 0** (landed: 836).
 - **Off-vocabulary tags: 280.** egress, storage, ingress, isolation, authority, information-flow, concurrency, dispatch, cryptography, audit, erasure, freshness, transaction, presentation, height, ramification, effective, approximation, elliptic, arakelov
-- **Entries outside the 2 to 4 tag rule: 1569.** Tags are the map's own and are not refilled here.
+- **Entries outside the 2 to 4 tag rule: 1570.** Tags are the map's own and are not refilled here.
 - **Vocabulary count:** the map declares "14 primary + 6 effect + 3 bridge + 6 modifier = 29"; its tables list 28 tags (the modifier table has one fewer row than declared).
 
