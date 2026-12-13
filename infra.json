@@ -1,7 +1,9 @@
 {
   "checks": {
     "repomap": {},
-    "instructions": {}
+    "instructions": {},
+    "headers": {},
+    "phrases": {}
   },
   "local": []
 }
