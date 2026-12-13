@@ -1,0 +1,30 @@
+{
+ "prompt": "MM-DR-009",
+ "note": "binding rows only, by the prompt's rule; no description; the operator decides",
+ "rows": [
+  {
+   "row": 13,
+   "entry": "D9-X03"
+  },
+  {
+   "row": 15,
+   "entry": "D9-X04"
+  },
+  {
+   "row": 16,
+   "entry": "D9-X04"
+  },
+  {
+   "row": 17,
+   "entry": "D9-X05"
+  },
+  {
+   "row": 51,
+   "entry": "D9-X27"
+  },
+  {
+   "row": 52,
+   "entry": "D9-X27"
+  }
+ ]
+}

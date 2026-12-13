@@ -1,0 +1,1482 @@
+{
+ "prompt": "MM-DR-009",
+ "fetched": "2026-12-06",
+ "method": "AOSP: Gitiles ?format=TEXT at the project commit, base64-decoded, sha256. LineageOS: raw.githubusercontent.com at the fork commit, sha256. Every file below was hashed and compared with MM-DR-005's repin.json (candidate-claude-code)",
+ "reproduction": {
+  "filesHashed": 177,
+  "matchingRepin": 177,
+  "tagChecks": 26,
+  "tagMatches": 26
+ },
+ "attachments": [
+  {
+   "repo": "https://github.com/A-Viable-Fork/math_map",
+   "commit": "06f22f3b7fe7b3b1dfbd7b1c85100e0870360a0f",
+   "files": [
+    "prompts/MM-DR-009-release-drift-pilot.md",
+    "mapfill/android.js",
+    "generation/2026-12-05-mm-dr-005/candidate-chatgpt/repin.json",
+    "generation/2026-12-05-mm-dr-005/candidate-claude-code/repin.json",
+    "generation/2026-12-05-mm-dr-005/grading.md"
+   ]
+  }
+ ],
+ "tagResolution": [
+  {
+   "project": "platform/bionic",
+   "tag": "android-16.0.0_r4",
+   "recorded": "f22516cbc67e81c13cf943ce02f01b8929a98726",
+   "tagCommit": "f22516cbc67e81c13cf943ce02f01b8929a98726",
+   "match": true
+  },
+  {
+   "project": "platform/bionic",
+   "tag": "android-17.0.0_r1",
+   "recorded": "06356e41c5ed7b12220b24c05ba4fdb873b126a7",
+   "tagCommit": "06356e41c5ed7b12220b24c05ba4fdb873b126a7",
+   "match": true
+  },
+  {
+   "project": "platform/frameworks/av",
+   "tag": "android-16.0.0_r4",
+   "recorded": "22fd1c5d895e45a49df5582a4b345d8e3b75e46b",
+   "tagCommit": "22fd1c5d895e45a49df5582a4b345d8e3b75e46b",
+   "match": true
+  },
+  {
+   "project": "platform/frameworks/av",
+   "tag": "android-17.0.0_r1",
+   "recorded": "475269ec44acec82792be6b01fb8e16357d4d2c8",
+   "tagCommit": "475269ec44acec82792be6b01fb8e16357d4d2c8",
+   "match": true
+  },
+  {
+   "project": "platform/frameworks/base",
+   "tag": "android-16.0.0_r4",
+   "recorded": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+   "tagCommit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+   "match": true
+  },
+  {
+   "project": "platform/frameworks/base",
+   "tag": "android-17.0.0_r1",
+   "recorded": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+   "tagCommit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+   "match": true
+  },
+  {
+   "project": "platform/frameworks/native",
+   "tag": "android-16.0.0_r4",
+   "recorded": "fcbde2bcff56ca1d7bec9cabf8bdca5e288bf103",
+   "tagCommit": "fcbde2bcff56ca1d7bec9cabf8bdca5e288bf103",
+   "match": true
+  },
+  {
+   "project": "platform/frameworks/native",
+   "tag": "android-17.0.0_r1",
+   "recorded": "ae266dcb706d083868578cfedce381ef44488a07",
+   "tagCommit": "ae266dcb706d083868578cfedce381ef44488a07",
+   "match": true
+  },
+  {
+   "project": "platform/libcore",
+   "tag": "android-16.0.0_r4",
+   "recorded": "1c599b67bcd3de5c50c79d0622e40b6de99b4cb4",
+   "tagCommit": "1c599b67bcd3de5c50c79d0622e40b6de99b4cb4",
+   "match": true
+  },
+  {
+   "project": "platform/libcore",
+   "tag": "android-17.0.0_r1",
+   "recorded": "4ebfb391ee0109d16abe6e2bc965724b940928c5",
+   "tagCommit": "4ebfb391ee0109d16abe6e2bc965724b940928c5",
+   "match": true
+  },
+  {
+   "project": "platform/manifest",
+   "tag": "android-16.0.0_r4",
+   "recorded": "15128c9e27cfa599c48d294babd39286ee8f1426",
+   "tagCommit": "15128c9e27cfa599c48d294babd39286ee8f1426",
+   "match": true
+  },
+  {
+   "project": "platform/manifest",
+   "tag": "android-17.0.0_r1",
+   "recorded": "5bc9a7ce1cd78dd53613bbfd0ebf506e1e4adb0f",
+   "tagCommit": "5bc9a7ce1cd78dd53613bbfd0ebf506e1e4adb0f",
+   "match": true
+  },
+  {
+   "project": "platform/packages/modules/AppSearch",
+   "tag": "android-16.0.0_r4",
+   "recorded": "66fdb746655f01346649c34d380faf5dad593b98",
+   "tagCommit": "66fdb746655f01346649c34d380faf5dad593b98",
+   "match": true
+  },
+  {
+   "project": "platform/packages/modules/AppSearch",
+   "tag": "android-17.0.0_r1",
+   "recorded": "85ee215beafd0236559a12b8764d6f78421db215",
+   "tagCommit": "85ee215beafd0236559a12b8764d6f78421db215",
+   "match": true
+  },
+  {
+   "project": "platform/packages/modules/Connectivity",
+   "tag": "android-16.0.0_r4",
+   "recorded": "f930245ec39a510f37a9a7dfaded96d287491a61",
+   "tagCommit": "f930245ec39a510f37a9a7dfaded96d287491a61",
+   "match": true
+  },
+  {
+   "project": "platform/packages/modules/Connectivity",
+   "tag": "android-17.0.0_r1",
+   "recorded": "347fbd34b368d19f0d87e908ea101eed3601a731",
+   "tagCommit": "347fbd34b368d19f0d87e908ea101eed3601a731",
+   "match": true
+  },
+  {
+   "project": "platform/external/iptables",
+   "tag": "android-16.0.0_r4",
+   "recorded": "0b8fa4afc06d4fe55396ca55f0009f43115cc25b",
+   "tagCommit": "0b8fa4afc06d4fe55396ca55f0009f43115cc25b",
+   "match": true
+  },
+  {
+   "project": "platform/external/iptables",
+   "tag": "android-17.0.0_r1",
+   "recorded": "df1a07fd3d0c157a71a4c157cc728062a01032b2",
+   "tagCommit": "df1a07fd3d0c157a71a4c157cc728062a01032b2",
+   "match": true
+  },
+  {
+   "project": "platform/packages/providers/MediaProvider",
+   "tag": "android-16.0.0_r4",
+   "recorded": "217515852d78543d1d7da39bd69d4e03957ee118",
+   "tagCommit": "217515852d78543d1d7da39bd69d4e03957ee118",
+   "match": true
+  },
+  {
+   "project": "platform/packages/providers/MediaProvider",
+   "tag": "android-17.0.0_r1",
+   "recorded": "773ea53100eeb1e97c223826ca59054a58cd74ff",
+   "tagCommit": "773ea53100eeb1e97c223826ca59054a58cd74ff",
+   "match": true
+  },
+  {
+   "project": "platform/system/netd",
+   "tag": "android-16.0.0_r4",
+   "recorded": "8d4a0b7420e67cec340dc37a88815d99a16abfa7",
+   "tagCommit": "8d4a0b7420e67cec340dc37a88815d99a16abfa7",
+   "match": true
+  },
+  {
+   "project": "platform/system/netd",
+   "tag": "android-17.0.0_r1",
+   "recorded": "43c893c7f33de178d6edaf5be49aed0794b3a917",
+   "tagCommit": "43c893c7f33de178d6edaf5be49aed0794b3a917",
+   "match": true
+  },
+  {
+   "project": "platform/system/security",
+   "tag": "android-16.0.0_r4",
+   "recorded": "882e4a2102348cf7c320737d4e21b39c25d3a422",
+   "tagCommit": "882e4a2102348cf7c320737d4e21b39c25d3a422",
+   "match": true
+  },
+  {
+   "project": "platform/system/security",
+   "tag": "android-17.0.0_r1",
+   "recorded": "cbb2ef1617a94d6cdf2dc2ccb7a545575dbb20cb",
+   "tagCommit": "cbb2ef1617a94d6cdf2dc2ccb7a545575dbb20cb",
+   "match": true
+  },
+  {
+   "project": "platform/system/sepolicy",
+   "tag": "android-16.0.0_r4",
+   "recorded": "43e4494a5a78317819dcc2766a11927c12ef3dfd",
+   "tagCommit": "43e4494a5a78317819dcc2766a11927c12ef3dfd",
+   "match": true
+  },
+  {
+   "project": "platform/system/sepolicy",
+   "tag": "android-17.0.0_r1",
+   "recorded": "e066568e98d86db31a9346d30977f3632fa7073c",
+   "tagCommit": "e066568e98d86db31a9346d30977f3632fa7073c",
+   "match": true
+  }
+ ],
+ "commits": [
+  {
+   "repo": "https://android.googlesource.com/platform/bionic",
+   "commit": "f22516cbc67e81c13cf943ce02f01b8929a98726",
+   "ref": "android-16.0.0_r4",
+   "files": [
+    {
+     "path": "libc/SYSCALLS.TXT",
+     "sha256": "ae8cc2b2d1d7badeb93c43bbaaacbdd61cea755e82f6a81318e061471fd30ec6",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "libc/bionic/open.cpp",
+     "sha256": "0e5bb93a2a5ab344716f8508e991f7e891f71042d0e601aa751e941d22cd780d",
+     "matchesRepin": true,
+     "unitFile": true
+    }
+   ]
+  },
+  {
+   "repo": "https://android.googlesource.com/platform/bionic",
+   "commit": "06356e41c5ed7b12220b24c05ba4fdb873b126a7",
+   "ref": "android-17.0.0_r1",
+   "files": [
+    {
+     "path": "libc/SYSCALLS.TXT",
+     "sha256": "c00e3c8d61e83e4c1a1f206474edca23483ba845967fb936dea1d49e62311adf",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "libc/bionic/open.cpp",
+     "sha256": "0e5bb93a2a5ab344716f8508e991f7e891f71042d0e601aa751e941d22cd780d",
+     "matchesRepin": true,
+     "unitFile": true
+    }
+   ]
+  },
+  {
+   "repo": "https://android.googlesource.com/platform/frameworks/av",
+   "commit": "22fd1c5d895e45a49df5582a4b345d8e3b75e46b",
+   "ref": "android-16.0.0_r4",
+   "files": [
+    {
+     "path": "services/audiopolicy/service/AudioPolicyInterfaceImpl.cpp",
+     "sha256": "a718dcc112d00812d8692815d6a480d18c7bf7a477c0580090051d3dac217541",
+     "matchesRepin": true,
+     "unitFile": true
+    }
+   ]
+  },
+  {
+   "repo": "https://android.googlesource.com/platform/frameworks/base",
+   "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+   "ref": "android-17.0.0_r1",
+   "files": [
+    {
+     "path": "core/java/android/app/AppOpsManager.java",
+     "sha256": "e6fc6e516668582f15972d53ec897f21fd5e0b6d02ccbb180e4ed1a4837afa28",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "core/java/android/app/ContextImpl.java",
+     "sha256": "5c57081e34b69cf9f8882a47fb67c8a58b36ea2c687b756a4ee3f119872515e9",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "core/java/android/app/PendingIntent.java",
+     "sha256": "8ca9be33ee7bdb7e63777f5ca876b04a65c7cde787c4ce182b7e2b2a3bcfbdf9",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/java/android/app/appfunctions/AppFunctionManager.java",
+     "sha256": "eec9abc640171c4dc8a84aac9b2086a9dee73290e6f51b53f51c72556476fcad",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/java/android/app/appfunctions/AppFunctionService.java",
+     "sha256": "de89cb0645c9f12872f8671184a3be11157c18fdc1306767d74187ed2bc86e4c",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "core/java/android/content/ClipboardManager.java",
+     "sha256": "2324636e04ffca43c29cfda754cfd032ea8bcaeda35c717c5b87eba73e4184b3",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/java/android/content/ContentProvider.java",
+     "sha256": "1a0d840669e3b033034779bcf837da746a42964d2e7abf255c142c08a224b15d",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "core/java/android/app/appfunctions/AppFunctionStaticMetadataHelper.java",
+     "sha256": "e73384090e6bf6c269de97f5a9cd748e53bc5042c1f6d4b6dc82720d142a4910",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/java/android/content/ContentResolver.java",
+     "sha256": "433d0796303f3aa101ee9e1ef9d7aba55433336bcedd945a65553fbb05619e31",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/java/android/content/PermissionChecker.java",
+     "sha256": "0d16b4d502f59ffbccb8a439ca1ed9be7a7ba0f49022c0aaa475ede0a431c480",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "core/java/android/app/admin/DevicePolicyManager.java",
+     "sha256": "24ea0ff2c2ff52e9e8acc63e8c6a51b65a87b11addc91dad4b8ffd6e39480906",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/java/android/app/appfunctions/ExecuteAppFunctionRequest.java",
+     "sha256": "5fe72696026583d2ec965100a5e64c33f03b4a30d0dddd9de2eb48fb206735d6",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/java/android/content/Context.java",
+     "sha256": "a27cd9ce56a980932b3b03400c9394f97b04ef940b2a97db08109bae91a758b4",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/java/android/database/sqlite/SQLiteDatabase.java",
+     "sha256": "8c2d6a7c73b79c7632d5fe26efe17b3ccf2331e42e88744eb7575050284b6d6b",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/java/android/content/pm/PackageManager.java",
+     "sha256": "fefd48c61455289e8b33c3344e5509079b4169ee87cb1d17e950b273966eb0fa",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/java/android/hardware/SystemSensorManager.java",
+     "sha256": "0a8ebb9bd9f53dbbb7e40cade4b34d503d6040d635610e2e8837a8c10651abd3",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "core/java/android/hardware/SensorManager.java",
+     "sha256": "75f074f79b15b27d349c29c9019c17e18fb39a1d00b05cc1029d09b5c6b051be",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/java/android/net/VpnService.java",
+     "sha256": "7fe08025fdffa034f436e1687fba73e8cbae6be1b270b208f3178ff602661546",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/java/android/os/Binder.java",
+     "sha256": "502dcd0067b3603e321086917e8e2274a8fc7beae1e9a75b335c2a035707ea6e",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/java/android/os/BinderProxy.java",
+     "sha256": "a13b8a507c9c2b751b06944c42fea4f950b4d9eec5488761909507ee2f1d15f9",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "core/java/android/os/IBinder.java",
+     "sha256": "20862f061bed4913746727ea6f0f5b2d11c86645d5f4df0a2e3a22a14c9ed7f5",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/java/android/os/SharedMemory.java",
+     "sha256": "218bdffe38c40b599e516c338f5df94258750abab77b3a589c0a49dc288ea05c",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/java/android/os/ParcelFileDescriptor.java",
+     "sha256": "dd76635b7ed062dac3d04f5941f39bf63c5680841292d1bc07c39845722d5cbf",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/java/android/os/UserHandle.java",
+     "sha256": "714a013dd610a8291582c02e8aa17c437e25219944b5c09b3ec8d02f4d463509",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/java/android/os/UserManager.java",
+     "sha256": "dc1799e1f5c1a8610c6751d3a3940710ad08883ad919ed7e451664ac09f6b6d1",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/java/android/view/accessibility/AccessibilityNodeInfo.java",
+     "sha256": "347dde063a512e37a2f7752f0ea4bf6e8e362054c79154b0448852c936d30b56",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/res/AndroidManifest.xml",
+     "sha256": "26d188bfdc84ab67d3e999227d07fa273fb28c8581225cb74ea956ab93e084ec",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "keystore/java/android/security/keystore2/AndroidKeyStoreSignatureSpiBase.java",
+     "sha256": "340ea2f2534da25b8fd6590b9a147878daf75db967b30a662e1b5ab9692c9c3b",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "keystore/java/android/security/keystore2/AndroidKeyStoreCipherSpiBase.java",
+     "sha256": "1740ce55010879a08fb9987ad9dc95bfcc6c4ff6f955793c81d24f0786df1eed",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "location/java/android/location/LocationManager.java",
+     "sha256": "695c2f66b46646e0a0f33462bf2d4b889dbfcbafbd9898f540bcbe0ae6946852",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "media/java/android/media/AudioRecord.java",
+     "sha256": "2fd4d03808687498d018bee0b4c45872451888e141ae0817fdedb7a56d05ad02",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "services/appfunctions/java/com/android/server/appfunctions/MetadataSyncAdapter.java",
+     "sha256": "5d1962b5a8d256021845f373261322c68fb9adea0bc3ec10bcd61f7ae1b613e2",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "services/appfunctions/java/com/android/server/appfunctions/RemoteServiceCallerImpl.java",
+     "sha256": "2bc24faab811ce98cc4ce7b0a0ec000eb2c8a5cc199fb9dc683cdcae8b1e8907",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "services/appfunctions/java/com/android/server/appfunctions/AppFunctionManagerServiceImpl.java",
+     "sha256": "1ddaad870018378e4b8072e1c8803b07728486a8281d31cd6ad7fa78c35f55af",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "services/core/java/com/android/server/am/ActiveServices.java",
+     "sha256": "bd27258e4fd4bacec2924fdd6366166104f5961c6600945ae2aedb0163aca7db",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "services/core/java/com/android/server/am/ActivityManagerService.java",
+     "sha256": "17923170a97fb001c3892ab4e0d71f9e249f9ea0b427a7aaf29916aae5208797",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "services/appfunctions/java/com/android/server/appfunctions/CallerValidatorImpl.java",
+     "sha256": "8618db521ef10034803d75ace2eb27d0d5c2e0a62a244adfc2067343b2aecec4",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "services/core/java/com/android/server/am/BroadcastController.java",
+     "sha256": "91c97bb29604bed574315cafcb7306d22c64685310df9c5cc5b5c50508bbaa53",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "services/core/java/com/android/server/am/PendingIntentRecord.java",
+     "sha256": "220d319b5d47d295196b65d58cc971eaf6ae7d8463853807bdc40f0ad3c25b91",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "services/core/java/com/android/server/am/BroadcastSkipPolicy.java",
+     "sha256": "2524c45a01c88d0fd537b6fc7a57ebea6692154193cbfd7ff4dcb68af4cea734",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "services/core/java/com/android/server/clipboard/ClipboardService.java",
+     "sha256": "8bdf17a9ea43ef245b26aa7f3f5c8c83224ba92960478eef74075ebb00219f86",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "services/core/java/com/android/server/appop/AppOpsService.java",
+     "sha256": "b0721b834c12345c650ef60a756fc1288f5afd67e91a9c37fe8f7286a7863e76",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "services/core/java/com/android/server/location/LocationManagerService.java",
+     "sha256": "49217437e30357ac1569a4c8a08e57288f26b9cf93aa83d4e98a90675b916405",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+     "sha256": "36f02beedcff3b7e71b10d244542b531df429fda9d058db07f07fb9d696c5831",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "services/core/java/com/android/server/pm/UserTypeFactory.java",
+     "sha256": "713a1afe32af2bbffa7e2cbea77afab3457d8a777ee453ff007dd11bacc21300",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "services/core/java/com/android/server/pm/UserManagerService.java",
+     "sha256": "35b0da4e276a2d0b8dc01f42c22238898a2b1cbeda8ecd7f51141116e231c4ad",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "services/core/java/com/android/server/uri/UriGrantsManagerService.java",
+     "sha256": "f0c43a4ceef74efcf6f4ef497ce9834062fc5bed7f8df2c306b5bc646c88d6b4",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "services/core/java/com/android/server/pm/permission/PermissionManagerService.java",
+     "sha256": "e20404b14e232fe9e7cecda5d3b22f788d940c15670fc56388844fc1d45acc55",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+     "sha256": "1207287f2d0e143bceb9dafeb6827a2be52669179a155da25d4fb8cd974c6ad2",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "services/permission/java/com/android/server/permission/access/permission/PermissionService.kt",
+     "sha256": "ee4cacdeb9ec6e3a1a0d00d1c7b4b98d61c0d1e8dfbc45446b4429ae11dedc03",
+     "matchesRepin": true,
+     "unitFile": true
+    }
+   ]
+  },
+  {
+   "repo": "https://android.googlesource.com/platform/frameworks/base",
+   "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+   "ref": "android-16.0.0_r4",
+   "files": [
+    {
+     "path": "core/java/android/app/AppOpsManager.java",
+     "sha256": "91450d5a8ea6b332b6a52ee5954b3d51dd49b6f9c8abad5f4af798c1051ac175",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "core/java/android/app/ContextImpl.java",
+     "sha256": "8b18ea9dbe2aaea77c9c1a629b669c3e6a7b7c13f9a76408e0a6ccd5d2997b3d",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "core/java/android/app/appfunctions/AppFunctionManager.java",
+     "sha256": "08f1f6df46878ac392c04b7cb39e624f217b774ec9b4358144933f524ba205fc",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/java/android/app/PendingIntent.java",
+     "sha256": "fcadc2ef6063a115032632de5ae3f86ef9dc85c1061113d5c24f7a5bc28c4869",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/java/android/app/appfunctions/AppFunctionService.java",
+     "sha256": "cc6170fb6660e7e52b230e74dc541d5a636b2f3da3f1872bc7e460cd007ad1be",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "core/java/android/content/ClipboardManager.java",
+     "sha256": "2324636e04ffca43c29cfda754cfd032ea8bcaeda35c717c5b87eba73e4184b3",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/java/android/content/ContentResolver.java",
+     "sha256": "68cb1833b33ca0098f13f62931c2aa27ff9bb277561dcb716fbec8ae17eaf95e",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/java/android/app/appfunctions/AppFunctionStaticMetadataHelper.java",
+     "sha256": "e73384090e6bf6c269de97f5a9cd748e53bc5042c1f6d4b6dc82720d142a4910",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/java/android/app/appfunctions/ExecuteAppFunctionRequest.java",
+     "sha256": "01d156d86807c9bba3bb05509fe497483aad0b163d28349288c67a4a9d51dc3c",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/java/android/content/ContentProvider.java",
+     "sha256": "5f760fb17533f2717dd33a3fc42d39e0393bd53c692438d331d2da89a6b24e09",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "core/java/android/app/admin/DevicePolicyManager.java",
+     "sha256": "cf9f641c62d0e8286185e4e24ba7203d44d505bf5516b33b788b8ca09e650960",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/java/android/content/Context.java",
+     "sha256": "248066782192a7e88e30d6d72c50445b78a41954f41bb3078312992fa20b997f",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/java/android/content/PermissionChecker.java",
+     "sha256": "0d16b4d502f59ffbccb8a439ca1ed9be7a7ba0f49022c0aaa475ede0a431c480",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "core/java/android/hardware/SensorManager.java",
+     "sha256": "53288868107b0e82b5cb36a3c58e35bcdb1cc939d86e724ee346183f97e781bc",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/java/android/hardware/SystemSensorManager.java",
+     "sha256": "33c00bf9d99b01fc3bd60e1672242a2f37883992b6dce7640525da4d5cfc4161",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "core/java/android/database/sqlite/SQLiteDatabase.java",
+     "sha256": "8c2d6a7c73b79c7632d5fe26efe17b3ccf2331e42e88744eb7575050284b6d6b",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/java/android/net/VpnService.java",
+     "sha256": "7fe08025fdffa034f436e1687fba73e8cbae6be1b270b208f3178ff602661546",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/java/android/content/pm/PackageManager.java",
+     "sha256": "1db56cfd640e5161ca97360657ffffb038c3a1b09893d0f90036002b56959a3a",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/java/android/os/Binder.java",
+     "sha256": "4fa6c5cb2d5b3f7ff24355fc2757657ae7d5bc901ba64adb8250a0e2c355e560",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/java/android/os/BinderProxy.java",
+     "sha256": "f9db07a560d0358d1c371d8d793d8fd0970f676f6ff8eec2fb1ee9e51a9e9db7",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "core/java/android/os/IBinder.java",
+     "sha256": "ae8e701f450f11481335a4276a3bcdaffadc592b391ba458a70d215dbe57cab1",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/java/android/os/SharedMemory.java",
+     "sha256": "0b9c36194d108ec3a3f1ea74dc0bde268ebfbe0c63fa005ce8956edcc432ce8b",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/java/android/os/ParcelFileDescriptor.java",
+     "sha256": "dd76635b7ed062dac3d04f5941f39bf63c5680841292d1bc07c39845722d5cbf",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/java/android/os/UserManager.java",
+     "sha256": "5189b7db5afdef7d4fe959a872c1b33ba325b2119c1a70b30f6d61947aba17a9",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/java/android/os/UserHandle.java",
+     "sha256": "298a40e75588236934e592a643031f68f2f72c4381e60289e4724accfec180ba",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "keystore/java/android/security/keystore2/AndroidKeyStoreCipherSpiBase.java",
+     "sha256": "1740ce55010879a08fb9987ad9dc95bfcc6c4ff6f955793c81d24f0786df1eed",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "keystore/java/android/security/keystore2/AndroidKeyStoreSignatureSpiBase.java",
+     "sha256": "51e070af1486c450eaf90c4baa0b32a1cedf91a0ebac2d0dc42dac5ab00b9efc",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "core/java/android/view/accessibility/AccessibilityNodeInfo.java",
+     "sha256": "22fcb7f925d13f8025cc0d8837d15c40b97bce65258c6b5a8dc6d80caa892f39",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "services/appfunctions/java/com/android/server/appfunctions/CallerValidatorImpl.java",
+     "sha256": "88111bfd1f27ef9fa20a9d9f6f78a750d79f232caaa2159d5d985a71852c6da1",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "core/res/AndroidManifest.xml",
+     "sha256": "201d8390999de22fc6363a40ffdda84c2ed1a4cbd3c4f18cab6d721b505797a9",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "location/java/android/location/LocationManager.java",
+     "sha256": "f5bf07d3c5cf72f5e9c2032d4243c25462cc11de449e017ac77f4f97b2b0df34",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "services/appfunctions/java/com/android/server/appfunctions/MetadataSyncAdapter.java",
+     "sha256": "f268915f3faa7ad8deea96e693866f483af8c1b33b053cf58f298944066291af",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "services/appfunctions/java/com/android/server/appfunctions/RemoteServiceCallerImpl.java",
+     "sha256": "2bc24faab811ce98cc4ce7b0a0ec000eb2c8a5cc199fb9dc683cdcae8b1e8907",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "services/appfunctions/java/com/android/server/appfunctions/AppFunctionManagerServiceImpl.java",
+     "sha256": "c5d666eb2d27d5ac5656c2459878d7cf2d42700938a3a110cbdcc6124d7e0a17",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "media/java/android/media/AudioRecord.java",
+     "sha256": "1e403c0c443fd4db09cadcedf897964f4623f928a04b36d21fd48e1ef776c33c",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "services/core/java/com/android/server/am/ActiveServices.java",
+     "sha256": "47f1d84a31b4d873e1d7145678774d8d270ba637056cdb35aa993348c69fed5f",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "services/core/java/com/android/server/am/BroadcastSkipPolicy.java",
+     "sha256": "cd1eb80720d399e2b960e43ef829b703a060d27bf38c3af4b658ef9502756c30",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "services/core/java/com/android/server/am/PendingIntentRecord.java",
+     "sha256": "fc915b5b5ecfbbf3956aed2da390f34b6d6e997c4929f00db4739b77723b6ee8",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "services/core/java/com/android/server/am/ActivityManagerService.java",
+     "sha256": "2df3c48c2e8769bf00193c70465e6b85d5208c48e23eac62820c9c083ae95601",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "services/core/java/com/android/server/am/BroadcastController.java",
+     "sha256": "0cadffd17ff007554932858bf3935aee635ddefa4b9ef0ddf2956dd80dc6e1ed",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "services/core/java/com/android/server/clipboard/ClipboardService.java",
+     "sha256": "544aabaa64f72970d281efbd343314e9a0a372a4d2efe855da072953a5d755bf",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "services/core/java/com/android/server/location/LocationManagerService.java",
+     "sha256": "158161310fc865b75480b3ed303b23257f2a72bb75f362f47d78b90deaa640aa",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "services/core/java/com/android/server/appop/AppOpsService.java",
+     "sha256": "4edaeb950af258ab505ad15bc4b5c260b5f1711065679be9b08d92f8c665f077",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+     "sha256": "005e6023d204b422e418ee76bc0a20a00d8852b7a60a1cec61814359a974e4d4",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "services/core/java/com/android/server/pm/UserManagerService.java",
+     "sha256": "7244604b4e5544ba976ab0f4709a49001b871f29c7d6dfcb352767a1d674849e",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "services/core/java/com/android/server/pm/permission/PermissionManagerService.java",
+     "sha256": "3cdf1eb28b2071a800b2c2b56445f099257807fc4d0b6c83734de75acf85c26e",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "services/core/java/com/android/server/uri/UriGrantsManagerService.java",
+     "sha256": "405b94f0b884721e70550da46fa84e9a185000c73dcc77eb20fb62b185e0d63d",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "services/core/java/com/android/server/pm/UserTypeFactory.java",
+     "sha256": "f6e956edbccc3c826d663bef76db20c1df1ffd470c7caedd817f3cdfc6b1182f",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "services/permission/java/com/android/server/permission/access/permission/PermissionService.kt",
+     "sha256": "5a33d8745287b25ddfa4464e839cb4db152fb32db536b3768eae383dfb1fbc1d",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+     "sha256": "9ae414c5f5daa54be98f1d308612c551293f0152fb298d754730f7eeffac491c",
+     "matchesRepin": true,
+     "unitFile": true
+    }
+   ]
+  },
+  {
+   "repo": "https://github.com/LineageOS/android_frameworks_base",
+   "commit": "a50a09ec6066424694cad43a9c7d091fc5a140b8",
+   "ref": "LineageOS/android_frameworks_base lineage-24.0 head (git ls-remote 2026-12-06 returns the same commit)",
+   "files": [
+    {
+     "path": "core/java/android/app/ContextImpl.java",
+     "sha256": "5f7e37ebdf0fc65330f969e726451ee37ba0a0b5a4e691d7441e09d6c5673eea",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "core/java/android/app/admin/DevicePolicyManager.java",
+     "sha256": "5228cf5f612a8427698d515e2b03be598ee9d52cd679451c701a91aa32815ae5",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/java/android/content/pm/PackageManager.java",
+     "sha256": "3e771f10893dbca6017d7d36b33a092e203c77601ec45617e6402e3314e5381f",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/java/android/os/Binder.java",
+     "sha256": "889aad9c5dca6e55f6beaef145c0b46bf7feecd0ea1d22acc176f9b5fd909564",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "core/res/AndroidManifest.xml",
+     "sha256": "4135d6ba462b5495128d56233ba52a30d5f3a5ca868c23c99fa9dece15a8d410",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "services/core/java/com/android/server/clipboard/ClipboardService.java",
+     "sha256": "ffa9bf897b96d2c5d17ad18e324f18cdde0d10c9b7a1e4f3314f9278296be486",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "services/core/java/com/android/server/am/ActivityManagerService.java",
+     "sha256": "d61d3962392cc4e3d8ffab66eb9c6782d988d2a030b3b53b1dbe48716d2d898b",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+     "sha256": "51948589c1a4b2e6e55f588f37da59fb02936501bd09662328e37a202ccb525f",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "services/core/java/com/android/server/pm/UserManagerService.java",
+     "sha256": "b329d30f8c01a91545d05d3a4f8cf744bd17cee5c38feb9f7297c1af3378c33b",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+     "sha256": "cb9adc9f184efd1b14568b48275127db2f02c582f51044818c38bbc03027509a",
+     "matchesRepin": true,
+     "unitFile": true
+    }
+   ]
+  },
+  {
+   "repo": "https://android.googlesource.com/platform/frameworks/av",
+   "commit": "475269ec44acec82792be6b01fb8e16357d4d2c8",
+   "ref": "android-17.0.0_r1",
+   "files": [
+    {
+     "path": "services/audiopolicy/service/AudioPolicyInterfaceImpl.cpp",
+     "sha256": "2ded7d737574e6878a35e77ded3641747a55dff732a386610314babc2105b15b",
+     "matchesRepin": true,
+     "unitFile": true
+    }
+   ]
+  },
+  {
+   "repo": "https://android.googlesource.com/platform/frameworks/native",
+   "commit": "ae266dcb706d083868578cfedce381ef44488a07",
+   "ref": "android-17.0.0_r1",
+   "files": [
+    {
+     "path": "include/android/sensor.h",
+     "sha256": "ea98cd1e7a92fae33d3457b66e05e654318c751399cee01fca45c3526f26704c",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "services/sensorservice/SensorEventConnection.cpp",
+     "sha256": "e2949b304da3a96766074b7e8cb3e5e355744e289f44c727c3b4a8fed720621a",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "libs/binder/Parcel.cpp",
+     "sha256": "6bbfcef1478c0d97465d40980c864d07764c5f97b67d5eb6601089697f9b14fa",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "libs/binder/IPCThreadState.cpp",
+     "sha256": "fc99ee6e7dd14b358b87969a60d9cf7a3235e002ef854bf3caff5e6c11fc7ccc",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "services/sensorservice/SensorService.cpp",
+     "sha256": "8924c346a8927a2e6ca6bc79b59d617517c6582936b3bcb7189070e19fda81df",
+     "matchesRepin": true,
+     "unitFile": true
+    }
+   ]
+  },
+  {
+   "repo": "https://android.googlesource.com/platform/frameworks/native",
+   "commit": "fcbde2bcff56ca1d7bec9cabf8bdca5e288bf103",
+   "ref": "android-16.0.0_r4",
+   "files": [
+    {
+     "path": "include/android/sensor.h",
+     "sha256": "ea98cd1e7a92fae33d3457b66e05e654318c751399cee01fca45c3526f26704c",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "libs/binder/IPCThreadState.cpp",
+     "sha256": "7d9bd8ce38d37d4e7a1f004ab2144fe69ff95799e0db24b7bdb5d0681af065a8",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "libs/binder/Parcel.cpp",
+     "sha256": "1fa251f995b6ed3e0e670ed145268888ae4aa34a6c8e34958fdc294f10b511f1",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "services/sensorservice/SensorService.cpp",
+     "sha256": "6690bfd0857ca5af323ee66b272e82e44e3bb79f19a6e0757a70c4aad2622349",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "services/sensorservice/SensorEventConnection.cpp",
+     "sha256": "73921078f52f26a6174b9fc808b64e7eccabba6824c980bb11f0f1706bcf81f3",
+     "matchesRepin": true,
+     "unitFile": true
+    }
+   ]
+  },
+  {
+   "repo": "https://android.googlesource.com/platform/libcore",
+   "commit": "1c599b67bcd3de5c50c79d0622e40b6de99b4cb4",
+   "ref": "android-16.0.0_r4",
+   "files": [
+    {
+     "path": "ojluni/src/main/java/java/net/DatagramSocket.java",
+     "sha256": "00a8c6489b51c476c3cf886c13588756691102fbd80ed3d559c193308ea583fa",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "ojluni/src/main/java/java/lang/Thread.java",
+     "sha256": "b1252bf93b6706ec1bb0894923a2bfe4218ae15d06f41421cebbe60827427d7d",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "ojluni/src/main/java/java/security/Signature.java",
+     "sha256": "518438af5ecdb0879008476d581e5a0aef30e7c557a45561b33502513776194a",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "ojluni/src/main/java/java/security/SecureRandom.java",
+     "sha256": "10d3d0a88354b245d000ca1172847e3fbff31e87fb0291f62e6fa6b2a2b95a7b",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "ojluni/src/main/java/java/net/Socket.java",
+     "sha256": "267a69ae40a94c6d898cf27ebac106d285c969ba40da99c8f75caf78005843ee",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "ojluni/src/main/java/java/util/concurrent/atomic/AtomicReference.java",
+     "sha256": "5c3dd523115fd5c7711ed590e43987545a6299a1f49e6e5310ecfe0e99a9ae1d",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "ojluni/src/main/java/javax/crypto/Cipher.java",
+     "sha256": "ade0446fd23282fcbcd81eded2b15aaf4ea61f6d533f8be2400355ebcab54290",
+     "matchesRepin": true,
+     "unitFile": false
+    }
+   ]
+  },
+  {
+   "repo": "https://android.googlesource.com/platform/libcore",
+   "commit": "4ebfb391ee0109d16abe6e2bc965724b940928c5",
+   "ref": "android-17.0.0_r1",
+   "files": [
+    {
+     "path": "ojluni/src/main/java/java/lang/Thread.java",
+     "sha256": "2be11a632b2c87fa0234a87f4dd69646cd86c4907bd7e099555eec0e1e6285d2",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "ojluni/src/main/java/java/net/DatagramSocket.java",
+     "sha256": "00a8c6489b51c476c3cf886c13588756691102fbd80ed3d559c193308ea583fa",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "ojluni/src/main/java/java/net/Socket.java",
+     "sha256": "267a69ae40a94c6d898cf27ebac106d285c969ba40da99c8f75caf78005843ee",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "ojluni/src/main/java/java/security/SecureRandom.java",
+     "sha256": "10d3d0a88354b245d000ca1172847e3fbff31e87fb0291f62e6fa6b2a2b95a7b",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "ojluni/src/main/java/java/security/Signature.java",
+     "sha256": "518438af5ecdb0879008476d581e5a0aef30e7c557a45561b33502513776194a",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "ojluni/src/main/java/java/util/concurrent/atomic/AtomicReference.java",
+     "sha256": "95e6d8ba7fd71bf81afbf01d86f06fb78342a8181e436e09380b650d21393174",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "ojluni/src/main/java/javax/crypto/Cipher.java",
+     "sha256": "ade0446fd23282fcbcd81eded2b15aaf4ea61f6d533f8be2400355ebcab54290",
+     "matchesRepin": true,
+     "unitFile": false
+    }
+   ]
+  },
+  {
+   "repo": "https://android.googlesource.com/platform/manifest",
+   "commit": "15128c9e27cfa599c48d294babd39286ee8f1426",
+   "ref": "android-16.0.0_r4",
+   "files": [
+    {
+     "path": "default.xml",
+     "sha256": "19db4af44aa74ea4ed07bf602f5805476bab1c821d59ba818031022280ae055f",
+     "matchesRepin": true,
+     "unitFile": false
+    }
+   ]
+  },
+  {
+   "repo": "https://android.googlesource.com/platform/packages/modules/AppSearch",
+   "commit": "85ee215beafd0236559a12b8764d6f78421db215",
+   "ref": "android-17.0.0_r1",
+   "files": [
+    {
+     "path": "service/java/com/android/server/appsearch/appsindexer/AppFunctionDocumentParserImpl.java",
+     "sha256": "7a24de84c9e5f64c26988ac3057514ad42756ad2b81b7932a898841575b660b0",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "service/java/com/android/server/appsearch/appsindexer/appsearchtypes/AppFunctionStaticMetadata.java",
+     "sha256": "c735edadec7b0008f4e9ea05a39a0050a40d44ae11f8287a2ca6fe69f8aef1ea",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "service/java/com/android/server/appsearch/appsindexer/AppFunctionSchemaParser.java",
+     "sha256": "a298b7d6d67761f8e360611e3cbf8cef9474d656af9d1a53e770f6116041dcd6",
+     "matchesRepin": true,
+     "unitFile": false
+    }
+   ]
+  },
+  {
+   "repo": "https://android.googlesource.com/platform/packages/modules/AppSearch",
+   "commit": "66fdb746655f01346649c34d380faf5dad593b98",
+   "ref": "android-16.0.0_r4",
+   "files": [
+    {
+     "path": "service/java/com/android/server/appsearch/appsindexer/appsearchtypes/AppFunctionStaticMetadata.java",
+     "sha256": "737148c7e1560b019132ab20737369cf913d7234d732fa3a0e945cb24b28b812",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "service/java/com/android/server/appsearch/appsindexer/AppFunctionDocumentParserImpl.java",
+     "sha256": "671d0b5770136a626d2ce10223fc5f147f185ac5803042380c92c2b986cf1ea5",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "service/java/com/android/server/appsearch/appsindexer/AppFunctionSchemaParser.java",
+     "sha256": "2e98faa8e636df496fa558f9e700f814e1b05570ceb865b83060ae8fb2fb7ffb",
+     "matchesRepin": true,
+     "unitFile": false
+    }
+   ]
+  },
+  {
+   "repo": "https://android.googlesource.com/platform/packages/modules/Connectivity",
+   "commit": "347fbd34b368d19f0d87e908ea101eed3601a731",
+   "ref": "android-17.0.0_r1",
+   "files": [
+    {
+     "path": "service/src/com/android/server/BpfNetMaps.java",
+     "sha256": "c78a90ae6352cdee00fc65a7dbd899e9f041456e8388dd5e72cab6064be47dfd",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "service/src/com/android/server/ConnectivityService.java",
+     "sha256": "9380da1fab319a4a6767c5b310dfff8134bd0d47b9fea130aa737302009f3c3a",
+     "matchesRepin": true,
+     "unitFile": false
+    }
+   ]
+  },
+  {
+   "repo": "https://android.googlesource.com/platform/external/iptables",
+   "commit": "0b8fa4afc06d4fe55396ca55f0009f43115cc25b",
+   "ref": "android-16.0.0_r4",
+   "files": [
+    {
+     "path": "extensions/libxt_owner.c",
+     "sha256": "d93c95a992058b59bb56a3606cc83216d212fc1b604a7af5d33b6e6762a7d3ad",
+     "matchesRepin": true,
+     "unitFile": false
+    }
+   ]
+  },
+  {
+   "repo": "https://android.googlesource.com/platform/packages/modules/Connectivity",
+   "commit": "f930245ec39a510f37a9a7dfaded96d287491a61",
+   "ref": "android-16.0.0_r4",
+   "files": [
+    {
+     "path": "service/src/com/android/server/BpfNetMaps.java",
+     "sha256": "c6c88800cf78a3288e81949a73ae439b434e2626c2fcbdcbca5e4426cde5e5f9",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "service/src/com/android/server/ConnectivityService.java",
+     "sha256": "bdd34f251c439f80410d44d2722aaaf1d671c7b9e29d3c61b9bd2f3a0b1aed7d",
+     "matchesRepin": true,
+     "unitFile": false
+    }
+   ]
+  },
+  {
+   "repo": "https://android.googlesource.com/platform/external/iptables",
+   "commit": "df1a07fd3d0c157a71a4c157cc728062a01032b2",
+   "ref": "android-17.0.0_r1",
+   "files": [
+    {
+     "path": "extensions/libxt_owner.c",
+     "sha256": "d93c95a992058b59bb56a3606cc83216d212fc1b604a7af5d33b6e6762a7d3ad",
+     "matchesRepin": true,
+     "unitFile": false
+    }
+   ]
+  },
+  {
+   "repo": "https://android.googlesource.com/platform/manifest",
+   "commit": "5bc9a7ce1cd78dd53613bbfd0ebf506e1e4adb0f",
+   "ref": "android-17.0.0_r1",
+   "files": [
+    {
+     "path": "default.xml",
+     "sha256": "76ef74339da1e0c973d1ec7cb92045e823223a7724d9aa453b4cab4e246122c4",
+     "matchesRepin": true,
+     "unitFile": false
+    }
+   ]
+  },
+  {
+   "repo": "https://android.googlesource.com/platform/packages/providers/MediaProvider",
+   "commit": "217515852d78543d1d7da39bd69d4e03957ee118",
+   "ref": "android-16.0.0_r4",
+   "files": [
+    {
+     "path": "src/com/android/providers/media/MediaGrants.java",
+     "sha256": "ac6bc75132014bd01dd5b2aad133a312870d06ff2ca684e1d0b34a82e0cf45d4",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "src/com/android/providers/media/MediaProvider.java",
+     "sha256": "61330440c7d4a1c3e2b64833bcfc218f0ebf3c7ca614496d02d2d82fa0c2c5ed",
+     "matchesRepin": true,
+     "unitFile": true
+    }
+   ]
+  },
+  {
+   "repo": "https://github.com/LineageOS/android_packages_providers_MediaProvider",
+   "commit": "61d7a059854cf2f96b67227917ae54cb1332fce9",
+   "ref": "LineageOS/android_packages_providers_MediaProvider lineage-24.0 head (git ls-remote 2026-12-06 returns the same commit)",
+   "files": [
+    {
+     "path": "src/com/android/providers/media/MediaProvider.java",
+     "sha256": "fca001ab5d3fb2374003929d54dd8beb88d2aa891910a38a7d61b71abeb92cbb",
+     "matchesRepin": true,
+     "unitFile": true
+    }
+   ]
+  },
+  {
+   "repo": "https://github.com/LineageOS/android_packages_modules_Connectivity",
+   "commit": "7c04d866538e6f689823b769fb5c1e614ca0e295",
+   "ref": "LineageOS/android_packages_modules_Connectivity lineage-24.0 head (git ls-remote 2026-12-06 returns the same commit)",
+   "files": [
+    {
+     "path": "service/src/com/android/server/ConnectivityService.java",
+     "sha256": "b4edccbfaa22a9f97dce4310f2efa38a753ce9bda86c400069fc73e743bb485c",
+     "matchesRepin": true,
+     "unitFile": false
+    }
+   ]
+  },
+  {
+   "repo": "https://android.googlesource.com/platform/system/netd",
+   "commit": "8d4a0b7420e67cec340dc37a88815d99a16abfa7",
+   "ref": "android-16.0.0_r4",
+   "files": [
+    {
+     "path": "server/FirewallController.cpp",
+     "sha256": "474841d25d4f3cdba1042690fcac54f6bf77ca4e5c56ce68d6c8cbe917376b04",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "server/NetdNativeService.cpp",
+     "sha256": "b2d41dec1a79e02012fe74665de28dfd89c0799bba0598f43d7442619602f8b4",
+     "matchesRepin": true,
+     "unitFile": true
+    }
+   ]
+  },
+  {
+   "repo": "https://android.googlesource.com/platform/system/netd",
+   "commit": "43c893c7f33de178d6edaf5be49aed0794b3a917",
+   "ref": "android-17.0.0_r1",
+   "files": [
+    {
+     "path": "server/FirewallController.cpp",
+     "sha256": "474841d25d4f3cdba1042690fcac54f6bf77ca4e5c56ce68d6c8cbe917376b04",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "server/NetdNativeService.cpp",
+     "sha256": "326e15eb45e10c874f23217dbd86fac7b21ac6683332d74fe0bf1c99009860de",
+     "matchesRepin": true,
+     "unitFile": true
+    }
+   ]
+  },
+  {
+   "repo": "https://android.googlesource.com/platform/system/security",
+   "commit": "cbb2ef1617a94d6cdf2dc2ccb7a545575dbb20cb",
+   "ref": "android-17.0.0_r1",
+   "files": [
+    {
+     "path": "keystore2/src/service.rs",
+     "sha256": "6e7109516b0ba7502caf174ab32bc7e96091bad45068c12f9a2630015bb0f944",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "keystore2/src/security_level.rs",
+     "sha256": "e280721d06488d957a6d9b300ad0130497057f959222829c77c161be5b2095fd",
+     "matchesRepin": true,
+     "unitFile": true
+    }
+   ]
+  },
+  {
+   "repo": "https://android.googlesource.com/platform/system/security",
+   "commit": "882e4a2102348cf7c320737d4e21b39c25d3a422",
+   "ref": "android-16.0.0_r4",
+   "files": [
+    {
+     "path": "keystore2/src/security_level.rs",
+     "sha256": "8c1c9c587254c88da920684f4e7aa5bff490aae7bc130a3dd936d5aa0689e4cd",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "keystore2/src/service.rs",
+     "sha256": "6e7109516b0ba7502caf174ab32bc7e96091bad45068c12f9a2630015bb0f944",
+     "matchesRepin": true,
+     "unitFile": false
+    }
+   ]
+  },
+  {
+   "repo": "https://android.googlesource.com/platform/packages/providers/MediaProvider",
+   "commit": "773ea53100eeb1e97c223826ca59054a58cd74ff",
+   "ref": "android-17.0.0_r1",
+   "files": [
+    {
+     "path": "src/com/android/providers/media/MediaGrants.java",
+     "sha256": "ac6bc75132014bd01dd5b2aad133a312870d06ff2ca684e1d0b34a82e0cf45d4",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "src/com/android/providers/media/MediaProvider.java",
+     "sha256": "3456c8523bc1363cc2165a3ab40e9f04416f36a00ff75d528d144ebf36530f15",
+     "matchesRepin": true,
+     "unitFile": true
+    }
+   ]
+  },
+  {
+   "repo": "https://android.googlesource.com/platform/system/sepolicy",
+   "commit": "43e4494a5a78317819dcc2766a11927c12ef3dfd",
+   "ref": "android-16.0.0_r4",
+   "files": [
+    {
+     "path": "private/app.te",
+     "sha256": "d600f5614e92dc2994f70651c6ecf03a50b3593ab020f31e25eb87e3518d5bfc",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "private/untrusted_app_all.te",
+     "sha256": "565f19cf87297ec0b2bd500653ae86b3927ecbbe69a11445334a8587c3f2d000",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "private/seapp_contexts",
+     "sha256": "e0c8f6d9f32040bfd4bb358c16cda902ed9f1ebe9b27721b6d7278b56c687821",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "private/domain.te",
+     "sha256": "698041ba5162c4c92e62069cc6c471a10e64cff727f5f45e3ac8cc13792a53b6",
+     "matchesRepin": true,
+     "unitFile": false
+    }
+   ]
+  },
+  {
+   "repo": "https://android.googlesource.com/platform/system/sepolicy",
+   "commit": "e066568e98d86db31a9346d30977f3632fa7073c",
+   "ref": "android-17.0.0_r1",
+   "files": [
+    {
+     "path": "private/app.te",
+     "sha256": "6a18ae176e35cf19ab022cc75887a5c77aae55f00e8a1ebddd7ebd75aea64525",
+     "matchesRepin": true,
+     "unitFile": true
+    },
+    {
+     "path": "private/untrusted_app_all.te",
+     "sha256": "c0a3f00205519925e1c05119dfef03016650c1e0acc71046952d63001ae5dbb5",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "private/domain.te",
+     "sha256": "793eb29f8621bc3318cdb9c40cce39f954999d2152b2bd45b812955ce5b1de16",
+     "matchesRepin": true,
+     "unitFile": false
+    },
+    {
+     "path": "private/seapp_contexts",
+     "sha256": "3aa66e127e6941eb2dfda03dc1cff9519fa0ec0f4237e87e033ce357b535379d",
+     "matchesRepin": true,
+     "unitFile": true
+    }
+   ]
+  },
+  {
+   "repo": "https://github.com/LineageOS/android_system_sepolicy",
+   "commit": "d61fd80832f558d52de026097d30d695634e8b0f",
+   "ref": "LineageOS/android_system_sepolicy lineage-24.0 head (git ls-remote 2026-12-06 returns the same commit)",
+   "files": [
+    {
+     "path": "private/domain.te",
+     "sha256": "192bf132866d2db46c8686d982f9cb8e358b27fa633cd1186c23363268499c3f",
+     "matchesRepin": true,
+     "unitFile": false
+    }
+   ]
+  }
+ ]
+}
