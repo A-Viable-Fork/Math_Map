@@ -65,6 +65,7 @@
 | `generation/2026-12-08-abc-routes` | The ABC-ROUTES-001 round (chatgpt runner): 62 D10 entries on routes to the abc conjecture, its receipts, record and grading, landed verbatim; merged into ABC-MERGE-001. |
 | `generation/2026-12-09-abc-claude-001` | The ABC-CLAUDE-001 round (claude runner): 66 D10 entries on routes to the abc conjecture, its report, record, grading and Crossref readings, landed verbatim; merged into ABC-MERGE-001. |
 | `generation/2026-12-09-abc-merge` | The ABC-MERGE-001 round: the two abc rounds matched by concept and merged into one D10 of 88 entries, with the match table, the id map, the decisions, the record and the grading. |
+| `generation/2026-12-09-abc-merge/candidate-chatgpt` | ChatGPT's version of the graded abc merge (PR #31, closed unmerged), landed verbatim from branch chatgpt/abc-region at 67e3c42 beside the merged version for comparison. Its entries are not in the map. |
 | `lean` | A Lean 4 project on the pinned Mathlib that states and proves claims Mathlib does not cover. |
 | `lean/MathMap` | The Lean sources, one file per topic, each naming the entries it bears on. |
 | `mapfill` | The fill layer the parser applies over the landed map: clone resolution, fills, additions, conditions, corrections, invariants and formal links. |
@@ -1459,6 +1460,11 @@
 | `generation/2026-12-09-abc-claude-001/crossref.json` | The Crossref readings ABC-CLAUDE-001 made for its catalogue rows, landed verbatim. |
 | `generation/2026-12-09-abc-claude-001/grading.md` | The grading of one generation round: each candidate checked against sources and code, with evidence marks and verdicts. |
 | `generation/2026-12-09-abc-claude-001/record.md` | A generation record (kit template): the commission, seeds, candidates and handoff; expression, not evidence. |
+| `generation/2026-12-09-abc-merge/candidate-chatgpt/entries.json` | One file of ChatGPT's abc merge round, landed verbatim; superseded by the merged round one level up. |
+| `generation/2026-12-09-abc-merge/candidate-chatgpt/grading.md` | One file of ChatGPT's abc merge round, landed verbatim; superseded by the merged round one level up. |
+| `generation/2026-12-09-abc-merge/candidate-chatgpt/id-map.json` | One file of ChatGPT's abc merge round, landed verbatim; superseded by the merged round one level up. |
+| `generation/2026-12-09-abc-merge/candidate-chatgpt/matches.md` | One file of ChatGPT's abc merge round, landed verbatim; superseded by the merged round one level up. |
+| `generation/2026-12-09-abc-merge/candidate-chatgpt/record.md` | One file of ChatGPT's abc merge round, landed verbatim; superseded by the merged round one level up. |
 | `generation/2026-12-09-abc-merge/grading.md` | The grading of one generation round: each candidate checked against sources and code, with evidence marks and verdicts. |
 | `generation/2026-12-09-abc-merge/idmap.json` | Each round old D10 id mapped to its merged D10-X id (written by merge.mjs). |
 | `generation/2026-12-09-abc-merge/matches.md` | The match table: pairs, claude only, chatgpt only, conflicts and dropped links, one line each on why (written by merge.mjs). |
