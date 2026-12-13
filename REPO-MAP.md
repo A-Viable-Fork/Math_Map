@@ -46,9 +46,26 @@
 | `generation/2026-10-12-select-002` | The SELECT-002 round: the mixing form F5 tested with decoys on every menu, and iterated menus following the lowest-order path under conflicts in order, pre-registered. |
 | `generation/2026-10-23-poly-001` | The POLY-001 round: entries for the operations inside the polynomial ring (degree, coefficients, evaluation, derivative, roots and the rest), the questions fixed by Research_OS's Mathlib decomposition, graded against Mathlib at the pin and pre-registered. |
 | `generation/2026-10-23-un-001` | The UN-001 round: the logged effect tested in two shapes (D9-X40 landed), a host restyling a guest, a principal's lifecycle, and the per-UID firewall binding, from the Unattested inbound notes. |
+| `generation/2026-12-05-mm-dr-005` | The MM-DR-005 round: a public map of Android bases (seams, base functions, a per-device table derived from LineageOS source, the D9 re-pin to android-17.0.0_r1), sent to two generators. |
+| `generation/2026-12-05-mm-dr-005/attachments` | What MM-DR-005 sent with its prompt: the base-function seed, the D9 operations, the Android binding pin, and the trees' heads. |
+| `generation/2026-12-05-mm-dr-005/candidate-chatgpt` | ChatGPT's MM-DR-005 package, landed verbatim from branch chatgpt/mm-dr-005-generator at 8211251. |
+| `generation/2026-12-05-mm-dr-005/candidate-claude-code` | The Claude Code session's MM-DR-005 package, landed verbatim from branch claude/mm-dr-005-claude-generator at 20cdd64. |
+| `generation/2026-12-05-mm-dr-006` | The MM-DR-006 round: directions for an open map of phones, generated widely before any is chosen, to be evaluated in MM-DR-007. |
+| `generation/2026-12-05-mm-dr-006/candidate-chatgpt` | ChatGPT's MM-DR-006 package, landed verbatim from branch chatgpt/mm-dr-006-generator at bcb17fd. |
+| `generation/2026-12-05-mm-dr-006/candidate-claude-code` | The Claude Code session's MM-DR-006 package, landed verbatim from branch claude/kind-cray-4lfj5m at cf95f57. |
+| `generation/2026-12-05-mm-dr-007` | The MM-DR-007 round: MM-DR-006's directions scored without weights, the rankings each weighting gives, and the pilots that would decide. |
+| `generation/2026-12-05-mm-dr-007/candidate-chatgpt` | ChatGPT's MM-DR-007 package, landed verbatim from branch chatgpt/mm-dr-007-generator at 6e78ad5. |
+| `generation/2026-12-05-mm-dr-007/candidate-claude-code` | The Claude Code session's MM-DR-007 package, landed verbatim from branch claude/sweet-hamilton-szp9sp at 567046a. |
+| `generation/2026-12-05-mm-dr-008` | The MM-DR-008 round: the pilot for M-14, a register of one-way costs for eleven devices compared cell by cell with Android ROM Compat. |
+| `generation/2026-12-05-mm-dr-008/candidate-chatgpt` | ChatGPT's MM-DR-008 package, landed verbatim from branch chatgpt/mm-dr-008-generator at e905336. |
+| `generation/2026-12-05-mm-dr-008/candidate-claude-code` | The Claude Code session's MM-DR-008 package, landed verbatim from branch claude/gallant-allen-zwq5ps at 4865f5d. |
+| `generation/2026-12-06-mm-dr-009` | The MM-DR-009 round: the pilot for M-13, drift in each Android binding's enforcement read at the method across the re-pin, against whole-file hashes. |
+| `generation/2026-12-06-mm-dr-009/candidate-chatgpt` | ChatGPT's MM-DR-009 package, landed verbatim from branch chatgpt/mm-dr-009-generator at 586c9c3. |
+| `generation/2026-12-06-mm-dr-009/candidate-claude-code` | The Claude Code session's MM-DR-009 package, landed verbatim from branch claude/loving-planck-2rejyd at 301eb5c. |
 | `generation/2026-12-08-abc-routes` | The ABC-ROUTES-001 round (chatgpt runner): 62 D10 entries on routes to the abc conjecture, its receipts, record and grading, landed verbatim; merged into ABC-MERGE-001. |
 | `generation/2026-12-09-abc-claude-001` | The ABC-CLAUDE-001 round (claude runner): 66 D10 entries on routes to the abc conjecture, its report, record, grading and Crossref readings, landed verbatim; merged into ABC-MERGE-001. |
 | `generation/2026-12-09-abc-merge` | The ABC-MERGE-001 round: the two abc rounds matched by concept and merged into one D10 of 88 entries, with the match table, the id map, the decisions, the record and the grading. |
+| `generation/2026-12-09-abc-merge/candidate-chatgpt` | ChatGPT's version of the graded abc merge (PR #31, closed unmerged), landed verbatim from branch chatgpt/abc-region at 67e3c42 beside the merged version for comparison. Its entries are not in the map. |
 | `lean` | A Lean 4 project on the pinned Mathlib that states and proves claims Mathlib does not cover. |
 | `lean/MathMap` | The Lean sources, one file per topic, each naming the entries it bears on. |
 | `mapfill` | The fill layer the parser applies over the landed map: clone resolution, fills, additions, conditions, corrections, invariants and formal links. |
@@ -111,6 +128,10 @@
 | `docs/schema-survey/pilots/run_pilots.py` | disposable experiments for the schema survey, with bounded claims and explicit negative controls. |
 | `docs/schema-survey/verify_survey.py` | checks the survey's frozen generation, complete rankings, receipts, bounded results and edit scope. |
 | `generation/2026-10-23-un-001/test-both.mjs` | the UN-001 round's test of both shapes for a logged effect, on the flows that found the gap. |
+| `generation/2026-12-05-mm-dr-005/candidate-chatgpt/derive.mjs` | derive scoped Android base declarations from immutable Git trees. |
+| `generation/2026-12-05-mm-dr-005/candidate-claude-code/derive.mjs` | derives the per-device base table (MM-DR-005, Q4) from a LineageOS device tree checked out at a commit, the trees its lineage.dependencies names (recursively), the vendor repository its makefiles inherit, and optional base checkouts (LineageOS forks of AOSP projects). |
+| `generation/2026-12-06-mm-dr-009/candidate-chatgpt/drift.mjs` | Extract and compare pinned Android enforcement units. |
+| `generation/2026-12-06-mm-dr-009/candidate-claude-code/drift.mjs` | the MM-DR-009 release drift sentinel. |
 | `generation/2026-12-09-abc-claude-001/entries.js` | D10, routes to the abc conjecture. |
 | `generation/2026-12-09-abc-merge/decisions.js` | the merge's authored decisions for D10 (round ABC-MERGE-001): which entries of ABC-CLAUDE-001 and ABC-ROUTES-001 state the same concept, why, the order of the merged region, the conflicts this merge found between paired readings, and the graded whole-or-part reading of each ABC-ROUTES-001 receipt. |
 | `generation/2026-12-09-abc-merge/merge.mjs` | the D10 merge (round ABC-MERGE-001). |
@@ -206,6 +227,7 @@
 | `docs/inbound/2026-11-14-finite-game-hodge.md` | Proposed finite cochain and finite-game decomposition entries, existing-entry reuse and Mathlib ingredients at the pin; mathematical intake only. |
 | `docs/inbound/2026-11-29-signed-graphs-and-partitions-from-thermodynamic-trap.md` | A dated proposal from another repository or session; a lead, not a change. |
 | `docs/inbound/2026-11-30-sign-units-and-box-hull-from-thermodynamic-trap.md` | A dated proposal from another repository or session; a lead, not a change. |
+| `docs/inbound/2026-12-05-phone-capability-map-design.md` | A dated proposal from another repository or session; a lead, not a change. |
 | `docs/inbound/2026-12-12-openai-december-claims.md` | A dated proposal from another repository or session; a lead, not a change. |
 | `docs/rounds/2026-12-08_abc_routes_chatgpt.md` | The chatgpt runner report for ABC-ROUTES-001, landed verbatim. |
 | `docs/schema-survey-second/01-reading.md` | Phase 1: per consumer, what it reads from the map, what it keeps outside it and what it asked for, with the atlas passages of The_Smell_of_Knowledge quoted; every claim marked read, measured or inferred. |
@@ -355,6 +377,7 @@
 | `excerpts/abc-routes-vojtablow.txt` | Verbatim windows from a primary abc-route paper PDF (pdftotext, whitespace normalized), with the PDF hash as fetched; made in round ABC-ROUTES-001. |
 | `excerpts/arxiv-1003.5944.txt` | Verbatim windows from an arXiv paper. |
 | `excerpts/arxiv-1112.3246.txt` | Verbatim windows from an arXiv paper. |
+| `excerpts/arxiv-1305.7492-abstract.txt` | Verbatim windows from an arXiv paper. |
 | `excerpts/arxiv-1409.5531.txt` | Verbatim windows from an arXiv paper. |
 | `excerpts/arxiv-1411.4028.txt` | Verbatim windows from an arXiv paper. |
 | `excerpts/arxiv-1603.04641.txt` | Verbatim windows from an arXiv paper. |
@@ -421,6 +444,7 @@
 | `excerpts/mathlib-Mathlib.AlgebraicGeometry.Scheme.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
 | `excerpts/mathlib-Mathlib.AlgebraicTopology.SimplicialSet.Nerve.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
 | `excerpts/mathlib-Mathlib.AlgebraicTopology.SimplicialSet.NerveAdjunction.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
+| `excerpts/mathlib-Mathlib.Analysis.Analytic.Uniqueness.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
 | `excerpts/mathlib-Mathlib.Analysis.CStarAlgebra.CompletelyPositiveMap.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
 | `excerpts/mathlib-Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Basic.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
 | `excerpts/mathlib-Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unital.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
@@ -445,6 +469,7 @@
 | `excerpts/mathlib-Mathlib.CategoryTheory.Adjunction.Basic.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
 | `excerpts/mathlib-Mathlib.CategoryTheory.Adjunction.Limits.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
 | `excerpts/mathlib-Mathlib.CategoryTheory.Adjunction.Reflective.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
+| `excerpts/mathlib-Mathlib.CategoryTheory.Endomorphism.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
 | `excerpts/mathlib-Mathlib.CategoryTheory.EssentialImage.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
 | `excerpts/mathlib-Mathlib.CategoryTheory.Functor.Basic.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
 | `excerpts/mathlib-Mathlib.CategoryTheory.Functor.KanExtension.Basic.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
@@ -493,6 +518,7 @@
 | `excerpts/mathlib-Mathlib.GroupTheory.Index.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
 | `excerpts/mathlib-Mathlib.GroupTheory.MonoidLocalization.GrothendieckGroup.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
 | `excerpts/mathlib-Mathlib.GroupTheory.OreLocalization.Basic.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
+| `excerpts/mathlib-Mathlib.GroupTheory.PushoutI.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
 | `excerpts/mathlib-Mathlib.GroupTheory.SemidirectProduct.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
 | `excerpts/mathlib-Mathlib.GroupTheory.Subgroup.Centralizer.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
 | `excerpts/mathlib-Mathlib.LinearAlgebra.AffineSpace.AffineMap.txt` | Mathlib declaration statements at the pinned commit, quoted verbatim, with each file's hash; the mathlib-context-* files hold the variable and instance lines the hypothesis rows quote, made with scripts/excerpt.mjs. |
@@ -805,27 +831,38 @@
 | `excerpts/wikipedia-absorption-law.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-abstract-rewriting-system.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-accelerating-expansion-1998.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
+| `excerpts/wikipedia-adams-operation.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
+| `excerpts/wikipedia-adams-resolution.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-adams-spectral-sequence.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-additive-noise-dp.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
+| `excerpts/wikipedia-adjunction-space.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-ados-theorem.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-affine-transformation.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
+| `excerpts/wikipedia-alexandroff-extension.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-algebraic-closure.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-algebraic-k-theory.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-algebraic-poset.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-algebraic-space.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
+| `excerpts/wikipedia-alpha-shape.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
+| `excerpts/wikipedia-ambient-isotopy.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-amplitude-amplification.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
+| `excerpts/wikipedia-analytic-continuation.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-anamorphism.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-annihilator-ring-theory.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-anscombe.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-antichain.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-apomorphism.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
+| `excerpts/wikipedia-approximate-fibration.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-approximation-preserving-reduction.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-arakelov-theory.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-arity.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-atiyah-hirzebruch-spectral-sequence.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-automatic-differentiation.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
+| `excerpts/wikipedia-automorphism.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
+| `excerpts/wikipedia-backlund-transform.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-bakers-theorem.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-bar-construction.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
+| `excerpts/wikipedia-barycentric-subdivision.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-belyis-theorem.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-bergmans-diamond-lemma.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-bessel-process.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
@@ -905,6 +942,7 @@
 | `excerpts/wikipedia-delaunay-triangulation.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-derived-category.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-derived-functor.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
+| `excerpts/wikipedia-determinant.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-dialectica-interpretation.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-differential-algebra.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-dilworths-theorem.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
@@ -957,6 +995,7 @@
 | `excerpts/wikipedia-fractional-programming.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-fraisse-limit.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-free-object.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
+| `excerpts/wikipedia-free-product.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-freudenthal-magic-square.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-frey-curve.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-frobenius-normal-form.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
@@ -968,6 +1007,7 @@
 | `excerpts/wikipedia-galois-connection-r.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-galois-connection.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-geometric-lattice.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
+| `excerpts/wikipedia-georgi-glashow-model.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-gibbard-satterthwaite.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-gns.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-graded-poset.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
@@ -983,6 +1023,7 @@
 | `excerpts/wikipedia-group-ring.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-ham-sandwich-theorem.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-hamiltonian-mechanics-1833.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
+| `excerpts/wikipedia-handle-decomposition.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-hasse-diagram.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-height-function.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-heisenberg-picture.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
@@ -1135,6 +1176,7 @@
 | `excerpts/wikipedia-partial-trace.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-pedal-curve.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-penrose-transform.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
+| `excerpts/wikipedia-peres-horodecki-criterion.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-persistent-data-structure.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-pinhole-camera-model.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-plancherel-spherical.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
@@ -1182,6 +1224,7 @@
 | `excerpts/wikipedia-resolution-of-singularities.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-restricted-representation.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-resultant.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
+| `excerpts/wikipedia-retraction-topology.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-rewriting.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-robust-pca.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-root-system-decomposition.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
@@ -1222,6 +1265,7 @@
 | `excerpts/wikipedia-subdirect-product.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-subdirectly-irreducible-algebra.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-subfactor.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
+| `excerpts/wikipedia-surgery-theory.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-suspension.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-sylow-theorems.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
 | `excerpts/wikipedia-sylvesters-law-history.txt` | Verbatim windows from a Wikipedia page at a pinned revision (CC BY-SA). |
@@ -1331,6 +1375,83 @@
 | `generation/2026-10-23-poly-001/record.md` | A generation record (kit template): the commission, seeds, candidates and handoff; expression, not evidence. |
 | `generation/2026-10-23-un-001/grading.md` | The grading of one generation round: each candidate checked against sources and code, with evidence marks and verdicts. |
 | `generation/2026-10-23-un-001/record.md` | A generation record (kit template): the commission, seeds, candidates and handoff; expression, not evidence. |
+| `generation/2026-12-05-mm-dr-005/attachments/android-binding-pin.json` | The pin, the 82 hashed source rows and the 27 bound entries of mapfill/android.js, exported for MM-DR-005's re-pin question. |
+| `generation/2026-12-05-mm-dr-005/attachments/base-functions-seed.json` | A seed vocabulary of 35 base functions, generic and generated, for MM-DR-005 to test, split, merge or extend. |
+| `generation/2026-12-05-mm-dr-005/attachments/d9-operations.json` | The 44 D9 operations of mapfill/generated.js (id, name, kind, tags, description, input, output), exported for MM-DR-005. |
+| `generation/2026-12-05-mm-dr-005/attachments/pins.json` | The AOSP tag and the lineage-24.0 heads of the trees MM-DR-005 reads, by git ls-remote on 2026-12-05. |
+| `generation/2026-12-05-mm-dr-005/candidate-chatgpt/failed-lookups.json` | One file of an MM-DR-005 generator's package (report, seams, functions, schema, derivation and rules, device tables, re-pin, receipts, failed lookups), landed verbatim from its delivery branch and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-005/candidate-chatgpt/functions.json` | One file of an MM-DR-005 generator's package (report, seams, functions, schema, derivation and rules, device tables, re-pin, receipts, failed lookups), landed verbatim from its delivery branch and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-005/candidate-chatgpt/receipts.json` | One file of an MM-DR-005 generator's package (report, seams, functions, schema, derivation and rules, device tables, re-pin, receipts, failed lookups), landed verbatim from its delivery branch and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-005/candidate-chatgpt/repin.json` | One file of an MM-DR-005 generator's package (report, seams, functions, schema, derivation and rules, device tables, re-pin, receipts, failed lookups), landed verbatim from its delivery branch and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-005/candidate-chatgpt/report.md` | One file of an MM-DR-005 generator's package (report, seams, functions, schema, derivation and rules, device tables, re-pin, receipts, failed lookups), landed verbatim from its delivery branch and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-005/candidate-chatgpt/rules.json` | One file of an MM-DR-005 generator's package (report, seams, functions, schema, derivation and rules, device tables, re-pin, receipts, failed lookups), landed verbatim from its delivery branch and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-005/candidate-chatgpt/schema.json` | One file of an MM-DR-005 generator's package (report, seams, functions, schema, derivation and rules, device tables, re-pin, receipts, failed lookups), landed verbatim from its delivery branch and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-005/candidate-chatgpt/seams.json` | One file of an MM-DR-005 generator's package (report, seams, functions, schema, derivation and rules, device tables, re-pin, receipts, failed lookups), landed verbatim from its delivery branch and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-005/candidate-chatgpt/table-FP6.json` | One file of an MM-DR-005 generator's package (report, seams, functions, schema, derivation and rules, device tables, re-pin, receipts, failed lookups), landed verbatim from its delivery branch and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-005/candidate-chatgpt/table-dodge.json` | One file of an MM-DR-005 generator's package (report, seams, functions, schema, derivation and rules, device tables, re-pin, receipts, failed lookups), landed verbatim from its delivery branch and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-005/candidate-claude-code/failed-lookups.json` | One file of an MM-DR-005 generator's package (report, seams, functions, schema, derivation and rules, device tables, re-pin, receipts, failed lookups), landed verbatim from its delivery branch and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-005/candidate-claude-code/functions.json` | One file of an MM-DR-005 generator's package (report, seams, functions, schema, derivation and rules, device tables, re-pin, receipts, failed lookups), landed verbatim from its delivery branch and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-005/candidate-claude-code/receipts.json` | One file of an MM-DR-005 generator's package (report, seams, functions, schema, derivation and rules, device tables, re-pin, receipts, failed lookups), landed verbatim from its delivery branch and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-005/candidate-claude-code/repin.json` | One file of an MM-DR-005 generator's package (report, seams, functions, schema, derivation and rules, device tables, re-pin, receipts, failed lookups), landed verbatim from its delivery branch and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-005/candidate-claude-code/report.md` | One file of an MM-DR-005 generator's package (report, seams, functions, schema, derivation and rules, device tables, re-pin, receipts, failed lookups), landed verbatim from its delivery branch and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-005/candidate-claude-code/rules.json` | One file of an MM-DR-005 generator's package (report, seams, functions, schema, derivation and rules, device tables, re-pin, receipts, failed lookups), landed verbatim from its delivery branch and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-005/candidate-claude-code/schema.json` | One file of an MM-DR-005 generator's package (report, seams, functions, schema, derivation and rules, device tables, re-pin, receipts, failed lookups), landed verbatim from its delivery branch and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-005/candidate-claude-code/seams.json` | One file of an MM-DR-005 generator's package (report, seams, functions, schema, derivation and rules, device tables, re-pin, receipts, failed lookups), landed verbatim from its delivery branch and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-005/candidate-claude-code/table-FP6.json` | One file of an MM-DR-005 generator's package (report, seams, functions, schema, derivation and rules, device tables, re-pin, receipts, failed lookups), landed verbatim from its delivery branch and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-005/candidate-claude-code/table-dodge.json` | One file of an MM-DR-005 generator's package (report, seams, functions, schema, derivation and rules, device tables, re-pin, receipts, failed lookups), landed verbatim from its delivery branch and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-005/grading.md` | The intake's grading of MM-DR-005: what each candidate's hashes, commits and derivation reproduce, and what reading the trees finds. |
+| `generation/2026-12-05-mm-dr-005/record.md` | A generation record (kit template): the commission, seeds, candidates and handoff; expression, not evidence. |
+| `generation/2026-12-05-mm-dr-006/candidate-chatgpt/directions.json` | One file of an MM-DR-006 generator's package (report, directions, relations, prior art, failed lookups), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-006/candidate-chatgpt/failed-lookups.json` | One file of an MM-DR-006 generator's package (report, directions, relations, prior art, failed lookups), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-006/candidate-chatgpt/prior-art.json` | One file of an MM-DR-006 generator's package (report, directions, relations, prior art, failed lookups), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-006/candidate-chatgpt/relations.json` | One file of an MM-DR-006 generator's package (report, directions, relations, prior art, failed lookups), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-006/candidate-chatgpt/report.md` | One file of an MM-DR-006 generator's package (report, directions, relations, prior art, failed lookups), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-006/candidate-claude-code/directions.json` | One file of an MM-DR-006 generator's package (report, directions, relations, prior art, failed lookups), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-006/candidate-claude-code/failed-lookups.json` | One file of an MM-DR-006 generator's package (report, directions, relations, prior art, failed lookups), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-006/candidate-claude-code/prior-art.json` | One file of an MM-DR-006 generator's package (report, directions, relations, prior art, failed lookups), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-006/candidate-claude-code/relations.json` | One file of an MM-DR-006 generator's package (report, directions, relations, prior art, failed lookups), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-006/candidate-claude-code/report.md` | One file of an MM-DR-006 generator's package (report, directions, relations, prior art, failed lookups), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-006/directions-merged.json` | MM-DR-006's 38 candidate directions merged into 23 live and 2 dead, each naming the candidates that proposed it; MM-DR-007's attachment. |
+| `generation/2026-12-05-mm-dr-006/grading.md` | The intake of MM-DR-006: the merge, what the intake re-read, and the generators' portfolios recorded. |
+| `generation/2026-12-05-mm-dr-006/prior-art-checked.json` | Prior art the MM-DR-006 intake re-read itself, with hashes of the bytes as served. |
+| `generation/2026-12-05-mm-dr-006/record.md` | A generation record (kit template): the commission, seeds, candidates and handoff; expression, not evidence. |
+| `generation/2026-12-05-mm-dr-007/candidate-chatgpt/pilots.json` | One file of an MM-DR-007 generator's package (report, scores, weightings, portfolios, pilots), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-007/candidate-chatgpt/portfolios.json` | One file of an MM-DR-007 generator's package (report, scores, weightings, portfolios, pilots), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-007/candidate-chatgpt/report.md` | One file of an MM-DR-007 generator's package (report, scores, weightings, portfolios, pilots), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-007/candidate-chatgpt/scores.json` | One file of an MM-DR-007 generator's package (report, scores, weightings, portfolios, pilots), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-007/candidate-chatgpt/weightings.json` | One file of an MM-DR-007 generator's package (report, scores, weightings, portfolios, pilots), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-007/candidate-claude-code/pilots.json` | One file of an MM-DR-007 generator's package (report, scores, weightings, portfolios, pilots), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-007/candidate-claude-code/portfolios.json` | One file of an MM-DR-007 generator's package (report, scores, weightings, portfolios, pilots), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-007/candidate-claude-code/report.md` | One file of an MM-DR-007 generator's package (report, scores, weightings, portfolios, pilots), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-007/candidate-claude-code/scores.json` | One file of an MM-DR-007 generator's package (report, scores, weightings, portfolios, pilots), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-007/candidate-claude-code/weightings.json` | One file of an MM-DR-007 generator's package (report, scores, weightings, portfolios, pilots), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-007/grading.md` | The intake of MM-DR-007: where the two evaluations agree, the disagreements settled, a correction to MM-DR-006, and the pilots recommended. |
+| `generation/2026-12-05-mm-dr-007/record.md` | A generation record (kit template): the commission, seeds, candidates and handoff; expression, not evidence. |
+| `generation/2026-12-05-mm-dr-008/candidate-chatgpt/cells.json` | One file of an MM-DR-008 generator's package (report, cells, comparison, sources, held list), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-008/candidate-chatgpt/compare.json` | One file of an MM-DR-008 generator's package (report, cells, comparison, sources, held list), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-008/candidate-chatgpt/held.json` | One file of an MM-DR-008 generator's package (report, cells, comparison, sources, held list), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-008/candidate-chatgpt/report.md` | One file of an MM-DR-008 generator's package (report, cells, comparison, sources, held list), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-008/candidate-chatgpt/sources.json` | One file of an MM-DR-008 generator's package (report, cells, comparison, sources, held list), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-008/candidate-claude-code/cells.json` | One file of an MM-DR-008 generator's package (report, cells, comparison, sources, held list), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-008/candidate-claude-code/compare.json` | One file of an MM-DR-008 generator's package (report, cells, comparison, sources, held list), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-008/candidate-claude-code/held.json` | One file of an MM-DR-008 generator's package (report, cells, comparison, sources, held list), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-008/candidate-claude-code/report.md` | One file of an MM-DR-008 generator's package (report, cells, comparison, sources, held list), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-008/candidate-claude-code/sources.json` | One file of an MM-DR-008 generator's package (report, cells, comparison, sources, held list), landed verbatim and hashed in the round's record. |
+| `generation/2026-12-05-mm-dr-008/grading.md` | The intake of MM-DR-008: the fold of M-14 into contributing to Android ROM Compat, how firm it is, and what survives. |
+| `generation/2026-12-05-mm-dr-008/record.md` | A generation record (kit template): the commission, seeds, candidates and handoff; expression, not evidence. |
+| `generation/2026-12-06-mm-dr-009/candidate-chatgpt/drift-run.json` | One file of an MM-DR-009 generator's package (report, units, drift run, sources, held list), landed verbatim from its branch; ungraded. |
+| `generation/2026-12-06-mm-dr-009/candidate-chatgpt/drift.json` | One file of an MM-DR-009 generator's package (report, units, drift run, sources, held list), landed verbatim from its branch; ungraded. |
+| `generation/2026-12-06-mm-dr-009/candidate-chatgpt/held.json` | One file of an MM-DR-009 generator's package (report, units, drift run, sources, held list), landed verbatim from its branch; ungraded. |
+| `generation/2026-12-06-mm-dr-009/candidate-chatgpt/report.md` | One file of an MM-DR-009 generator's package (report, units, drift run, sources, held list), landed verbatim from its branch; ungraded. |
+| `generation/2026-12-06-mm-dr-009/candidate-chatgpt/sources.json` | One file of an MM-DR-009 generator's package (report, units, drift run, sources, held list), landed verbatim from its branch; ungraded. |
+| `generation/2026-12-06-mm-dr-009/candidate-chatgpt/units.json` | One file of an MM-DR-009 generator's package (report, units, drift run, sources, held list), landed verbatim from its branch; ungraded. |
+| `generation/2026-12-06-mm-dr-009/candidate-claude-code/drift-run.json` | One file of an MM-DR-009 generator's package (report, units, drift run, sources, held list), landed verbatim from its branch; ungraded. |
+| `generation/2026-12-06-mm-dr-009/candidate-claude-code/drift.json` | One file of an MM-DR-009 generator's package (report, units, drift run, sources, held list), landed verbatim from its branch; ungraded. |
+| `generation/2026-12-06-mm-dr-009/candidate-claude-code/held.json` | One file of an MM-DR-009 generator's package (report, units, drift run, sources, held list), landed verbatim from its branch; ungraded. |
+| `generation/2026-12-06-mm-dr-009/candidate-claude-code/report.md` | One file of an MM-DR-009 generator's package (report, units, drift run, sources, held list), landed verbatim from its branch; ungraded. |
+| `generation/2026-12-06-mm-dr-009/candidate-claude-code/sources.json` | One file of an MM-DR-009 generator's package (report, units, drift run, sources, held list), landed verbatim from its branch; ungraded. |
+| `generation/2026-12-06-mm-dr-009/candidate-claude-code/units.json` | One file of an MM-DR-009 generator's package (report, units, drift run, sources, held list), landed verbatim from its branch; ungraded. |
+| `generation/2026-12-06-mm-dr-009/record.md` | A generation record (kit template): the commission, seeds, candidates and handoff; expression, not evidence. |
 | `generation/2026-12-08-abc-routes/entries.json` | ABC-ROUTES-001 entries as the round wrote them, landed verbatim; hashed in mapfill/d10-abc.js. |
 | `generation/2026-12-08-abc-routes/grading.md` | The grading of one generation round: each candidate checked against sources and code, with evidence marks and verdicts. |
 | `generation/2026-12-08-abc-routes/receipts.json` | ABC-ROUTES-001 receipts as the round wrote them, landed verbatim. |
@@ -1339,6 +1460,11 @@
 | `generation/2026-12-09-abc-claude-001/crossref.json` | The Crossref readings ABC-CLAUDE-001 made for its catalogue rows, landed verbatim. |
 | `generation/2026-12-09-abc-claude-001/grading.md` | The grading of one generation round: each candidate checked against sources and code, with evidence marks and verdicts. |
 | `generation/2026-12-09-abc-claude-001/record.md` | A generation record (kit template): the commission, seeds, candidates and handoff; expression, not evidence. |
+| `generation/2026-12-09-abc-merge/candidate-chatgpt/entries.json` | One file of ChatGPT's abc merge round, landed verbatim; superseded by the merged round one level up. |
+| `generation/2026-12-09-abc-merge/candidate-chatgpt/grading.md` | One file of ChatGPT's abc merge round, landed verbatim; superseded by the merged round one level up. |
+| `generation/2026-12-09-abc-merge/candidate-chatgpt/id-map.json` | One file of ChatGPT's abc merge round, landed verbatim; superseded by the merged round one level up. |
+| `generation/2026-12-09-abc-merge/candidate-chatgpt/matches.md` | One file of ChatGPT's abc merge round, landed verbatim; superseded by the merged round one level up. |
+| `generation/2026-12-09-abc-merge/candidate-chatgpt/record.md` | One file of ChatGPT's abc merge round, landed verbatim; superseded by the merged round one level up. |
 | `generation/2026-12-09-abc-merge/grading.md` | The grading of one generation round: each candidate checked against sources and code, with evidence marks and verdicts. |
 | `generation/2026-12-09-abc-merge/idmap.json` | Each round old D10 id mapped to its merged D10-X id (written by merge.mjs). |
 | `generation/2026-12-09-abc-merge/matches.md` | The match table: pairs, claude only, chatgpt only, conflicts and dropped links, one line each on why (written by merge.mjs). |
@@ -1372,6 +1498,11 @@
 | `prompts/MM-DR-002-d9-android-bindings.md` | One research prompt (MM-DR-NNN), in the shape of the PH-DR prompts in A-Viable-Fork/phone, with Scaffold Update Notes stripped before sending. |
 | `prompts/MM-DR-003-d9-prior-art.md` | One research prompt (MM-DR-NNN), in the shape of the PH-DR prompts in A-Viable-Fork/phone, with Scaffold Update Notes stripped before sending. |
 | `prompts/MM-DR-004-d9-nixos-bindings.md` | One research prompt (MM-DR-NNN), in the shape of the PH-DR prompts in A-Viable-Fork/phone, with Scaffold Update Notes stripped before sending. |
+| `prompts/MM-DR-005-android-base-map.md` | One research prompt (MM-DR-NNN), in the shape of the PH-DR prompts in A-Viable-Fork/phone, with Scaffold Update Notes stripped before sending. |
+| `prompts/MM-DR-006-phone-map-directions.md` | One research prompt (MM-DR-NNN), in the shape of the PH-DR prompts in A-Viable-Fork/phone, with Scaffold Update Notes stripped before sending. |
+| `prompts/MM-DR-007-phone-map-direction-evaluation.md` | One research prompt (MM-DR-NNN), in the shape of the PH-DR prompts in A-Viable-Fork/phone, with Scaffold Update Notes stripped before sending. |
+| `prompts/MM-DR-008-one-way-costs-pilot.md` | One research prompt (MM-DR-NNN), in the shape of the PH-DR prompts in A-Viable-Fork/phone, with Scaffold Update Notes stripped before sending. |
+| `prompts/MM-DR-009-release-drift-pilot.md` | One research prompt (MM-DR-NNN), in the shape of the PH-DR prompts in A-Viable-Fork/phone, with Scaffold Update Notes stripped before sending. |
 | `repo-map-manifest.json` | Descriptions the repository map reads. |
 | `reports/AUDIT.md` | Audit error rates by stratum and field, with every grade's receipt (generated by scripts/audit.mjs). |
 | `reports/CATALOGUE.md` | The paper checklist (generated by scripts/catalogue.mjs). |
@@ -1803,10 +1934,12 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `mapfill/additions.js` | names | `excerpts/openai-math-OAI.Computability.UniqueGames.Theorem.txt` |
 | `mapfill/additions.js` | names | `excerpts/openai-math-unique-games-paper-introduction.txt` |
 | `mapfill/additions.js` | names | `excerpts/wikipedia-cartans-criterion.txt` |
+| `mapfill/additions.js` | names | `excerpts/wikipedia-determinant.txt` |
 | `mapfill/additions.js` | names | `excerpts/wikipedia-duhamel.txt` |
 | `mapfill/additions.js` | names | `excerpts/wikipedia-euler-lagrange-equation.txt` |
 | `mapfill/additions.js` | names | `excerpts/wikipedia-first-passage.txt` |
 | `mapfill/additions.js` | names | `excerpts/wikipedia-galilean-transformation-bargmann.txt` |
+| `mapfill/additions.js` | names | `excerpts/wikipedia-georgi-glashow-model.txt` |
 | `mapfill/additions.js` | names | `excerpts/wikipedia-group-contraction.txt` |
 | `mapfill/additions.js` | names | `excerpts/wikipedia-infinitesimal-generator.txt` |
 | `mapfill/additions.js` | names | `excerpts/wikipedia-inverse-gaussian.txt` |
@@ -1818,6 +1951,7 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `mapfill/additions.js` | names | `excerpts/wikipedia-maskin-monotonicity.txt` |
 | `mapfill/additions.js` | names | `excerpts/wikipedia-merkle-tree.txt` |
 | `mapfill/additions.js` | names | `excerpts/wikipedia-nyquist-shannon-sampling.txt` |
+| `mapfill/additions.js` | names | `excerpts/wikipedia-peres-horodecki-criterion.txt` |
 | `mapfill/additions.js` | names | `excerpts/wikipedia-projective-representation-bargmann.txt` |
 | `mapfill/additions.js` | names | `excerpts/wikipedia-random-walk.txt` |
 | `mapfill/additions.js` | names | `excerpts/wikipedia-takens-theorem.txt` |
@@ -1878,8 +2012,15 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `mapfill/corrections.js` | names | `excerpts/nlab-koszul-duality.txt` |
 | `mapfill/corrections.js` | names | `excerpts/nlab-regular-and-exact-completions.txt` |
 | `mapfill/corrections.js` | names | `excerpts/nlab-simplicial-set.txt` |
+| `mapfill/corrections.js` | names | `excerpts/wikipedia-adams-operation.txt` |
+| `mapfill/corrections.js` | names | `excerpts/wikipedia-adjunction-space.txt` |
 | `mapfill/corrections.js` | names | `excerpts/wikipedia-affine-transformation.txt` |
+| `mapfill/corrections.js` | names | `excerpts/wikipedia-alexandroff-extension.txt` |
+| `mapfill/corrections.js` | names | `excerpts/wikipedia-alpha-shape.txt` |
+| `mapfill/corrections.js` | names | `excerpts/wikipedia-ambient-isotopy.txt` |
 | `mapfill/corrections.js` | names | `excerpts/wikipedia-anscombe.txt` |
+| `mapfill/corrections.js` | names | `excerpts/wikipedia-backlund-transform.txt` |
+| `mapfill/corrections.js` | names | `excerpts/wikipedia-barycentric-subdivision.txt` |
 | `mapfill/corrections.js` | names | `excerpts/wikipedia-birkhoff-factorization.txt` |
 | `mapfill/corrections.js` | names | `excerpts/wikipedia-block-lu-decomposition.txt` |
 | `mapfill/corrections.js` | names | `excerpts/wikipedia-blowing-up.txt` |
@@ -1919,6 +2060,7 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `mapfill/corrections.js` | names | `excerpts/wikipedia-galois-connection.txt` |
 | `mapfill/corrections.js` | names | `excerpts/wikipedia-geometric-lattice.txt` |
 | `mapfill/corrections.js` | names | `excerpts/wikipedia-grobner-basis.txt` |
+| `mapfill/corrections.js` | names | `excerpts/wikipedia-handle-decomposition.txt` |
 | `mapfill/corrections.js` | names | `excerpts/wikipedia-hermite-normal-form.txt` |
 | `mapfill/corrections.js` | names | `excerpts/wikipedia-hermite-transform.txt` |
 | `mapfill/corrections.js` | names | `excerpts/wikipedia-hilbert-symbol.txt` |
@@ -1964,6 +2106,7 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `mapfill/corrections.js` | names | `excerpts/wikipedia-radical-of-an-ideal.txt` |
 | `mapfill/corrections.js` | names | `excerpts/wikipedia-rank-factorization.txt` |
 | `mapfill/corrections.js` | names | `excerpts/wikipedia-resolution-algebra.txt` |
+| `mapfill/corrections.js` | names | `excerpts/wikipedia-retraction-topology.txt` |
 | `mapfill/corrections.js` | names | `excerpts/wikipedia-robust-pca.txt` |
 | `mapfill/corrections.js` | names | `excerpts/wikipedia-rotation-mathematics.txt` |
 | `mapfill/corrections.js` | names | `excerpts/wikipedia-rotation-matrix.txt` |
@@ -1976,6 +2119,8 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `mapfill/corrections.js` | names | `excerpts/wikipedia-spectrum-of-a-ring.txt` |
 | `mapfill/corrections.js` | names | `excerpts/wikipedia-stanley-reisner-ring.txt` |
 | `mapfill/corrections.js` | names | `excerpts/wikipedia-subfactor.txt` |
+| `mapfill/corrections.js` | names | `excerpts/wikipedia-surgery-theory.txt` |
+| `mapfill/corrections.js` | names | `excerpts/wikipedia-suspension.txt` |
 | `mapfill/corrections.js` | names | `excerpts/wikipedia-torus-action.txt` |
 | `mapfill/corrections.js` | names | `excerpts/wikipedia-translation-geometry.txt` |
 | `mapfill/corrections.js` | names | `excerpts/wikipedia-tschirnhaus-transformation.txt` |
@@ -2174,6 +2319,7 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `reports/CATALOGUE.md` | names | `excerpts/abc-routes-vojtablow.txt` |
 | `reports/CATALOGUE.md` | names | `excerpts/arxiv-1003.5944.txt` |
 | `reports/CATALOGUE.md` | names | `excerpts/arxiv-1112.3246.txt` |
+| `reports/CATALOGUE.md` | names | `excerpts/arxiv-1305.7492-abstract.txt` |
 | `reports/CATALOGUE.md` | names | `excerpts/arxiv-1409.5531.txt` |
 | `reports/CATALOGUE.md` | names | `excerpts/arxiv-1411.4028.txt` |
 | `reports/CATALOGUE.md` | names | `excerpts/arxiv-1603.04641.txt` |
@@ -2712,6 +2858,7 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `reports/LANDED-REVIEW.md` | names | `audit/landed-review-0_1.js` |
 | `reports/LANDED-REVIEW.md` | names | `audit/landed-review-blind-0_1.js` |
 | `reports/LANDED-REVIEW.md` | names | `audit/landed-review-recall-0_1.js` |
+| `reports/LANDED-REVIEW.md` | names | `excerpts/arxiv-1305.7492-abstract.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/arxiv-alg-geom-9503025-abstract.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/mathlib-Mathlib.Algebra.Group.Subgroup.Basic.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/mathlib-Mathlib.Algebra.Group.Subgroup.Defs.txt` |
@@ -2725,6 +2872,7 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `reports/LANDED-REVIEW.md` | names | `excerpts/mathlib-Mathlib.Algebra.Ring.Prod.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/mathlib-Mathlib.AlgebraicGeometry.ProjectiveSpectrum.StructureSheaf.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/mathlib-Mathlib.AlgebraicTopology.SimplicialSet.Nerve.txt` |
+| `reports/LANDED-REVIEW.md` | names | `excerpts/mathlib-Mathlib.Analysis.Analytic.Uniqueness.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/mathlib-Mathlib.Analysis.CStarAlgebra.GelfandNaimarkSegal.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/mathlib-Mathlib.Analysis.InnerProductSpace.GramSchmidtOrtho.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/mathlib-Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional.txt` |
@@ -2738,6 +2886,7 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `reports/LANDED-REVIEW.md` | names | `excerpts/mathlib-Mathlib.CategoryTheory.Abelian.SerreClass.Basic.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/mathlib-Mathlib.CategoryTheory.Abelian.SerreClass.Localization.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/mathlib-Mathlib.CategoryTheory.Adjunction.Basic.txt` |
+| `reports/LANDED-REVIEW.md` | names | `excerpts/mathlib-Mathlib.CategoryTheory.Endomorphism.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/mathlib-Mathlib.CategoryTheory.Monoidal.Category.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/mathlib-Mathlib.CategoryTheory.Monoidal.Tor.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/mathlib-Mathlib.CategoryTheory.Preadditive.Injective.Resolution.txt` |
@@ -2747,6 +2896,7 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `reports/LANDED-REVIEW.md` | names | `excerpts/mathlib-Mathlib.Geometry.Euclidean.Angle.Unoriented.Basic.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/mathlib-Mathlib.Geometry.Euclidean.Projection.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/mathlib-Mathlib.GroupTheory.OreLocalization.Basic.txt` |
+| `reports/LANDED-REVIEW.md` | names | `excerpts/mathlib-Mathlib.GroupTheory.PushoutI.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/mathlib-Mathlib.GroupTheory.Subgroup.Centralizer.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/mathlib-Mathlib.LinearAlgebra.AffineSpace.AffineMap.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/mathlib-Mathlib.LinearAlgebra.JordanChevalley.txt` |
@@ -2770,6 +2920,7 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `reports/LANDED-REVIEW.md` | names | `excerpts/mathlib-Mathlib.RingTheory.Spectrum.Prime.Basic.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/mathlib-Mathlib.RingTheory.TensorProduct.Basic.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/mathlib-Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology.txt` |
+| `reports/LANDED-REVIEW.md` | names | `excerpts/mathlib-Mathlib.Topology.Compactification.OnePoint.Basic.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/mathlib-Mathlib.Topology.Sheaves.Presheaf.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/mathlib-Mathlib.Topology.VectorBundle.Basic.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/nlab-adjoint-functor.txt` |
@@ -2779,10 +2930,21 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `reports/LANDED-REVIEW.md` | names | `excerpts/nlab-inverse-image.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/nlab-koszul-duality.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/nlab-simplicial-set.txt` |
+| `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-adams-operation.txt` |
+| `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-adams-resolution.txt` |
+| `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-adjunction-space.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-affine-transformation.txt` |
+| `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-alexandroff-extension.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-algebraic-k-theory.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-algebraic-space.txt` |
+| `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-alpha-shape.txt` |
+| `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-ambient-isotopy.txt` |
+| `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-analytic-continuation.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-annihilator-ring-theory.txt` |
+| `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-approximate-fibration.txt` |
+| `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-automorphism.txt` |
+| `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-backlund-transform.txt` |
+| `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-barycentric-subdivision.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-birkhoff-factorization.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-block-lu-decomposition.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-brauers-theorem-on-induced-characters.txt` |
@@ -2819,6 +2981,7 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-fourier-mukai-transform.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-fox-derivative.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-fractional-ideal.txt` |
+| `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-free-product.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-freudenthal-magic-square.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-frobenius-normal-form.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-frobenius-reciprocity.txt` |
@@ -2826,6 +2989,7 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-gns.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-grobner-basis.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-group-ring.txt` |
+| `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-handle-decomposition.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-henselian-ring.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-hermite-normal-form.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-hessenberg-matrix.txt` |
@@ -2879,6 +3043,7 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-resolution-algebra.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-restricted-representation.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-resultant.txt` |
+| `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-retraction-topology.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-rotation-mathematics.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-scaling-geometry.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-schur-decomposition.txt` |
@@ -2889,6 +3054,8 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-stanley-reisner-ring.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-strahles-construction.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-subfactor.txt` |
+| `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-surgery-theory.txt` |
+| `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-suspension.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-tensor-product-of-algebras.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-tensor-product-of-fields.txt` |
 | `reports/LANDED-REVIEW.md` | names | `excerpts/wikipedia-todd-class.txt` |

@@ -1,0 +1,44 @@
+{
+ "round": "MM-DR-007",
+ "rule": "Each portfolio rests on MM-DR-006 relations (R1: candidate-chatgpt/relations.json, R2: candidate-claude-code/relations.json), mapped to merged ids through directions-merged.json. A link not in either relations file is marked INFERRED.",
+ "portfolios": [
+  {
+   "id": "P-1",
+   "name": "Authority over the phone: drift, map, gate",
+   "directions": ["M-13", "M-09", "M-10"],
+   "links": [
+    {"from": "M-13", "to": "M-09", "kind": "foundation of", "source": "R2 DIR-03 to DIR-08", "label": "READ"},
+    {"from": "M-09", "to": "M-10", "kind": "foundation of", "source": "R2 DIR-08 to DIR-09; R1 DIR-07 to DIR-16", "label": "READ"},
+    {"from": "M-13", "to": "M-10", "kind": "foundation of", "source": "R1 DIR-13 to DIR-16", "label": "READ"}
+   ],
+   "why": "The only chain in which both candidates' relations agree end to end, and the one with the highest safety leverage. The sentinel keeps the authority map current; the map bounds what the gate must cover.",
+   "needsFirst": "The grant-to-action enumeration at android-17.0.0_r1 for five grants (C2 DIR-08 test), and the answer to whether any common send-as-the-person path can be interposed by a non-system app (C2 DIR-09 test). If none can, M-10 reduces to a ROM patch and its upkeep is the portfolio's cost.",
+   "weakness": "M-09's distinctness is low (eight papers, a safety benchmark); M-10's first use is slow. The portfolio leans on M-13, the one confirmed part."
+  },
+  {
+   "id": "P-2",
+   "name": "Release drift and small proofs, with the one-way register",
+   "directions": ["M-13", "M-04", "M-14"],
+   "links": [
+    {"from": "M-13", "to": "M-04", "kind": "foundation of", "source": "R1 DIR-13 to DIR-04", "label": "READ"},
+    {"from": "M-04", "to": "M-14", "kind": "shared target", "source": "INFERRED: xbl_config_arb_check is M-04's first proof target (prior-art-checked.json) and the only source-read row M-14 has (C2 DIR-04 needs); no relations file links them", "label": "INFERRED"}
+   ],
+   "why": "The sentinel tells a proof when its pin moved; the proof's target is the one-way cost the register warns about. The target has had one commit since 2026-01-26 (read), so the proof's upkeep is low.",
+   "needsFirst": "The held fail-open finding in xbl_config_arb_check goes through the operator before any public specification (prior-art-checked.json); then a Lean specification of the compare-and-refuse predicate with its error states (C1 DIR-04 test).",
+   "weakness": "M-14's distinct part is narrower than MM-DR-006 recorded: ROM Compat now carries unlock costs and custom-key relock (read 2026-12-05)."
+  },
+  {
+   "id": "P-3",
+   "name": "Derived and observed rows into the tables people already read",
+   "directions": ["M-02", "M-08", "M-06"],
+   "links": [
+    {"from": "M-02", "to": "M-06", "kind": "foundation of", "source": "R2 DIR-02 to DIR-12", "label": "READ"},
+    {"from": "M-08", "to": "M-06", "kind": "foundation of", "source": "R1 DIR-11 to DIR-05", "label": "READ"},
+    {"from": "M-02", "to": "M-06", "kind": "competes with", "source": "R2 DIR-02 to DIR-12: publishing on an own site competes with contributing", "label": "READ"}
+   ],
+   "why": "Presence from source and works from observation are the two columns the grading separated (grading.md); contributing both to existing hosts moves upkeep to the hosts and reaches their readers. The competition R2 records is resolved by choosing contribution over an own site.",
+   "needsFirst": "The manifest closure and a Soong step for the derivation (grading.md item 2), and one host's acceptance of a receipted row (C2 DIR-12 test). The licence runs one way: ROM Compat data is CC BY-SA 4.0 (grading.md).",
+   "weakness": "Lowest safety leverage of the three; M-08 has no pilot and needs contributors no evidence shows."
+  }
+ ]
+}

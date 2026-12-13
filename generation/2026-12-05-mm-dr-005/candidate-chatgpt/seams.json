@@ -1,0 +1,523 @@
+{
+  "release": "android-17.0.0_r1",
+  "verdict": "CONFIRMED",
+  "seams": [
+    {
+      "seam": "boot firmware / kernel and verified images",
+      "contract": "Bootloader loads accepted boot artifacts and verifies chained vbmeta under the selected root of trust. Locked verification includes configured rollback indexes. User-set trust roots are optional.",
+      "source": [
+        {
+          "url": "https://source.android.com/docs/security/features/verifiedboot/device-state",
+          "dateRead": "2026-12-05",
+          "publishedOrUpdated": "2026-09-30",
+          "sha256": "3fb4458e42ba0cf17605922f70ff7e381c9688f4634a4b108e5814737ef34359",
+          "licence": "CC-BY-4.0",
+          "kind": "documentation",
+          "evidence": "READ"
+        },
+        {
+          "repo": "platform/external/avb",
+          "commit": "ba2dec4b035b0a3b61c5f8f8a74d86bcd450b1ee",
+          "path": "README.md",
+          "sha256": "30ce886c966a53a27011df378f5ee44ff690d2f9584f3921e6a02a7000de3fe8",
+          "licence": "Apache-2.0",
+          "url": "https://android.googlesource.com/platform/external/avb/+/ba2dec4b035b0a3b61c5f8f8a74d86bcd450b1ee/README.md",
+          "tag": "android-17.0.0_r1",
+          "kind": "source",
+          "evidence": "READ",
+          "licenceBasis": "Repository LICENSE."
+        }
+      ],
+      "owners": {
+        "below": "OEM and silicon vendor",
+        "above": "OEM or base builder",
+        "evidence": "INFERRED"
+      },
+      "independentUpdate": {
+        "below": "Firmware updates are bounded by accepted image format, rollback indices, signing policy and required firmware interfaces.",
+        "above": "Kernel images can change when the bootloader accepts the layout and signatures or its unlock policy allows the change.",
+        "evidence": "INFERRED"
+      },
+      "verification": "Locked bootloader verification and dm-verity provide runtime enforcement where configured. Support for enrollment and lock state must be established for the device.",
+      "verdict": "CONFIRMED",
+      "evidence": "READ"
+    },
+    {
+      "seam": "GKI kernel / vendor and GKI modules",
+      "contract": "Loadable vendor drivers use exported KMI symbols. The stable KMI window is the same LTS and Android version of a kernel, with the branch toolchain and the monitored symbol list. android-mainline has no KMI stability commitment. Protected and unprotected module classes have distinct replacement constraints.",
+      "source": [
+        {
+          "url": "https://source.android.com/docs/core/architecture/kernel/generic-kernel-image",
+          "dateRead": "2026-12-05",
+          "publishedOrUpdated": "2026-12-01",
+          "sha256": "5fccd7ec3b28af7feddf075584e869947146e2aca38a5aa172baacd108ccb559",
+          "licence": "CC-BY-4.0",
+          "kind": "documentation",
+          "evidence": "READ"
+        },
+        {
+          "url": "https://source.android.com/docs/core/architecture/kernel/stable-kmi",
+          "dateRead": "2026-12-05",
+          "publishedOrUpdated": "2026-12-01",
+          "sha256": "96696a08e21c30cfc61cfc65a4b8bb42f43a9dc822848fb49e4df4b76034f19f",
+          "licence": "CC-BY-4.0",
+          "kind": "documentation",
+          "evidence": "READ"
+        },
+        {
+          "url": "https://source.android.com/docs/core/architecture/kernel/modules",
+          "dateRead": "2026-12-05",
+          "publishedOrUpdated": "2026-12-01",
+          "sha256": "8de91cc72733138ca8af2a7640e1f1618b8eb31c1b71637385d7902b3272d252",
+          "licence": "CC-BY-4.0",
+          "kind": "documentation",
+          "evidence": "READ"
+        }
+      ],
+      "owners": {
+        "below": "ACK/GKI supplier or OEM kernel distributor",
+        "above": "OEM, SoC and base integrator",
+        "evidence": "INFERRED"
+      },
+      "independentUpdate": {
+        "below": "A matching GKI update can preserve vendor modules within the KMI window.",
+        "above": "Vendor modules can be replaced within the compatible KMI, module class, authorized image and loading policy. Early modules reside in vendor_boot.",
+        "evidence": "INFERRED"
+      },
+      "verification": "Kernel loader resolves symbols and enforces applicable signing and symbol restrictions. KMI stability is a build/release commitment and does not validate device behavior at runtime.",
+      "verdict": "CONFIRMED",
+      "evidence": "READ"
+    },
+    {
+      "seam": "kernel modules / vendor and ODM HALs",
+      "contract": "Drivers expose device-specific nodes and protocols to vendor/ODM services, subject to SELinux and kernel-driver ABI. VINTF can match framework/kernel requirements separately.",
+      "source": [
+        {
+          "url": "https://source.android.com/docs/core/architecture/kernel/modules",
+          "dateRead": "2026-12-05",
+          "publishedOrUpdated": "2026-12-01",
+          "sha256": "8de91cc72733138ca8af2a7640e1f1618b8eb31c1b71637385d7902b3272d252",
+          "licence": "CC-BY-4.0",
+          "kind": "documentation",
+          "evidence": "READ"
+        },
+        {
+          "url": "https://source.android.com/docs/core/architecture/partitions",
+          "dateRead": "2026-12-05",
+          "publishedOrUpdated": "2026-12-01",
+          "sha256": "21cdf8b4fba3da8a6674eb557d72a6eb14ac25bff76d082162a4a6d83e890469",
+          "licence": "CC-BY-4.0",
+          "kind": "documentation",
+          "evidence": "READ"
+        },
+        {
+          "url": "https://source.android.com/docs/core/architecture/vintf/match-rules",
+          "dateRead": "2026-12-05",
+          "publishedOrUpdated": "2026-12-01",
+          "sha256": "2b42737b1361cc137e3fa1419c63a55921bf548e3f932d2eac29d50ad955a729",
+          "licence": "CC-BY-4.0",
+          "kind": "documentation",
+          "evidence": "READ"
+        }
+      ],
+      "owners": {
+        "below": "Kernel/SoC and hardware integrator",
+        "above": "OEM/SoC HAL or base integrator",
+        "evidence": "INFERRED"
+      },
+      "independentUpdate": {
+        "below": "A driver update needs the HAL-facing ABI, module contract and image trust preserved.",
+        "above": "A HAL update needs the kernel-facing device protocol and its declared upward VINTF interface preserved.",
+        "evidence": "INFERRED"
+      },
+      "verification": "SELinux or driver checking can enforce access at runtime. A generic stable HAL-to-driver ABI cannot be inferred from VINTF.",
+      "verdict": "MARGINAL",
+      "evidence": "READ"
+    },
+    {
+      "seam": "vendor and ODM / system, product and system_ext",
+      "contract": "Device and framework manifests declare provided HALs. Device and framework compatibility matrices set requirements. Match target FCM from the device plus kernel FCM, release and config. Stable AIDL/HIDL interfaces bound the boundary.",
+      "source": [
+        {
+          "url": "https://source.android.com/docs/core/architecture/vintf/fcm",
+          "dateRead": "2026-12-05",
+          "publishedOrUpdated": "2026-12-01",
+          "sha256": "49f987c246115ce449529b30de1b9b20437d15df4c9e36d92037d0b7a121fe67",
+          "licence": "CC-BY-4.0",
+          "kind": "documentation",
+          "evidence": "READ"
+        },
+        {
+          "url": "https://source.android.com/docs/core/architecture/vintf/match-rules",
+          "dateRead": "2026-12-05",
+          "publishedOrUpdated": "2026-12-01",
+          "sha256": "2b42737b1361cc137e3fa1419c63a55921bf548e3f932d2eac29d50ad955a729",
+          "licence": "CC-BY-4.0",
+          "kind": "documentation",
+          "evidence": "READ"
+        },
+        {
+          "repo": "platform/hardware/interfaces",
+          "commit": "0162af698935100a590b7359581ac8b1b80693e5",
+          "path": "compatibility_matrices/Android.bp",
+          "sha256": "f70b9dfae474513e87cb0060f216598438b5f23be2951ee3db03390f45752f4b",
+          "licence": "Apache-2.0",
+          "url": "https://android.googlesource.com/platform/hardware/interfaces/+/0162af698935100a590b7359581ac8b1b80693e5/compatibility_matrices/Android.bp",
+          "tag": "android-17.0.0_r1",
+          "kind": "source",
+          "evidence": "READ"
+        },
+        {
+          "repo": "platform/hardware/interfaces",
+          "commit": "0162af698935100a590b7359581ac8b1b80693e5",
+          "path": "compatibility_matrices/compatibility_matrix.202604.xml",
+          "sha256": "7520169c1cba424847daa97f3301a8b7bb25aba9556437f37d5eb36a9196ccc2",
+          "licence": "Apache-2.0",
+          "url": "https://android.googlesource.com/platform/hardware/interfaces/+/0162af698935100a590b7359581ac8b1b80693e5/compatibility_matrices/compatibility_matrix.202604.xml",
+          "tag": "android-17.0.0_r1",
+          "kind": "source",
+          "evidence": "READ",
+          "licenceBasis": "Repository NOTICE."
+        },
+        {
+          "repo": "platform/system/libvintf",
+          "commit": "df89ad736e14ac375f61d50fa543ae7cd746a140",
+          "path": "VintfObject.cpp",
+          "sha256": "400516d6679d96f102915dd7c0a14ddb0e45098b189ece42cb15136e220d04cb",
+          "licence": "Apache-2.0",
+          "url": "https://android.googlesource.com/platform/system/libvintf/+/df89ad736e14ac375f61d50fa543ae7cd746a140/VintfObject.cpp",
+          "tag": "android-17.0.0_r1",
+          "kind": "source",
+          "evidence": "READ"
+        },
+        {
+          "repo": "platform/build",
+          "commit": "5ce6f787337d0223710bf7d4a16dbe6d2a35f777",
+          "path": "core/Makefile",
+          "sha256": "b21ceffdee1244610a96e935b1f56f180a091769ea0872101f1ea753cd8fe49d",
+          "licence": "unknown",
+          "url": "https://android.googlesource.com/platform/build/+/5ce6f787337d0223710bf7d4a16dbe6d2a35f777/core/Makefile",
+          "tag": "android-17.0.0_r1",
+          "kind": "source",
+          "evidence": "READ"
+        }
+      ],
+      "owners": {
+        "below": "OEM/SoC vendor image supplier",
+        "above": "Android base and product integrator",
+        "evidence": "INFERRED"
+      },
+      "independentUpdate": {
+        "below": "Vendor or ODM can change within the installed framework matrix, SELinux, kernel and image trust bounds.",
+        "above": "Framework updates can reuse a matching vendor image inside the supported target FCMs, subject to other device contracts.",
+        "evidence": "INFERRED"
+      },
+      "verification": "Matching is used at build, OTA generation, boot and VTS as described by the docs. A match is structural. Interface declaration alone supplies no continuous feature or service-quality check.",
+      "verdict": "CONFIRMED",
+      "evidence": "READ"
+    },
+    {
+      "seam": "system / product and system_ext",
+      "contract": "Partition placement, partition-specific policy and interface rules bound how OEM extensions join the framework. system_ext extensions may depend tightly on system internals. Product interfaces have their own build enforcement conditions.",
+      "source": [
+        {
+          "url": "https://source.android.com/docs/core/architecture/partitions",
+          "dateRead": "2026-12-05",
+          "publishedOrUpdated": "2026-12-01",
+          "sha256": "21cdf8b4fba3da8a6674eb557d72a6eb14ac25bff76d082162a4a6d83e890469",
+          "licence": "CC-BY-4.0",
+          "kind": "documentation",
+          "evidence": "READ"
+        },
+        {
+          "url": "https://source.android.com/docs/core/permissions/perms-allowlist",
+          "dateRead": "2026-12-05",
+          "publishedOrUpdated": "2026-12-01",
+          "sha256": "9c448eb380ea0c068b55fa822c66016cf520a1664f0be11e4cefe9b07f8f3813",
+          "licence": "CC-BY-4.0",
+          "kind": "documentation",
+          "evidence": "READ"
+        }
+      ],
+      "owners": {
+        "below": "Base/system integrator",
+        "above": "OEM or derivative product/system_ext integrator",
+        "evidence": "INFERRED"
+      },
+      "independentUpdate": {
+        "below": "A system update must preserve consumed interfaces and coupled extensions.",
+        "above": "Bundled extensions may require coordinated rebuild or OTA when private interfaces change.",
+        "evidence": "INFERRED"
+      },
+      "verification": "Partition declaration alone does not prove a device implements independent updates.",
+      "verdict": "MARGINAL",
+      "evidence": "READ"
+    },
+    {
+      "seam": "platform / Mainline APEX and APK modules",
+      "contract": "Mainline packages use managed package identities and stable interfaces. APEX requires payload key and container certificate. A preinstalled APEX normally accepts the same package name and equal or greater version code, activated at reboot except supported unused rebootless cases.",
+      "source": [
+        {
+          "url": "https://source.android.com/docs/core/ota/modular-system",
+          "dateRead": "2026-12-05",
+          "publishedOrUpdated": "2026-12-01",
+          "sha256": "e110da2f317d1ab75ca53febba3a8a420afa3e72044e78fe3b6e516f86daa54b",
+          "licence": "CC-BY-4.0",
+          "kind": "documentation",
+          "evidence": "READ"
+        },
+        {
+          "url": "https://source.android.com/docs/core/ota/apex",
+          "dateRead": "2026-12-05",
+          "publishedOrUpdated": "2026-12-01",
+          "sha256": "1908e2a52bc755398a0dd2403b4eb520d51ade7a935890356990fb4e08af7550",
+          "licence": "CC-BY-4.0",
+          "kind": "documentation",
+          "evidence": "READ"
+        },
+        {
+          "repo": "platform/system/apex",
+          "commit": "ce2bb9f710183c864040401d859874b5723e44d8",
+          "path": "apexd/apexd.cpp",
+          "sha256": "c10e7fc3dcb913b1bb34c8a74cea6a1218d51d038ea3200f1e89d45dbf969c46",
+          "licence": "Apache-2.0",
+          "url": "https://android.googlesource.com/platform/system/apex/+/ce2bb9f710183c864040401d859874b5723e44d8/apexd/apexd.cpp",
+          "tag": "android-17.0.0_r1",
+          "kind": "source",
+          "evidence": "READ"
+        }
+      ],
+      "owners": {
+        "below": "Base builder and platform signer",
+        "above": "Module supplier and authorized update distributor",
+        "evidence": "INFERRED"
+      },
+      "independentUpdate": {
+        "below": "Platform images can update while respecting the module interface, signing and version/activation policy.",
+        "above": "Authorized supported modules can update outside a full OTA. Delivery channel and trust depend on the base.",
+        "evidence": "INFERRED"
+      },
+      "verification": "apexd verifies keys and installation/activation constraints at runtime. Module packaging alone says nothing about a live update service.",
+      "verdict": "CONFIRMED",
+      "evidence": "READ"
+    },
+    {
+      "seam": "framework permission services / privileged apps",
+      "contract": "APK signing, application identity, same-partition priv-app allowlists, permission and app-op enforcement, and SELinux jointly determine authority.",
+      "source": [
+        {
+          "url": "https://source.android.com/docs/core/permissions/perms-allowlist",
+          "dateRead": "2026-12-05",
+          "publishedOrUpdated": "2026-12-01",
+          "sha256": "9c448eb380ea0c068b55fa822c66016cf520a1664f0be11e4cefe9b07f8f3813",
+          "licence": "CC-BY-4.0",
+          "kind": "documentation",
+          "evidence": "READ"
+        },
+        {
+          "repo": "platform/frameworks/base",
+          "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+          "path": "services/core/java/com/android/server/pm/permission/PermissionManagerService.java",
+          "sha256": "e20404b14e232fe9e7cecda5d3b22f788d940c15670fc56388844fc1d45acc55",
+          "licence": "Apache-2.0",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/services/core/java/com/android/server/pm/permission/PermissionManagerService.java",
+          "tag": "android-17.0.0_r1",
+          "kind": "source",
+          "evidence": "READ"
+        },
+        {
+          "repo": "platform/frameworks/base",
+          "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+          "path": "services/permission/java/com/android/server/permission/access/permission/PermissionService.kt",
+          "sha256": "ee4cacdeb9ec6e3a1a0d00d1c7b4b98d61c0d1e8dfbc45446b4429ae11dedc03",
+          "licence": "Apache-2.0",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/services/permission/java/com/android/server/permission/access/permission/PermissionService.kt",
+          "tag": "android-17.0.0_r1",
+          "kind": "source",
+          "evidence": "READ"
+        }
+      ],
+      "owners": {
+        "below": "Base framework and policy builder",
+        "above": "OEM or base privileged service distributor",
+        "evidence": "INFERRED"
+      },
+      "independentUpdate": {
+        "below": "Framework changes can alter available APIs, granting policy and enforcement.",
+        "above": "A compatible signed update can preserve privileges within package signing and allowlist rules. An ordinary install cannot supply missing platform trust.",
+        "evidence": "INFERRED"
+      },
+      "verification": "Platform service and package checks enforce actual permissions. A package stanza or requested permission only declares intent.",
+      "verdict": "CONFIRMED",
+      "evidence": "READ"
+    },
+    {
+      "seam": "build and signing / recovery, OTA and verified boot",
+      "contract": "Build recipes assemble images and sign APK, APEX, AVB and OTA artifacts under distinct trust rules. Update engines and bootloaders coordinate slots, activation, health and rollback.",
+      "source": [
+        {
+          "url": "https://source.android.com/docs/core/ota/sign_builds",
+          "dateRead": "2026-12-05",
+          "publishedOrUpdated": "2026-12-01",
+          "sha256": "597a0ab6ecf75b9333b4a47faf70bfebc4467e611063af67e7b70e223013ac8a",
+          "licence": "CC-BY-4.0",
+          "kind": "documentation",
+          "evidence": "READ"
+        },
+        {
+          "url": "https://source.android.com/docs/security/features/verifiedboot/device-state",
+          "dateRead": "2026-12-05",
+          "publishedOrUpdated": "2026-09-30",
+          "sha256": "3fb4458e42ba0cf17605922f70ff7e381c9688f4634a4b108e5814737ef34359",
+          "licence": "CC-BY-4.0",
+          "kind": "documentation",
+          "evidence": "READ"
+        },
+        {
+          "url": "https://source.android.com/docs/core/ota/ab",
+          "dateRead": "2026-12-05",
+          "publishedOrUpdated": "2026-12-01",
+          "sha256": "194dd341d61b8c8c1b24d0f3b27dbffe624d80d44aa0dd71ba54e4ccf55255a4",
+          "licence": "CC-BY-4.0",
+          "kind": "documentation",
+          "evidence": "READ"
+        },
+        {
+          "url": "https://source.android.com/docs/core/ota/virtual_ab",
+          "dateRead": "2026-12-05",
+          "publishedOrUpdated": "2026-12-01",
+          "sha256": "390b5803c82aa984ca579568012d3fa1cfdaeac7d3ed98b0ec8eb71948a8e96f",
+          "licence": "CC-BY-4.0",
+          "kind": "documentation",
+          "evidence": "READ"
+        },
+        {
+          "repo": "platform/system/update_engine",
+          "commit": "4591637f51644f5429f9e2fe589ab22b92f61842",
+          "path": "README.md",
+          "sha256": "df9fa17618e791d3d053ab4565f6a36940c5dccb550c3f76080bffd8b4d5e56d",
+          "licence": "unknown",
+          "url": "https://android.googlesource.com/platform/system/update_engine/+/4591637f51644f5429f9e2fe589ab22b92f61842/README.md",
+          "tag": "android-17.0.0_r1",
+          "kind": "source",
+          "evidence": "READ"
+        },
+        {
+          "repo": "platform/external/avb",
+          "commit": "ba2dec4b035b0a3b61c5f8f8a74d86bcd450b1ee",
+          "path": "README.md",
+          "sha256": "30ce886c966a53a27011df378f5ee44ff690d2f9584f3921e6a02a7000de3fe8",
+          "licence": "Apache-2.0",
+          "url": "https://android.googlesource.com/platform/external/avb/+/ba2dec4b035b0a3b61c5f8f8a74d86bcd450b1ee/README.md",
+          "tag": "android-17.0.0_r1",
+          "kind": "source",
+          "evidence": "READ",
+          "licenceBasis": "Repository LICENSE."
+        }
+      ],
+      "owners": {
+        "below": "Base build and release signer",
+        "above": "OEM firmware, recovery and installed update stack",
+        "evidence": "INFERRED"
+      },
+      "independentUpdate": {
+        "below": "Signing keys can change only through an accepted trust transition. A build can change within installer and bootloader acceptance.",
+        "above": "Recovery or boot firmware must retain relevant OTA and image verification contracts.",
+        "evidence": "INFERRED"
+      },
+      "verification": "Recovery verifies OTA package signatures even for sideload. Boot verification and slot state are runtime properties. Build reproducibility and possession of private keys cannot be read from signing directives.",
+      "verdict": "CONFIRMED",
+      "evidence": "READ"
+    },
+    {
+      "seam": "kernel and platform security / root mediation",
+      "contract": "Effective root depends on UID, capabilities, domains and boot/installation trust. AOSP adbd includes privilege-drop checks. A base with third-party superuser mediation needs its own evidence for installed policy and process domains.",
+      "source": [
+        {
+          "url": "https://source.android.com/docs/security/features/verifiedboot/device-state",
+          "dateRead": "2026-12-05",
+          "publishedOrUpdated": "2026-09-30",
+          "sha256": "3fb4458e42ba0cf17605922f70ff7e381c9688f4634a4b108e5814737ef34359",
+          "licence": "CC-BY-4.0",
+          "kind": "documentation",
+          "evidence": "READ"
+        },
+        {
+          "repo": "platform/packages/modules/adb",
+          "commit": "9084198a2d4b0f6a0f174260fb42da33485b684d",
+          "path": "daemon/main.cpp",
+          "sha256": "2fab28bc373a496a849ad76d520bdd5d4ba51d5240fef9b67bf9da9c1507ceaa",
+          "licence": "Apache-2.0",
+          "url": "https://android.googlesource.com/platform/packages/modules/adb/+/9084198a2d4b0f6a0f174260fb42da33485b684d/daemon/main.cpp",
+          "tag": "android-17.0.0_r1",
+          "kind": "source",
+          "evidence": "READ"
+        },
+        {
+          "repo": "platform/system/sepolicy",
+          "commit": "e066568e98d86db31a9346d30977f3632fa7073c",
+          "path": "private/su.te",
+          "sha256": "d85c7002685b51fa978cff435ad563b048890353e7898a2536289943cd9953ac",
+          "licence": "LicenseRef-AOSP-sepolicy-public-domain",
+          "url": "https://android.googlesource.com/platform/system/sepolicy/+/e066568e98d86db31a9346d30977f3632fa7073c/private/su.te",
+          "tag": "android-17.0.0_r1",
+          "kind": "source",
+          "evidence": "READ",
+          "licenceBasis": "Same-commit NOTICE."
+        }
+      ],
+      "owners": {
+        "below": "Kernel, boot chain and SELinux policy distributor",
+        "above": "Base, owner or authorized root extension supplier",
+        "evidence": "INFERRED"
+      },
+      "independentUpdate": {
+        "below": "Kernel, device boot policy or SELinux changes can remove assumptions of a root extension.",
+        "above": "A root extension can change independently only where its boot/update route and operational policy still permit it.",
+        "evidence": "INFERRED"
+      },
+      "verification": "Kernel DAC/capabilities, SELinux and adbd policy are runtime enforcement mechanisms. Build type alone cannot establish a live root facility.",
+      "verdict": "MARGINAL",
+      "evidence": "READ"
+    }
+  ],
+  "compatibilityWindow": {
+    "documentation": {
+      "typicalCount": 6,
+      "composition": "One current level, four previous levels, and one extra level for QPRs. Extended support can increase this.",
+      "source": {
+        "url": "https://source.android.com/docs/core/architecture/vintf/fcm",
+        "dateRead": "2026-12-05",
+        "publishedOrUpdated": "2026-12-01",
+        "sha256": "49f987c246115ce449529b30de1b9b20437d15df4c9e36d92037d0b7a121fe67",
+        "licence": "CC-BY-4.0",
+        "kind": "documentation",
+        "evidence": "READ"
+      }
+    },
+    "taggedBuildRule": {
+      "levels": [
+        7,
+        8,
+        202404,
+        202504,
+        202604
+      ],
+      "inDevelopmentAdditional": [
+        202704
+      ],
+      "condition": "SYSTEM_MATRIX_DEPS_A17 is the default selection. RELEASE_AIDL_USE_UNFROZEN true selects SYSTEM_MATRIX_DEPS_A18. The device matrix and product matrix are extra files, not extra numbered FCMs.",
+      "source": {
+        "repo": "platform/hardware/interfaces",
+        "commit": "0162af698935100a590b7359581ac8b1b80693e5",
+        "path": "compatibility_matrices/Android.bp",
+        "sha256": "f70b9dfae474513e87cb0060f216598438b5f23be2951ee3db03390f45752f4b",
+        "licence": "Apache-2.0",
+        "url": "https://android.googlesource.com/platform/hardware/interfaces/+/0162af698935100a590b7359581ac8b1b80693e5/compatibility_matrices/Android.bp",
+        "tag": "android-17.0.0_r1",
+        "kind": "source",
+        "evidence": "READ"
+      }
+    }
+  }
+}

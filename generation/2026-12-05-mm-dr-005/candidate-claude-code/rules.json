@@ -1,0 +1,1072 @@
+{
+ "status": "Rules are GENERATED. A rule's status is raised to 'checked' only where the generator read the matched text in a tree and judged the mapping right; see report.md Q4.",
+ "base": {
+  "project": "LineageOS",
+  "branch": "lineage-24.0",
+  "aospTag": "android-17.0.0_r1"
+ },
+ "vendorRepoPattern": "proprietary_vendor_{oem}_{device}",
+ "vendorOwner": "TheMuppets",
+ "vendorMakefile": "^(BoardConfigVendor\\.mk|[^/]+-vendor\\.mk)$",
+ "vendorReadable": [
+  "^Android\\.bp$",
+  "^Android\\.mk$",
+  "^BoardConfigVendor\\.mk$",
+  "^[^/]+-vendor\\.mk$"
+ ],
+ "combination": "A function is present if any present rule fires, absent if an absent rule fires and no present rule does, unknown if both fire or none does. A value function reports its values. Unknown is never turned into absent.",
+ "functions": [
+  {
+   "id": "BF-01",
+   "scope": "device",
+   "decidable": "presence",
+   "d9": []
+  },
+  {
+   "id": "BF-01a",
+   "scope": "device",
+   "decidable": "presence",
+   "d9": []
+  },
+  {
+   "id": "BF-01b",
+   "scope": "device",
+   "decidable": "presence",
+   "d9": []
+  },
+  {
+   "id": "BF-01c",
+   "scope": "device",
+   "decidable": "presence",
+   "d9": []
+  },
+  {
+   "id": "BF-02",
+   "scope": "device",
+   "decidable": "presence",
+   "d9": [
+    "D9-X03"
+   ],
+   "tableNote": "D9-X03 covers a camera frame only as a sensor reading; the D9 Android binding binds SensorManager, location and AudioRecord, not the camera."
+  },
+  {
+   "id": "BF-03",
+   "scope": "device",
+   "decidable": "presence",
+   "d9": [
+    "D9-X01"
+   ]
+  },
+  {
+   "id": "BF-04",
+   "scope": "base",
+   "decidable": "presence",
+   "d9": []
+  },
+  {
+   "id": "BF-05",
+   "scope": "device",
+   "decidable": "presence",
+   "d9": []
+  },
+  {
+   "id": "BF-05a",
+   "scope": "device",
+   "decidable": "presence",
+   "d9": [
+    "D9-X17",
+    "D9-X19"
+   ]
+  },
+  {
+   "id": "BF-07a",
+   "scope": "device",
+   "decidable": "presence",
+   "d9": []
+  },
+  {
+   "id": "BF-07b",
+   "scope": "device",
+   "decidable": "presence",
+   "d9": []
+  },
+  {
+   "id": "BF-07c",
+   "scope": "device",
+   "decidable": "presence",
+   "d9": []
+  },
+  {
+   "id": "BF-07d",
+   "scope": "device",
+   "decidable": "presence",
+   "d9": []
+  },
+  {
+   "id": "BF-10",
+   "scope": "base",
+   "decidable": "value",
+   "d9": []
+  },
+  {
+   "id": "BF-11",
+   "scope": "device",
+   "decidable": "value",
+   "d9": []
+  },
+  {
+   "id": "BF-12",
+   "scope": "device",
+   "decidable": "value",
+   "d9": [],
+   "tableNote": "The value is the level the device tree declares for its vendor blobs (VENDOR_SECURITY_PATCH); the blobs' actual level is not read."
+  },
+  {
+   "id": "BF-13a",
+   "scope": "device",
+   "decidable": "presence",
+   "d9": [
+    "D9-X20"
+   ]
+  },
+  {
+   "id": "BF-13b",
+   "scope": "device",
+   "decidable": "presence",
+   "d9": [
+    "D9-X20"
+   ]
+  },
+  {
+   "id": "BF-14",
+   "scope": "project",
+   "decidable": "presence",
+   "d9": []
+  },
+  {
+   "id": "BF-15a",
+   "scope": "base",
+   "decidable": "presence",
+   "d9": []
+  },
+  {
+   "id": "BF-15b",
+   "scope": "device",
+   "decidable": "presence",
+   "d9": [
+    "D9-X24"
+   ]
+  },
+  {
+   "id": "BF-15c",
+   "scope": "base",
+   "decidable": "presence",
+   "d9": [
+    "D9-X42"
+   ]
+  },
+  {
+   "id": "BF-16",
+   "scope": "base",
+   "decidable": "presence",
+   "d9": [
+    "D9-X01"
+   ]
+  },
+  {
+   "id": "BF-17",
+   "scope": "base",
+   "decidable": "presence",
+   "d9": [
+    "D9-X21",
+    "D9-X28"
+   ]
+  },
+  {
+   "id": "BF-20",
+   "scope": "base",
+   "decidable": "presence",
+   "d9": []
+  },
+  {
+   "id": "BF-21",
+   "scope": "device",
+   "decidable": "presence",
+   "d9": [
+    "D9-X01",
+    "D9-X12",
+    "D9-X24"
+   ]
+  },
+  {
+   "id": "BF-22",
+   "scope": "base",
+   "decidable": "presence",
+   "d9": [
+    "D9-X06",
+    "D9-X24",
+    "D9-X42",
+    "D9-X43",
+    "D9-X44"
+   ]
+  },
+  {
+   "id": "BF-23",
+   "scope": "device",
+   "decidable": "presence",
+   "d9": [
+    "D9-X04"
+   ]
+  },
+  {
+   "id": "BF-24",
+   "scope": "base",
+   "decidable": "presence",
+   "d9": [
+    "D9-X03",
+    "D9-X24"
+   ]
+  },
+  {
+   "id": "BF-25",
+   "scope": "base",
+   "decidable": "presence",
+   "d9": [
+    "D9-X27"
+   ]
+  },
+  {
+   "id": "BF-26",
+   "scope": "base",
+   "decidable": "presence",
+   "d9": []
+  },
+  {
+   "id": "BF-27a",
+   "scope": "device",
+   "decidable": "presence",
+   "d9": []
+  },
+  {
+   "id": "BF-27b",
+   "scope": "device",
+   "decidable": "presence",
+   "d9": []
+  },
+  {
+   "id": "BF-27c",
+   "scope": "device",
+   "decidable": "presence",
+   "d9": []
+  },
+  {
+   "id": "BF-28a",
+   "scope": "device",
+   "decidable": "presence",
+   "d9": [
+    "D9-X17",
+    "D9-X18",
+    "D9-X19"
+   ]
+  },
+  {
+   "id": "BF-28b",
+   "scope": "device",
+   "decidable": "presence",
+   "d9": [
+    "D9-X17",
+    "D9-X18",
+    "D9-X19"
+   ]
+  },
+  {
+   "id": "BF-29",
+   "scope": "device",
+   "decidable": "presence",
+   "d9": []
+  },
+  {
+   "id": "BF-31",
+   "scope": "device",
+   "decidable": "presence",
+   "d9": [
+    "D9-X30"
+   ]
+  },
+  {
+   "id": "BF-32",
+   "scope": "project",
+   "decidable": "presence",
+   "d9": [
+    "D9-X30",
+    "D9-X31"
+   ]
+  },
+  {
+   "id": "BF-33",
+   "scope": "device",
+   "decidable": "presence",
+   "d9": [],
+   "tableNote": "Structural analog of D9-X36/D9-X37 (switch and roll back a system generation), which this map binds to NixOS only."
+  },
+  {
+   "id": "BF-34a",
+   "scope": "device",
+   "decidable": "presence",
+   "d9": [
+    "D9-X04"
+   ]
+  },
+  {
+   "id": "BF-34b",
+   "scope": "device",
+   "decidable": "presence",
+   "d9": [
+    "D9-X04"
+   ]
+  },
+  {
+   "id": "BF-35",
+   "scope": "base",
+   "decidable": "presence",
+   "d9": [
+    "D9-X20",
+    "D9-X31"
+   ]
+  },
+  {
+   "id": "BF-40",
+   "scope": "device",
+   "decidable": "value",
+   "d9": []
+  },
+  {
+   "id": "BF-42",
+   "scope": "base",
+   "decidable": "presence",
+   "d9": []
+  },
+  {
+   "id": "BF-43",
+   "scope": "device",
+   "decidable": "presence",
+   "d9": []
+  },
+  {
+   "id": "BF-44",
+   "scope": "third party",
+   "decidable": "presence",
+   "d9": []
+  },
+  {
+   "id": "BF-50",
+   "scope": "device",
+   "decidable": "value",
+   "d9": [],
+   "tableNote": "The vendor side's target framework compatibility matrix level, and whether the base framework installs a matrix of that level."
+  }
+ ],
+ "rules": [
+  {
+   "id": "R-01-ril",
+   "function": "BF-01",
+   "effect": "present",
+   "when": {
+    "any": [
+     {
+      "mkAssign": {
+       "var": "^ENABLE_VENDOR_RIL_SERVICE$",
+       "value": "^true$"
+      }
+     },
+     {
+      "mkCopy": "android\\.hardware\\.telephony\\.gsm\\.xml$"
+     }
+    ]
+   },
+   "reason": "The build enables the vendor RIL service or declares the GSM telephony feature to the framework; either is the tree's statement that it ships a radio stack.",
+   "status": "checked 2026-12-05 by reading the matched text in the dodge and FP6 trees"
+  },
+  {
+   "id": "R-01a-ims",
+   "function": "BF-01a",
+   "effect": "present",
+   "when": {
+    "all": [
+     {
+      "blob": "priv-app/ims/ims\\.apk$"
+     },
+     {
+      "mkCopy": "android\\.hardware\\.telephony\\.ims\\.xml$"
+     }
+    ]
+   },
+   "reason": "The vendor IMS application is extracted and the IMS telephony feature is declared. Presence of the IMS stack is necessary for VoLTE, not sufficient: carrier provisioning and modem firmware decide the rest.",
+   "status": "checked 2026-12-05 by reading the matched text in the dodge and FP6 trees"
+  },
+  {
+   "id": "R-01b-wfc",
+   "function": "BF-01b",
+   "effect": "present",
+   "when": {
+    "all": [
+     {
+      "blob": "priv-app/ims/ims\\.apk$"
+     },
+     {
+      "any": [
+       {
+        "overlay": {
+         "name": "config_device_wfc_ims_available"
+        }
+       },
+       {
+        "blob": "IWlanService\\.apk$"
+       },
+       {
+        "overlay": {
+         "name": "config_wlan_data_service_package",
+         "value": "iwlan"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "reason": "Wi-Fi calling needs the IMS stack and an IWLAN data service (Qualcomm's IWlanService, or an overlay naming it, or the device-level WFC flag).",
+   "status": "checked 2026-12-05 by reading the matched text in the dodge and FP6 trees"
+  },
+  {
+   "id": "R-01c-euicc",
+   "function": "BF-01c",
+   "effect": "present",
+   "when": {
+    "mkCopy": "android\\.hardware\\.telephony\\.euicc\\.xml$"
+   },
+   "reason": "The build declares the eUICC telephony feature; an LPA app is still needed to manage profiles.",
+   "status": "checked 2026-12-05 by reading the matched text in the dodge and FP6 trees"
+  },
+  {
+   "id": "R-02-camera",
+   "function": "BF-02",
+   "effect": "present",
+   "when": {
+    "any": [
+     {
+      "blob": "camera\\.provider"
+     },
+     {
+      "vintfHal": "camera\\.provider"
+     }
+    ]
+   },
+   "reason": "A camera provider HAL (vendor binary) is extracted or declared in a VINTF manifest.",
+   "status": "checked 2026-12-05 by reading the matched text in the dodge and FP6 trees"
+  },
+  {
+   "id": "R-03-bt",
+   "function": "BF-03",
+   "effect": "present",
+   "when": {
+    "mkCopy": "android\\.hardware\\.bluetooth\\.xml$"
+   },
+   "reason": "The build declares the Bluetooth feature.",
+   "status": "checked 2026-12-05 by reading the matched text in the dodge and FP6 trees"
+  },
+  {
+   "id": "R-05-nfc",
+   "function": "BF-05",
+   "effect": "present",
+   "when": {
+    "all": [
+     {
+      "mkCopy": "android\\.hardware\\.nfc\\.xml$"
+     },
+     {
+      "any": [
+       {
+        "mkPackage": "^android\\.hardware\\.nfc"
+       },
+       {
+        "blob": "nfc.*service"
+       }
+      ]
+     }
+    ]
+   },
+   "reason": "The build declares the NFC feature and ships an NFC HAL service.",
+   "status": "checked 2026-12-05 by reading the matched text in the dodge and FP6 trees"
+  },
+  {
+   "id": "R-05a-ese",
+   "function": "BF-05a",
+   "effect": "present",
+   "when": {
+    "any": [
+     {
+      "mkCopy": "android\\.hardware\\.se\\.omapi\\.ese\\.xml$"
+     },
+     {
+      "mkCopy": "android\\.hardware\\.nfc\\.ese\\.xml$"
+     }
+    ]
+   },
+   "reason": "The build declares an embedded secure element reachable through OMAPI or NFC.",
+   "status": "checked 2026-12-05 by reading the matched text in the dodge tree; it fired on no other tree read"
+  },
+  {
+   "id": "R-07a-ir",
+   "function": "BF-07a",
+   "effect": "present",
+   "when": {
+    "all": [
+     {
+      "mkCopy": "android\\.hardware\\.consumerir\\.xml$"
+     },
+     {
+      "mkPackage": "^android\\.hardware\\.ir"
+     }
+    ]
+   },
+   "reason": "The build declares the consumer IR feature and ships an IR HAL.",
+   "status": "checked 2026-12-05 by reading the matched text in the dodge tree; it fired on no other tree read"
+  },
+  {
+   "id": "R-07b-switch",
+   "function": "BF-07b",
+   "effect": "present",
+   "when": {
+    "any": [
+     {
+      "mkPackage": "^(tri-state-key-calibrate|AlertSliderRes\\w*|LineageResAlertSlider)$"
+     },
+     {
+      "deviceFile": "keylayout/.*switch.*\\.kl$"
+     }
+    ]
+   },
+   "reason": "The build ships an alert-slider calibration tool or resource package, or a key layout for a switch.",
+   "status": "checked 2026-12-05 by reading the matched text in the dodge and FP6 trees"
+  },
+  {
+   "id": "R-07c-fp",
+   "function": "BF-07c",
+   "effect": "present",
+   "when": {
+    "all": [
+     {
+      "mkCopy": "android\\.hardware\\.fingerprint\\.xml$"
+     },
+     {
+      "any": [
+       {
+        "mkPackage": "fingerprint"
+       },
+       {
+        "blob": "fingerprint"
+       }
+      ]
+     }
+    ]
+   },
+   "reason": "The build declares the fingerprint feature and ships a fingerprint HAL (built or extracted).",
+   "status": "checked 2026-12-05 by reading the matched text in the dodge and FP6 trees"
+  },
+  {
+   "id": "R-07d-face",
+   "function": "BF-07d",
+   "effect": "present",
+   "when": {
+    "mkCopy": "android\\.hardware\\.biometrics\\.face\\.xml$"
+   },
+   "reason": "The build declares the face biometric feature.",
+   "status": "checked 2026-12-05 by reading the matched text in the dodge tree; it fired on no other tree read"
+  },
+  {
+   "id": "R-10-spl",
+   "function": "BF-10",
+   "effect": "value",
+   "name": "platformSecurityPatch",
+   "value": {
+    "baseText": {
+     "repo": "android_vendor_lineage",
+     "path": "release/flag_values/cp2a/RELEASE_PLATFORM_SECURITY_PATCH.textproto",
+     "regex": "string_value:\\s*\"([^\"]+)\""
+    }
+   },
+   "reason": "LineageOS sets the platform security patch level in its own release flag values, overriding build/release; the path names the release config cp2a that vendor/lineage vars/aosp_target_release selects. A declared level, not a reading of which patches are merged.",
+   "status": "checked 2026-12-05 by reading the file in LineageOS/android_vendor_lineage",
+   "kind": "other"
+  },
+  {
+   "id": "R-11-kver",
+   "function": "BF-11",
+   "effect": "value",
+   "name": "kernelVersion",
+   "value": {
+    "kernelVersion": true
+   },
+   "reason": "VERSION.PATCHLEVEL.SUBLEVEL from the kernel tree's Makefile at its commit.",
+   "status": "checked 2026-12-05 by reading the matched text in the dodge and FP6 trees",
+   "kind": "makefile"
+  },
+  {
+   "id": "R-11-kcfg",
+   "function": "BF-11",
+   "effect": "value",
+   "name": "kernelConfig",
+   "value": {
+    "mkVar": "TARGET_KERNEL_CONFIG"
+   },
+   "reason": "The defconfig fragments the build names.",
+   "status": "checked 2026-12-05 by reading the matched text in the dodge and FP6 trees"
+  },
+  {
+   "id": "R-12-vspl",
+   "function": "BF-12",
+   "effect": "value",
+   "name": "vendorSecurityPatch",
+   "value": {
+    "mkVar": "VENDOR_SECURITY_PATCH"
+   },
+   "reason": "The vendor patch level the device tree declares for the blobs it extracts.",
+   "status": "checked 2026-12-05 by reading the matched text in the dodge and FP6 trees"
+  },
+  {
+   "id": "R-12-bspl",
+   "function": "BF-12",
+   "effect": "value",
+   "name": "bootSecurityPatch",
+   "value": {
+    "mkVar": "BOOT_SECURITY_PATCH"
+   },
+   "reason": "The boot patch level the device tree declares.",
+   "status": "checked 2026-12-05 by reading the matched text in the dodge and FP6 trees"
+  },
+  {
+   "id": "R-13a-hook",
+   "function": "BF-13a",
+   "effect": "present",
+   "when": {
+    "all": [
+     {
+      "mkText": "AVB_CUSTOM_KEY_PATH"
+     },
+     {
+      "mkText": "WITH_AVB"
+     }
+    ]
+   },
+   "reason": "The board config takes a builder-supplied AVB key and turns vbmeta verification on when the builder asks (WITH_AVB); the default build still disables it.",
+   "status": "checked 2026-12-05 by reading the matched text in the FP6 tree; it fired on no other tree read"
+  },
+  {
+   "id": "R-13a-off",
+   "function": "BF-13a",
+   "effect": "absent",
+   "when": {
+    "all": [
+     {
+      "mkAssign": {
+       "var": "^BOARD_AVB_MAKE_VBMETA_IMAGE_ARGS$",
+       "value": "--flags 3",
+       "unconditional": true
+      }
+     },
+     {
+      "not": {
+       "mkText": "AVB_CUSTOM_KEY_PATH|WITH_AVB"
+      }
+     }
+    ]
+   },
+   "reason": "vbmeta is made with --flags 3 (hashtree and verification disabled) unconditionally and the board config offers no hook for a builder's key; a re-signing step outside the tree could still change this, so the absence is of the tree's provision, not of the device's ability.",
+   "status": "checked 2026-12-05 by reading the matched text in the dodge tree; it fired on no other tree read"
+  },
+  {
+   "id": "R-15c-lockdown",
+   "function": "BF-15c",
+   "effect": "present",
+   "when": {
+    "baseText": {
+     "repo": "android_frameworks_base",
+     "path": "core/java/com/android/internal/widget/LockPatternUtils.java",
+     "regex": "STRONG_AUTH_REQUIRED_AFTER_USER_LOCKDOWN"
+    }
+   },
+   "reason": "The framework carries the lockdown strong-auth flag: the user can lock the device so that only the credential unlocks it.",
+   "status": "GENERATED 2026-12-05"
+  },
+  {
+   "id": "R-15b-mech",
+   "function": "BF-15b",
+   "effect": "value",
+   "name": "baseMechanism",
+   "value": {
+    "baseText": {
+     "repo": "android_lineage-sdk",
+     "path": "lineage/lib/main/java/org/lineageos/platform/internal/TrustInterfaceService.java",
+     "regex": "(canUsbDataSignalingBeDisabled)"
+    }
+   },
+   "reason": "LineageOS's USB restrictor exists in the base but asks the device's USB HAL whether data signalling can be disabled; the device tree does not say, so presence stays unknown.",
+   "status": "GENERATED 2026-12-05",
+   "kind": "other"
+  },
+  {
+   "id": "R-17-mech",
+   "function": "BF-17",
+   "effect": "value",
+   "name": "baseMechanism",
+   "value": {
+    "baseText": {
+     "repo": "android_frameworks_base",
+     "path": "core/java/android/security/intrusiondetection/IntrusionDetectionManager.java",
+     "regex": "(class IntrusionDetectionManager)"
+    }
+   },
+   "reason": "The intrusion-detection API is in the base framework; whether it is enabled (aconfig flags, a consuming app) is not read, so presence stays unknown.",
+   "status": "GENERATED 2026-12-05",
+   "kind": "other"
+  },
+  {
+   "id": "R-21-bpf",
+   "function": "BF-21",
+   "effect": "present",
+   "when": {
+    "all": [
+     {
+      "kconfig": "CONFIG_BPF_SYSCALL",
+      "is": "y"
+     },
+     {
+      "kconfig": "CONFIG_CGROUP_BPF",
+      "is": "y"
+     }
+    ]
+   },
+   "reason": "The kernel config enables BPF and cgroup BPF, which the platform's per-UID network rules (netd, BpfNetMaps) require.",
+   "status": "checked 2026-12-05 by reading the matched text in the dodge and FP6 trees"
+  },
+  {
+   "id": "R-21-owner",
+   "function": "BF-21",
+   "effect": "present",
+   "when": {
+    "kconfig": "CONFIG_NETFILTER_XT_MATCH_OWNER",
+    "is": "y|m"
+   },
+   "reason": "The kernel config enables the xt_owner match, the kernel half of the root route bound to D9-X12 (iptables -m owner).",
+   "status": "checked 2026-12-05 by reading the matched text in the dodge and FP6 trees"
+  },
+  {
+   "id": "R-22-appops",
+   "function": "BF-22",
+   "effect": "present",
+   "when": {
+    "all": [
+     {
+      "baseFile": {
+       "repo": "android_frameworks_base",
+       "path": "services/core/java/com/android/server/appop/AppOpsService.java"
+      }
+     },
+     {
+      "baseText": {
+       "repo": "android_frameworks_base",
+       "path": "core/java/android/content/pm/PackageManager.java",
+       "regex": "setPackagesSuspended"
+      }
+     }
+    ]
+   },
+   "reason": "The base framework carries the app-ops service and package suspension.",
+   "status": "GENERATED 2026-12-05"
+  },
+  {
+   "id": "R-23-users",
+   "function": "BF-23",
+   "effect": "present",
+   "when": {
+    "overlay": {
+     "name": "config_multiuserMaximumUsers",
+     "value": "^([2-9]|[1-9][0-9]+)$"
+    }
+   },
+   "reason": "An included overlay raises the maximum number of users above one. Running several at once is a further limit (config_multiuserMaxRunningUsers) the rules do not read.",
+   "status": "GENERATED 2026-12-05"
+  },
+  {
+   "id": "R-24-sensorprivacy",
+   "function": "BF-24",
+   "effect": "present",
+   "when": {
+    "baseFile": {
+     "repo": "android_frameworks_base",
+     "path": "services/core/java/com/android/server/sensorprivacy/SensorPrivacyService.java"
+    }
+   },
+   "reason": "The base framework carries the sensor-privacy service (per-sensor toggles; per-app gating is by permission and app op).",
+   "status": "GENERATED 2026-12-05"
+  },
+  {
+   "id": "R-25-appfunctions",
+   "function": "BF-25",
+   "effect": "present",
+   "when": {
+    "all": [
+     {
+      "baseFile": {
+       "repo": "android_frameworks_base",
+       "path": "core/java/android/app/appfunctions/AppFunctionManager.java"
+      }
+     },
+     {
+      "baseFile": {
+       "repo": "android_frameworks_base",
+       "path": "services/appfunctions/java/com/android/server/appfunctions/AppFunctionManagerServiceImpl.java"
+      }
+     }
+    ]
+   },
+   "reason": "The base framework carries the AppFunctions API and its system service.",
+   "status": "GENERATED 2026-12-05"
+  },
+  {
+   "id": "R-26-a11y",
+   "function": "BF-26",
+   "effect": "present",
+   "when": {
+    "baseFile": {
+     "repo": "android_frameworks_base",
+     "path": "core/java/android/view/accessibility/AccessibilityNodeInfo.java"
+    }
+   },
+   "reason": "The base framework carries the accessibility node API.",
+   "status": "GENERATED 2026-12-05"
+  },
+  {
+   "id": "R-27a-chgctl",
+   "function": "BF-27a",
+   "effect": "present",
+   "when": {
+    "mkCall": "soong_config_set\\s*,\\s*lineage_health\\s*,\\s*charging_control_charging_path"
+   },
+   "reason": "The device configures LineageOS Health's charging control with a sysfs node: the base can stop charging at a limit.",
+   "status": "checked 2026-12-05 by reading the matched text in the dodge and FP6 trees"
+  },
+  {
+   "id": "R-27c-powershare",
+   "function": "BF-27c",
+   "effect": "present",
+   "when": {
+    "mkPackage": "powershare"
+   },
+   "reason": "The build ships a PowerShare (reverse wireless charging) HAL.",
+   "status": "checked 2026-12-05 by reading the matched text in the dodge tree; it fired on no other tree read"
+  },
+  {
+   "id": "R-28a-keymint",
+   "function": "BF-28a",
+   "effect": "present",
+   "when": {
+    "blob": "keymint-service|libqtikeymint|libqtikeymaster"
+   },
+   "reason": "A TEE KeyMint or Keymaster implementation is extracted.",
+   "status": "checked 2026-12-05 by reading the matched text in the dodge and FP6 trees"
+  },
+  {
+   "id": "R-28b-strongbox",
+   "function": "BF-28b",
+   "effect": "present",
+   "when": {
+    "any": [
+     {
+      "mkPackage": "strongbox"
+     },
+     {
+      "blob": "strongbox"
+     },
+     {
+      "mkCopy": "strongbox_keystore\\.xml$"
+     }
+    ]
+   },
+   "reason": "A StrongBox KeyMint implementation is built or extracted.",
+   "status": "checked 2026-12-05 by reading the matched text in the dodge tree; it fired on no other tree read"
+  },
+  {
+   "id": "R-29-usb",
+   "function": "BF-29",
+   "effect": "present",
+   "when": {
+    "mkPackage": "^android\\.hardware\\.usb-service"
+   },
+   "reason": "The build ships a USB HAL service, the platform's route to the port's role.",
+   "status": "checked 2026-12-05 by reading the matched text in the dodge and FP6 trees"
+  },
+  {
+   "id": "R-31-vendor",
+   "function": "BF-31",
+   "effect": "present",
+   "when": {
+    "vendorFile": "-vendor\\.mk$"
+   },
+   "reason": "INFERRED: the vendor repository the device makefile inherits is public and resolvable, so the build's inputs are fetchable without the device. A build may still fail.",
+   "status": "GENERATED 2026-12-05"
+  },
+  {
+   "id": "R-33-ab",
+   "function": "BF-33",
+   "effect": "present",
+   "when": {
+    "mkAssign": {
+     "var": "^AB_OTA_UPDATER$",
+     "value": "^true$"
+    }
+   },
+   "reason": "The build is A/B: an update is written to the inactive slot and the boot control HAL falls back if it fails to boot.",
+   "status": "checked 2026-12-05 by reading the matched text in the dodge tree; it fired on no other tree read"
+  },
+  {
+   "id": "R-33-abparts",
+   "function": "BF-33",
+   "effect": "present",
+   "when": {
+    "any": [
+     {
+      "mkAssign": {
+       "var": "^AB_OTA_PARTITIONS$",
+       "value": "\\bboot\\b"
+      }
+     },
+     {
+      "mkText": "product/virtual_ab_ota/"
+     }
+    ]
+   },
+   "reason": "Added after FP6: that tree sets no AB_OTA_UPDATER but lists A/B partitions and inherits a virtual A/B product makefile, which the first rule missed.",
+   "status": "checked 2026-12-05 by reading the matched text in the dodge and FP6 trees"
+  },
+  {
+   "id": "R-34a-avf",
+   "function": "BF-34a",
+   "effect": "present",
+   "when": {
+    "mkText": "packages/modules/Virtualization/apex/product_packages\\.mk"
+   },
+   "reason": "The product inherits the Android Virtualization Framework packages.",
+   "status": "checked 2026-12-05 by reading the matched text in the dodge and FP6 trees"
+  },
+  {
+   "id": "R-34b-pvm",
+   "function": "BF-34b",
+   "effect": "present",
+   "when": {
+    "any": [
+     {
+      "mkAssign": {
+       "var": "^BOARD_BOOTCONFIG$",
+       "value": "protected_vm\\.supported=true"
+      }
+     },
+     {
+      "mkAssign": {
+       "var": "^BOARD_AVB_VBMETA_SYSTEM$",
+       "value": "pvmfw"
+      }
+     },
+     {
+      "vendorFile": "^radio/pvmfw\\.img$"
+     }
+    ]
+   },
+   "reason": "The boot config declares protected VMs supported, or pvmfw is in the verified-boot chain or shipped as firmware.",
+   "status": "checked 2026-12-05 by reading the matched text in the dodge and FP6 trees"
+  },
+  {
+   "id": "R-35-updater",
+   "function": "BF-35",
+   "effect": "present",
+   "when": {
+    "baseText": {
+     "repo": "android_packages_apps_Updater",
+     "path": "app/src/main/java/org/lineageos/updater/deviceinfo/DeviceInfoUtils.kt",
+     "regex": "lineage\\.updater\\.uri"
+    }
+   },
+   "reason": "The base updater reads its server address from a system property, so a build or root can point it at the user's own channel.",
+   "status": "GENERATED 2026-12-05"
+  },
+  {
+   "id": "R-40-head",
+   "function": "BF-40",
+   "effect": "value",
+   "name": "deviceTreeHead",
+   "value": {
+    "repoHead": true
+   },
+   "reason": "The device tree exists on the branch at this commit.",
+   "status": "checked 2026-12-05 by reading the matched text in the dodge and FP6 trees"
+  },
+  {
+   "id": "R-42-mech",
+   "function": "BF-42",
+   "effect": "value",
+   "name": "baseMechanism",
+   "value": {
+    "baseText": {
+     "repo": "android_frameworks_base",
+     "path": "core/java/android/content/pm/verify/developer/DeveloperVerifierService.java",
+     "regex": "(class DeveloperVerifierService)"
+    }
+   },
+   "reason": "The base carries the developer-verification hook; whether any verifier is installed and what it refuses is not read.",
+   "status": "GENERATED 2026-12-05",
+   "kind": "other"
+  },
+  {
+   "id": "R-50-fcm",
+   "function": "BF-50",
+   "effect": "value",
+   "name": "targetFcmLevel",
+   "value": {
+    "vintfTargetLevel": true
+   },
+   "reason": "The target-level of the device VINTF manifest in the tree.",
+   "status": "checked 2026-12-05 by reading the device manifests of dodge and FP6",
+   "kind": "manifest"
+  },
+  {
+   "id": "R-50-supported",
+   "function": "BF-50",
+   "effect": "value",
+   "name": "baseInstallsMatrix",
+   "value": {
+    "fcmSupportedBy": [
+     "7",
+     "8",
+     "202404",
+     "202504",
+     "202604"
+    ]
+   },
+   "reason": "android-17.0.0_r1 hardware/interfaces/compatibility_matrices/Android.bp installs these levels by default (SYSTEM_MATRIX_DEPS_A17; 202704 only with RELEASE_AIDL_USE_UNFROZEN). Declared compatibility; the VINTF check runs at build time and at OTA, not as a runtime guarantee.",
+   "status": "checked 2026-12-05 against the Android.bp read at hardware/interfaces 0162af698935100a590b7359581ac8b1b80693e5",
+   "kind": "manifest"
+  },
+  {
+   "id": "R-43-arb",
+   "function": "BF-43",
+   "effect": "present",
+   "when": {
+    "mkAssign": {
+     "var": "^AB_OTA_POSTINSTALL_CONFIG$",
+     "value": "xbl_config_arb_check"
+    }
+   },
+   "reason": "A postinstall step reads the anti-rollback version of the bootloader configuration in both slots and fails the update when the target's is lower: one one-way cost is checked before it is paid.",
+   "status": "checked 2026-12-05 by reading the matched text in the dodge tree; it fired on no other tree read"
+  }
+ ]
+}

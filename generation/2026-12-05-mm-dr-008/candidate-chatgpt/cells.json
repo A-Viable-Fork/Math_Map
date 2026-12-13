@@ -1,0 +1,2722 @@
+[
+  {
+    "device": "dodge",
+    "field": "unlock",
+    "variant": "CPH2649, CPH2653, CPH2655 and PJZ110 (LineageOS-listed models)",
+    "value": "conditional",
+    "mark": "READ",
+    "source": [
+      {
+        "id": "dodge-install",
+        "url": "https://wiki.lineageos.org/devices/dodge/install/",
+        "sha256": "36097ab3b1a96532424c5eac278ead1dceb5c13e8b27aa68f1344e416e355af1",
+        "section": "Unlocking the bootloader",
+        "mark": "READ"
+      },
+      {
+        "id": "oneplus-token",
+        "url": "https://www.oneplus.com/us/unlock_token",
+        "sha256": "047e618b07da6aa6682574f257de8b6d560f89b471c6949f4936656d6a3bf8bc",
+        "section": "Unlock token eligibility",
+        "mark": "READ"
+      }
+    ],
+    "note": "The device guide covers listed models with OEM unlocking available. OnePlus runs a carrier approval program, with exact OnePlus 13 carrier eligibility unresolved."
+  },
+  {
+    "device": "dodge",
+    "field": "unlock_losses",
+    "variant": "CPH2649, CPH2653, CPH2655 and PJZ110 (LineageOS-listed models)",
+    "value": [
+      {
+        "loss": "unknown",
+        "persistence": "permanent"
+      }
+    ],
+    "mark": "GENERATED",
+    "source": [
+      {
+        "id": "dodge-install",
+        "url": "https://wiki.lineageos.org/devices/dodge/install/",
+        "sha256": "36097ab3b1a96532424c5eac278ead1dceb5c13e8b27aa68f1344e416e355af1",
+        "section": "Unlocking the bootloader",
+        "mark": "READ"
+      }
+    ],
+    "note": "LineageOS documents a user-data wipe. The lasting status of the listed losses is unresolved."
+  },
+  {
+    "device": "dodge",
+    "field": "relock_custom_key",
+    "variant": "CPH2649, CPH2653, CPH2655 and PJZ110 (LineageOS-listed models)",
+    "value": {
+      "device": "unknown",
+      "tree": "test_key"
+    },
+    "mark": "READ",
+    "source": [
+      {
+        "id": "dodge",
+        "repository": "https://github.com/LineageOS/android_device_oneplus_dodge",
+        "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+        "file": "BoardConfig.mk",
+        "lines": [
+          10,
+          10
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "oneplus-sm8750",
+        "repository": "https://github.com/LineageOS/android_device_oneplus_sm8750-common",
+        "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+        "file": "BoardConfigCommon.mk",
+        "lines": [
+          230,
+          263
+        ],
+        "mark": "READ"
+      }
+    ],
+    "note": "The common tree selects built-in test keys. Owner-key acceptance on the device remains unresolved."
+  },
+  {
+    "device": "dodge",
+    "field": "rollback_floor",
+    "variant": "CPH2649, CPH2653, CPH2655 and PJZ110 (LineageOS-listed models)",
+    "value": "unknown",
+    "mark": "GENERATED",
+    "source": [
+      {
+        "id": "dodge-install",
+        "url": "https://wiki.lineageos.org/devices/dodge/install/",
+        "sha256": "36097ab3b1a96532424c5eac278ead1dceb5c13e8b27aa68f1344e416e355af1",
+        "section": "Checking the correct firmware",
+        "mark": "READ"
+      },
+      {
+        "id": "dodge",
+        "repository": "https://github.com/LineageOS/android_device_oneplus_dodge",
+        "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+        "file": "proprietary-firmware.txt",
+        "lines": [
+          1,
+          4
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "vendor-dodge",
+        "repository": "https://github.com/TheMuppets/proprietary_vendor_oneplus_dodge",
+        "commit": "7f276bc7e949235879a38d5756701b2181422d9d",
+        "file": "BoardConfigVendor.mk",
+        "lines": [
+          5,
+          35
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "oneplus-arb",
+        "url": "https://www.androidauthority.com/oneplus-brick-phones-statement-3635475/",
+        "sha256": "f42a2bc7c37afa3053336448837bc58bef0d788d9fc0e238276b2b8f2b10941c",
+        "section": "OnePlus statement on downgrade restrictions",
+        "mark": "SECONDARY"
+      }
+    ],
+    "note": "The OTA declares OnePlus 13 boot firmware sourced from CPH2653_16.0.10.600(EX01). A reported earlier downgrade restriction does not pin enforcement or a floor change for this release."
+  },
+  {
+    "device": "dodge",
+    "field": "return_to_stock",
+    "variant": "CPH2649, CPH2653, CPH2655 and PJZ110 (LineageOS-listed models)",
+    "value": "unknown",
+    "mark": "GENERATED",
+    "source": [
+      {
+        "id": "dodge-fw",
+        "url": "https://wiki.lineageos.org/devices/dodge/fw_update/",
+        "sha256": "62656e6b67ee10574ff1a6a3ce680e4c53c9e654db2f87e0c91e6150c12bc146",
+        "section": "Firmware update scope",
+        "mark": "READ"
+      }
+    ],
+    "note": "LineageOS names a route for vendor firmware updates. Evidence for stock restore plus vendor-key relock on the listed variants remains unresolved."
+  },
+  {
+    "device": "dodge",
+    "field": "verified_boot_as_built",
+    "variant": "CPH2649, CPH2653, CPH2655 and PJZ110 (LineageOS-listed models)",
+    "value": "verification_disabled",
+    "mark": "READ",
+    "source": [
+      {
+        "id": "dodge",
+        "repository": "https://github.com/LineageOS/android_device_oneplus_dodge",
+        "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+        "file": "BoardConfig.mk",
+        "lines": [
+          10,
+          10
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "oneplus-sm8750",
+        "repository": "https://github.com/LineageOS/android_device_oneplus_sm8750-common",
+        "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+        "file": "BoardConfigCommon.mk",
+        "lines": [
+          230,
+          263
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "build-24",
+        "repository": "https://github.com/LineageOS/android_build",
+        "commit": "90d006387398ae6899145e6531a304500cfa0f70",
+        "file": "core/Makefile",
+        "lines": [
+          4806,
+          4812
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "avb-24",
+        "repository": "https://github.com/LineageOS/android_external_avb",
+        "commit": "01ecfc9c3df4fbe3e785185742f3313252e70a18",
+        "file": "avbtool.py",
+        "lines": [
+          50,
+          52
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "vendor-dodge",
+        "repository": "https://github.com/TheMuppets/proprietary_vendor_oneplus_dodge",
+        "commit": "7f276bc7e949235879a38d5756701b2181422d9d",
+        "file": "BoardConfigVendor.mk",
+        "lines": [
+          5,
+          35
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "vendor-oneplus-sm8750",
+        "repository": "https://github.com/TheMuppets/proprietary_vendor_oneplus_sm8750-common",
+        "commit": "7f907ffcc2832d029e0b8430431b7c421732ddcc",
+        "file": "BoardConfigVendor.mk",
+        "lines": [
+          1,
+          3
+        ],
+        "mark": "READ"
+      }
+    ],
+    "note": "Default configuration uses top-level and chained RSA-4096 test signing, with flags 3 in top-level vbmeta."
+  },
+  {
+    "device": "akita",
+    "field": "unlock",
+    "variant": "Pixel 8a, variant qualified in note where relevant",
+    "value": "conditional",
+    "mark": "READ",
+    "source": [
+      {
+        "id": "akita-install",
+        "url": "https://wiki.lineageos.org/devices/akita/install/",
+        "sha256": "52df4e7f6cc2dea659a9af8f0d6199bc2ab736554a19cde394dd2971e7d5224f",
+        "section": "Unlocking the bootloader",
+        "mark": "READ"
+      },
+      {
+        "id": "google-graphene",
+        "url": "https://grapheneos.org/install/web",
+        "sha256": "2a163ef7551eea34bc8ae5a7a201bccc75c2efe39f1db42cef27b5bcc81b5ab4",
+        "section": "Prerequisites and Enabling OEM unlocking",
+        "mark": "READ"
+      }
+    ],
+    "note": "Retail unlock-capable Pixel 8a units qualify. Some carrier variants disallow bootloader unlocking."
+  },
+  {
+    "device": "akita",
+    "field": "unlock_losses",
+    "variant": "Pixel 8a, variant qualified in note where relevant",
+    "value": [
+      {
+        "loss": "unknown",
+        "persistence": "permanent"
+      }
+    ],
+    "mark": "GENERATED",
+    "source": [
+      {
+        "id": "akita-install",
+        "url": "https://wiki.lineageos.org/devices/akita/install/",
+        "sha256": "52df4e7f6cc2dea659a9af8f0d6199bc2ab736554a19cde394dd2971e7d5224f",
+        "section": "Unlocking the bootloader",
+        "mark": "READ"
+      },
+      {
+        "id": "google-images",
+        "url": "https://developers.google.com/android/images",
+        "sha256": "e6a4f2171c9e231e0afd83c4fad16617e70cf8c33d488813fd0f782be63de6d0",
+        "section": "Factory image restoration",
+        "mark": "READ"
+      }
+    ],
+    "note": "The sources document data loss and stock recovery. Permanence of the listed losses is unresolved."
+  },
+  {
+    "device": "akita",
+    "field": "relock_custom_key",
+    "variant": "Pixel 8a, variant qualified in note where relevant",
+    "value": {
+      "device": "yes",
+      "tree": "custom_key"
+    },
+    "mark": "READ",
+    "source": [
+      {
+        "id": "akita",
+        "repository": "https://github.com/LineageOS/android_device_google_akita",
+        "commit": "858f7569eeca987d2c577ceb6a1a8cc78fdc377a",
+        "file": "akita/BoardConfig.mk",
+        "lines": [
+          16,
+          16
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "google-zuma",
+        "repository": "https://github.com/LineageOS/android_device_google_zuma",
+        "commit": "749173a2057cd65c8edb2bae7169d082920c180f",
+        "file": "BoardConfig-common.mk",
+        "lines": [
+          99,
+          140
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "google-avb",
+        "url": "https://android.googlesource.com/platform/external/avb/+/android-17.0.0_r1/README.md",
+        "sha256": "7d2fe9dc838c89de4029f2ff874ed0abc69618d186f8d4d8cbc311b8881cfc37",
+        "section": "Pixel 2 and later",
+        "mark": "READ"
+      },
+      {
+        "id": "google-graphene",
+        "url": "https://grapheneos.org/install/web",
+        "sha256": "2a163ef7551eea34bc8ae5a7a201bccc75c2efe39f1db42cef27b5bcc81b5ab4",
+        "section": "Supported devices and Verifying installation",
+        "mark": "READ"
+      }
+    ],
+    "note": "AVB documents a user-settable root of trust on supported Pixels. The zuma tree has a builder-key input."
+  },
+  {
+    "device": "akita",
+    "field": "rollback_floor",
+    "variant": "Pixel 8a, upgrade from a pre-May 2025 stock bootloader",
+    "value": "enforced_and_raised",
+    "mark": "READ",
+    "source": [
+      {
+        "id": "google-images",
+        "url": "https://developers.google.com/android/images",
+        "sha256": "e6a4f2171c9e231e0afd83c4fad16617e70cf8c33d488813fd0f782be63de6d0",
+        "section": "Special instructions for the May 2025 Pixel monthly release",
+        "mark": "READ"
+      },
+      {
+        "id": "akita-install",
+        "url": "https://wiki.lineageos.org/devices/akita/install/",
+        "sha256": "52df4e7f6cc2dea659a9af8f0d6199bc2ab736554a19cde394dd2971e7d5224f",
+        "section": "Checking the correct firmware",
+        "mark": "READ"
+      },
+      {
+        "id": "akita",
+        "repository": "https://github.com/LineageOS/android_device_google_akita",
+        "commit": "858f7569eeca987d2c577ceb6a1a8cc78fdc377a",
+        "file": "akita/proprietary-firmware.txt",
+        "lines": [
+          1,
+          13
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "vendor-akita",
+        "repository": "https://github.com/TheMuppets/proprietary_vendor_google_akita",
+        "commit": "0226e37ea117f361d3482b37f6a6d9797966f518",
+        "file": "BoardConfigVendor.mk",
+        "lines": [
+          5,
+          16
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "google-zuma",
+        "repository": "https://github.com/LineageOS/android_device_google_zuma",
+        "commit": "749173a2057cd65c8edb2bae7169d082920c180f",
+        "file": "BoardConfig-common.mk",
+        "lines": [
+          99,
+          135
+        ],
+        "mark": "READ"
+      }
+    ],
+    "note": "Google names Pixel 8a in the May 2025 bootloader floor increase. The Android 17 stock prerequisite is above that boundary, so coming from pre-May 2025 stock crosses it."
+  },
+  {
+    "device": "akita",
+    "field": "return_to_stock",
+    "variant": "Pixel 8a, variant qualified in note where relevant",
+    "value": "full",
+    "mark": "READ",
+    "source": [
+      {
+        "id": "google-images",
+        "url": "https://developers.google.com/android/images",
+        "sha256": "e6a4f2171c9e231e0afd83c4fad16617e70cf8c33d488813fd0f782be63de6d0",
+        "section": "Factory images and bootloader relock",
+        "mark": "READ"
+      },
+      {
+        "id": "google-graphene",
+        "url": "https://grapheneos.org/install/web",
+        "sha256": "2a163ef7551eea34bc8ae5a7a201bccc75c2efe39f1db42cef27b5bcc81b5ab4",
+        "section": "Replacing GrapheneOS with the stock OS",
+        "mark": "READ"
+      }
+    ],
+    "note": "Google provides Pixel 8a factory images and documents subsequent relock. This restores the stock trust state at a compatible firmware version. The raised floor persists and the data wipe is outside the field’s loss vocabulary."
+  },
+  {
+    "device": "akita",
+    "field": "verified_boot_as_built",
+    "variant": "Pixel 8a, variant qualified in note where relevant",
+    "value": "verification_disabled",
+    "mark": "READ",
+    "source": [
+      {
+        "id": "akita",
+        "repository": "https://github.com/LineageOS/android_device_google_akita",
+        "commit": "858f7569eeca987d2c577ceb6a1a8cc78fdc377a",
+        "file": "akita/BoardConfig.mk",
+        "lines": [
+          16,
+          16
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "google-zuma",
+        "repository": "https://github.com/LineageOS/android_device_google_zuma",
+        "commit": "749173a2057cd65c8edb2bae7169d082920c180f",
+        "file": "BoardConfig-common.mk",
+        "lines": [
+          99,
+          140
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "build-24",
+        "repository": "https://github.com/LineageOS/android_build",
+        "commit": "90d006387398ae6899145e6531a304500cfa0f70",
+        "file": "core/Makefile",
+        "lines": [
+          4806,
+          4812
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "avb-24",
+        "repository": "https://github.com/LineageOS/android_external_avb",
+        "commit": "01ecfc9c3df4fbe3e785185742f3313252e70a18",
+        "file": "avbtool.py",
+        "lines": [
+          50,
+          52
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "vendor-akita",
+        "repository": "https://github.com/TheMuppets/proprietary_vendor_google_akita",
+        "commit": "0226e37ea117f361d3482b37f6a6d9797966f518",
+        "file": "BoardConfigVendor.mk",
+        "lines": [
+          5,
+          16
+        ],
+        "mark": "READ"
+      }
+    ],
+    "note": "Default configuration uses top-level RSA-4096 test key and chained RSA-2048 test signing, with flags 3 in top-level vbmeta. The tree omits its disable flags in the AVB-enabled build profile and accepts the builder signing key."
+  },
+  {
+    "device": "FP5",
+    "field": "unlock",
+    "variant": "Fairphone 5",
+    "value": "yes",
+    "mark": "READ",
+    "source": [
+      {
+        "id": "FP5-install",
+        "url": "https://wiki.lineageos.org/devices/FP5/install/",
+        "sha256": "32971e183005d41d919669877150a6b29a24be556495462b52f942005458469e",
+        "section": "Unlocking the bootloader",
+        "mark": "READ"
+      },
+      {
+        "id": "fp-unlock",
+        "url": "https://support.fairphone.com/hc/en-us/articles/10492476238865-Manage-the-bootloader",
+        "sha256": "6870ade455eaacf7d467f51f0980651cc50e7bee109d6351005ca8b9453906a3",
+        "section": "How to unlock your bootloader",
+        "mark": "READ"
+      }
+    ],
+    "note": "The device guide and Fairphone document owner unlocking on supported stock software."
+  },
+  {
+    "device": "FP5",
+    "field": "unlock_losses",
+    "variant": "Fairphone 5",
+    "value": [
+      {
+        "loss": "unknown",
+        "persistence": "permanent"
+      }
+    ],
+    "mark": "GENERATED",
+    "source": [
+      {
+        "id": "fp-unlock",
+        "url": "https://support.fairphone.com/hc/en-us/articles/10492476238865-Manage-the-bootloader",
+        "sha256": "6870ade455eaacf7d467f51f0980651cc50e7bee109d6351005ca8b9453906a3",
+        "section": "Key risks and considerations",
+        "mark": "READ"
+      },
+      {
+        "id": "fp-warranty",
+        "url": "https://support.fairphone.com/hc/en-us/articles/14487777708946-How-alternative-operating-systems-affect-your-Fairphone-warranty",
+        "sha256": "2c5dda19079d01210025bb2ce1a277c2e831ff99a746ea0ff1718802cbbdfaf4",
+        "section": "If you manually installed an alternative OS",
+        "mark": "READ"
+      }
+    ],
+    "note": "Fairphone says ordinary warranty coverage resumes after stock restoration. The audit leaves other listed losses unresolved."
+  },
+  {
+    "device": "FP5",
+    "field": "relock_custom_key",
+    "variant": "Fairphone 5",
+    "value": {
+      "device": "yes",
+      "tree": "custom_key"
+    },
+    "mark": "READ",
+    "source": [
+      {
+        "id": "FP5",
+        "repository": "https://github.com/LineageOS/android_device_fairphone_FP5",
+        "commit": "55f29c31d10ec583fadd464a80c9ba5d5937d70e",
+        "file": "BoardConfig.mk",
+        "lines": [
+          157,
+          175
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "e-fp5",
+        "url": "https://doc.e.foundation/devices/FP5/install/",
+        "sha256": "59d2c6160402d7397f4dd9e128d924166de38b488b6390c8d3c8b36fb7b1fce3",
+        "section": "Locking the bootloader on official /e/OS builds",
+        "mark": "READ"
+      }
+    ],
+    "note": "The tree accepts a builder key, and /e/OS documents locked boot on FP5 using a third-party OS signing trust root."
+  },
+  {
+    "device": "FP5",
+    "field": "rollback_floor",
+    "variant": "Fairphone 5",
+    "value": "enforced",
+    "mark": "READ",
+    "source": [
+      {
+        "id": "fp-stock",
+        "url": "https://support.fairphone.com/hc/en-us/articles/18896094650513-How-to-manually-install-the-Android-operating-system-on-your-Fairphone",
+        "sha256": "2f32a2a83e8fe2f39292747f29621648f18228990b93628c01738d6a22166730",
+        "section": "Manual Android installation and security patch warning",
+        "mark": "READ"
+      },
+      {
+        "id": "e-fp5",
+        "url": "https://doc.e.foundation/devices/FP5/install/",
+        "sha256": "59d2c6160402d7397f4dd9e128d924166de38b488b6390c8d3c8b36fb7b1fce3",
+        "section": "Anti-rollback protection",
+        "mark": "READ"
+      },
+      {
+        "id": "FP5-install",
+        "url": "https://wiki.lineageos.org/devices/FP5/install/",
+        "sha256": "32971e183005d41d919669877150a6b29a24be556495462b52f942005458469e",
+        "section": "Checking the correct firmware",
+        "mark": "READ"
+      },
+      {
+        "id": "FP5",
+        "repository": "https://github.com/LineageOS/android_device_fairphone_FP5",
+        "commit": "55f29c31d10ec583fadd464a80c9ba5d5937d70e",
+        "file": "BoardConfig.mk",
+        "lines": [
+          148,
+          149
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "FP5",
+        "repository": "https://github.com/LineageOS/android_device_fairphone_FP5",
+        "commit": "55f29c31d10ec583fadd464a80c9ba5d5937d70e",
+        "file": "BoardConfig.mk",
+        "lines": [
+          167,
+          175
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "FP5",
+        "repository": "https://github.com/LineageOS/android_device_fairphone_FP5",
+        "commit": "55f29c31d10ec583fadd464a80c9ba5d5937d70e",
+        "file": "proprietary-firmware.txt",
+        "lines": [
+          1,
+          3
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "vendor-FP5",
+        "repository": "https://github.com/TheMuppets/proprietary_vendor_fairphone_FP5",
+        "commit": "28897a45e089d90a5c9379729f10b24f1cc6c999",
+        "file": "BoardConfigVendor.mk",
+        "lines": [
+          5,
+          24
+        ],
+        "mark": "READ"
+      }
+    ],
+    "note": "Fairphone documents a locked-boot security patch floor. LineageOS declares vendor boot firmware and a 2026-11-05 system-chain security patch index. A raised stored floor from default installation remains unresolved."
+  },
+  {
+    "device": "FP5",
+    "field": "return_to_stock",
+    "variant": "Fairphone 5",
+    "value": "full",
+    "mark": "READ",
+    "source": [
+      {
+        "id": "fp-stock",
+        "url": "https://support.fairphone.com/hc/en-us/articles/18896094650513-How-to-manually-install-the-Android-operating-system-on-your-Fairphone",
+        "sha256": "2f32a2a83e8fe2f39292747f29621648f18228990b93628c01738d6a22166730",
+        "section": "Returning to stock and model-specific factory packages",
+        "mark": "READ"
+      },
+      {
+        "id": "fp-unlock",
+        "url": "https://support.fairphone.com/hc/en-us/articles/10492476238865-Manage-the-bootloader",
+        "sha256": "6870ade455eaacf7d467f51f0980651cc50e7bee109d6351005ca8b9453906a3",
+        "section": "Re-locking and security patch warning",
+        "mark": "READ"
+      },
+      {
+        "id": "fp-warranty",
+        "url": "https://support.fairphone.com/hc/en-us/articles/14487777708946-How-alternative-operating-systems-affect-your-Fairphone-warranty",
+        "sha256": "2c5dda19079d01210025bb2ce1a277c2e831ff99a746ea0ff1718802cbbdfaf4",
+        "section": "Warranty after returning to the original software",
+        "mark": "READ"
+      }
+    ],
+    "note": "Fairphone documents factory restoration and stock relock at a compatible patch level. Normal warranty coverage resumes after returning to the original software."
+  },
+  {
+    "device": "FP5",
+    "field": "verified_boot_as_built",
+    "variant": "Fairphone 5",
+    "value": "verification_disabled",
+    "mark": "READ",
+    "source": [
+      {
+        "id": "FP5",
+        "repository": "https://github.com/LineageOS/android_device_fairphone_FP5",
+        "commit": "55f29c31d10ec583fadd464a80c9ba5d5937d70e",
+        "file": "BoardConfig.mk",
+        "lines": [
+          157,
+          175
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "build-24",
+        "repository": "https://github.com/LineageOS/android_build",
+        "commit": "90d006387398ae6899145e6531a304500cfa0f70",
+        "file": "core/Makefile",
+        "lines": [
+          4806,
+          4812
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "avb-24",
+        "repository": "https://github.com/LineageOS/android_external_avb",
+        "commit": "01ecfc9c3df4fbe3e785185742f3313252e70a18",
+        "file": "avbtool.py",
+        "lines": [
+          50,
+          52
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "vendor-FP5",
+        "repository": "https://github.com/TheMuppets/proprietary_vendor_fairphone_FP5",
+        "commit": "28897a45e089d90a5c9379729f10b24f1cc6c999",
+        "file": "BoardConfigVendor.mk",
+        "lines": [
+          5,
+          24
+        ],
+        "mark": "READ"
+      }
+    ],
+    "note": "Default configuration uses top-level RSA-4096 test key and chained RSA-4096 test signing, with flags 3 in top-level vbmeta. The tree omits its disable flags in the AVB-enabled build profile and accepts the builder signing key."
+  },
+  {
+    "device": "FP6",
+    "field": "unlock",
+    "variant": "Fairphone (Gen. 6)",
+    "value": "yes",
+    "mark": "READ",
+    "source": [
+      {
+        "id": "FP6-install",
+        "url": "https://wiki.lineageos.org/devices/FP6/install/",
+        "sha256": "b3897ec193e3d4d6a790648b2fbf11e70c88a4f99589194231d489f2b03a7565",
+        "section": "Unlocking the bootloader",
+        "mark": "READ"
+      },
+      {
+        "id": "fp-unlock",
+        "url": "https://support.fairphone.com/hc/en-us/articles/10492476238865-Manage-the-bootloader",
+        "sha256": "6870ade455eaacf7d467f51f0980651cc50e7bee109d6351005ca8b9453906a3",
+        "section": "How to unlock your bootloader",
+        "mark": "READ"
+      }
+    ],
+    "note": "The device guide and Fairphone document owner unlocking on supported stock software."
+  },
+  {
+    "device": "FP6",
+    "field": "unlock_losses",
+    "variant": "Fairphone (Gen. 6)",
+    "value": [
+      {
+        "loss": "unknown",
+        "persistence": "permanent"
+      }
+    ],
+    "mark": "GENERATED",
+    "source": [
+      {
+        "id": "fp-unlock",
+        "url": "https://support.fairphone.com/hc/en-us/articles/10492476238865-Manage-the-bootloader",
+        "sha256": "6870ade455eaacf7d467f51f0980651cc50e7bee109d6351005ca8b9453906a3",
+        "section": "Key risks and considerations",
+        "mark": "READ"
+      },
+      {
+        "id": "fp-warranty",
+        "url": "https://support.fairphone.com/hc/en-us/articles/14487777708946-How-alternative-operating-systems-affect-your-Fairphone-warranty",
+        "sha256": "2c5dda19079d01210025bb2ce1a277c2e831ff99a746ea0ff1718802cbbdfaf4",
+        "section": "If you manually installed an alternative OS",
+        "mark": "READ"
+      }
+    ],
+    "note": "Fairphone says ordinary warranty coverage resumes after stock restoration. The audit leaves other listed losses unresolved."
+  },
+  {
+    "device": "FP6",
+    "field": "relock_custom_key",
+    "variant": "Fairphone (Gen. 6)",
+    "value": {
+      "device": "yes",
+      "tree": "custom_key"
+    },
+    "mark": "READ",
+    "source": [
+      {
+        "id": "FP6",
+        "repository": "https://github.com/LineageOS/android_device_fairphone_FP6",
+        "commit": "bbd5af1ac5dde805500073055e965f400d598732",
+        "file": "BoardConfig.mk",
+        "lines": [
+          213,
+          249
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "fp6-e",
+        "url": "https://doc.e.foundation/devices/FP6/install",
+        "sha256": "cd0c6b5a2ff5c35dac0272b0a9922aed504d4701e4a0fe60e6f6679c09df759c",
+        "section": "Locking the bootloader on official /e/OS builds",
+        "mark": "READ"
+      }
+    ],
+    "note": "The tree accepts a builder key, and /e/OS documents locked boot on FP6 using a third-party OS signing trust root."
+  },
+  {
+    "device": "FP6",
+    "field": "rollback_floor",
+    "variant": "Fairphone (Gen. 6)",
+    "value": "enforced",
+    "mark": "READ",
+    "source": [
+      {
+        "id": "fp-stock",
+        "url": "https://support.fairphone.com/hc/en-us/articles/18896094650513-How-to-manually-install-the-Android-operating-system-on-your-Fairphone",
+        "sha256": "2f32a2a83e8fe2f39292747f29621648f18228990b93628c01738d6a22166730",
+        "section": "Manual Android installation and security patch warning",
+        "mark": "READ"
+      },
+      {
+        "id": "fp6-e",
+        "url": "https://doc.e.foundation/devices/FP6/install",
+        "sha256": "cd0c6b5a2ff5c35dac0272b0a9922aed504d4701e4a0fe60e6f6679c09df759c",
+        "section": "Anti-rollback protection",
+        "mark": "READ"
+      },
+      {
+        "id": "FP6-install",
+        "url": "https://wiki.lineageos.org/devices/FP6/install/",
+        "sha256": "b3897ec193e3d4d6a790648b2fbf11e70c88a4f99589194231d489f2b03a7565",
+        "section": "Checking the correct firmware",
+        "mark": "READ"
+      },
+      {
+        "id": "FP6",
+        "repository": "https://github.com/LineageOS/android_device_fairphone_FP6",
+        "commit": "bbd5af1ac5dde805500073055e965f400d598732",
+        "file": "BoardConfig.mk",
+        "lines": [
+          202,
+          203
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "FP6",
+        "repository": "https://github.com/LineageOS/android_device_fairphone_FP6",
+        "commit": "bbd5af1ac5dde805500073055e965f400d598732",
+        "file": "BoardConfig.mk",
+        "lines": [
+          213,
+          249
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "FP6",
+        "repository": "https://github.com/LineageOS/android_device_fairphone_FP6",
+        "commit": "bbd5af1ac5dde805500073055e965f400d598732",
+        "file": "proprietary-firmware.txt",
+        "lines": [
+          1,
+          3
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "FP6",
+        "repository": "https://github.com/LineageOS/android_device_fairphone_FP6",
+        "commit": "bbd5af1ac5dde805500073055e965f400d598732",
+        "file": "proprietary-files.txt",
+        "lines": [
+          1,
+          1
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "vendor-FP6",
+        "repository": "https://github.com/TheMuppets/proprietary_vendor_fairphone_FP6",
+        "commit": "1c3c05c11c74e03889fca2c75ca0fcf4498ceb91",
+        "file": "BoardConfigVendor.mk",
+        "lines": [
+          5,
+          27
+        ],
+        "mark": "READ"
+      }
+    ],
+    "note": "Fairphone documents a locked-boot security patch floor. The OTA declares boot firmware and the tree assigns a 2026-09-05-based index to several chains. A raised stored floor from default installation remains unresolved."
+  },
+  {
+    "device": "FP6",
+    "field": "return_to_stock",
+    "variant": "Fairphone (Gen. 6)",
+    "value": "full",
+    "mark": "READ",
+    "source": [
+      {
+        "id": "fp-stock",
+        "url": "https://support.fairphone.com/hc/en-us/articles/18896094650513-How-to-manually-install-the-Android-operating-system-on-your-Fairphone",
+        "sha256": "2f32a2a83e8fe2f39292747f29621648f18228990b93628c01738d6a22166730",
+        "section": "Returning to stock and model-specific factory packages",
+        "mark": "READ"
+      },
+      {
+        "id": "fp-unlock",
+        "url": "https://support.fairphone.com/hc/en-us/articles/10492476238865-Manage-the-bootloader",
+        "sha256": "6870ade455eaacf7d467f51f0980651cc50e7bee109d6351005ca8b9453906a3",
+        "section": "Re-locking and security patch warning",
+        "mark": "READ"
+      },
+      {
+        "id": "fp-warranty",
+        "url": "https://support.fairphone.com/hc/en-us/articles/14487777708946-How-alternative-operating-systems-affect-your-Fairphone-warranty",
+        "sha256": "2c5dda19079d01210025bb2ce1a277c2e831ff99a746ea0ff1718802cbbdfaf4",
+        "section": "Warranty after returning to the original software",
+        "mark": "READ"
+      }
+    ],
+    "note": "Fairphone documents factory restoration and stock relock at a compatible patch level. Normal warranty coverage resumes after returning to the original software."
+  },
+  {
+    "device": "FP6",
+    "field": "verified_boot_as_built",
+    "variant": "Fairphone (Gen. 6)",
+    "value": "verification_disabled",
+    "mark": "READ",
+    "source": [
+      {
+        "id": "FP6",
+        "repository": "https://github.com/LineageOS/android_device_fairphone_FP6",
+        "commit": "bbd5af1ac5dde805500073055e965f400d598732",
+        "file": "BoardConfig.mk",
+        "lines": [
+          213,
+          249
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "build-23",
+        "repository": "https://github.com/LineageOS/android_build",
+        "commit": "e5aaa62172df0f321e68133fa30f42316376bfe8",
+        "file": "core/Makefile",
+        "lines": [
+          4714,
+          4719
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "avb-24",
+        "repository": "https://github.com/LineageOS/android_external_avb",
+        "commit": "01ecfc9c3df4fbe3e785185742f3313252e70a18",
+        "file": "avbtool.py",
+        "lines": [
+          50,
+          52
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "vendor-FP6",
+        "repository": "https://github.com/TheMuppets/proprietary_vendor_fairphone_FP6",
+        "commit": "1c3c05c11c74e03889fca2c75ca0fcf4498ceb91",
+        "file": "BoardConfigVendor.mk",
+        "lines": [
+          5,
+          27
+        ],
+        "mark": "READ"
+      }
+    ],
+    "note": "Default configuration uses top-level RSA-4096 test key and chained RSA-4096 test signing, with flags 3 in top-level vbmeta. The tree omits its disable flags in the AVB-enabled build profile and accepts the builder signing key."
+  },
+  {
+    "device": "fuxi",
+    "field": "unlock",
+    "variant": "2211133G and 2211133C (LineageOS-listed models), region qualified in note",
+    "value": "conditional",
+    "mark": "READ",
+    "source": [
+      {
+        "id": "fuxi-install",
+        "url": "https://wiki.lineageos.org/devices/fuxi/install/",
+        "sha256": "edd899194411042e5ec8c01e12997212713129e87c5307de6b95d943d484d27a",
+        "section": "Unlocking the bootloader",
+        "mark": "READ"
+      },
+      {
+        "id": "fuxi",
+        "url": "https://wiki.lineageos.org/devices/fuxi/",
+        "sha256": "fc90be9acbf4d00619f0916748335cbb92ca1f1c2365ed921dd904e6ff104894",
+        "section": "Supported models",
+        "mark": "READ"
+      }
+    ],
+    "note": "Region, account and vendor approval or waiting period apply. The guide dates its China HyperOS eligibility detail to Q1 2025."
+  },
+  {
+    "device": "fuxi",
+    "field": "unlock_losses",
+    "variant": "2211133G and 2211133C (LineageOS-listed models), region qualified in note",
+    "value": [
+      {
+        "loss": "unknown",
+        "persistence": "permanent"
+      }
+    ],
+    "mark": "GENERATED",
+    "source": [
+      {
+        "id": "fuxi-install",
+        "url": "https://wiki.lineageos.org/devices/fuxi/install/",
+        "sha256": "edd899194411042e5ec8c01e12997212713129e87c5307de6b95d943d484d27a",
+        "section": "Unlocking the bootloader",
+        "mark": "READ"
+      },
+      {
+        "id": "mi-unlock",
+        "url": "https://www.mi.com/global/support/faq/details/KA-523727/",
+        "sha256": "6e2df4e177e55bebd0f59c05d0153d9e4268c9f5eb976e5894957ca1dbfcd059",
+        "section": "Flashing risks",
+        "mark": "READ"
+      }
+    ],
+    "note": "Xiaomi warns of possible damage and warranty effects. A specific permanent Xiaomi 13 loss remains unresolved."
+  },
+  {
+    "device": "fuxi",
+    "field": "relock_custom_key",
+    "variant": "2211133G and 2211133C (LineageOS-listed models), region qualified in note",
+    "value": {
+      "device": "no",
+      "tree": "test_key"
+    },
+    "mark": "SECONDARY",
+    "source": [
+      {
+        "id": "fuxi",
+        "repository": "https://github.com/LineageOS/android_device_xiaomi_fuxi",
+        "commit": "c9b2c8f78d072ffc97749a9d35881df74a33e511",
+        "file": "BoardConfig.mk",
+        "lines": [
+          10,
+          10
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "xiaomi-sm8550",
+        "repository": "https://github.com/LineageOS/android_device_xiaomi_sm8550-common",
+        "commit": "5608beeafde370f00242f0accc1271e6553b6343",
+        "file": "BoardConfigCommon.mk",
+        "lines": [
+          196,
+          203
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "avbroot-fuxi",
+        "url": "https://api.github.com/repos/chenxiaolong/avbroot/issues/comments/4296983515",
+        "sha256": "f104dcfe1ddcd53a960a5d0adc842786adb3d8f48056e6d3062d8d1979baddb6",
+        "section": "Xiaomi 13 result",
+        "mark": "SECONDARY"
+      }
+    ],
+    "note": "A device report says locked boot fails with an owner key. The inherited tree fixes a test key for chained system vbmeta."
+  },
+  {
+    "device": "fuxi",
+    "field": "rollback_floor",
+    "variant": "2211133G and 2211133C (LineageOS-listed models), region qualified in note",
+    "value": "unknown",
+    "mark": "GENERATED",
+    "source": [
+      {
+        "id": "fuxi-install",
+        "url": "https://wiki.lineageos.org/devices/fuxi/install/",
+        "sha256": "edd899194411042e5ec8c01e12997212713129e87c5307de6b95d943d484d27a",
+        "section": "Checking the correct firmware",
+        "mark": "READ"
+      },
+      {
+        "id": "fuxi-fw",
+        "url": "https://wiki.lineageos.org/devices/fuxi/fw_update/",
+        "sha256": "a38eda2f80b0cd74bc87b001993bade59545c4283fa41c18036ab8f3a79ab04d",
+        "section": "Model-specific firmware",
+        "mark": "READ"
+      },
+      {
+        "id": "mi-unlock",
+        "url": "https://www.mi.com/global/support/faq/details/KA-523727/",
+        "sha256": "6e2df4e177e55bebd0f59c05d0153d9e4268c9f5eb976e5894957ca1dbfcd059",
+        "section": "Flashing risks",
+        "mark": "READ"
+      },
+      {
+        "id": "vendor-fuxi",
+        "repository": "https://github.com/TheMuppets/proprietary_vendor_xiaomi_fuxi",
+        "commit": "24085d5ae330e335996b67867f5498f7b83aa51a",
+        "file": "BoardConfigVendor.mk",
+        "lines": [
+          5,
+          25
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "fuxi",
+        "repository": "https://github.com/LineageOS/android_device_xiaomi_fuxi",
+        "commit": "c9b2c8f78d072ffc97749a9d35881df74a33e511",
+        "file": "proprietary-files.txt",
+        "lines": [
+          1,
+          1
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "xiaomi-sm8550",
+        "repository": "https://github.com/LineageOS/android_device_xiaomi_sm8550-common",
+        "commit": "5608beeafde370f00242f0accc1271e6553b6343",
+        "file": "BoardConfigCommon.mk",
+        "lines": [
+          196,
+          203
+        ],
+        "mark": "READ"
+      }
+    ],
+    "note": "The metadata declares boot firmware sourced from OS3.0.307.0.WMCCNXM. The system AVB index and Xiaomi warning leave the actual bootloader floor unresolved."
+  },
+  {
+    "device": "fuxi",
+    "field": "return_to_stock",
+    "variant": "2211133G and 2211133C (LineageOS-listed models), region qualified in note",
+    "value": "unknown",
+    "mark": "GENERATED",
+    "source": [
+      {
+        "id": "mi-unlock",
+        "url": "https://www.mi.com/global/support/faq/details/KA-523727/",
+        "sha256": "6e2df4e177e55bebd0f59c05d0153d9e4268c9f5eb976e5894957ca1dbfcd059",
+        "section": "Flashing risks",
+        "mark": "READ"
+      },
+      {
+        "id": "fuxi-fw",
+        "url": "https://wiki.lineageos.org/devices/fuxi/fw_update/",
+        "sha256": "a38eda2f80b0cd74bc87b001993bade59545c4283fa41c18036ab8f3a79ab04d",
+        "section": "Model-specific firmware",
+        "mark": "READ"
+      },
+      {
+        "id": "avbroot-fuxi",
+        "url": "https://api.github.com/repos/chenxiaolong/avbroot/issues/comments/4296983515",
+        "sha256": "f104dcfe1ddcd53a960a5d0adc842786adb3d8f48056e6d3062d8d1979baddb6",
+        "section": "Custom-key relock report",
+        "mark": "SECONDARY"
+      }
+    ],
+    "note": "Xiaomi warns about flashing and LineageOS distinguishes firmware by region. Vendor-key stock recovery and residual losses remain unresolved for the listed models."
+  },
+  {
+    "device": "fuxi",
+    "field": "verified_boot_as_built",
+    "variant": "2211133G and 2211133C (LineageOS-listed models), region qualified in note",
+    "value": "verification_disabled",
+    "mark": "READ",
+    "source": [
+      {
+        "id": "fuxi",
+        "repository": "https://github.com/LineageOS/android_device_xiaomi_fuxi",
+        "commit": "c9b2c8f78d072ffc97749a9d35881df74a33e511",
+        "file": "BoardConfig.mk",
+        "lines": [
+          10,
+          10
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "xiaomi-sm8550",
+        "repository": "https://github.com/LineageOS/android_device_xiaomi_sm8550-common",
+        "commit": "5608beeafde370f00242f0accc1271e6553b6343",
+        "file": "BoardConfigCommon.mk",
+        "lines": [
+          196,
+          203
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "build-24",
+        "repository": "https://github.com/LineageOS/android_build",
+        "commit": "90d006387398ae6899145e6531a304500cfa0f70",
+        "file": "core/Makefile",
+        "lines": [
+          4806,
+          4812
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "avb-24",
+        "repository": "https://github.com/LineageOS/android_external_avb",
+        "commit": "01ecfc9c3df4fbe3e785185742f3313252e70a18",
+        "file": "avbtool.py",
+        "lines": [
+          50,
+          52
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "vendor-fuxi",
+        "repository": "https://github.com/TheMuppets/proprietary_vendor_xiaomi_fuxi",
+        "commit": "24085d5ae330e335996b67867f5498f7b83aa51a",
+        "file": "BoardConfigVendor.mk",
+        "lines": [
+          5,
+          25
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "vendor-xiaomi-sm8550",
+        "repository": "https://github.com/TheMuppets/proprietary_vendor_xiaomi_sm8550-common",
+        "commit": "9be19796cc4d08f390b9f7c32b236ffc18b751af",
+        "file": "BoardConfigVendor.mk",
+        "lines": [
+          1,
+          3
+        ],
+        "mark": "READ"
+      }
+    ],
+    "note": "Default configuration uses top-level RSA-4096 test key and chained RSA-2048 system key, with flags 3 in top-level vbmeta."
+  },
+  {
+    "device": "dm1q",
+    "field": "unlock",
+    "variant": "SM-S911B and SM-S911B/DS (LineageOS-listed models)",
+    "value": "conditional",
+    "mark": "READ",
+    "source": [
+      {
+        "id": "dm1q-install",
+        "url": "https://wiki.lineageos.org/devices/dm1q/install/",
+        "sha256": "a0165e6e5f2811642b59be73472929f851807d9365f9fa405d66a7c3491b73f5",
+        "section": "Supported models, required firmware and Unlocking the bootloader",
+        "mark": "READ"
+      }
+    ],
+    "note": "Model and stock firmware matter. LineageOS documents OEM unlocking for the listed international variants on Android 15."
+  },
+  {
+    "device": "dm1q",
+    "field": "unlock_losses",
+    "variant": "Knox-capable SM-S911B family after loading non-approved boot software",
+    "value": [
+      {
+        "loss": "hardware_fuse",
+        "persistence": "permanent"
+      },
+      {
+        "loss": "attestation_bound_features",
+        "persistence": "permanent"
+      }
+    ],
+    "mark": "READ",
+    "source": [
+      {
+        "id": "knox-hardware",
+        "url": "https://docs.samsungknox.com/admin/fundamentals/whitepaper/samsung-knox-mobile-security/system-security/hw-backed-security/",
+        "sha256": "9a73db27b9abc34fd1deccc2fee97900fe24039c9e97539a1bbba0c5f5df441b",
+        "section": "Knox Warranty Bit",
+        "mark": "READ"
+      },
+      {
+        "id": "knox",
+        "url": "https://docs.samsungknox.com/admin/knox-platform-for-enterprise/faq/",
+        "sha256": "e365ec466100cc24dafecd4df682993edddb10092a79b153ba53bc8f6003d687",
+        "section": "What is a Knox Warranty Bit and how is it triggered?",
+        "mark": "READ"
+      },
+      {
+        "id": "s23-release",
+        "url": "https://doc.samsungmobile.com/SM-S911B/025760230221/eng.html",
+        "sha256": "aba96ed321a5841141b7939005b88ce45154f7ea9c95088321b632939d4ab3dc",
+        "section": "Galaxy S23 product and Knox features",
+        "mark": "READ"
+      }
+    ],
+    "note": "The fuse and Knox-dependent features are permanently affected after a non-approved kernel or bootloader is loaded. The effect of the unlock toggle alone is unresolved."
+  },
+  {
+    "device": "dm1q",
+    "field": "relock_custom_key",
+    "variant": "SM-S911B and SM-S911B/DS (LineageOS-listed models)",
+    "value": {
+      "device": "unknown",
+      "tree": "test_key"
+    },
+    "mark": "READ",
+    "source": [
+      {
+        "id": "dm1q",
+        "repository": "https://github.com/LineageOS/android_device_samsung_dm1q",
+        "commit": "3c5098d1c72018070ffa39ae6e73387ea53e0caa",
+        "file": "BoardConfig.mk",
+        "lines": [
+          7,
+          7
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "samsung-sm8550",
+        "repository": "https://github.com/LineageOS/android_device_samsung_sm8550-common",
+        "commit": "d7fa3c6bc2266081281c6b21c6d5225f4a544456",
+        "file": "BoardConfigCommon.mk",
+        "lines": [
+          158,
+          172
+        ],
+        "mark": "READ"
+      }
+    ],
+    "note": "The common tree selects built-in test keys. Device acceptance of an owner key remains unresolved."
+  },
+  {
+    "device": "dm1q",
+    "field": "rollback_floor",
+    "variant": "SM-S911B and SM-S911B/DS (LineageOS-listed models)",
+    "value": "enforced",
+    "mark": "READ",
+    "source": [
+      {
+        "id": "knox-hardware",
+        "url": "https://docs.samsungknox.com/admin/fundamentals/whitepaper/samsung-knox-mobile-security/system-security/hw-backed-security/",
+        "sha256": "9a73db27b9abc34fd1deccc2fee97900fe24039c9e97539a1bbba0c5f5df441b",
+        "section": "Knox Rollback Protection Fuses",
+        "mark": "READ"
+      },
+      {
+        "id": "s23-release",
+        "url": "https://doc.samsungmobile.com/SM-S911B/025760230221/eng.html",
+        "sha256": "aba96ed321a5841141b7939005b88ce45154f7ea9c95088321b632939d4ab3dc",
+        "section": "Galaxy S23 stock release history",
+        "mark": "READ"
+      },
+      {
+        "id": "s23-stock-secondary",
+        "url": "https://is-it-rootable.roufsweb.com/model/sm-s911b/",
+        "sha256": "2f00d1e9249cfa1e8258543a33cb57711998523b53ce8320f55a2a648b44278f",
+        "section": "Bootloader version limits on the SM-S911B",
+        "mark": "SECONDARY"
+      },
+      {
+        "id": "dm1q-install",
+        "url": "https://wiki.lineageos.org/devices/dm1q/install/",
+        "sha256": "a0165e6e5f2811642b59be73472929f851807d9365f9fa405d66a7c3491b73f5",
+        "section": "Checking the correct firmware",
+        "mark": "READ"
+      },
+      {
+        "id": "vendor-dm1q",
+        "repository": "https://github.com/TheMuppets/proprietary_vendor_samsung_dm1q",
+        "commit": "6bb247f50d5a693295c6336e3aea3814719616a5",
+        "file": "BoardConfigVendor.mk",
+        "lines": [
+          1,
+          3
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "vendor-samsung-sm8550",
+        "repository": "https://github.com/TheMuppets/proprietary_vendor_samsung_sm8550-common",
+        "commit": "3d54461dc974ec972ebbbb3adde192563c49f1d9",
+        "file": "BoardConfigVendor.mk",
+        "lines": [
+          1,
+          3
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "samsung-sm8550",
+        "repository": "https://github.com/LineageOS/android_device_samsung_sm8550-common",
+        "commit": "d7fa3c6bc2266081281c6b21c6d5225f4a544456",
+        "file": "BoardConfigCommon.mk",
+        "lines": [
+          158,
+          172
+        ],
+        "mark": "READ"
+      }
+    ],
+    "note": "Knox blocks older Samsung-approved bootloaders. LineageOS requires Android 15 stock firmware on these models. The required stock bootloader counter and whether it raises the owner’s floor remain unresolved."
+  },
+  {
+    "device": "dm1q",
+    "field": "return_to_stock",
+    "variant": "SM-S911B after loading non-approved boot software, at compatible stock firmware",
+    "value": {
+      "status": "partial",
+      "lost": [
+        "hardware_fuse",
+        "attestation_bound_features"
+      ]
+    },
+    "mark": "SECONDARY",
+    "source": [
+      {
+        "id": "s23-stock-secondary",
+        "url": "https://is-it-rootable.roufsweb.com/model/sm-s911b/",
+        "sha256": "2f00d1e9249cfa1e8258543a33cb57711998523b53ce8320f55a2a648b44278f",
+        "section": "Stock firmware and relocking",
+        "mark": "SECONDARY"
+      },
+      {
+        "id": "knox-hardware",
+        "url": "https://docs.samsungknox.com/admin/fundamentals/whitepaper/samsung-knox-mobile-security/system-security/hw-backed-security/",
+        "sha256": "9a73db27b9abc34fd1deccc2fee97900fe24039c9e97539a1bbba0c5f5df441b",
+        "section": "Knox Warranty Bit",
+        "mark": "READ"
+      },
+      {
+        "id": "knox",
+        "url": "https://docs.samsungknox.com/admin/knox-platform-for-enterprise/faq/",
+        "sha256": "e365ec466100cc24dafecd4df682993edddb10092a79b153ba53bc8f6003d687",
+        "section": "What is a Knox Warranty Bit and how is it triggered?",
+        "mark": "READ"
+      }
+    ],
+    "note": "A model-specific secondary guide describes stock relock on SM-S911B. Samsung documents that the tripped fuse and Knox-dependent features cannot be restored in software."
+  },
+  {
+    "device": "dm1q",
+    "field": "verified_boot_as_built",
+    "variant": "SM-S911B and SM-S911B/DS (LineageOS-listed models)",
+    "value": "verification_disabled",
+    "mark": "READ",
+    "source": [
+      {
+        "id": "dm1q",
+        "repository": "https://github.com/LineageOS/android_device_samsung_dm1q",
+        "commit": "3c5098d1c72018070ffa39ae6e73387ea53e0caa",
+        "file": "BoardConfig.mk",
+        "lines": [
+          7,
+          7
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "samsung-sm8550",
+        "repository": "https://github.com/LineageOS/android_device_samsung_sm8550-common",
+        "commit": "d7fa3c6bc2266081281c6b21c6d5225f4a544456",
+        "file": "BoardConfigCommon.mk",
+        "lines": [
+          158,
+          172
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "build-24",
+        "repository": "https://github.com/LineageOS/android_build",
+        "commit": "90d006387398ae6899145e6531a304500cfa0f70",
+        "file": "core/Makefile",
+        "lines": [
+          4806,
+          4812
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "avb-24",
+        "repository": "https://github.com/LineageOS/android_external_avb",
+        "commit": "01ecfc9c3df4fbe3e785185742f3313252e70a18",
+        "file": "avbtool.py",
+        "lines": [
+          50,
+          52
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "vendor-dm1q",
+        "repository": "https://github.com/TheMuppets/proprietary_vendor_samsung_dm1q",
+        "commit": "6bb247f50d5a693295c6336e3aea3814719616a5",
+        "file": "BoardConfigVendor.mk",
+        "lines": [
+          1,
+          3
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "vendor-samsung-sm8550",
+        "repository": "https://github.com/TheMuppets/proprietary_vendor_samsung_sm8550-common",
+        "commit": "3d54461dc974ec972ebbbb3adde192563c49f1d9",
+        "file": "BoardConfigVendor.mk",
+        "lines": [
+          1,
+          3
+        ],
+        "mark": "READ"
+      }
+    ],
+    "note": "Default configuration uses top-level and chained RSA-4096 test signing, with flags 3 in top-level vbmeta."
+  },
+  {
+    "device": "pdx225",
+    "field": "unlock",
+    "variant": "XQ-CC54 and XQ-CC72 (LineageOS-listed models)",
+    "value": "conditional",
+    "mark": "READ",
+    "source": [
+      {
+        "id": "pdx225-install",
+        "url": "https://wiki.lineageos.org/devices/pdx225/install/",
+        "sha256": "4ffc6a3852f3cd6e54bdfb279d3ac898c311d104e82962a6043f6b8cf1fa9a7d",
+        "section": "Supported models and Unlocking the bootloader",
+        "mark": "READ"
+      },
+      {
+        "id": "sony-unlock",
+        "url": "https://opendevices.sony.net/aosp-on-xperia-open-devices/get-started/unlock-bootloader",
+        "sha256": "f0637a0e7a075fa8d4285154808496ac2b404b8c42c7d9d997f79b7500b7635d",
+        "section": "Supported devices and Unlock your device",
+        "mark": "READ"
+      }
+    ],
+    "note": "Eligibility varies by unit or variant. Sony approval is required for the listed models whose bootloader reports unlock allowed."
+  },
+  {
+    "device": "pdx225",
+    "field": "unlock_losses",
+    "variant": "XQ-CC54 and XQ-CC72 (LineageOS-listed models)",
+    "value": [
+      {
+        "loss": "drm_keys_erased",
+        "persistence": "permanent"
+      }
+    ],
+    "mark": "INFERRED",
+    "source": [
+      {
+        "id": "sony-unlock",
+        "url": "https://opendevices.sony.net/aosp-on-xperia-open-devices/get-started/unlock-bootloader",
+        "sha256": "f0637a0e7a075fa8d4285154808496ac2b404b8c42c7d9d997f79b7500b7635d",
+        "section": "Voiding the warranty and supported model list",
+        "mark": "READ"
+      },
+      {
+        "id": "sony-restore",
+        "url": "https://developer.sony.com/open-source/aosp-on-xperia-open-devices/get-started/flash-tool",
+        "sha256": "66ef4d8dd458efad3ccfcbb82d5902352156575ab374869499bce68155ebb6b7",
+        "section": "Stock restoration on unlocked Xperia devices",
+        "mark": "READ"
+      }
+    ],
+    "note": "Sony includes Xperia 10 IV in its unlock roster and warns of erased DRM keys. Their permanence is inferred from deletion and the documented limits of stock recovery."
+  },
+  {
+    "device": "pdx225",
+    "field": "relock_custom_key",
+    "variant": "XQ-CC54 and XQ-CC72 (LineageOS-listed models)",
+    "value": {
+      "device": "unknown",
+      "tree": "custom_key"
+    },
+    "mark": "READ",
+    "source": [
+      {
+        "id": "pdx225",
+        "repository": "https://github.com/LineageOS/android_device_sony_pdx225",
+        "commit": "ce7ff0dc993bde2bbc1ef2393a43b9c4a6e6f1fd",
+        "file": "BoardConfig.mk",
+        "lines": [
+          7,
+          7
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "sony-sm6375",
+        "repository": "https://github.com/LineageOS/android_device_sony_sm6375-common",
+        "commit": "74e3bed9267673964eb0954c9d97386d4fec3f0f",
+        "file": "BoardConfigCommon.mk",
+        "lines": [
+          151,
+          169
+        ],
+        "mark": "READ"
+      }
+    ],
+    "note": "The common tree accepts a supplied key. Device acceptance of that key at locked boot remains unresolved."
+  },
+  {
+    "device": "pdx225",
+    "field": "rollback_floor",
+    "variant": "XQ-CC54 and XQ-CC72 (LineageOS-listed models)",
+    "value": "unknown",
+    "mark": "GENERATED",
+    "source": [
+      {
+        "id": "pdx225-install",
+        "url": "https://wiki.lineageos.org/devices/pdx225/install/",
+        "sha256": "4ffc6a3852f3cd6e54bdfb279d3ac898c311d104e82962a6043f6b8cf1fa9a7d",
+        "section": "Checking the correct firmware and slot consistency",
+        "mark": "READ"
+      },
+      {
+        "id": "sony-sm6375",
+        "repository": "https://github.com/LineageOS/android_device_sony_sm6375-common",
+        "commit": "74e3bed9267673964eb0954c9d97386d4fec3f0f",
+        "file": "BoardConfigCommon.mk",
+        "lines": [
+          151,
+          169
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "vendor-pdx225",
+        "repository": "https://github.com/TheMuppets/proprietary_vendor_sony_pdx225",
+        "commit": "077c6e598d7e3d940ac99ed6d59fdd0ca63a1030",
+        "file": "BoardConfigVendor.mk",
+        "lines": [
+          1,
+          3
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "vendor-sony-sm6375",
+        "repository": "https://github.com/TheMuppets/proprietary_vendor_sony_sm6375-common",
+        "commit": "2114108d5adfe787503ad0c87508d78123551991",
+        "file": "BoardConfigVendor.mk",
+        "lines": [
+          1,
+          3
+        ],
+        "mark": "READ"
+      }
+    ],
+    "note": "The device guide requires Android 14 stock firmware and warns of mismatched slots. Neither the warning nor the system-chain index settles bootloader enforcement."
+  },
+  {
+    "device": "pdx225",
+    "field": "return_to_stock",
+    "variant": "XQ-CC54 and XQ-CC72 (LineageOS-listed models)",
+    "value": "unknown",
+    "mark": "GENERATED",
+    "source": [
+      {
+        "id": "sony-unlock",
+        "url": "https://opendevices.sony.net/aosp-on-xperia-open-devices/get-started/unlock-bootloader",
+        "sha256": "f0637a0e7a075fa8d4285154808496ac2b404b8c42c7d9d997f79b7500b7635d",
+        "section": "Voiding the warranty",
+        "mark": "READ"
+      },
+      {
+        "id": "sony-restore",
+        "url": "https://developer.sony.com/open-source/aosp-on-xperia-open-devices/get-started/flash-tool",
+        "sha256": "66ef4d8dd458efad3ccfcbb82d5902352156575ab374869499bce68155ebb6b7",
+        "section": "Stock restoration on unlocked Xperia devices",
+        "mark": "READ"
+      },
+      {
+        "id": "sony-xperia-help",
+        "url": "https://helpguide.sony.net/mobile/xperia-10m4/v1/en/contents/TP1001099856.html",
+        "sha256": "9ab4ecb5492d96c43ab5e0d4514bb17f319f477b188000194eb1f773b64dd41d",
+        "section": "Restarting and resetting your device",
+        "mark": "READ"
+      }
+    ],
+    "note": "Sony documents software repair and describes an Open Devices stock restore path that leaves the loader unlocked. Model-specific vendor-key relock remains unresolved."
+  },
+  {
+    "device": "pdx225",
+    "field": "verified_boot_as_built",
+    "variant": "XQ-CC54 and XQ-CC72 (LineageOS-listed models)",
+    "value": "verification_disabled",
+    "mark": "READ",
+    "source": [
+      {
+        "id": "pdx225",
+        "repository": "https://github.com/LineageOS/android_device_sony_pdx225",
+        "commit": "ce7ff0dc993bde2bbc1ef2393a43b9c4a6e6f1fd",
+        "file": "BoardConfig.mk",
+        "lines": [
+          7,
+          7
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "sony-sm6375",
+        "repository": "https://github.com/LineageOS/android_device_sony_sm6375-common",
+        "commit": "74e3bed9267673964eb0954c9d97386d4fec3f0f",
+        "file": "BoardConfigCommon.mk",
+        "lines": [
+          151,
+          169
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "build-24",
+        "repository": "https://github.com/LineageOS/android_build",
+        "commit": "90d006387398ae6899145e6531a304500cfa0f70",
+        "file": "core/Makefile",
+        "lines": [
+          4806,
+          4812
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "avb-24",
+        "repository": "https://github.com/LineageOS/android_external_avb",
+        "commit": "01ecfc9c3df4fbe3e785185742f3313252e70a18",
+        "file": "avbtool.py",
+        "lines": [
+          50,
+          52
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "vendor-pdx225",
+        "repository": "https://github.com/TheMuppets/proprietary_vendor_sony_pdx225",
+        "commit": "077c6e598d7e3d940ac99ed6d59fdd0ca63a1030",
+        "file": "BoardConfigVendor.mk",
+        "lines": [
+          1,
+          3
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "vendor-sony-sm6375",
+        "repository": "https://github.com/TheMuppets/proprietary_vendor_sony_sm6375-common",
+        "commit": "2114108d5adfe787503ad0c87508d78123551991",
+        "file": "BoardConfigVendor.mk",
+        "lines": [
+          1,
+          3
+        ],
+        "mark": "READ"
+      }
+    ],
+    "note": "Default configuration uses top-level RSA-4096 test key and chained RSA-4096 test signing, with both named AVB disable flags in top-level vbmeta. The tree omits its disable flags in the AVB-enabled build profile and accepts the builder signing key."
+  },
+  {
+    "device": "bangkk",
+    "field": "unlock",
+    "variant": "XT2347-1 and XT2347-2 (LineageOS-listed models)",
+    "value": "conditional",
+    "mark": "READ",
+    "source": [
+      {
+        "id": "bangkk-install",
+        "url": "https://wiki.lineageos.org/devices/bangkk/install/",
+        "sha256": "1b2899c3d1f68eb8bed059cc70aeaa2a410a8cd32f41f4476252b7b6f8b21eb7",
+        "section": "Supported models and Unlocking the bootloader",
+        "mark": "READ"
+      },
+      {
+        "id": "moto-unlock",
+        "url": "https://en-us.support.motorola.com/app/standalone/bootloader/unlock-your-device-a",
+        "sha256": "2b796984b81afd6a425eadb85687e287667148de7fa8e8583ace9a7afa4cd3f1",
+        "section": "Device eligibility",
+        "mark": "READ"
+      }
+    ],
+    "note": "Vendor approval is required. LineageOS notes that some Motorola units can have a waiting period."
+  },
+  {
+    "device": "bangkk",
+    "field": "unlock_losses",
+    "variant": "XT2347-1/-2 units using the Motorola unlock program, subject to local law",
+    "value": [
+      {
+        "loss": "warranty",
+        "persistence": "permanent"
+      }
+    ],
+    "mark": "READ",
+    "source": [
+      {
+        "id": "bangkk-install",
+        "url": "https://wiki.lineageos.org/devices/bangkk/install/",
+        "sha256": "1b2899c3d1f68eb8bed059cc70aeaa2a410a8cd32f41f4476252b7b6f8b21eb7",
+        "section": "Unlocking the bootloader",
+        "mark": "READ"
+      },
+      {
+        "id": "moto-legal-pdf",
+        "url": "https://motorola-global-portal.custhelp.com/euf/assets/docs/Bootloader-Legal_Agreement_and_Warning.pdf",
+        "sha256": "83571f50d5423986c94851f1a0cffdbaa467e8fadb5aa195b92fbedefa8586b7",
+        "section": "Sections II and III, including persistence after relock",
+        "mark": "READ"
+      },
+      {
+        "id": "moto-limited",
+        "url": "https://help.motorola.com/hc/apps/settings/legal/global/en-us/CGT1507061106.html",
+        "sha256": "bfe4deab9fc9ebb1877497416efcd817d109160e0e1f3d77287cea204793faaa",
+        "section": "Motorola Mobility LLC Limited Warranty",
+        "mark": "READ"
+      }
+    ],
+    "note": "Under the Motorola unlock agreement, warranty loss attaches when unlock authorization is issued and survives stock restore or relock. Statutory rights depend on jurisdiction."
+  },
+  {
+    "device": "bangkk",
+    "field": "relock_custom_key",
+    "variant": "XT2347-1 and XT2347-2 (LineageOS-listed models)",
+    "value": {
+      "device": "yes",
+      "tree": "custom_key"
+    },
+    "mark": "READ",
+    "source": [
+      {
+        "id": "bangkk",
+        "repository": "https://github.com/LineageOS/android_device_motorola_bangkk",
+        "commit": "9446e89fdf018f51f54172fc292d87ad34dd7418",
+        "file": "BoardConfig.mk",
+        "lines": [
+          9,
+          9
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "motorola-sm6375",
+        "repository": "https://github.com/LineageOS/android_device_motorola_sm6375-common",
+        "commit": "ea3f75db6a3e037ed4286c0890ffb433072e0540",
+        "file": "BoardConfigCommon.mk",
+        "lines": [
+          148,
+          166
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "calyx-bangkk",
+        "url": "https://calyxos.org/news/2025/05/28/new-motorola-device-support/",
+        "sha256": "5eacd8d44e5bba41111637ab4b3d4c6133616f1298a9873d8d2ae8f4dccf10cc",
+        "section": "Secure bootloader relock and supported devices",
+        "mark": "READ"
+      }
+    ],
+    "note": "CalyxOS documents secure relock on supported g84 units. The inherited tree accepts a builder key."
+  },
+  {
+    "device": "bangkk",
+    "field": "rollback_floor",
+    "variant": "XT2347-1 and XT2347-2 (LineageOS-listed models)",
+    "value": "enforced",
+    "mark": "READ",
+    "source": [
+      {
+        "id": "moto-model-pdf",
+        "url": "https://help.motorola.com/hc/3484/13/pdf/help-moto-g84-5g-13-global-en-us.pdf",
+        "sha256": "06831311feb9f7e7b86c099c8bff122989118bca8c5fda9f9f4d3f4ece284888",
+        "section": "Install Android software updates",
+        "mark": "READ"
+      },
+      {
+        "id": "calyx-relock",
+        "url": "https://calyxos.org/docs/guide/motorola-relock/",
+        "sha256": "a10979ad96dad6d0fbefde8f285c2b0c8310fc6255602139bda58dc5a91d5bfd",
+        "section": "Motorola rollback check and locked boot",
+        "mark": "READ"
+      },
+      {
+        "id": "calyx-bangkk-linux",
+        "url": "https://calyxos.org/install/devices/bangkk/linux/",
+        "sha256": "c877e3160fa90c19edb241a212fa87e9888009c4aa3010bc356aa4bf999d87a3",
+        "section": "Model-specific installation and relock scope",
+        "mark": "READ"
+      },
+      {
+        "id": "bangkk-install",
+        "url": "https://wiki.lineageos.org/devices/bangkk/install/",
+        "sha256": "1b2899c3d1f68eb8bed059cc70aeaa2a410a8cd32f41f4476252b7b6f8b21eb7",
+        "section": "Checking the correct firmware",
+        "mark": "READ"
+      },
+      {
+        "id": "bangkk",
+        "repository": "https://github.com/LineageOS/android_device_motorola_bangkk",
+        "commit": "9446e89fdf018f51f54172fc292d87ad34dd7418",
+        "file": "BoardConfig.mk",
+        "lines": [
+          47,
+          56
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "vendor-bangkk",
+        "repository": "https://github.com/TheMuppets/proprietary_vendor_motorola_bangkk",
+        "commit": "82aa3907b6bb4fbb21c9f226e8a1269d87fb037b",
+        "file": "BoardConfigVendor.mk",
+        "lines": [
+          5,
+          22
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "bangkk",
+        "repository": "https://github.com/LineageOS/android_device_motorola_bangkk",
+        "commit": "9446e89fdf018f51f54172fc292d87ad34dd7418",
+        "file": "proprietary-firmware.txt",
+        "lines": [
+          1,
+          3
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "bangkk",
+        "repository": "https://github.com/LineageOS/android_device_motorola_bangkk",
+        "commit": "9446e89fdf018f51f54172fc292d87ad34dd7418",
+        "file": "proprietary-files.txt",
+        "lines": [
+          1,
+          1
+        ],
+        "mark": "READ"
+      }
+    ],
+    "note": "Motorola documents a downgrade restriction for the g84. The OTA declares boot firmware and the tree sets AVB indices to 36. A stored floor increase from this LineageOS build remains unresolved."
+  },
+  {
+    "device": "bangkk",
+    "field": "return_to_stock",
+    "variant": "XT2347-1 and XT2347-2 (LineageOS-listed models)",
+    "value": "unknown",
+    "mark": "GENERATED",
+    "source": [
+      {
+        "id": "moto-rescue",
+        "url": "https://en-us.support.motorola.com/app/softwarefix",
+        "sha256": "438ea856f785e83c30e26c7fc5bbb96a1332ea92aaa2e19ad5b6e160e3301fb1",
+        "section": "Software Fix",
+        "mark": "READ"
+      },
+      {
+        "id": "calyx-stock",
+        "url": "https://calyxos.org/install/stock/",
+        "sha256": "b5842b5d1f83540e43f02f01bba0797f8529f806b9fa2374f28cffdc1b6d9a80",
+        "section": "Motorola",
+        "mark": "READ"
+      },
+      {
+        "id": "moto-legal-pdf",
+        "url": "https://motorola-global-portal.custhelp.com/euf/assets/docs/Bootloader-Legal_Agreement_and_Warning.pdf",
+        "sha256": "83571f50d5423986c94851f1a0cffdbaa467e8fadb5aa195b92fbedefa8586b7",
+        "section": "Sections II and III",
+        "mark": "READ"
+      }
+    ],
+    "note": "Stock-software recovery is documented and warranty loss survives restoration. Vendor-key relock of a restored g84 remains unresolved."
+  },
+  {
+    "device": "bangkk",
+    "field": "verified_boot_as_built",
+    "variant": "XT2347-1 and XT2347-2 (LineageOS-listed models)",
+    "value": "verification_disabled",
+    "mark": "READ",
+    "source": [
+      {
+        "id": "bangkk",
+        "repository": "https://github.com/LineageOS/android_device_motorola_bangkk",
+        "commit": "9446e89fdf018f51f54172fc292d87ad34dd7418",
+        "file": "BoardConfig.mk",
+        "lines": [
+          9,
+          9
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "motorola-sm6375",
+        "repository": "https://github.com/LineageOS/android_device_motorola_sm6375-common",
+        "commit": "ea3f75db6a3e037ed4286c0890ffb433072e0540",
+        "file": "BoardConfigCommon.mk",
+        "lines": [
+          148,
+          166
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "build-24",
+        "repository": "https://github.com/LineageOS/android_build",
+        "commit": "90d006387398ae6899145e6531a304500cfa0f70",
+        "file": "core/Makefile",
+        "lines": [
+          4806,
+          4812
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "avb-24",
+        "repository": "https://github.com/LineageOS/android_external_avb",
+        "commit": "01ecfc9c3df4fbe3e785185742f3313252e70a18",
+        "file": "avbtool.py",
+        "lines": [
+          50,
+          52
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "vendor-bangkk",
+        "repository": "https://github.com/TheMuppets/proprietary_vendor_motorola_bangkk",
+        "commit": "82aa3907b6bb4fbb21c9f226e8a1269d87fb037b",
+        "file": "BoardConfigVendor.mk",
+        "lines": [
+          5,
+          22
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "vendor-motorola-sm6375",
+        "repository": "https://github.com/TheMuppets/proprietary_vendor_motorola_sm6375-common",
+        "commit": "7af62bf7e023f4ba9ab6fcb1164a079d3750a38c",
+        "file": "BoardConfigVendor.mk",
+        "lines": [
+          1,
+          3
+        ],
+        "mark": "READ"
+      }
+    ],
+    "note": "Default configuration uses top-level RSA-4096 test key and chained RSA-2048 test signing, with flags 3 in top-level vbmeta. The tree omits its disable flags in the AVB-enabled build profile and accepts the builder signing key."
+  },
+  {
+    "device": "Spacewar",
+    "field": "unlock",
+    "variant": "A063",
+    "value": "yes",
+    "mark": "READ",
+    "source": [
+      {
+        "id": "Spacewar-install",
+        "url": "https://wiki.lineageos.org/devices/Spacewar/install/",
+        "sha256": "f3b61d87420e90badba3bfe98fcc028f2c091cf063579cea4abf015abf14872d",
+        "section": "Supported models and Unlocking the bootloader",
+        "mark": "READ"
+      }
+    ],
+    "note": "LineageOS documents OEM unlocking for the supported A063."
+  },
+  {
+    "device": "Spacewar",
+    "field": "unlock_losses",
+    "variant": "A063",
+    "value": [
+      {
+        "loss": "drm_level_reduced",
+        "persistence": "restored_by_relock"
+      }
+    ],
+    "mark": "SECONDARY",
+    "source": [
+      {
+        "id": "nothing-community",
+        "url": "https://nothing.community/d/44153-enable-widevine-l1-support-for-custom-roms-on-nothing-phone-1",
+        "sha256": "0d6dc1c833e7390a75d0900504f5e3cd851d973d933e52fee858b23d5566ec4f",
+        "section": "Phone (1) Widevine report",
+        "mark": "SECONDARY"
+      },
+      {
+        "id": "nothing-archive",
+        "url": "https://nothingarchive.tech/docs/guides",
+        "sha256": "ff522500123e04417884ba934a1b79e6b7a7eb58128d73bf4b391e67a023fee0",
+        "section": "Bootloader unlocking and Widevine",
+        "mark": "SECONDARY"
+      }
+    ],
+    "note": "Community sources report Widevine L1 loss while unlocked and recovery after a stock relock. Permanent losses remain unresolved."
+  },
+  {
+    "device": "Spacewar",
+    "field": "relock_custom_key",
+    "variant": "A063",
+    "value": {
+      "device": "yes",
+      "tree": "test_key"
+    },
+    "mark": "SECONDARY",
+    "source": [
+      {
+        "id": "Spacewar",
+        "repository": "https://github.com/LineageOS/android_device_nothing_Spacewar",
+        "commit": "02595ffcc113f6664f87772cdbeedc30c74267f2",
+        "file": "BoardConfig.mk",
+        "lines": [
+          163,
+          172
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "avbroot-spacewar",
+        "url": "https://api.github.com/repos/chenxiaolong/avbroot/issues/comments/2139614184",
+        "sha256": "13285a68434775115c3363db3c709b0728c704d2a4a29bca2b1a4a0490181e98",
+        "section": "Phone (1) custom-key report",
+        "mark": "SECONDARY"
+      }
+    ],
+    "note": "A device report confirms support for an owner key. The LineageOS tree explicitly selects a system-chain test key."
+  },
+  {
+    "device": "Spacewar",
+    "field": "rollback_floor",
+    "variant": "A063",
+    "value": "unknown",
+    "mark": "GENERATED",
+    "source": [
+      {
+        "id": "Spacewar-install",
+        "url": "https://wiki.lineageos.org/devices/Spacewar/install/",
+        "sha256": "f3b61d87420e90badba3bfe98fcc028f2c091cf063579cea4abf015abf14872d",
+        "section": "Checking the correct firmware",
+        "mark": "READ"
+      },
+      {
+        "id": "Spacewar",
+        "repository": "https://github.com/LineageOS/android_device_nothing_Spacewar",
+        "commit": "02595ffcc113f6664f87772cdbeedc30c74267f2",
+        "file": "BoardConfig.mk",
+        "lines": [
+          152,
+          152
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "Spacewar",
+        "repository": "https://github.com/LineageOS/android_device_nothing_Spacewar",
+        "commit": "02595ffcc113f6664f87772cdbeedc30c74267f2",
+        "file": "BoardConfig.mk",
+        "lines": [
+          163,
+          172
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "Spacewar",
+        "repository": "https://github.com/LineageOS/android_device_nothing_Spacewar",
+        "commit": "02595ffcc113f6664f87772cdbeedc30c74267f2",
+        "file": "proprietary-firmware.txt",
+        "lines": [
+          1,
+          3
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "vendor-Spacewar",
+        "repository": "https://github.com/TheMuppets/proprietary_vendor_nothing_Spacewar",
+        "commit": "dfb1065b3bb43b9c9b00a7efde5e50b12a59ad24",
+        "file": "BoardConfigVendor.mk",
+        "lines": [
+          5,
+          23
+        ],
+        "mark": "READ"
+      }
+    ],
+    "note": "The OTA declares boot firmware from Spacewar-U3.2-260416-1140. The tree’s system AVB index does not establish the firmware rollback floor."
+  },
+  {
+    "device": "Spacewar",
+    "field": "return_to_stock",
+    "variant": "A063",
+    "value": "full",
+    "mark": "SECONDARY",
+    "source": [
+      {
+        "id": "nothing-stock",
+        "url": "https://github.com/Bert-Proesmans/nothing-phone",
+        "sha256": "7e2891bbfc03adf5bdd053e81f7ac3f8c821cae19aa8bc01b3c285dbba45fe30",
+        "section": "Re-lock bootloader on Phone (1)",
+        "mark": "SECONDARY"
+      },
+      {
+        "id": "nothing-archive",
+        "url": "https://nothingarchive.tech/docs/guides",
+        "sha256": "ff522500123e04417884ba934a1b79e6b7a7eb58128d73bf4b391e67a023fee0",
+        "section": "Flashing Stock ROM and Relocking Bootloader",
+        "mark": "SECONDARY"
+      }
+    ],
+    "note": "Community documentation describes stock restoration and vendor-key relock for Phone (1). Conflicting archive warranty statements leave residual warranty effects unresolved."
+  },
+  {
+    "device": "Spacewar",
+    "field": "verified_boot_as_built",
+    "variant": "A063",
+    "value": "verification_disabled",
+    "mark": "READ",
+    "source": [
+      {
+        "id": "Spacewar",
+        "repository": "https://github.com/LineageOS/android_device_nothing_Spacewar",
+        "commit": "02595ffcc113f6664f87772cdbeedc30c74267f2",
+        "file": "BoardConfig.mk",
+        "lines": [
+          163,
+          172
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "build-24",
+        "repository": "https://github.com/LineageOS/android_build",
+        "commit": "90d006387398ae6899145e6531a304500cfa0f70",
+        "file": "core/Makefile",
+        "lines": [
+          4806,
+          4812
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "avb-24",
+        "repository": "https://github.com/LineageOS/android_external_avb",
+        "commit": "01ecfc9c3df4fbe3e785185742f3313252e70a18",
+        "file": "avbtool.py",
+        "lines": [
+          50,
+          52
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "vendor-Spacewar",
+        "repository": "https://github.com/TheMuppets/proprietary_vendor_nothing_Spacewar",
+        "commit": "dfb1065b3bb43b9c9b00a7efde5e50b12a59ad24",
+        "file": "BoardConfigVendor.mk",
+        "lines": [
+          5,
+          23
+        ],
+        "mark": "READ"
+      }
+    ],
+    "note": "Default configuration uses top-level and chained RSA-4096 test signing, with flags 3 in top-level vbmeta."
+  },
+  {
+    "device": "pista",
+    "field": "unlock",
+    "variant": "RMX5010 with China stock ROM",
+    "value": "conditional",
+    "mark": "READ",
+    "source": [
+      {
+        "id": "pista-install",
+        "url": "https://wiki.lineageos.org/devices/pista/install/",
+        "sha256": "95ead8d961254906b3f509b402b5a1c9ca67c5b60a72e7f6c27d9ce91c805f61",
+        "section": "Supported models and Unlocking the bootloader",
+        "mark": "READ"
+      }
+    ],
+    "note": "LineageOS documents applications for the China stock variant, subject to Realme approval and a quota."
+  },
+  {
+    "device": "pista",
+    "field": "unlock_losses",
+    "variant": "RMX5010 (LineageOS-listed China model)",
+    "value": [
+      {
+        "loss": "unknown",
+        "persistence": "permanent"
+      }
+    ],
+    "mark": "GENERATED",
+    "source": [
+      {
+        "id": "pista-install",
+        "url": "https://wiki.lineageos.org/devices/pista/install/",
+        "sha256": "95ead8d961254906b3f509b402b5a1c9ca67c5b60a72e7f6c27d9ce91c805f61",
+        "section": "Unlocking the bootloader",
+        "mark": "READ"
+      }
+    ],
+    "note": "LineageOS documents an unlock wipe. Lasting changes to the listed loss categories are unresolved."
+  },
+  {
+    "device": "pista",
+    "field": "relock_custom_key",
+    "variant": "RMX5010 (LineageOS-listed China model)",
+    "value": {
+      "device": "unknown",
+      "tree": "test_key"
+    },
+    "mark": "READ",
+    "source": [
+      {
+        "id": "pista",
+        "repository": "https://github.com/LineageOS/android_device_realme_pista",
+        "commit": "b4beaef1b5fa393191d20d94a908c6e955f6398b",
+        "file": "BoardConfig.mk",
+        "lines": [
+          10,
+          10
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "oneplus-sm8750",
+        "repository": "https://github.com/LineageOS/android_device_oneplus_sm8750-common",
+        "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+        "file": "BoardConfigCommon.mk",
+        "lines": [
+          230,
+          263
+        ],
+        "mark": "READ"
+      }
+    ],
+    "note": "The inherited OnePlus tree selects built-in test keys. Owner-key acceptance on the Realme bootloader remains unresolved."
+  },
+  {
+    "device": "pista",
+    "field": "rollback_floor",
+    "variant": "RMX5010 (LineageOS-listed China model)",
+    "value": "unknown",
+    "mark": "GENERATED",
+    "source": [
+      {
+        "id": "pista-install",
+        "url": "https://wiki.lineageos.org/devices/pista/install/",
+        "sha256": "95ead8d961254906b3f509b402b5a1c9ca67c5b60a72e7f6c27d9ce91c805f61",
+        "section": "Checking the correct firmware",
+        "mark": "READ"
+      },
+      {
+        "id": "pista",
+        "repository": "https://github.com/LineageOS/android_device_realme_pista",
+        "commit": "b4beaef1b5fa393191d20d94a908c6e955f6398b",
+        "file": "proprietary-firmware.txt",
+        "lines": [
+          1,
+          4
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "vendor-pista",
+        "repository": "https://github.com/TheMuppets/proprietary_vendor_realme_pista",
+        "commit": "88c98867406288c81a33e704349ee06a5b6be19f",
+        "file": "BoardConfigVendor.mk",
+        "lines": [
+          5,
+          36
+        ],
+        "mark": "READ"
+      }
+    ],
+    "note": "The OTA declares boot firmware from RMX5010_16.0.10.500(CN01). The enforced floor and any increment remain unresolved."
+  },
+  {
+    "device": "pista",
+    "field": "return_to_stock",
+    "variant": "RMX5010 (LineageOS-listed China model)",
+    "value": "unknown",
+    "mark": "GENERATED",
+    "source": [
+      {
+        "id": "pista-install",
+        "url": "https://wiki.lineageos.org/devices/pista/install/",
+        "sha256": "95ead8d961254906b3f509b402b5a1c9ca67c5b60a72e7f6c27d9ce91c805f61",
+        "section": "Checking the correct firmware",
+        "mark": "READ"
+      },
+      {
+        "id": "vendor-pista",
+        "repository": "https://github.com/TheMuppets/proprietary_vendor_realme_pista",
+        "commit": "88c98867406288c81a33e704349ee06a5b6be19f",
+        "file": "BoardConfigVendor.mk",
+        "lines": [
+          5,
+          36
+        ],
+        "mark": "READ"
+      }
+    ],
+    "note": "The installation sources name stock firmware but leave stock recovery and vendor-key relock unresolved."
+  },
+  {
+    "device": "pista",
+    "field": "verified_boot_as_built",
+    "variant": "RMX5010 (LineageOS-listed China model)",
+    "value": "verification_disabled",
+    "mark": "READ",
+    "source": [
+      {
+        "id": "pista",
+        "repository": "https://github.com/LineageOS/android_device_realme_pista",
+        "commit": "b4beaef1b5fa393191d20d94a908c6e955f6398b",
+        "file": "BoardConfig.mk",
+        "lines": [
+          10,
+          10
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "oneplus-sm8750",
+        "repository": "https://github.com/LineageOS/android_device_oneplus_sm8750-common",
+        "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+        "file": "BoardConfigCommon.mk",
+        "lines": [
+          230,
+          263
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "build-24",
+        "repository": "https://github.com/LineageOS/android_build",
+        "commit": "90d006387398ae6899145e6531a304500cfa0f70",
+        "file": "core/Makefile",
+        "lines": [
+          4806,
+          4812
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "avb-24",
+        "repository": "https://github.com/LineageOS/android_external_avb",
+        "commit": "01ecfc9c3df4fbe3e785185742f3313252e70a18",
+        "file": "avbtool.py",
+        "lines": [
+          50,
+          52
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "vendor-pista",
+        "repository": "https://github.com/TheMuppets/proprietary_vendor_realme_pista",
+        "commit": "88c98867406288c81a33e704349ee06a5b6be19f",
+        "file": "BoardConfigVendor.mk",
+        "lines": [
+          5,
+          36
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "vendor-oneplus-sm8750",
+        "repository": "https://github.com/TheMuppets/proprietary_vendor_oneplus_sm8750-common",
+        "commit": "7f907ffcc2832d029e0b8430431b7c421732ddcc",
+        "file": "BoardConfigVendor.mk",
+        "lines": [
+          1,
+          3
+        ],
+        "mark": "READ"
+      }
+    ],
+    "note": "Default configuration uses top-level and chained RSA-4096 test signing, with flags 3 in top-level vbmeta."
+  },
+  {
+    "device": "sake",
+    "field": "unlock",
+    "variant": "I006D and ZS590KS (LineageOS-listed models)",
+    "value": "no",
+    "mark": "READ",
+    "source": [
+      {
+        "id": "sake",
+        "url": "https://wiki.lineageos.org/devices/sake/",
+        "sha256": "4fbafdee54fdecd7b1e2029fe344bd995309eec8b10900d3447b6b9151f2955a",
+        "section": "Important notice above Guides",
+        "mark": "READ"
+      }
+    ],
+    "note": "LineageOS reports that official unlocking is unavailable for the supported models."
+  },
+  {
+    "device": "sake",
+    "field": "unlock_losses",
+    "variant": "I006D and ZS590KS (LineageOS-listed models)",
+    "value": [
+      {
+        "loss": "unknown",
+        "persistence": "permanent"
+      }
+    ],
+    "mark": "GENERATED",
+    "source": [
+      {
+        "id": "sake",
+        "url": "https://wiki.lineageos.org/devices/sake/",
+        "sha256": "4fbafdee54fdecd7b1e2029fe344bd995309eec8b10900d3447b6b9151f2955a",
+        "section": "Official unlock availability",
+        "mark": "READ"
+      }
+    ],
+    "note": "An official unlock path is unavailable and the listed loss categories remain unresolved."
+  },
+  {
+    "device": "sake",
+    "field": "relock_custom_key",
+    "variant": "I006D and ZS590KS (LineageOS-listed models)",
+    "value": {
+      "device": "unknown",
+      "tree": "test_key"
+    },
+    "mark": "READ",
+    "source": [
+      {
+        "id": "sake",
+        "repository": "https://github.com/LineageOS/android_device_asus_sake",
+        "commit": "f125771f22eae4c3baaf595876266202f639db02",
+        "file": "BoardConfig.mk",
+        "lines": [
+          9,
+          9
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "sake",
+        "repository": "https://github.com/LineageOS/android_device_asus_sake",
+        "commit": "f125771f22eae4c3baaf595876266202f639db02",
+        "file": "BoardConfig.mk",
+        "lines": [
+          26,
+          33
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "build-24",
+        "repository": "https://github.com/LineageOS/android_build",
+        "commit": "90d006387398ae6899145e6531a304500cfa0f70",
+        "file": "target/board/BoardConfigMainlineCommon.mk",
+        "lines": [
+          37,
+          40
+        ],
+        "mark": "READ"
+      }
+    ],
+    "note": "The tree selects a system-chain test key. Owner-key acceptance on the device remains unresolved."
+  },
+  {
+    "device": "sake",
+    "field": "rollback_floor",
+    "variant": "I006D and ZS590KS (LineageOS-listed models)",
+    "value": "unknown",
+    "mark": "GENERATED",
+    "source": [
+      {
+        "id": "sake-install",
+        "url": "https://wiki.lineageos.org/devices/sake/install/",
+        "sha256": "f8445b6d4a76191ce6f069a7bc238aaf2a7a15917980c97922272d3400292a7d",
+        "section": "Checking the correct firmware",
+        "mark": "READ"
+      },
+      {
+        "id": "sake",
+        "repository": "https://github.com/LineageOS/android_device_asus_sake",
+        "commit": "f125771f22eae4c3baaf595876266202f639db02",
+        "file": "proprietary-firmware.txt",
+        "lines": [
+          1,
+          6
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "vendor-sake",
+        "repository": "https://github.com/TheMuppets/proprietary_vendor_asus_sake",
+        "commit": "0e9e7be68c4a31fe9bb08115e5c299d17d1017ab",
+        "file": "BoardConfigVendor.mk",
+        "lines": [
+          5,
+          24
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "sake",
+        "repository": "https://github.com/LineageOS/android_device_asus_sake",
+        "commit": "f125771f22eae4c3baaf595876266202f639db02",
+        "file": "BoardConfig.mk",
+        "lines": [
+          26,
+          33
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "asus-firmware",
+        "url": "https://www.asus.com/mobile-handhelds/phones/zenfone/zenfone-8/helpdesk_bios/",
+        "sha256": "442b7c42eb35684880fc8d9926b85c309ba9f02f4657880faf1ca48b2ac0ac58",
+        "section": "BIOS and firmware update notes",
+        "mark": "READ"
+      }
+    ],
+    "note": "The OTA declares boot firmware from 33.0210.0210.296. ASUS update restrictions and the system AVB index leave the hardware floor unresolved."
+  },
+  {
+    "device": "sake",
+    "field": "return_to_stock",
+    "variant": "I006D and ZS590KS (LineageOS-listed models)",
+    "value": "unknown",
+    "mark": "GENERATED",
+    "source": [
+      {
+        "id": "sake",
+        "url": "https://wiki.lineageos.org/devices/sake/",
+        "sha256": "4fbafdee54fdecd7b1e2029fe344bd995309eec8b10900d3447b6b9151f2955a",
+        "section": "Official unlock availability",
+        "mark": "READ"
+      },
+      {
+        "id": "asus-firmware",
+        "url": "https://www.asus.com/mobile-handhelds/phones/zenfone/zenfone-8/helpdesk_bios/",
+        "sha256": "442b7c42eb35684880fc8d9926b85c309ba9f02f4657880faf1ca48b2ac0ac58",
+        "section": "BIOS and firmware update notes",
+        "mark": "READ"
+      }
+    ],
+    "note": "ASUS publishes stock updates. Evidence for a full restore and vendor-key relock after modifying an already-unlocked ZenFone 8 remains unresolved."
+  },
+  {
+    "device": "sake",
+    "field": "verified_boot_as_built",
+    "variant": "I006D and ZS590KS (LineageOS-listed models)",
+    "value": "verification_disabled",
+    "mark": "READ",
+    "source": [
+      {
+        "id": "sake",
+        "repository": "https://github.com/LineageOS/android_device_asus_sake",
+        "commit": "f125771f22eae4c3baaf595876266202f639db02",
+        "file": "BoardConfig.mk",
+        "lines": [
+          9,
+          9
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "sake",
+        "repository": "https://github.com/LineageOS/android_device_asus_sake",
+        "commit": "f125771f22eae4c3baaf595876266202f639db02",
+        "file": "BoardConfig.mk",
+        "lines": [
+          26,
+          33
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "build-24",
+        "repository": "https://github.com/LineageOS/android_build",
+        "commit": "90d006387398ae6899145e6531a304500cfa0f70",
+        "file": "target/board/BoardConfigMainlineCommon.mk",
+        "lines": [
+          37,
+          40
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "build-24",
+        "repository": "https://github.com/LineageOS/android_build",
+        "commit": "90d006387398ae6899145e6531a304500cfa0f70",
+        "file": "core/Makefile",
+        "lines": [
+          4806,
+          4812
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "avb-24",
+        "repository": "https://github.com/LineageOS/android_external_avb",
+        "commit": "01ecfc9c3df4fbe3e785185742f3313252e70a18",
+        "file": "avbtool.py",
+        "lines": [
+          50,
+          52
+        ],
+        "mark": "READ"
+      },
+      {
+        "id": "vendor-sake",
+        "repository": "https://github.com/TheMuppets/proprietary_vendor_asus_sake",
+        "commit": "0e9e7be68c4a31fe9bb08115e5c299d17d1017ab",
+        "file": "BoardConfigVendor.mk",
+        "lines": [
+          5,
+          24
+        ],
+        "mark": "READ"
+      }
+    ],
+    "note": "Default configuration uses top-level and chained RSA-4096 test signing, with flags 3 in top-level vbmeta."
+  }
+]

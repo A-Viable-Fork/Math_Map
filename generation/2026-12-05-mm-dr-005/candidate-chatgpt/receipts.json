@@ -1,0 +1,2655 @@
+{
+  "dateRead": "2026-12-05",
+  "method": "File digests are SHA-256 of retrieved file bytes. Raw Gitiles files were decoded from base64. HTTP documentation digests are of the fetched HTML response. Published source-file or repository license grants are distinct from the license of the derived dataset. Unknown indicates an unestablished per-file grant.",
+  "files": [
+    {
+      "repo": "A-Viable-Fork/math_map",
+      "commit": "8952094d78d67aca231a4faf0036c2ea4f1ae7e7",
+      "path": "generation/2026-12-05-mm-dr-005/attachments/android-binding-pin.json",
+      "sha256": "4336981ddec4136317fff3c505de835a6f01b40e18a9d9b5ab80c872abe977d8",
+      "licence": "CC-BY-4.0",
+      "url": "https://github.com/A-Viable-Fork/math_map/blob/8952094d78d67aca231a4faf0036c2ea4f1ae7e7/generation/2026-12-05-mm-dr-005/attachments/android-binding-pin.json"
+    },
+    {
+      "repo": "A-Viable-Fork/math_map",
+      "commit": "8952094d78d67aca231a4faf0036c2ea4f1ae7e7",
+      "path": "generation/2026-12-05-mm-dr-005/attachments/base-functions-seed.json",
+      "sha256": "bde014d6abe75684125931bd9f3573caf510f5f263dcfed83376f9e4f63d3e3b",
+      "licence": "CC-BY-4.0",
+      "url": "https://github.com/A-Viable-Fork/math_map/blob/8952094d78d67aca231a4faf0036c2ea4f1ae7e7/generation/2026-12-05-mm-dr-005/attachments/base-functions-seed.json"
+    },
+    {
+      "repo": "A-Viable-Fork/math_map",
+      "commit": "8952094d78d67aca231a4faf0036c2ea4f1ae7e7",
+      "path": "generation/2026-12-05-mm-dr-005/attachments/d9-operations.json",
+      "sha256": "b0b0aad956b36b71b95624edf44813b33f4d2a094aae095f76c8995228a4830d",
+      "licence": "CC-BY-4.0",
+      "url": "https://github.com/A-Viable-Fork/math_map/blob/8952094d78d67aca231a4faf0036c2ea4f1ae7e7/generation/2026-12-05-mm-dr-005/attachments/d9-operations.json"
+    },
+    {
+      "repo": "A-Viable-Fork/math_map",
+      "commit": "8952094d78d67aca231a4faf0036c2ea4f1ae7e7",
+      "path": "generation/2026-12-05-mm-dr-005/attachments/pins.json",
+      "sha256": "4da97e8299edf3e1e5ec50587bda7aa7a6fb7227b62f76b88ec89ba2b5b1242e",
+      "licence": "CC-BY-4.0",
+      "url": "https://github.com/A-Viable-Fork/math_map/blob/8952094d78d67aca231a4faf0036c2ea4f1ae7e7/generation/2026-12-05-mm-dr-005/attachments/pins.json"
+    },
+    {
+      "repo": "A-Viable-Fork/math_map",
+      "commit": "8952094d78d67aca231a4faf0036c2ea4f1ae7e7",
+      "path": "mapfill/README.md",
+      "sha256": "17b3160f8649899a34769cfe0ea91c81ead1fae65ad65aa53f16e584b1477971",
+      "licence": "CC-BY-4.0",
+      "url": "https://github.com/A-Viable-Fork/math_map/blob/8952094d78d67aca231a4faf0036c2ea4f1ae7e7/mapfill/README.md"
+    },
+    {
+      "repo": "A-Viable-Fork/math_map",
+      "commit": "8952094d78d67aca231a4faf0036c2ea4f1ae7e7",
+      "path": "mapfill/android.js",
+      "sha256": "c2eeba8f5c3ff063ccb6686ee7f413f3f896b1348226a96302c1b0d881c89453",
+      "licence": "CC-BY-4.0",
+      "url": "https://github.com/A-Viable-Fork/math_map/blob/8952094d78d67aca231a4faf0036c2ea4f1ae7e7/mapfill/android.js"
+    },
+    {
+      "repo": "A-Viable-Fork/math_map",
+      "commit": "8952094d78d67aca231a4faf0036c2ea4f1ae7e7",
+      "path": "mapfill/generated.js",
+      "sha256": "bc11192f8d0b9ae7d9d7fadf963c67be6ffbbf4e803682b363ad6a476aa6fb5b",
+      "licence": "CC-BY-4.0",
+      "url": "https://github.com/A-Viable-Fork/math_map/blob/8952094d78d67aca231a4faf0036c2ea4f1ae7e7/mapfill/generated.js"
+    },
+    {
+      "repo": "A-Viable-Fork/math_map",
+      "commit": "8952094d78d67aca231a4faf0036c2ea4f1ae7e7",
+      "path": "prompts/MM-DR-005-android-base-map.md",
+      "sha256": "5f1e12884b06021203b1e232e7f46ce1e0f3c27aaceebba556d11363b5262f73",
+      "licence": "CC-BY-4.0",
+      "url": "https://github.com/A-Viable-Fork/math_map/blob/8952094d78d67aca231a4faf0036c2ea4f1ae7e7/prompts/MM-DR-005-android-base-map.md",
+      "byteScope": "Read prefix through the line before Scaffold Update Notes. SHA-256 of prefix only."
+    },
+    {
+      "repo": "LineageOS/android",
+      "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd",
+      "path": "default.xml",
+      "sha256": "590ef0f3f00a9470c226ae8c44734bb3cef1db0d063bcf2581d206592eab891d",
+      "licence": "unknown",
+      "url": "https://github.com/LineageOS/android/blob/4843590fdd7a4eff6b0e97f68643cffce352b3dd/default.xml"
+    },
+    {
+      "repo": "LineageOS/android_device_fairphone_FP6",
+      "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+      "path": "AndroidProducts.mk",
+      "kind": "makefile",
+      "licence": "Apache-2.0",
+      "sha256": "d6f696fca5beb2a7715747176178cbb31a75753cac328d2967da8fb10c3c08de",
+      "url": "https://github.com/LineageOS/android_device_fairphone_FP6/blob/85d886e133906af7e70b038247b6e7e16d592d02/AndroidProducts.mk"
+    },
+    {
+      "repo": "LineageOS/android_device_fairphone_FP6",
+      "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+      "path": "BoardConfig.mk",
+      "kind": "makefile",
+      "licence": "Apache-2.0",
+      "sha256": "bb00bce52bcd1a602c59f05005f3e4f1c59f28c8905a2a159fbb578a49f6f9c3",
+      "url": "https://github.com/LineageOS/android_device_fairphone_FP6/blob/85d886e133906af7e70b038247b6e7e16d592d02/BoardConfig.mk"
+    },
+    {
+      "repo": "LineageOS/android_device_fairphone_FP6",
+      "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+      "path": "device.mk",
+      "kind": "makefile",
+      "licence": "Apache-2.0",
+      "sha256": "584934f706613796edfc29b56d57af1632447f05efa2d28ff827f03fcaf7f153",
+      "url": "https://github.com/LineageOS/android_device_fairphone_FP6/blob/85d886e133906af7e70b038247b6e7e16d592d02/device.mk"
+    },
+    {
+      "repo": "LineageOS/android_device_fairphone_FP6",
+      "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+      "path": "keylayout/fpv6_switch_key.kl",
+      "kind": "other",
+      "licence": "unknown",
+      "sha256": "c35c2d87ae08372e911081435eb56376d1db8eee5db9d4c14e25b6d76033dd90",
+      "url": "https://github.com/LineageOS/android_device_fairphone_FP6/blob/85d886e133906af7e70b038247b6e7e16d592d02/keylayout/fpv6_switch_key.kl"
+    },
+    {
+      "repo": "LineageOS/android_device_fairphone_FP6",
+      "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+      "path": "lineage.dependencies",
+      "kind": "other",
+      "licence": "unknown",
+      "sha256": "0cf31a4959b7a7d8e3313bc5e46641d3be3a6e1d23f02cecf0f2e80bd6ef30a6",
+      "url": "https://github.com/LineageOS/android_device_fairphone_FP6/blob/85d886e133906af7e70b038247b6e7e16d592d02/lineage.dependencies"
+    },
+    {
+      "repo": "LineageOS/android_device_fairphone_FP6",
+      "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+      "path": "lineage_FP6.mk",
+      "kind": "makefile",
+      "licence": "Apache-2.0",
+      "sha256": "64fba9bc04c7eb8ac3a13300d8fc81c5338cebe616922671e5b90e33772bc4e2",
+      "url": "https://github.com/LineageOS/android_device_fairphone_FP6/blob/85d886e133906af7e70b038247b6e7e16d592d02/lineage_FP6.mk"
+    },
+    {
+      "repo": "LineageOS/android_device_fairphone_FP6",
+      "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+      "path": "overlay/AlertSlider/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "ef9347753f0df506f823e735827b782af64bfdf6228bcd930f3a6ddff5f4c066",
+      "url": "https://github.com/LineageOS/android_device_fairphone_FP6/blob/85d886e133906af7e70b038247b6e7e16d592d02/overlay/AlertSlider/Android.bp"
+    },
+    {
+      "repo": "LineageOS/android_device_fairphone_FP6",
+      "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+      "path": "overlay/AlertSlider/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "51ac677bc146831f88111dcd5a0ab23e8be6f4aa3d752018ba8524431b951ce1",
+      "url": "https://github.com/LineageOS/android_device_fairphone_FP6/blob/85d886e133906af7e70b038247b6e7e16d592d02/overlay/AlertSlider/res/values/config.xml"
+    },
+    {
+      "repo": "LineageOS/android_device_fairphone_FP6",
+      "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+      "path": "overlay/Aperture/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "66b2aa7781db06b77210da40028847ebe0dc6ae0594bcb8d6090ef021c07a41c",
+      "url": "https://github.com/LineageOS/android_device_fairphone_FP6/blob/85d886e133906af7e70b038247b6e7e16d592d02/overlay/Aperture/Android.bp"
+    },
+    {
+      "repo": "LineageOS/android_device_fairphone_FP6",
+      "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+      "path": "overlay/Aperture/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "4e805d3863ab66dc00e0165d6cb4182effec48cadfd870a862fe8fa3fcf1a0e4",
+      "url": "https://github.com/LineageOS/android_device_fairphone_FP6/blob/85d886e133906af7e70b038247b6e7e16d592d02/overlay/Aperture/res/values/config.xml"
+    },
+    {
+      "repo": "LineageOS/android_device_fairphone_FP6",
+      "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+      "path": "overlay/CarrierConfigResCommon_Sys/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "14511f2817ae0d2bbdb786571d11c8e14f277dba1bd27b58df4958f89b73b7e3",
+      "url": "https://github.com/LineageOS/android_device_fairphone_FP6/blob/85d886e133906af7e70b038247b6e7e16d592d02/overlay/CarrierConfigResCommon_Sys/Android.bp"
+    },
+    {
+      "repo": "LineageOS/android_device_fairphone_FP6",
+      "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+      "path": "overlay/FrameworksResCommon_Sys/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "049c4a84859cb09e58a9a2452dbdf34495eb8ff12ce4c262b7e8373d82c6e2b2",
+      "url": "https://github.com/LineageOS/android_device_fairphone_FP6/blob/85d886e133906af7e70b038247b6e7e16d592d02/overlay/FrameworksResCommon_Sys/Android.bp"
+    },
+    {
+      "repo": "LineageOS/android_device_fairphone_FP6",
+      "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+      "path": "overlay/FrameworksResCommon_Sys/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "b118b2a674049844c1694e730076790758d198fe61687082bf03e7fb2f40842f",
+      "url": "https://github.com/LineageOS/android_device_fairphone_FP6/blob/85d886e133906af7e70b038247b6e7e16d592d02/overlay/FrameworksResCommon_Sys/res/values/config.xml"
+    },
+    {
+      "repo": "LineageOS/android_device_fairphone_FP6",
+      "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+      "path": "overlay/FrameworksResTarget_Vendor/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "63d02938b15ab15a469d315f76a7fdd28abb568322279ebd6f3b799e78821467",
+      "url": "https://github.com/LineageOS/android_device_fairphone_FP6/blob/85d886e133906af7e70b038247b6e7e16d592d02/overlay/FrameworksResTarget_Vendor/Android.bp"
+    },
+    {
+      "repo": "LineageOS/android_device_fairphone_FP6",
+      "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+      "path": "overlay/FrameworksResTarget_Vendor/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "394f2651d316dd94a2ca2289c5fa0024f7cf542bb4d72c817b0df870aed91ca7",
+      "url": "https://github.com/LineageOS/android_device_fairphone_FP6/blob/85d886e133906af7e70b038247b6e7e16d592d02/overlay/FrameworksResTarget_Vendor/res/values/config.xml"
+    },
+    {
+      "repo": "LineageOS/android_device_fairphone_FP6",
+      "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+      "path": "overlay/LineageResAlertSlider/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "bb2636f1a03429838da49d4762c870607886a428ad80acf8855f8557806dd261",
+      "url": "https://github.com/LineageOS/android_device_fairphone_FP6/blob/85d886e133906af7e70b038247b6e7e16d592d02/overlay/LineageResAlertSlider/Android.bp"
+    },
+    {
+      "repo": "LineageOS/android_device_fairphone_FP6",
+      "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+      "path": "overlay/LineageResAlertSlider/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "5f08ad12148181f7deeeacfac6bb04718f1b6157a313b723de9802b0b9c04c9f",
+      "url": "https://github.com/LineageOS/android_device_fairphone_FP6/blob/85d886e133906af7e70b038247b6e7e16d592d02/overlay/LineageResAlertSlider/res/values/config.xml"
+    },
+    {
+      "repo": "LineageOS/android_device_fairphone_FP6",
+      "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+      "path": "overlay/SettingsProviderResCommon/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "606db52486dda6ea0c3a13b6d77878bb26ac4f03fb85848f378e7c0e06cfe7ba",
+      "url": "https://github.com/LineageOS/android_device_fairphone_FP6/blob/85d886e133906af7e70b038247b6e7e16d592d02/overlay/SettingsProviderResCommon/Android.bp"
+    },
+    {
+      "repo": "LineageOS/android_device_fairphone_FP6",
+      "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+      "path": "overlay/SettingsResCommon_Sys/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "55114ca12ec7f3f70bf6d36be0408a739e928600544966445b10486afcadc1f0",
+      "url": "https://github.com/LineageOS/android_device_fairphone_FP6/blob/85d886e133906af7e70b038247b6e7e16d592d02/overlay/SettingsResCommon_Sys/Android.bp"
+    },
+    {
+      "repo": "LineageOS/android_device_fairphone_FP6",
+      "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+      "path": "overlay/SettingsResCommon_Sys/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "d7cf0be54d02a319a991ddaf6fa7cedceffc130bee58c41f1b49d184e89ae550",
+      "url": "https://github.com/LineageOS/android_device_fairphone_FP6/blob/85d886e133906af7e70b038247b6e7e16d592d02/overlay/SettingsResCommon_Sys/res/values/config.xml"
+    },
+    {
+      "repo": "LineageOS/android_device_fairphone_FP6",
+      "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+      "path": "overlay/SettingsResCommon_Sys/res/values/lineage_config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "4cdd23629a045e11064a381ae6460d7d065ac9c0eb6458ccd4876c7983d4ff67",
+      "url": "https://github.com/LineageOS/android_device_fairphone_FP6/blob/85d886e133906af7e70b038247b6e7e16d592d02/overlay/SettingsResCommon_Sys/res/values/lineage_config.xml"
+    },
+    {
+      "repo": "LineageOS/android_device_fairphone_FP6",
+      "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+      "path": "overlay/SystemUIResCommon_Sys/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "9acfecaa5d29ec6b62310bb4d72636ff3a89be42da771296f5a1d694eed97373",
+      "url": "https://github.com/LineageOS/android_device_fairphone_FP6/blob/85d886e133906af7e70b038247b6e7e16d592d02/overlay/SystemUIResCommon_Sys/Android.bp"
+    },
+    {
+      "repo": "LineageOS/android_device_fairphone_FP6",
+      "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+      "path": "overlay/SystemUIResCommon_Sys/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "b828580b078f374a5e9ca3da1d128524b1dca75844f2242fc3367c77ac2194aa",
+      "url": "https://github.com/LineageOS/android_device_fairphone_FP6/blob/85d886e133906af7e70b038247b6e7e16d592d02/overlay/SystemUIResCommon_Sys/res/values/config.xml"
+    },
+    {
+      "repo": "LineageOS/android_device_fairphone_FP6",
+      "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+      "path": "overlay/TelephonyResCommon_Sys/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "8d09a2eee96b0b617db5825068ddb4fdb2a3bbecb14f1367dcdfc90ce472ba37",
+      "url": "https://github.com/LineageOS/android_device_fairphone_FP6/blob/85d886e133906af7e70b038247b6e7e16d592d02/overlay/TelephonyResCommon_Sys/Android.bp"
+    },
+    {
+      "repo": "LineageOS/android_device_fairphone_FP6",
+      "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+      "path": "overlay/TelephonyResCommon_Sys/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "36985f3b7e60fac8ecaa07f50d53d4a025c7bfd5a9b4dcb66ecfcb7bae74d71a",
+      "url": "https://github.com/LineageOS/android_device_fairphone_FP6/blob/85d886e133906af7e70b038247b6e7e16d592d02/overlay/TelephonyResCommon_Sys/res/values/config.xml"
+    },
+    {
+      "repo": "LineageOS/android_device_fairphone_FP6",
+      "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+      "path": "overlay/WifiResCommon_Sys/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "223d74bcdf4e98c4580541375ad01dae493322999927f77c0aa200cd34c0db95",
+      "url": "https://github.com/LineageOS/android_device_fairphone_FP6/blob/85d886e133906af7e70b038247b6e7e16d592d02/overlay/WifiResCommon_Sys/Android.bp"
+    },
+    {
+      "repo": "LineageOS/android_device_fairphone_FP6",
+      "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+      "path": "overlay/WifiResCommon_Sys/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "c0c25b7900e68e743697115b634f0ffb90d974bbd0792cb5307f146f51580a38",
+      "url": "https://github.com/LineageOS/android_device_fairphone_FP6/blob/85d886e133906af7e70b038247b6e7e16d592d02/overlay/WifiResCommon_Sys/res/values/config.xml"
+    },
+    {
+      "repo": "LineageOS/android_device_fairphone_FP6",
+      "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+      "path": "overlay/WifiResTarget/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "0067740d014a881ec0819e2339488ad57fcf40f40e3945843f0bc6a63856dc45",
+      "url": "https://github.com/LineageOS/android_device_fairphone_FP6/blob/85d886e133906af7e70b038247b6e7e16d592d02/overlay/WifiResTarget/Android.bp"
+    },
+    {
+      "repo": "LineageOS/android_device_fairphone_FP6",
+      "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+      "path": "overlay/WifiResTarget/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "9445de3445a32b3831c9d6ba491a549f4466ce4f5e9462f862288b851b288adf",
+      "url": "https://github.com/LineageOS/android_device_fairphone_FP6/blob/85d886e133906af7e70b038247b6e7e16d592d02/overlay/WifiResTarget/res/values/config.xml"
+    },
+    {
+      "repo": "LineageOS/android_device_fairphone_FP6",
+      "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+      "path": "proprietary-files.txt",
+      "kind": "blob inventory",
+      "licence": "unknown",
+      "sha256": "1aace9630fbc15c8f47764845f2846c2dfd68e58a0c023690e9e5c086a314a1f",
+      "url": "https://github.com/LineageOS/android_device_fairphone_FP6/blob/85d886e133906af7e70b038247b6e7e16d592d02/proprietary-files.txt"
+    },
+    {
+      "repo": "LineageOS/android_device_fairphone_FP6",
+      "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+      "path": "proprietary-firmware.txt",
+      "kind": "blob inventory",
+      "licence": "unknown",
+      "sha256": "ccc8d08270b5bed3748fa094118509523ba079bb06a58480c8365b68872365c8",
+      "url": "https://github.com/LineageOS/android_device_fairphone_FP6/blob/85d886e133906af7e70b038247b6e7e16d592d02/proprietary-firmware.txt"
+    },
+    {
+      "repo": "LineageOS/android_device_fairphone_FP6",
+      "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
+      "path": "vintf/manifest.xml",
+      "kind": "manifest",
+      "licence": "BSD-3-Clause-Clear",
+      "sha256": "0a6de30fafdffb1c1d3e9882ae51dc3ac81b5eb9d517c55c58f483cb0e463ab4",
+      "url": "https://github.com/LineageOS/android_device_fairphone_FP6/blob/85d886e133906af7e70b038247b6e7e16d592d02/vintf/manifest.xml"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "AndroidProducts.mk",
+      "kind": "makefile",
+      "licence": "Apache-2.0",
+      "sha256": "9fd10d8dc2374e726b60859b2fddf13991203b7fc670c7a35130ec5383079b95",
+      "url": "https://github.com/LineageOS/android_device_oneplus_dodge/blob/4cc85ae6b62012d2264f671964dc07c16dc25a2b/AndroidProducts.mk"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "BoardConfig.mk",
+      "kind": "makefile",
+      "licence": "Apache-2.0",
+      "sha256": "43e025acfc7e738f9096f3b3239fc954f5f4c612de2b72c507a90fa27354a837",
+      "url": "https://github.com/LineageOS/android_device_oneplus_dodge/blob/4cc85ae6b62012d2264f671964dc07c16dc25a2b/BoardConfig.mk"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "device.mk",
+      "kind": "makefile",
+      "licence": "Apache-2.0",
+      "sha256": "4da8771a00d1fba4682cb979b584bf148c4b8163126a6dbc2027818f4f2313bf",
+      "url": "https://github.com/LineageOS/android_device_oneplus_dodge/blob/4cc85ae6b62012d2264f671964dc07c16dc25a2b/device.mk"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "lineage.dependencies",
+      "kind": "other",
+      "licence": "unknown",
+      "sha256": "86735a516d2cf8eba28b23b6979e1803bb942c37d56f94bc59ac3192faa671bc",
+      "url": "https://github.com/LineageOS/android_device_oneplus_dodge/blob/4cc85ae6b62012d2264f671964dc07c16dc25a2b/lineage.dependencies"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "lineage_dodge.mk",
+      "kind": "makefile",
+      "licence": "Apache-2.0",
+      "sha256": "d20fa9e4fae9404ac61d7e486657a178154e3f8ac4d2be8fa9a6538121e7ff82",
+      "url": "https://github.com/LineageOS/android_device_oneplus_dodge/blob/4cc85ae6b62012d2264f671964dc07c16dc25a2b/lineage_dodge.mk"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "overlay-lineage/lineage-sdk/lineage/res/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "b18e839b671bfdce6b1478f25e2aa8a80516a269511ac72638b35b3b22e641ab",
+      "url": "https://github.com/LineageOS/android_device_oneplus_dodge/blob/4cc85ae6b62012d2264f671964dc07c16dc25a2b/overlay-lineage/lineage-sdk/lineage/res/res/values/config.xml"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "overlay-lineage/packages/apps/Aperture/app/src/main/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "409fb50278087cfe14ef85393d86f3166317ff40aaf5136f1a484509e3afb803",
+      "url": "https://github.com/LineageOS/android_device_oneplus_dodge/blob/4cc85ae6b62012d2264f671964dc07c16dc25a2b/overlay-lineage/packages/apps/Aperture/app/src/main/res/values/config.xml"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "overlay/EuiccPolicyResTarget/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "75e3761a4fc244508a577d22416d820bdadbd83c79432c7eed447995799a1880",
+      "url": "https://github.com/LineageOS/android_device_oneplus_dodge/blob/4cc85ae6b62012d2264f671964dc07c16dc25a2b/overlay/EuiccPolicyResTarget/Android.bp"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "overlay/FrameworksResTargetEuicc/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "ee6c51d63bbc0a7d5afef9a35d81887ce6519ecc787d1dacf0d5c91a3e70a2bd",
+      "url": "https://github.com/LineageOS/android_device_oneplus_dodge/blob/4cc85ae6b62012d2264f671964dc07c16dc25a2b/overlay/FrameworksResTargetEuicc/Android.bp"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "overlay/KeyHandlerResTarget/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "6dd25a74197c57b591a24cbb2507a6453c8dce982eafbe87f912a269c2115b87",
+      "url": "https://github.com/LineageOS/android_device_oneplus_dodge/blob/4cc85ae6b62012d2264f671964dc07c16dc25a2b/overlay/KeyHandlerResTarget/Android.bp"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "overlay/KeyHandlerResTarget/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "9fba8ce21d2cd56045ae7b5eb698c3f86528d82fcd3b845d628e44de28aa887f",
+      "url": "https://github.com/LineageOS/android_device_oneplus_dodge/blob/4cc85ae6b62012d2264f671964dc07c16dc25a2b/overlay/KeyHandlerResTarget/res/values/config.xml"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "overlay/OPlusFrameworksResTarget/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "c72b35206b4c22438147f7673d75650389d40f866886df87872d57124b2dc675",
+      "url": "https://github.com/LineageOS/android_device_oneplus_dodge/blob/4cc85ae6b62012d2264f671964dc07c16dc25a2b/overlay/OPlusFrameworksResTarget/Android.bp"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "overlay/OPlusFrameworksResTarget/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "1fbdace17ceb853f5bba4af7480cc2bdfb27266ea06af6d863bc7ad8f7ba24b5",
+      "url": "https://github.com/LineageOS/android_device_oneplus_dodge/blob/4cc85ae6b62012d2264f671964dc07c16dc25a2b/overlay/OPlusFrameworksResTarget/res/values/config.xml"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "overlay/OPlusSettingsProviderResTarget/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "66971fcf18a148c867f52c159ce2ee96e1d07aa9adc51adc066b528d1fd7691b",
+      "url": "https://github.com/LineageOS/android_device_oneplus_dodge/blob/4cc85ae6b62012d2264f671964dc07c16dc25a2b/overlay/OPlusSettingsProviderResTarget/Android.bp"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "overlay/OPlusSettingsResTarget/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "2b7f6ae5373273a1989c7f3edd2bd8414bc8ca69b7e20c6eded02721a5e772c8",
+      "url": "https://github.com/LineageOS/android_device_oneplus_dodge/blob/4cc85ae6b62012d2264f671964dc07c16dc25a2b/overlay/OPlusSettingsResTarget/Android.bp"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "overlay/OPlusSettingsResTarget/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "9a5b68086f7c3286f95ea1b57f673cfd7dfd785e814c2bf46b33444fc7784807",
+      "url": "https://github.com/LineageOS/android_device_oneplus_dodge/blob/4cc85ae6b62012d2264f671964dc07c16dc25a2b/overlay/OPlusSettingsResTarget/res/values/config.xml"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "overlay/OPlusSystemUIResTarget/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "2a178b95b19353d1895a6cd060faca2c0697ef8dc28f3f586b9726b12392bce2",
+      "url": "https://github.com/LineageOS/android_device_oneplus_dodge/blob/4cc85ae6b62012d2264f671964dc07c16dc25a2b/overlay/OPlusSystemUIResTarget/Android.bp"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "overlay/OPlusSystemUIResTarget/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "0a175bd022f69fe775d34ad6d38f0a52c4bbab7e3dc3cfd98fc64f8b2d062338",
+      "url": "https://github.com/LineageOS/android_device_oneplus_dodge/blob/4cc85ae6b62012d2264f671964dc07c16dc25a2b/overlay/OPlusSystemUIResTarget/res/values/config.xml"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "overlay/SecureElement/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "99313649ff43e95a02d964697efc5cd5913eca03b47da33fdf1765e119813f46",
+      "url": "https://github.com/LineageOS/android_device_oneplus_dodge/blob/4cc85ae6b62012d2264f671964dc07c16dc25a2b/overlay/SecureElement/Android.bp"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "overlay/SecureElement/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "unknown",
+      "sha256": "886c9501a0da9c33c6a6fc33edbbfd73620b31e50dfe94d986d8a31a305d6e9e",
+      "url": "https://github.com/LineageOS/android_device_oneplus_dodge/blob/4cc85ae6b62012d2264f671964dc07c16dc25a2b/overlay/SecureElement/res/values/config.xml"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "proprietary-files-thermal-engine.txt",
+      "kind": "blob inventory",
+      "licence": "unknown",
+      "sha256": "98e9fc1c4744460b4d2a718bab392d0ceb080e3871330e7b52326850ee900881",
+      "url": "https://github.com/LineageOS/android_device_oneplus_dodge/blob/4cc85ae6b62012d2264f671964dc07c16dc25a2b/proprietary-files-thermal-engine.txt"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "proprietary-files.txt",
+      "kind": "blob inventory",
+      "licence": "unknown",
+      "sha256": "4e642b22a3859e131e2d279047797a72d00fdd2c5adae9bf76e899af893ec41a",
+      "url": "https://github.com/LineageOS/android_device_oneplus_dodge/blob/4cc85ae6b62012d2264f671964dc07c16dc25a2b/proprietary-files.txt"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "proprietary-firmware.txt",
+      "kind": "blob inventory",
+      "licence": "unknown",
+      "sha256": "6f98e9df7c441f555e752d982f8cfab22a1b5850598b94bec8c741f2faaef675",
+      "url": "https://github.com/LineageOS/android_device_oneplus_dodge/blob/4cc85ae6b62012d2264f671964dc07c16dc25a2b/proprietary-firmware.txt"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "BoardConfigCommon.mk",
+      "kind": "makefile",
+      "licence": "Apache-2.0",
+      "sha256": "7ba8c229173be51ec049d2887d66d9c95f6c65baf77109f60c15147359e3df88",
+      "url": "https://github.com/LineageOS/android_device_oneplus_sm8750-common/blob/38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef/BoardConfigCommon.mk"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "common.mk",
+      "kind": "makefile",
+      "licence": "Apache-2.0",
+      "sha256": "e9b2e3aee1792490e624f61d684324e2b0e5dc11f93534ec0a4602c6550de36a",
+      "url": "https://github.com/LineageOS/android_device_oneplus_sm8750-common/blob/38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef/common.mk"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "lineage.dependencies",
+      "kind": "other",
+      "licence": "unknown",
+      "sha256": "d078cdd94b7b2417687a3231691f5132891467fbe137c90cd51a60b5d86fc334",
+      "url": "https://github.com/LineageOS/android_device_oneplus_sm8750-common/blob/38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef/lineage.dependencies"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "overlay-lineage/lineage-sdk/lineage/res/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "13674e515525bc3d631782692e71402f61c79fcb9d486e96dbac959fdcdd69a8",
+      "url": "https://github.com/LineageOS/android_device_oneplus_sm8750-common/blob/38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef/overlay-lineage/lineage-sdk/lineage/res/res/values/config.xml"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "overlay-lineage/packages/apps/Settings/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "6489e5354f6a49d6480f9208f36da2f672873a83a22cc251116b88ad2eb792d9",
+      "url": "https://github.com/LineageOS/android_device_oneplus_sm8750-common/blob/38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef/overlay-lineage/packages/apps/Settings/res/values/config.xml"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "overlay/CarrierConfigResCommon/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "1fecca314355f7148dc0a84d1226ad5a543c41cebc4d09363bb9559efc28db82",
+      "url": "https://github.com/LineageOS/android_device_oneplus_sm8750-common/blob/38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef/overlay/CarrierConfigResCommon/Android.bp"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "overlay/FrameworksResTargetCommon/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "70ca3a83d5f4957196df725ee416135fc03ed439f60042b29ee510ec9904d805",
+      "url": "https://github.com/LineageOS/android_device_oneplus_sm8750-common/blob/38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef/overlay/FrameworksResTargetCommon/Android.bp"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "overlay/FrameworksResTargetCommon/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "c7444441e545f5e28d6fe10686d0bc14a688aff07045b489a161e2994821d79e",
+      "url": "https://github.com/LineageOS/android_device_oneplus_sm8750-common/blob/38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef/overlay/FrameworksResTargetCommon/res/values/config.xml"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "overlay/FrameworksResTargetPhone/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "66173d67bbc05538a036bb46e0b126376e4b4c49e5fb6cd17deb4ab272f9d471",
+      "url": "https://github.com/LineageOS/android_device_oneplus_sm8750-common/blob/38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef/overlay/FrameworksResTargetPhone/Android.bp"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "overlay/FrameworksResTargetPhone/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "0b59fcab51ad0c1fcb983a424d78efe3e623d25ab8b217655a9f975eefcee54a",
+      "url": "https://github.com/LineageOS/android_device_oneplus_sm8750-common/blob/38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef/overlay/FrameworksResTargetPhone/res/values/config.xml"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "overlay/NfcResCommon_Sys/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "ad5f0d9e2f0e874b6c70caed85425228cb0196478555b5c51479d3d1568daa84",
+      "url": "https://github.com/LineageOS/android_device_oneplus_sm8750-common/blob/38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef/overlay/NfcResCommon_Sys/Android.bp"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "overlay/NfcResCommon_Sys/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "unknown",
+      "sha256": "f1ab1e65f1f21186434ef0a6d2f64fa81ab6e89b2d8b0d9c1ad8eaaf6865c5b4",
+      "url": "https://github.com/LineageOS/android_device_oneplus_sm8750-common/blob/38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef/overlay/NfcResCommon_Sys/res/values/config.xml"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "overlay/OPlusFrameworksResCommon/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "c5ea004d164757210981b05065ac079a6fdbcbe8eb2d09398c4b8fcfdd80748f",
+      "url": "https://github.com/LineageOS/android_device_oneplus_sm8750-common/blob/38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef/overlay/OPlusFrameworksResCommon/Android.bp"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "overlay/OPlusFrameworksResCommon/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "41f4909aae0d99220395a3ee5d03fcda936d7f5ceff9347d52bc2899c23e24f6",
+      "url": "https://github.com/LineageOS/android_device_oneplus_sm8750-common/blob/38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef/overlay/OPlusFrameworksResCommon/res/values/config.xml"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "overlay/OPlusSettingsResCommon/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "72dce9f063d2972ba65620390157aa5cf30ed78a743bbf8be0945ef2b412c57b",
+      "url": "https://github.com/LineageOS/android_device_oneplus_sm8750-common/blob/38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef/overlay/OPlusSettingsResCommon/Android.bp"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "overlay/OPlusSettingsResCommon/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "c3cb1033be7fd52e6b9142bbb2ff95451a552d5361f6520316652aaa2125638b",
+      "url": "https://github.com/LineageOS/android_device_oneplus_sm8750-common/blob/38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef/overlay/OPlusSettingsResCommon/res/values/config.xml"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "overlay/OplusDozeResCommon/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "686dcf8763277a8e510f041ed0df0190c43fe704758d2d2ef68256c294ab372f",
+      "url": "https://github.com/LineageOS/android_device_oneplus_sm8750-common/blob/38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef/overlay/OplusDozeResCommon/Android.bp"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "overlay/OplusDozeResCommon/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "17fe14ce1b9237d9a76a1fad1acfcc9d88dcd03489993b67eec2367cba7a8a18",
+      "url": "https://github.com/LineageOS/android_device_oneplus_sm8750-common/blob/38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef/overlay/OplusDozeResCommon/res/values/config.xml"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "overlay/WifiResTarget/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "0067740d014a881ec0819e2339488ad57fcf40f40e3945843f0bc6a63856dc45",
+      "url": "https://github.com/LineageOS/android_device_oneplus_sm8750-common/blob/38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef/overlay/WifiResTarget/Android.bp"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "overlay/WifiResTarget/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "a84de826bf8b0f9e8cc95dc9138ccb90e4a8179af6da74d31d2a206a9b45a6d8",
+      "url": "https://github.com/LineageOS/android_device_oneplus_sm8750-common/blob/38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef/overlay/WifiResTarget/res/values/config.xml"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "proprietary-files-phone.txt",
+      "kind": "blob inventory",
+      "licence": "unknown",
+      "sha256": "56e45f39195a5f55ea1c9a2339de55d5b0dff2941bee10a14eeb46a586d0ffeb",
+      "url": "https://github.com/LineageOS/android_device_oneplus_sm8750-common/blob/38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef/proprietary-files-phone.txt"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "proprietary-files.txt",
+      "kind": "blob inventory",
+      "licence": "unknown",
+      "sha256": "957ef03a6608c6066530af7f308bed1cb7db3df24f33ff812aa8b6f129afb0d7",
+      "url": "https://github.com/LineageOS/android_device_oneplus_sm8750-common/blob/38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef/proprietary-files.txt"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "vintf/manifest_sun.xml",
+      "kind": "manifest",
+      "licence": "BSD-3-Clause",
+      "sha256": "b20aca7083d5147d4235f45d86cb9c5ca9e4d257deb5e253908a8deea40f553b",
+      "url": "https://github.com/LineageOS/android_device_oneplus_sm8750-common/blob/38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef/vintf/manifest_sun.xml"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "vintf/network_manifest.xml",
+      "kind": "manifest",
+      "licence": "BSD-3-Clause",
+      "sha256": "13263b10faf16dc16facbefd01c6f73f19e760692cfb93123b75755404e24bca",
+      "url": "https://github.com/LineageOS/android_device_oneplus_sm8750-common/blob/38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef/vintf/network_manifest.xml"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "vintf/network_manifest_odm.xml",
+      "kind": "manifest",
+      "licence": "BSD-3-Clause",
+      "sha256": "a7a68ebc959590823149bd2954c65aefa817107308a632fa925602769b734605",
+      "url": "https://github.com/LineageOS/android_device_oneplus_sm8750-common/blob/38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef/vintf/network_manifest_odm.xml"
+    },
+    {
+      "repo": "LineageOS/android_hardware_oplus",
+      "commit": "09e74c2aae835eb6c6f66d2b3b234fec06900daa",
+      "path": "oplus-fwk/oplus-fwk.mk",
+      "kind": "makefile",
+      "licence": "Apache-2.0",
+      "sha256": "99e1c5d4dd0922342d16bcc7ac2db4b48b403cdfd97a4c1d073c3d260f33ad4b",
+      "url": "https://github.com/LineageOS/android_hardware_oplus/blob/09e74c2aae835eb6c6f66d2b3b234fec06900daa/oplus-fwk/oplus-fwk.mk"
+    },
+    {
+      "repo": "LineageOS/android_hardware_oplus",
+      "commit": "09e74c2aae835eb6c6f66d2b3b234fec06900daa",
+      "path": "overlay/generic/generic.mk",
+      "kind": "makefile",
+      "licence": "Apache-2.0",
+      "sha256": "d447aa86c433d080cc534a54cdd01cf385abbd7a652958af39cf559ca192a550",
+      "url": "https://github.com/LineageOS/android_hardware_oplus/blob/09e74c2aae835eb6c6f66d2b3b234fec06900daa/overlay/generic/generic.mk"
+    },
+    {
+      "repo": "LineageOS/android_hardware_oplus",
+      "commit": "09e74c2aae835eb6c6f66d2b3b234fec06900daa",
+      "path": "overlay/qssi/qssi.mk",
+      "kind": "makefile",
+      "licence": "Apache-2.0",
+      "sha256": "d73e3dc6e48aa44f6158653f974280ad21baf7e28b6e2e9b27ca76834108ab73",
+      "url": "https://github.com/LineageOS/android_hardware_oplus/blob/09e74c2aae835eb6c6f66d2b3b234fec06900daa/overlay/qssi/qssi.mk"
+    },
+    {
+      "repo": "LineageOS/android_hardware_oplus",
+      "commit": "09e74c2aae835eb6c6f66d2b3b234fec06900daa",
+      "path": "sepolicy/qti/SEPolicy.mk",
+      "kind": "makefile",
+      "licence": "Apache-2.0",
+      "sha256": "57c38594e0c365071761c11d71ef69a045babed7ca3722827c8eeff4b66c5cbb",
+      "url": "https://github.com/LineageOS/android_hardware_oplus/blob/09e74c2aae835eb6c6f66d2b3b234fec06900daa/sepolicy/qti/SEPolicy.mk"
+    },
+    {
+      "repo": "LineageOS/android_kernel_fairphone_sm7635",
+      "commit": "f99234670c5e0762a0ace25d8f6927a64d5a978e",
+      "path": "arch/arm64/configs/gki_defconfig",
+      "kind": "kernel config",
+      "licence": "unknown",
+      "sha256": "a03859a46afa4ac93874f9b6d10b6e74fec174c379b81fdd19d9062ffca7be27",
+      "url": "https://github.com/LineageOS/android_kernel_fairphone_sm7635/blob/f99234670c5e0762a0ace25d8f6927a64d5a978e/arch/arm64/configs/gki_defconfig"
+    },
+    {
+      "repo": "LineageOS/android_kernel_fairphone_sm7635",
+      "commit": "f99234670c5e0762a0ace25d8f6927a64d5a978e",
+      "path": "arch/arm64/configs/vendor/fps_GKI.config",
+      "kind": "kernel config",
+      "licence": "unknown",
+      "sha256": "14c8bc756b5e8b734f3899a2621bb62fbc3fb0cfcec3b1b6c360fa143eea5623",
+      "url": "https://github.com/LineageOS/android_kernel_fairphone_sm7635/blob/f99234670c5e0762a0ace25d8f6927a64d5a978e/arch/arm64/configs/vendor/fps_GKI.config"
+    },
+    {
+      "repo": "LineageOS/android_kernel_oneplus_sm8750",
+      "commit": "01ee97578159bc9cb2a60f559d20510ce33add6a",
+      "path": "arch/arm64/configs/gki_defconfig",
+      "kind": "kernel config",
+      "licence": "unknown",
+      "sha256": "8cd95a18850c5a3565cb1f57721b52806af17dab54a6c59d506dd01c22b3c03e",
+      "url": "https://github.com/LineageOS/android_kernel_oneplus_sm8750/blob/01ee97578159bc9cb2a60f559d20510ce33add6a/arch/arm64/configs/gki_defconfig"
+    },
+    {
+      "repo": "LineageOS/android_kernel_oneplus_sm8750",
+      "commit": "01ee97578159bc9cb2a60f559d20510ce33add6a",
+      "path": "arch/arm64/configs/vendor/oplus/sun_perf.config",
+      "kind": "kernel config",
+      "licence": "unknown",
+      "sha256": "b98f1bc33af62e7de3cbcae0b76aad49ed0cabc1349323a0951dbcac25db0a60",
+      "url": "https://github.com/LineageOS/android_kernel_oneplus_sm8750/blob/01ee97578159bc9cb2a60f559d20510ce33add6a/arch/arm64/configs/vendor/oplus/sun_perf.config"
+    },
+    {
+      "repo": "LineageOS/android_kernel_oneplus_sm8750",
+      "commit": "01ee97578159bc9cb2a60f559d20510ce33add6a",
+      "path": "arch/arm64/configs/vendor/sun_perf.config",
+      "kind": "kernel config",
+      "licence": "unknown",
+      "sha256": "efcb90a6bf5c995cb3178d330b0f2f840c1c021288935c62b9cf692ee0385c66",
+      "url": "https://github.com/LineageOS/android_kernel_oneplus_sm8750/blob/01ee97578159bc9cb2a60f559d20510ce33add6a/arch/arm64/configs/vendor/sun_perf.config"
+    },
+    {
+      "repo": "LineageOS/lineage_wiki",
+      "commit": "827851cf9d938907b2b6218a2856313a830bc9b8",
+      "path": "_data/devices/FP6.yml",
+      "sha256": "4b5b8f071be5c86aba96de488fcea50ff6084ff3090890a561a3c67e74f5daeb",
+      "licence": "unknown",
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/827851cf9d938907b2b6218a2856313a830bc9b8/_data/devices/FP6.yml"
+    },
+    {
+      "repo": "LineageOS/lineage_wiki",
+      "commit": "827851cf9d938907b2b6218a2856313a830bc9b8",
+      "path": "_data/devices/dodge.yml",
+      "sha256": "22847dafe7ba936ee6dbaf1251bfe3e0262f132251ebc9d1367bae91de853b96",
+      "licence": "unknown",
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/827851cf9d938907b2b6218a2856313a830bc9b8/_data/devices/dodge.yml"
+    },
+    {
+      "repo": "platform/bionic",
+      "commit": "06356e41c5ed7b12220b24c05ba4fdb873b126a7",
+      "path": "libc/NOTICE",
+      "sha256": "e9f1b8c680e5498d70fe55b7a47def09f2f2bbf781503be894d2ae1fca158e09",
+      "licence": "BSD-3-Clause",
+      "url": "https://android.googlesource.com/platform/bionic/+/06356e41c5ed7b12220b24c05ba4fdb873b126a7/libc/NOTICE"
+    },
+    {
+      "repo": "platform/bionic",
+      "commit": "06356e41c5ed7b12220b24c05ba4fdb873b126a7",
+      "path": "libc/SYSCALLS.TXT",
+      "sha256": "c00e3c8d61e83e4c1a1f206474edca23483ba845967fb936dea1d49e62311adf",
+      "licence": "unknown",
+      "url": "https://android.googlesource.com/platform/bionic/+/06356e41c5ed7b12220b24c05ba4fdb873b126a7/libc/SYSCALLS.TXT"
+    },
+    {
+      "repo": "platform/bionic",
+      "commit": "06356e41c5ed7b12220b24c05ba4fdb873b126a7",
+      "path": "libc/bionic/open.cpp",
+      "sha256": "0e5bb93a2a5ab344716f8508e991f7e891f71042d0e601aa751e941d22cd780d",
+      "licence": "BSD-2-Clause",
+      "url": "https://android.googlesource.com/platform/bionic/+/06356e41c5ed7b12220b24c05ba4fdb873b126a7/libc/bionic/open.cpp"
+    },
+    {
+      "repo": "platform/bionic",
+      "commit": "f22516cbc67e81c13cf943ce02f01b8929a98726",
+      "path": "libc/SYSCALLS.TXT",
+      "sha256": "ae8cc2b2d1d7badeb93c43bbaaacbdd61cea755e82f6a81318e061471fd30ec6",
+      "licence": "unknown",
+      "url": "https://android.googlesource.com/platform/bionic/+/f22516cbc67e81c13cf943ce02f01b8929a98726/libc/SYSCALLS.TXT"
+    },
+    {
+      "repo": "platform/bionic",
+      "commit": "f22516cbc67e81c13cf943ce02f01b8929a98726",
+      "path": "libc/bionic/open.cpp",
+      "sha256": "0e5bb93a2a5ab344716f8508e991f7e891f71042d0e601aa751e941d22cd780d",
+      "licence": "BSD-2-Clause",
+      "url": "https://android.googlesource.com/platform/bionic/+/f22516cbc67e81c13cf943ce02f01b8929a98726/libc/bionic/open.cpp"
+    },
+    {
+      "repo": "platform/build",
+      "commit": "5ce6f787337d0223710bf7d4a16dbe6d2a35f777",
+      "path": "CleanSpec.mk",
+      "sha256": "eb97c2b04bb2b62a58d642323eae419e8d58d3b7e6f85cf40788200209d69f2f",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/build/+/5ce6f787337d0223710bf7d4a16dbe6d2a35f777/CleanSpec.mk"
+    },
+    {
+      "repo": "platform/build",
+      "commit": "5ce6f787337d0223710bf7d4a16dbe6d2a35f777",
+      "path": "core/Makefile",
+      "sha256": "b21ceffdee1244610a96e935b1f56f180a091769ea0872101f1ea753cd8fe49d",
+      "licence": "unknown",
+      "url": "https://android.googlesource.com/platform/build/+/5ce6f787337d0223710bf7d4a16dbe6d2a35f777/core/Makefile"
+    },
+    {
+      "repo": "platform/build",
+      "commit": "5ce6f787337d0223710bf7d4a16dbe6d2a35f777",
+      "path": "core/build_id.mk",
+      "sha256": "35097652a75fd45c7a7c4e7501b66ae168c27480eafff1254135b72c4e016375",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/build/+/5ce6f787337d0223710bf7d4a16dbe6d2a35f777/core/build_id.mk"
+    },
+    {
+      "repo": "platform/build",
+      "commit": "5ce6f787337d0223710bf7d4a16dbe6d2a35f777",
+      "path": "core/config.mk",
+      "sha256": "9e2410e01e7382da2984de7e3d116e0f63d0afc87bbd2ad428ed1ad2572f15dc",
+      "licence": "unknown",
+      "url": "https://android.googlesource.com/platform/build/+/5ce6f787337d0223710bf7d4a16dbe6d2a35f777/core/config.mk"
+    },
+    {
+      "repo": "platform/build",
+      "commit": "5ce6f787337d0223710bf7d4a16dbe6d2a35f777",
+      "path": "target/product/full_base_telephony.mk",
+      "sha256": "e7b683641ddb961f38ea688ba358a70feb52d63e2cce483563d19dce43258aac",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/build/+/5ce6f787337d0223710bf7d4a16dbe6d2a35f777/target/product/full_base_telephony.mk"
+    },
+    {
+      "repo": "platform/build",
+      "commit": "5ce6f787337d0223710bf7d4a16dbe6d2a35f777",
+      "path": "target/product/virtual_ab_ota/launch_with_vendor_ramdisk.mk",
+      "sha256": "93bd4af34c65be80163475836ed0ba03d66abf9f3b50c383d4416e2450464a05",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/build/+/5ce6f787337d0223710bf7d4a16dbe6d2a35f777/target/product/virtual_ab_ota/launch_with_vendor_ramdisk.mk"
+    },
+    {
+      "repo": "platform/external/avb",
+      "commit": "ba2dec4b035b0a3b61c5f8f8a74d86bcd450b1ee",
+      "path": "LICENSE",
+      "sha256": "7b64210dc457e50fdcdf49c44d3efa19d78d6f49aa141862592ac31b700c19d2",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/external/avb/+/ba2dec4b035b0a3b61c5f8f8a74d86bcd450b1ee/LICENSE"
+    },
+    {
+      "repo": "platform/external/avb",
+      "commit": "ba2dec4b035b0a3b61c5f8f8a74d86bcd450b1ee",
+      "path": "README.md",
+      "sha256": "30ce886c966a53a27011df378f5ee44ff690d2f9584f3921e6a02a7000de3fe8",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/external/avb/+/ba2dec4b035b0a3b61c5f8f8a74d86bcd450b1ee/README.md",
+      "licenceBasis": "Repository LICENSE."
+    },
+    {
+      "repo": "platform/external/iptables",
+      "commit": "0b8fa4afc06d4fe55396ca55f0009f43115cc25b",
+      "path": "COPYING",
+      "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+      "licence": "LicenseRef-GNU-GPL-2.0-license-text",
+      "url": "https://android.googlesource.com/platform/external/iptables/+/0b8fa4afc06d4fe55396ca55f0009f43115cc25b/COPYING"
+    },
+    {
+      "repo": "platform/external/iptables",
+      "commit": "0b8fa4afc06d4fe55396ca55f0009f43115cc25b",
+      "path": "extensions/libxt_owner.c",
+      "sha256": "d93c95a992058b59bb56a3606cc83216d212fc1b604a7af5d33b6e6762a7d3ad",
+      "licence": "GPL-2.0-only",
+      "url": "https://android.googlesource.com/platform/external/iptables/+/0b8fa4afc06d4fe55396ca55f0009f43115cc25b/extensions/libxt_owner.c",
+      "licenceBasis": "Project COPYING specifies GPL version 2. No file header attests a separate grant."
+    },
+    {
+      "repo": "platform/external/iptables",
+      "commit": "df1a07fd3d0c157a71a4c157cc728062a01032b2",
+      "path": "COPYING",
+      "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+      "licence": "LicenseRef-GNU-GPL-2.0-license-text",
+      "url": "https://android.googlesource.com/platform/external/iptables/+/df1a07fd3d0c157a71a4c157cc728062a01032b2/COPYING"
+    },
+    {
+      "repo": "platform/external/iptables",
+      "commit": "df1a07fd3d0c157a71a4c157cc728062a01032b2",
+      "path": "extensions/libxt_owner.c",
+      "sha256": "d93c95a992058b59bb56a3606cc83216d212fc1b604a7af5d33b6e6762a7d3ad",
+      "licence": "GPL-2.0-only",
+      "url": "https://android.googlesource.com/platform/external/iptables/+/df1a07fd3d0c157a71a4c157cc728062a01032b2/extensions/libxt_owner.c",
+      "licenceBasis": "Project COPYING specifies GPL version 2. No file header attests a separate grant."
+    },
+    {
+      "repo": "platform/frameworks/av",
+      "commit": "22fd1c5d895e45a49df5582a4b345d8e3b75e46b",
+      "path": "services/audiopolicy/service/AudioPolicyInterfaceImpl.cpp",
+      "sha256": "a718dcc112d00812d8692815d6a480d18c7bf7a477c0580090051d3dac217541",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/av/+/22fd1c5d895e45a49df5582a4b345d8e3b75e46b/services/audiopolicy/service/AudioPolicyInterfaceImpl.cpp"
+    },
+    {
+      "repo": "platform/frameworks/av",
+      "commit": "475269ec44acec82792be6b01fb8e16357d4d2c8",
+      "path": "services/audiopolicy/service/AudioPolicyInterfaceImpl.cpp",
+      "sha256": "2ded7d737574e6878a35e77ded3641747a55dff732a386610314babc2105b15b",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/av/+/475269ec44acec82792be6b01fb8e16357d4d2c8/services/audiopolicy/service/AudioPolicyInterfaceImpl.cpp"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "core/java/android/app/AppOpsManager.java",
+      "sha256": "91450d5a8ea6b332b6a52ee5954b3d51dd49b6f9c8abad5f4af798c1051ac175",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/core/java/android/app/AppOpsManager.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "core/java/android/app/ContextImpl.java",
+      "sha256": "8b18ea9dbe2aaea77c9c1a629b669c3e6a7b7c13f9a76408e0a6ccd5d2997b3d",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/core/java/android/app/ContextImpl.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "core/java/android/app/PendingIntent.java",
+      "sha256": "fcadc2ef6063a115032632de5ae3f86ef9dc85c1061113d5c24f7a5bc28c4869",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/core/java/android/app/PendingIntent.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "core/java/android/app/admin/DevicePolicyManager.java",
+      "sha256": "cf9f641c62d0e8286185e4e24ba7203d44d505bf5516b33b788b8ca09e650960",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/core/java/android/app/admin/DevicePolicyManager.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "core/java/android/app/appfunctions/AppFunctionManager.java",
+      "sha256": "08f1f6df46878ac392c04b7cb39e624f217b774ec9b4358144933f524ba205fc",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/core/java/android/app/appfunctions/AppFunctionManager.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "core/java/android/app/appfunctions/AppFunctionService.java",
+      "sha256": "cc6170fb6660e7e52b230e74dc541d5a636b2f3da3f1872bc7e460cd007ad1be",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/core/java/android/app/appfunctions/AppFunctionService.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "core/java/android/app/appfunctions/AppFunctionStaticMetadataHelper.java",
+      "sha256": "e73384090e6bf6c269de97f5a9cd748e53bc5042c1f6d4b6dc82720d142a4910",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/core/java/android/app/appfunctions/AppFunctionStaticMetadataHelper.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "core/java/android/app/appfunctions/ExecuteAppFunctionRequest.java",
+      "sha256": "01d156d86807c9bba3bb05509fe497483aad0b163d28349288c67a4a9d51dc3c",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/core/java/android/app/appfunctions/ExecuteAppFunctionRequest.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "core/java/android/content/ClipboardManager.java",
+      "sha256": "2324636e04ffca43c29cfda754cfd032ea8bcaeda35c717c5b87eba73e4184b3",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/core/java/android/content/ClipboardManager.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "core/java/android/content/ContentProvider.java",
+      "sha256": "5f760fb17533f2717dd33a3fc42d39e0393bd53c692438d331d2da89a6b24e09",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/core/java/android/content/ContentProvider.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "core/java/android/content/ContentResolver.java",
+      "sha256": "68cb1833b33ca0098f13f62931c2aa27ff9bb277561dcb716fbec8ae17eaf95e",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/core/java/android/content/ContentResolver.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "core/java/android/content/Context.java",
+      "sha256": "248066782192a7e88e30d6d72c50445b78a41954f41bb3078312992fa20b997f",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/core/java/android/content/Context.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "core/java/android/content/PermissionChecker.java",
+      "sha256": "0d16b4d502f59ffbccb8a439ca1ed9be7a7ba0f49022c0aaa475ede0a431c480",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/core/java/android/content/PermissionChecker.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "core/java/android/content/pm/PackageManager.java",
+      "sha256": "1db56cfd640e5161ca97360657ffffb038c3a1b09893d0f90036002b56959a3a",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/core/java/android/content/pm/PackageManager.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "core/java/android/database/sqlite/SQLiteDatabase.java",
+      "sha256": "8c2d6a7c73b79c7632d5fe26efe17b3ccf2331e42e88744eb7575050284b6d6b",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/core/java/android/database/sqlite/SQLiteDatabase.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "core/java/android/hardware/SensorManager.java",
+      "sha256": "53288868107b0e82b5cb36a3c58e35bcdb1cc939d86e724ee346183f97e781bc",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/core/java/android/hardware/SensorManager.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "core/java/android/hardware/SystemSensorManager.java",
+      "sha256": "33c00bf9d99b01fc3bd60e1672242a2f37883992b6dce7640525da4d5cfc4161",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/core/java/android/hardware/SystemSensorManager.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "core/java/android/net/VpnService.java",
+      "sha256": "7fe08025fdffa034f436e1687fba73e8cbae6be1b270b208f3178ff602661546",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/core/java/android/net/VpnService.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "core/java/android/os/Binder.java",
+      "sha256": "4fa6c5cb2d5b3f7ff24355fc2757657ae7d5bc901ba64adb8250a0e2c355e560",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/core/java/android/os/Binder.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "core/java/android/os/BinderProxy.java",
+      "sha256": "f9db07a560d0358d1c371d8d793d8fd0970f676f6ff8eec2fb1ee9e51a9e9db7",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/core/java/android/os/BinderProxy.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "core/java/android/os/IBinder.java",
+      "sha256": "ae8e701f450f11481335a4276a3bcdaffadc592b391ba458a70d215dbe57cab1",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/core/java/android/os/IBinder.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "core/java/android/os/ParcelFileDescriptor.java",
+      "sha256": "dd76635b7ed062dac3d04f5941f39bf63c5680841292d1bc07c39845722d5cbf",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/core/java/android/os/ParcelFileDescriptor.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "core/java/android/os/SharedMemory.java",
+      "sha256": "0b9c36194d108ec3a3f1ea74dc0bde268ebfbe0c63fa005ce8956edcc432ce8b",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/core/java/android/os/SharedMemory.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "core/java/android/os/UserHandle.java",
+      "sha256": "298a40e75588236934e592a643031f68f2f72c4381e60289e4724accfec180ba",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/core/java/android/os/UserHandle.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "core/java/android/os/UserManager.java",
+      "sha256": "5189b7db5afdef7d4fe959a872c1b33ba325b2119c1a70b30f6d61947aba17a9",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/core/java/android/os/UserManager.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "core/java/android/view/accessibility/AccessibilityNodeInfo.java",
+      "sha256": "22fcb7f925d13f8025cc0d8837d15c40b97bce65258c6b5a8dc6d80caa892f39",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/core/java/android/view/accessibility/AccessibilityNodeInfo.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "core/res/AndroidManifest.xml",
+      "sha256": "201d8390999de22fc6363a40ffdda84c2ed1a4cbd3c4f18cab6d721b505797a9",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/core/res/AndroidManifest.xml"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "keystore/java/android/security/keystore2/AndroidKeyStoreCipherSpiBase.java",
+      "sha256": "1740ce55010879a08fb9987ad9dc95bfcc6c4ff6f955793c81d24f0786df1eed",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/keystore/java/android/security/keystore2/AndroidKeyStoreCipherSpiBase.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "keystore/java/android/security/keystore2/AndroidKeyStoreSignatureSpiBase.java",
+      "sha256": "51e070af1486c450eaf90c4baa0b32a1cedf91a0ebac2d0dc42dac5ab00b9efc",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/keystore/java/android/security/keystore2/AndroidKeyStoreSignatureSpiBase.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "location/java/android/location/LocationManager.java",
+      "sha256": "f5bf07d3c5cf72f5e9c2032d4243c25462cc11de449e017ac77f4f97b2b0df34",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/location/java/android/location/LocationManager.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "media/java/android/media/AudioRecord.java",
+      "sha256": "1e403c0c443fd4db09cadcedf897964f4623f928a04b36d21fd48e1ef776c33c",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/media/java/android/media/AudioRecord.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "services/appfunctions/java/com/android/server/appfunctions/AppFunctionManagerServiceImpl.java",
+      "sha256": "c5d666eb2d27d5ac5656c2459878d7cf2d42700938a3a110cbdcc6124d7e0a17",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/services/appfunctions/java/com/android/server/appfunctions/AppFunctionManagerServiceImpl.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "services/appfunctions/java/com/android/server/appfunctions/CallerValidatorImpl.java",
+      "sha256": "88111bfd1f27ef9fa20a9d9f6f78a750d79f232caaa2159d5d985a71852c6da1",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/services/appfunctions/java/com/android/server/appfunctions/CallerValidatorImpl.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "services/appfunctions/java/com/android/server/appfunctions/MetadataSyncAdapter.java",
+      "sha256": "f268915f3faa7ad8deea96e693866f483af8c1b33b053cf58f298944066291af",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/services/appfunctions/java/com/android/server/appfunctions/MetadataSyncAdapter.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "services/appfunctions/java/com/android/server/appfunctions/RemoteServiceCallerImpl.java",
+      "sha256": "2bc24faab811ce98cc4ce7b0a0ec000eb2c8a5cc199fb9dc683cdcae8b1e8907",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/services/appfunctions/java/com/android/server/appfunctions/RemoteServiceCallerImpl.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "services/core/java/com/android/server/am/ActiveServices.java",
+      "sha256": "47f1d84a31b4d873e1d7145678774d8d270ba637056cdb35aa993348c69fed5f",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/services/core/java/com/android/server/am/ActiveServices.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "services/core/java/com/android/server/am/ActivityManagerService.java",
+      "sha256": "2df3c48c2e8769bf00193c70465e6b85d5208c48e23eac62820c9c083ae95601",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/services/core/java/com/android/server/am/ActivityManagerService.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "services/core/java/com/android/server/am/BroadcastController.java",
+      "sha256": "0cadffd17ff007554932858bf3935aee635ddefa4b9ef0ddf2956dd80dc6e1ed",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/services/core/java/com/android/server/am/BroadcastController.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "services/core/java/com/android/server/am/BroadcastSkipPolicy.java",
+      "sha256": "cd1eb80720d399e2b960e43ef829b703a060d27bf38c3af4b658ef9502756c30",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/services/core/java/com/android/server/am/BroadcastSkipPolicy.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "services/core/java/com/android/server/am/PendingIntentRecord.java",
+      "sha256": "fc915b5b5ecfbbf3956aed2da390f34b6d6e997c4929f00db4739b77723b6ee8",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/services/core/java/com/android/server/am/PendingIntentRecord.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "services/core/java/com/android/server/appop/AppOpsService.java",
+      "sha256": "4edaeb950af258ab505ad15bc4b5c260b5f1711065679be9b08d92f8c665f077",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/services/core/java/com/android/server/appop/AppOpsService.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "services/core/java/com/android/server/clipboard/ClipboardService.java",
+      "sha256": "544aabaa64f72970d281efbd343314e9a0a372a4d2efe855da072953a5d755bf",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/services/core/java/com/android/server/clipboard/ClipboardService.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "services/core/java/com/android/server/location/LocationManagerService.java",
+      "sha256": "158161310fc865b75480b3ed303b23257f2a72bb75f362f47d78b90deaa640aa",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/services/core/java/com/android/server/location/LocationManagerService.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+      "sha256": "005e6023d204b422e418ee76bc0a20a00d8852b7a60a1cec61814359a974e4d4",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/services/core/java/com/android/server/net/NetworkPolicyManagerService.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "services/core/java/com/android/server/pm/UserManagerService.java",
+      "sha256": "7244604b4e5544ba976ab0f4709a49001b871f29c7d6dfcb352767a1d674849e",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/services/core/java/com/android/server/pm/UserManagerService.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "services/core/java/com/android/server/pm/UserTypeFactory.java",
+      "sha256": "f6e956edbccc3c826d663bef76db20c1df1ffd470c7caedd817f3cdfc6b1182f",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/services/core/java/com/android/server/pm/UserTypeFactory.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "services/core/java/com/android/server/pm/permission/PermissionManagerService.java",
+      "sha256": "3cdf1eb28b2071a800b2c2b56445f099257807fc4d0b6c83734de75acf85c26e",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/services/core/java/com/android/server/pm/permission/PermissionManagerService.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "services/core/java/com/android/server/uri/UriGrantsManagerService.java",
+      "sha256": "405b94f0b884721e70550da46fa84e9a185000c73dcc77eb20fb62b185e0d63d",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/services/core/java/com/android/server/uri/UriGrantsManagerService.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+      "sha256": "9ae414c5f5daa54be98f1d308612c551293f0152fb298d754730f7eeffac491c",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+      "path": "services/permission/java/com/android/server/permission/access/permission/PermissionService.kt",
+      "sha256": "5a33d8745287b25ddfa4464e839cb4db152fb32db536b3768eae383dfb1fbc1d",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/45034f0663f960d9ee5fb0a101a4732b71f6e2f4/services/permission/java/com/android/server/permission/access/permission/PermissionService.kt"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "core/java/android/app/AppOpsManager.java",
+      "sha256": "e6fc6e516668582f15972d53ec897f21fd5e0b6d02ccbb180e4ed1a4837afa28",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/core/java/android/app/AppOpsManager.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "core/java/android/app/ContextImpl.java",
+      "sha256": "5c57081e34b69cf9f8882a47fb67c8a58b36ea2c687b756a4ee3f119872515e9",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/core/java/android/app/ContextImpl.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "core/java/android/app/PendingIntent.java",
+      "sha256": "8ca9be33ee7bdb7e63777f5ca876b04a65c7cde787c4ce182b7e2b2a3bcfbdf9",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/core/java/android/app/PendingIntent.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "core/java/android/app/admin/DevicePolicyManager.java",
+      "sha256": "24ea0ff2c2ff52e9e8acc63e8c6a51b65a87b11addc91dad4b8ffd6e39480906",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/core/java/android/app/admin/DevicePolicyManager.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "core/java/android/app/appfunctions/AppFunctionManager.java",
+      "sha256": "eec9abc640171c4dc8a84aac9b2086a9dee73290e6f51b53f51c72556476fcad",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/core/java/android/app/appfunctions/AppFunctionManager.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "core/java/android/app/appfunctions/AppFunctionService.java",
+      "sha256": "de89cb0645c9f12872f8671184a3be11157c18fdc1306767d74187ed2bc86e4c",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/core/java/android/app/appfunctions/AppFunctionService.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "core/java/android/app/appfunctions/AppFunctionStaticMetadataHelper.java",
+      "sha256": "e73384090e6bf6c269de97f5a9cd748e53bc5042c1f6d4b6dc82720d142a4910",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/core/java/android/app/appfunctions/AppFunctionStaticMetadataHelper.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "core/java/android/app/appfunctions/ExecuteAppFunctionRequest.java",
+      "sha256": "5fe72696026583d2ec965100a5e64c33f03b4a30d0dddd9de2eb48fb206735d6",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/core/java/android/app/appfunctions/ExecuteAppFunctionRequest.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "core/java/android/content/ClipboardManager.java",
+      "sha256": "2324636e04ffca43c29cfda754cfd032ea8bcaeda35c717c5b87eba73e4184b3",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/core/java/android/content/ClipboardManager.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "core/java/android/content/ContentProvider.java",
+      "sha256": "1a0d840669e3b033034779bcf837da746a42964d2e7abf255c142c08a224b15d",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/core/java/android/content/ContentProvider.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "core/java/android/content/ContentResolver.java",
+      "sha256": "433d0796303f3aa101ee9e1ef9d7aba55433336bcedd945a65553fbb05619e31",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/core/java/android/content/ContentResolver.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "core/java/android/content/Context.java",
+      "sha256": "a27cd9ce56a980932b3b03400c9394f97b04ef940b2a97db08109bae91a758b4",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/core/java/android/content/Context.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "core/java/android/content/PermissionChecker.java",
+      "sha256": "0d16b4d502f59ffbccb8a439ca1ed9be7a7ba0f49022c0aaa475ede0a431c480",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/core/java/android/content/PermissionChecker.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "core/java/android/content/pm/PackageManager.java",
+      "sha256": "fefd48c61455289e8b33c3344e5509079b4169ee87cb1d17e950b273966eb0fa",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/core/java/android/content/pm/PackageManager.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "core/java/android/database/sqlite/SQLiteDatabase.java",
+      "sha256": "8c2d6a7c73b79c7632d5fe26efe17b3ccf2331e42e88744eb7575050284b6d6b",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/core/java/android/database/sqlite/SQLiteDatabase.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "core/java/android/hardware/SensorManager.java",
+      "sha256": "75f074f79b15b27d349c29c9019c17e18fb39a1d00b05cc1029d09b5c6b051be",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/core/java/android/hardware/SensorManager.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "core/java/android/hardware/SystemSensorManager.java",
+      "sha256": "0a8ebb9bd9f53dbbb7e40cade4b34d503d6040d635610e2e8837a8c10651abd3",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/core/java/android/hardware/SystemSensorManager.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "core/java/android/net/VpnService.java",
+      "sha256": "7fe08025fdffa034f436e1687fba73e8cbae6be1b270b208f3178ff602661546",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/core/java/android/net/VpnService.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "core/java/android/os/Binder.java",
+      "sha256": "502dcd0067b3603e321086917e8e2274a8fc7beae1e9a75b335c2a035707ea6e",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/core/java/android/os/Binder.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "core/java/android/os/BinderProxy.java",
+      "sha256": "a13b8a507c9c2b751b06944c42fea4f950b4d9eec5488761909507ee2f1d15f9",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/core/java/android/os/BinderProxy.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "core/java/android/os/IBinder.java",
+      "sha256": "20862f061bed4913746727ea6f0f5b2d11c86645d5f4df0a2e3a22a14c9ed7f5",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/core/java/android/os/IBinder.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "core/java/android/os/ParcelFileDescriptor.java",
+      "sha256": "dd76635b7ed062dac3d04f5941f39bf63c5680841292d1bc07c39845722d5cbf",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/core/java/android/os/ParcelFileDescriptor.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "core/java/android/os/SharedMemory.java",
+      "sha256": "218bdffe38c40b599e516c338f5df94258750abab77b3a589c0a49dc288ea05c",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/core/java/android/os/SharedMemory.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "core/java/android/os/UserHandle.java",
+      "sha256": "714a013dd610a8291582c02e8aa17c437e25219944b5c09b3ec8d02f4d463509",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/core/java/android/os/UserHandle.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "core/java/android/os/UserManager.java",
+      "sha256": "dc1799e1f5c1a8610c6751d3a3940710ad08883ad919ed7e451664ac09f6b6d1",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/core/java/android/os/UserManager.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "core/java/android/view/accessibility/AccessibilityNodeInfo.java",
+      "sha256": "347dde063a512e37a2f7752f0ea4bf6e8e362054c79154b0448852c936d30b56",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/core/java/android/view/accessibility/AccessibilityNodeInfo.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "core/res/AndroidManifest.xml",
+      "sha256": "26d188bfdc84ab67d3e999227d07fa273fb28c8581225cb74ea956ab93e084ec",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/core/res/AndroidManifest.xml"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "keystore/java/android/security/keystore2/AndroidKeyStoreCipherSpiBase.java",
+      "sha256": "1740ce55010879a08fb9987ad9dc95bfcc6c4ff6f955793c81d24f0786df1eed",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/keystore/java/android/security/keystore2/AndroidKeyStoreCipherSpiBase.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "keystore/java/android/security/keystore2/AndroidKeyStoreSignatureSpiBase.java",
+      "sha256": "340ea2f2534da25b8fd6590b9a147878daf75db967b30a662e1b5ab9692c9c3b",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/keystore/java/android/security/keystore2/AndroidKeyStoreSignatureSpiBase.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "location/java/android/location/LocationManager.java",
+      "sha256": "695c2f66b46646e0a0f33462bf2d4b889dbfcbafbd9898f540bcbe0ae6946852",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/location/java/android/location/LocationManager.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "media/java/android/media/AudioRecord.java",
+      "sha256": "2fd4d03808687498d018bee0b4c45872451888e141ae0817fdedb7a56d05ad02",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/media/java/android/media/AudioRecord.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "services/appfunctions/java/com/android/server/appfunctions/AppFunctionManagerServiceImpl.java",
+      "sha256": "1ddaad870018378e4b8072e1c8803b07728486a8281d31cd6ad7fa78c35f55af",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/services/appfunctions/java/com/android/server/appfunctions/AppFunctionManagerServiceImpl.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "services/appfunctions/java/com/android/server/appfunctions/CallerValidatorImpl.java",
+      "sha256": "8618db521ef10034803d75ace2eb27d0d5c2e0a62a244adfc2067343b2aecec4",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/services/appfunctions/java/com/android/server/appfunctions/CallerValidatorImpl.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "services/appfunctions/java/com/android/server/appfunctions/MetadataSyncAdapter.java",
+      "sha256": "5d1962b5a8d256021845f373261322c68fb9adea0bc3ec10bcd61f7ae1b613e2",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/services/appfunctions/java/com/android/server/appfunctions/MetadataSyncAdapter.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "services/appfunctions/java/com/android/server/appfunctions/RemoteServiceCallerImpl.java",
+      "sha256": "2bc24faab811ce98cc4ce7b0a0ec000eb2c8a5cc199fb9dc683cdcae8b1e8907",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/services/appfunctions/java/com/android/server/appfunctions/RemoteServiceCallerImpl.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "services/core/java/com/android/server/am/ActiveServices.java",
+      "sha256": "bd27258e4fd4bacec2924fdd6366166104f5961c6600945ae2aedb0163aca7db",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/services/core/java/com/android/server/am/ActiveServices.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "services/core/java/com/android/server/am/ActivityManagerService.java",
+      "sha256": "17923170a97fb001c3892ab4e0d71f9e249f9ea0b427a7aaf29916aae5208797",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/services/core/java/com/android/server/am/ActivityManagerService.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "services/core/java/com/android/server/am/BroadcastController.java",
+      "sha256": "91c97bb29604bed574315cafcb7306d22c64685310df9c5cc5b5c50508bbaa53",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/services/core/java/com/android/server/am/BroadcastController.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "services/core/java/com/android/server/am/BroadcastSkipPolicy.java",
+      "sha256": "2524c45a01c88d0fd537b6fc7a57ebea6692154193cbfd7ff4dcb68af4cea734",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/services/core/java/com/android/server/am/BroadcastSkipPolicy.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "services/core/java/com/android/server/am/PendingIntentRecord.java",
+      "sha256": "220d319b5d47d295196b65d58cc971eaf6ae7d8463853807bdc40f0ad3c25b91",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/services/core/java/com/android/server/am/PendingIntentRecord.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "services/core/java/com/android/server/appop/AppOpsService.java",
+      "sha256": "b0721b834c12345c650ef60a756fc1288f5afd67e91a9c37fe8f7286a7863e76",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/services/core/java/com/android/server/appop/AppOpsService.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "services/core/java/com/android/server/clipboard/ClipboardService.java",
+      "sha256": "8bdf17a9ea43ef245b26aa7f3f5c8c83224ba92960478eef74075ebb00219f86",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/services/core/java/com/android/server/clipboard/ClipboardService.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "services/core/java/com/android/server/location/LocationManagerService.java",
+      "sha256": "49217437e30357ac1569a4c8a08e57288f26b9cf93aa83d4e98a90675b916405",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/services/core/java/com/android/server/location/LocationManagerService.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+      "sha256": "36f02beedcff3b7e71b10d244542b531df429fda9d058db07f07fb9d696c5831",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/services/core/java/com/android/server/net/NetworkPolicyManagerService.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "services/core/java/com/android/server/pm/UserManagerService.java",
+      "sha256": "35b0da4e276a2d0b8dc01f42c22238898a2b1cbeda8ecd7f51141116e231c4ad",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/services/core/java/com/android/server/pm/UserManagerService.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "services/core/java/com/android/server/pm/UserTypeFactory.java",
+      "sha256": "713a1afe32af2bbffa7e2cbea77afab3457d8a777ee453ff007dd11bacc21300",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/services/core/java/com/android/server/pm/UserTypeFactory.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "services/core/java/com/android/server/pm/permission/PermissionManagerService.java",
+      "sha256": "e20404b14e232fe9e7cecda5d3b22f788d940c15670fc56388844fc1d45acc55",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/services/core/java/com/android/server/pm/permission/PermissionManagerService.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "services/core/java/com/android/server/uri/UriGrantsManagerService.java",
+      "sha256": "f0c43a4ceef74efcf6f4ef497ce9834062fc5bed7f8df2c306b5bc646c88d6b4",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/services/core/java/com/android/server/uri/UriGrantsManagerService.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+      "sha256": "1207287f2d0e143bceb9dafeb6827a2be52669179a155da25d4fb8cd974c6ad2",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java"
+    },
+    {
+      "repo": "platform/frameworks/base",
+      "commit": "94b4c163b7dfe5ce3607f7bb8456f9573f7de57d",
+      "path": "services/permission/java/com/android/server/permission/access/permission/PermissionService.kt",
+      "sha256": "ee4cacdeb9ec6e3a1a0d00d1c7b4b98d61c0d1e8dfbc45446b4429ae11dedc03",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/base/+/94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/services/permission/java/com/android/server/permission/access/permission/PermissionService.kt"
+    },
+    {
+      "repo": "platform/frameworks/native",
+      "commit": "ae266dcb706d083868578cfedce381ef44488a07",
+      "path": "include/android/sensor.h",
+      "sha256": "ea98cd1e7a92fae33d3457b66e05e654318c751399cee01fca45c3526f26704c",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/native/+/ae266dcb706d083868578cfedce381ef44488a07/include/android/sensor.h"
+    },
+    {
+      "repo": "platform/frameworks/native",
+      "commit": "ae266dcb706d083868578cfedce381ef44488a07",
+      "path": "libs/binder/IPCThreadState.cpp",
+      "sha256": "fc99ee6e7dd14b358b87969a60d9cf7a3235e002ef854bf3caff5e6c11fc7ccc",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/native/+/ae266dcb706d083868578cfedce381ef44488a07/libs/binder/IPCThreadState.cpp"
+    },
+    {
+      "repo": "platform/frameworks/native",
+      "commit": "ae266dcb706d083868578cfedce381ef44488a07",
+      "path": "libs/binder/Parcel.cpp",
+      "sha256": "6bbfcef1478c0d97465d40980c864d07764c5f97b67d5eb6601089697f9b14fa",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/native/+/ae266dcb706d083868578cfedce381ef44488a07/libs/binder/Parcel.cpp"
+    },
+    {
+      "repo": "platform/frameworks/native",
+      "commit": "ae266dcb706d083868578cfedce381ef44488a07",
+      "path": "services/sensorservice/SensorEventConnection.cpp",
+      "sha256": "e2949b304da3a96766074b7e8cb3e5e355744e289f44c727c3b4a8fed720621a",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/native/+/ae266dcb706d083868578cfedce381ef44488a07/services/sensorservice/SensorEventConnection.cpp"
+    },
+    {
+      "repo": "platform/frameworks/native",
+      "commit": "ae266dcb706d083868578cfedce381ef44488a07",
+      "path": "services/sensorservice/SensorService.cpp",
+      "sha256": "8924c346a8927a2e6ca6bc79b59d617517c6582936b3bcb7189070e19fda81df",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/native/+/ae266dcb706d083868578cfedce381ef44488a07/services/sensorservice/SensorService.cpp"
+    },
+    {
+      "repo": "platform/frameworks/native",
+      "commit": "fcbde2bcff56ca1d7bec9cabf8bdca5e288bf103",
+      "path": "include/android/sensor.h",
+      "sha256": "ea98cd1e7a92fae33d3457b66e05e654318c751399cee01fca45c3526f26704c",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/native/+/fcbde2bcff56ca1d7bec9cabf8bdca5e288bf103/include/android/sensor.h"
+    },
+    {
+      "repo": "platform/frameworks/native",
+      "commit": "fcbde2bcff56ca1d7bec9cabf8bdca5e288bf103",
+      "path": "libs/binder/IPCThreadState.cpp",
+      "sha256": "7d9bd8ce38d37d4e7a1f004ab2144fe69ff95799e0db24b7bdb5d0681af065a8",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/native/+/fcbde2bcff56ca1d7bec9cabf8bdca5e288bf103/libs/binder/IPCThreadState.cpp"
+    },
+    {
+      "repo": "platform/frameworks/native",
+      "commit": "fcbde2bcff56ca1d7bec9cabf8bdca5e288bf103",
+      "path": "libs/binder/Parcel.cpp",
+      "sha256": "1fa251f995b6ed3e0e670ed145268888ae4aa34a6c8e34958fdc294f10b511f1",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/native/+/fcbde2bcff56ca1d7bec9cabf8bdca5e288bf103/libs/binder/Parcel.cpp"
+    },
+    {
+      "repo": "platform/frameworks/native",
+      "commit": "fcbde2bcff56ca1d7bec9cabf8bdca5e288bf103",
+      "path": "services/sensorservice/SensorEventConnection.cpp",
+      "sha256": "73921078f52f26a6174b9fc808b64e7eccabba6824c980bb11f0f1706bcf81f3",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/native/+/fcbde2bcff56ca1d7bec9cabf8bdca5e288bf103/services/sensorservice/SensorEventConnection.cpp"
+    },
+    {
+      "repo": "platform/frameworks/native",
+      "commit": "fcbde2bcff56ca1d7bec9cabf8bdca5e288bf103",
+      "path": "services/sensorservice/SensorService.cpp",
+      "sha256": "6690bfd0857ca5af323ee66b272e82e44e3bb79f19a6e0757a70c4aad2622349",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/frameworks/native/+/fcbde2bcff56ca1d7bec9cabf8bdca5e288bf103/services/sensorservice/SensorService.cpp"
+    },
+    {
+      "repo": "platform/hardware/interfaces",
+      "commit": "0162af698935100a590b7359581ac8b1b80693e5",
+      "path": "NOTICE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/hardware/interfaces/+/0162af698935100a590b7359581ac8b1b80693e5/NOTICE"
+    },
+    {
+      "repo": "platform/hardware/interfaces",
+      "commit": "0162af698935100a590b7359581ac8b1b80693e5",
+      "path": "compatibility_matrices/Android.bp",
+      "sha256": "f70b9dfae474513e87cb0060f216598438b5f23be2951ee3db03390f45752f4b",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/hardware/interfaces/+/0162af698935100a590b7359581ac8b1b80693e5/compatibility_matrices/Android.bp"
+    },
+    {
+      "repo": "platform/hardware/interfaces",
+      "commit": "0162af698935100a590b7359581ac8b1b80693e5",
+      "path": "compatibility_matrices/compatibility_matrix.202604.xml",
+      "sha256": "7520169c1cba424847daa97f3301a8b7bb25aba9556437f37d5eb36a9196ccc2",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/hardware/interfaces/+/0162af698935100a590b7359581ac8b1b80693e5/compatibility_matrices/compatibility_matrix.202604.xml",
+      "licenceBasis": "Repository NOTICE."
+    },
+    {
+      "repo": "platform/libcore",
+      "commit": "1c599b67bcd3de5c50c79d0622e40b6de99b4cb4",
+      "path": "ojluni/src/main/java/java/lang/Thread.java",
+      "sha256": "b1252bf93b6706ec1bb0894923a2bfe4218ae15d06f41421cebbe60827427d7d",
+      "licence": "GPL-2.0-only WITH Classpath-exception-2.0",
+      "url": "https://android.googlesource.com/platform/libcore/+/1c599b67bcd3de5c50c79d0622e40b6de99b4cb4/ojluni/src/main/java/java/lang/Thread.java"
+    },
+    {
+      "repo": "platform/libcore",
+      "commit": "1c599b67bcd3de5c50c79d0622e40b6de99b4cb4",
+      "path": "ojluni/src/main/java/java/net/DatagramSocket.java",
+      "sha256": "00a8c6489b51c476c3cf886c13588756691102fbd80ed3d559c193308ea583fa",
+      "licence": "GPL-2.0-only WITH Classpath-exception-2.0",
+      "url": "https://android.googlesource.com/platform/libcore/+/1c599b67bcd3de5c50c79d0622e40b6de99b4cb4/ojluni/src/main/java/java/net/DatagramSocket.java"
+    },
+    {
+      "repo": "platform/libcore",
+      "commit": "1c599b67bcd3de5c50c79d0622e40b6de99b4cb4",
+      "path": "ojluni/src/main/java/java/net/Socket.java",
+      "sha256": "267a69ae40a94c6d898cf27ebac106d285c969ba40da99c8f75caf78005843ee",
+      "licence": "GPL-2.0-only WITH Classpath-exception-2.0",
+      "url": "https://android.googlesource.com/platform/libcore/+/1c599b67bcd3de5c50c79d0622e40b6de99b4cb4/ojluni/src/main/java/java/net/Socket.java"
+    },
+    {
+      "repo": "platform/libcore",
+      "commit": "1c599b67bcd3de5c50c79d0622e40b6de99b4cb4",
+      "path": "ojluni/src/main/java/java/security/SecureRandom.java",
+      "sha256": "10d3d0a88354b245d000ca1172847e3fbff31e87fb0291f62e6fa6b2a2b95a7b",
+      "licence": "GPL-2.0-only WITH Classpath-exception-2.0",
+      "url": "https://android.googlesource.com/platform/libcore/+/1c599b67bcd3de5c50c79d0622e40b6de99b4cb4/ojluni/src/main/java/java/security/SecureRandom.java"
+    },
+    {
+      "repo": "platform/libcore",
+      "commit": "1c599b67bcd3de5c50c79d0622e40b6de99b4cb4",
+      "path": "ojluni/src/main/java/java/security/Signature.java",
+      "sha256": "518438af5ecdb0879008476d581e5a0aef30e7c557a45561b33502513776194a",
+      "licence": "GPL-2.0-only WITH Classpath-exception-2.0",
+      "url": "https://android.googlesource.com/platform/libcore/+/1c599b67bcd3de5c50c79d0622e40b6de99b4cb4/ojluni/src/main/java/java/security/Signature.java"
+    },
+    {
+      "repo": "platform/libcore",
+      "commit": "1c599b67bcd3de5c50c79d0622e40b6de99b4cb4",
+      "path": "ojluni/src/main/java/java/util/concurrent/atomic/AtomicReference.java",
+      "sha256": "5c3dd523115fd5c7711ed590e43987545a6299a1f49e6e5310ecfe0e99a9ae1d",
+      "licence": "GPL-2.0-only WITH Classpath-exception-2.0",
+      "url": "https://android.googlesource.com/platform/libcore/+/1c599b67bcd3de5c50c79d0622e40b6de99b4cb4/ojluni/src/main/java/java/util/concurrent/atomic/AtomicReference.java"
+    },
+    {
+      "repo": "platform/libcore",
+      "commit": "1c599b67bcd3de5c50c79d0622e40b6de99b4cb4",
+      "path": "ojluni/src/main/java/javax/crypto/Cipher.java",
+      "sha256": "ade0446fd23282fcbcd81eded2b15aaf4ea61f6d533f8be2400355ebcab54290",
+      "licence": "GPL-2.0-only WITH Classpath-exception-2.0",
+      "url": "https://android.googlesource.com/platform/libcore/+/1c599b67bcd3de5c50c79d0622e40b6de99b4cb4/ojluni/src/main/java/javax/crypto/Cipher.java"
+    },
+    {
+      "repo": "platform/libcore",
+      "commit": "4ebfb391ee0109d16abe6e2bc965724b940928c5",
+      "path": "ojluni/src/main/java/java/lang/Thread.java",
+      "sha256": "2be11a632b2c87fa0234a87f4dd69646cd86c4907bd7e099555eec0e1e6285d2",
+      "licence": "GPL-2.0-only WITH Classpath-exception-2.0",
+      "url": "https://android.googlesource.com/platform/libcore/+/4ebfb391ee0109d16abe6e2bc965724b940928c5/ojluni/src/main/java/java/lang/Thread.java"
+    },
+    {
+      "repo": "platform/libcore",
+      "commit": "4ebfb391ee0109d16abe6e2bc965724b940928c5",
+      "path": "ojluni/src/main/java/java/net/DatagramSocket.java",
+      "sha256": "00a8c6489b51c476c3cf886c13588756691102fbd80ed3d559c193308ea583fa",
+      "licence": "GPL-2.0-only WITH Classpath-exception-2.0",
+      "url": "https://android.googlesource.com/platform/libcore/+/4ebfb391ee0109d16abe6e2bc965724b940928c5/ojluni/src/main/java/java/net/DatagramSocket.java"
+    },
+    {
+      "repo": "platform/libcore",
+      "commit": "4ebfb391ee0109d16abe6e2bc965724b940928c5",
+      "path": "ojluni/src/main/java/java/net/Socket.java",
+      "sha256": "267a69ae40a94c6d898cf27ebac106d285c969ba40da99c8f75caf78005843ee",
+      "licence": "GPL-2.0-only WITH Classpath-exception-2.0",
+      "url": "https://android.googlesource.com/platform/libcore/+/4ebfb391ee0109d16abe6e2bc965724b940928c5/ojluni/src/main/java/java/net/Socket.java"
+    },
+    {
+      "repo": "platform/libcore",
+      "commit": "4ebfb391ee0109d16abe6e2bc965724b940928c5",
+      "path": "ojluni/src/main/java/java/security/SecureRandom.java",
+      "sha256": "10d3d0a88354b245d000ca1172847e3fbff31e87fb0291f62e6fa6b2a2b95a7b",
+      "licence": "GPL-2.0-only WITH Classpath-exception-2.0",
+      "url": "https://android.googlesource.com/platform/libcore/+/4ebfb391ee0109d16abe6e2bc965724b940928c5/ojluni/src/main/java/java/security/SecureRandom.java"
+    },
+    {
+      "repo": "platform/libcore",
+      "commit": "4ebfb391ee0109d16abe6e2bc965724b940928c5",
+      "path": "ojluni/src/main/java/java/security/Signature.java",
+      "sha256": "518438af5ecdb0879008476d581e5a0aef30e7c557a45561b33502513776194a",
+      "licence": "GPL-2.0-only WITH Classpath-exception-2.0",
+      "url": "https://android.googlesource.com/platform/libcore/+/4ebfb391ee0109d16abe6e2bc965724b940928c5/ojluni/src/main/java/java/security/Signature.java"
+    },
+    {
+      "repo": "platform/libcore",
+      "commit": "4ebfb391ee0109d16abe6e2bc965724b940928c5",
+      "path": "ojluni/src/main/java/java/util/concurrent/atomic/AtomicReference.java",
+      "sha256": "95e6d8ba7fd71bf81afbf01d86f06fb78342a8181e436e09380b650d21393174",
+      "licence": "GPL-2.0-only WITH Classpath-exception-2.0",
+      "url": "https://android.googlesource.com/platform/libcore/+/4ebfb391ee0109d16abe6e2bc965724b940928c5/ojluni/src/main/java/java/util/concurrent/atomic/AtomicReference.java"
+    },
+    {
+      "repo": "platform/libcore",
+      "commit": "4ebfb391ee0109d16abe6e2bc965724b940928c5",
+      "path": "ojluni/src/main/java/javax/crypto/Cipher.java",
+      "sha256": "ade0446fd23282fcbcd81eded2b15aaf4ea61f6d533f8be2400355ebcab54290",
+      "licence": "GPL-2.0-only WITH Classpath-exception-2.0",
+      "url": "https://android.googlesource.com/platform/libcore/+/4ebfb391ee0109d16abe6e2bc965724b940928c5/ojluni/src/main/java/javax/crypto/Cipher.java"
+    },
+    {
+      "repo": "platform/manifest",
+      "commit": "15128c9e27cfa599c48d294babd39286ee8f1426",
+      "path": "default.xml",
+      "sha256": "19db4af44aa74ea4ed07bf602f5805476bab1c821d59ba818031022280ae055f",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/manifest/+/15128c9e27cfa599c48d294babd39286ee8f1426/default.xml"
+    },
+    {
+      "repo": "platform/manifest",
+      "commit": "5bc9a7ce1cd78dd53613bbfd0ebf506e1e4adb0f",
+      "path": "default.xml",
+      "sha256": "76ef74339da1e0c973d1ec7cb92045e823223a7724d9aa453b4cab4e246122c4",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/manifest/+/5bc9a7ce1cd78dd53613bbfd0ebf506e1e4adb0f/default.xml"
+    },
+    {
+      "repo": "platform/packages/modules/AppSearch",
+      "commit": "66fdb746655f01346649c34d380faf5dad593b98",
+      "path": "service/java/com/android/server/appsearch/appsindexer/AppFunctionDocumentParserImpl.java",
+      "sha256": "671d0b5770136a626d2ce10223fc5f147f185ac5803042380c92c2b986cf1ea5",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/packages/modules/AppSearch/+/66fdb746655f01346649c34d380faf5dad593b98/service/java/com/android/server/appsearch/appsindexer/AppFunctionDocumentParserImpl.java"
+    },
+    {
+      "repo": "platform/packages/modules/AppSearch",
+      "commit": "66fdb746655f01346649c34d380faf5dad593b98",
+      "path": "service/java/com/android/server/appsearch/appsindexer/AppFunctionSchemaParser.java",
+      "sha256": "2e98faa8e636df496fa558f9e700f814e1b05570ceb865b83060ae8fb2fb7ffb",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/packages/modules/AppSearch/+/66fdb746655f01346649c34d380faf5dad593b98/service/java/com/android/server/appsearch/appsindexer/AppFunctionSchemaParser.java"
+    },
+    {
+      "repo": "platform/packages/modules/AppSearch",
+      "commit": "66fdb746655f01346649c34d380faf5dad593b98",
+      "path": "service/java/com/android/server/appsearch/appsindexer/appsearchtypes/AppFunctionStaticMetadata.java",
+      "sha256": "737148c7e1560b019132ab20737369cf913d7234d732fa3a0e945cb24b28b812",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/packages/modules/AppSearch/+/66fdb746655f01346649c34d380faf5dad593b98/service/java/com/android/server/appsearch/appsindexer/appsearchtypes/AppFunctionStaticMetadata.java"
+    },
+    {
+      "repo": "platform/packages/modules/AppSearch",
+      "commit": "85ee215beafd0236559a12b8764d6f78421db215",
+      "path": "service/java/com/android/server/appsearch/appsindexer/AppFunctionDocumentParserImpl.java",
+      "sha256": "7a24de84c9e5f64c26988ac3057514ad42756ad2b81b7932a898841575b660b0",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/packages/modules/AppSearch/+/85ee215beafd0236559a12b8764d6f78421db215/service/java/com/android/server/appsearch/appsindexer/AppFunctionDocumentParserImpl.java"
+    },
+    {
+      "repo": "platform/packages/modules/AppSearch",
+      "commit": "85ee215beafd0236559a12b8764d6f78421db215",
+      "path": "service/java/com/android/server/appsearch/appsindexer/AppFunctionSchemaParser.java",
+      "sha256": "a298b7d6d67761f8e360611e3cbf8cef9474d656af9d1a53e770f6116041dcd6",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/packages/modules/AppSearch/+/85ee215beafd0236559a12b8764d6f78421db215/service/java/com/android/server/appsearch/appsindexer/AppFunctionSchemaParser.java"
+    },
+    {
+      "repo": "platform/packages/modules/AppSearch",
+      "commit": "85ee215beafd0236559a12b8764d6f78421db215",
+      "path": "service/java/com/android/server/appsearch/appsindexer/appsearchtypes/AppFunctionStaticMetadata.java",
+      "sha256": "c735edadec7b0008f4e9ea05a39a0050a40d44ae11f8287a2ca6fe69f8aef1ea",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/packages/modules/AppSearch/+/85ee215beafd0236559a12b8764d6f78421db215/service/java/com/android/server/appsearch/appsindexer/appsearchtypes/AppFunctionStaticMetadata.java"
+    },
+    {
+      "repo": "platform/packages/modules/Connectivity",
+      "commit": "347fbd34b368d19f0d87e908ea101eed3601a731",
+      "path": "service/src/com/android/server/BpfNetMaps.java",
+      "sha256": "c78a90ae6352cdee00fc65a7dbd899e9f041456e8388dd5e72cab6064be47dfd",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/packages/modules/Connectivity/+/347fbd34b368d19f0d87e908ea101eed3601a731/service/src/com/android/server/BpfNetMaps.java"
+    },
+    {
+      "repo": "platform/packages/modules/Connectivity",
+      "commit": "347fbd34b368d19f0d87e908ea101eed3601a731",
+      "path": "service/src/com/android/server/ConnectivityService.java",
+      "sha256": "9380da1fab319a4a6767c5b310dfff8134bd0d47b9fea130aa737302009f3c3a",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/packages/modules/Connectivity/+/347fbd34b368d19f0d87e908ea101eed3601a731/service/src/com/android/server/ConnectivityService.java"
+    },
+    {
+      "repo": "platform/packages/modules/Connectivity",
+      "commit": "f930245ec39a510f37a9a7dfaded96d287491a61",
+      "path": "service/src/com/android/server/BpfNetMaps.java",
+      "sha256": "c6c88800cf78a3288e81949a73ae439b434e2626c2fcbdcbca5e4426cde5e5f9",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/packages/modules/Connectivity/+/f930245ec39a510f37a9a7dfaded96d287491a61/service/src/com/android/server/BpfNetMaps.java"
+    },
+    {
+      "repo": "platform/packages/modules/Connectivity",
+      "commit": "f930245ec39a510f37a9a7dfaded96d287491a61",
+      "path": "service/src/com/android/server/ConnectivityService.java",
+      "sha256": "bdd34f251c439f80410d44d2722aaaf1d671c7b9e29d3c61b9bd2f3a0b1aed7d",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/packages/modules/Connectivity/+/f930245ec39a510f37a9a7dfaded96d287491a61/service/src/com/android/server/ConnectivityService.java"
+    },
+    {
+      "repo": "platform/packages/modules/adb",
+      "commit": "9084198a2d4b0f6a0f174260fb42da33485b684d",
+      "path": "daemon/main.cpp",
+      "sha256": "2fab28bc373a496a849ad76d520bdd5d4ba51d5240fef9b67bf9da9c1507ceaa",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/packages/modules/adb/+/9084198a2d4b0f6a0f174260fb42da33485b684d/daemon/main.cpp"
+    },
+    {
+      "repo": "platform/packages/providers/MediaProvider",
+      "commit": "217515852d78543d1d7da39bd69d4e03957ee118",
+      "path": "src/com/android/providers/media/MediaGrants.java",
+      "sha256": "ac6bc75132014bd01dd5b2aad133a312870d06ff2ca684e1d0b34a82e0cf45d4",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/packages/providers/MediaProvider/+/217515852d78543d1d7da39bd69d4e03957ee118/src/com/android/providers/media/MediaGrants.java"
+    },
+    {
+      "repo": "platform/packages/providers/MediaProvider",
+      "commit": "217515852d78543d1d7da39bd69d4e03957ee118",
+      "path": "src/com/android/providers/media/MediaProvider.java",
+      "sha256": "61330440c7d4a1c3e2b64833bcfc218f0ebf3c7ca614496d02d2d82fa0c2c5ed",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/packages/providers/MediaProvider/+/217515852d78543d1d7da39bd69d4e03957ee118/src/com/android/providers/media/MediaProvider.java"
+    },
+    {
+      "repo": "platform/packages/providers/MediaProvider",
+      "commit": "773ea53100eeb1e97c223826ca59054a58cd74ff",
+      "path": "src/com/android/providers/media/MediaGrants.java",
+      "sha256": "ac6bc75132014bd01dd5b2aad133a312870d06ff2ca684e1d0b34a82e0cf45d4",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/packages/providers/MediaProvider/+/773ea53100eeb1e97c223826ca59054a58cd74ff/src/com/android/providers/media/MediaGrants.java"
+    },
+    {
+      "repo": "platform/packages/providers/MediaProvider",
+      "commit": "773ea53100eeb1e97c223826ca59054a58cd74ff",
+      "path": "src/com/android/providers/media/MediaProvider.java",
+      "sha256": "3456c8523bc1363cc2165a3ab40e9f04416f36a00ff75d528d144ebf36530f15",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/packages/providers/MediaProvider/+/773ea53100eeb1e97c223826ca59054a58cd74ff/src/com/android/providers/media/MediaProvider.java"
+    },
+    {
+      "repo": "platform/system/apex",
+      "commit": "ce2bb9f710183c864040401d859874b5723e44d8",
+      "path": "apexd/apexd.cpp",
+      "sha256": "c10e7fc3dcb913b1bb34c8a74cea6a1218d51d038ea3200f1e89d45dbf969c46",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/system/apex/+/ce2bb9f710183c864040401d859874b5723e44d8/apexd/apexd.cpp"
+    },
+    {
+      "repo": "platform/system/apex",
+      "commit": "ce2bb9f710183c864040401d859874b5723e44d8",
+      "path": "docs/README.md",
+      "sha256": "e11c2c58b2a45549e263ac207bb8b7c31b1629414cddcff1ee7d4510fffe2b3b",
+      "licence": "unknown",
+      "url": "https://android.googlesource.com/platform/system/apex/+/ce2bb9f710183c864040401d859874b5723e44d8/docs/README.md"
+    },
+    {
+      "repo": "platform/system/core",
+      "commit": "545d2487e38192a2ce25040897ced877cf6b4f53",
+      "path": "rootdir/init.rc",
+      "sha256": "8b8d9d9c2c17fcb1f907b0a369aae03632976dff8f4cf603b1d5ef83cad78225",
+      "licence": "unknown",
+      "url": "https://android.googlesource.com/platform/system/core/+/545d2487e38192a2ce25040897ced877cf6b4f53/rootdir/init.rc"
+    },
+    {
+      "repo": "platform/system/libvintf",
+      "commit": "df89ad736e14ac375f61d50fa543ae7cd746a140",
+      "path": "CompatibilityMatrix.cpp",
+      "sha256": "13f43016a7540ce886ca2b281fbadd770a41e99a3df803ac2b1894c30a1264dc",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/system/libvintf/+/df89ad736e14ac375f61d50fa543ae7cd746a140/CompatibilityMatrix.cpp"
+    },
+    {
+      "repo": "platform/system/libvintf",
+      "commit": "df89ad736e14ac375f61d50fa543ae7cd746a140",
+      "path": "VintfObject.cpp",
+      "sha256": "400516d6679d96f102915dd7c0a14ddb0e45098b189ece42cb15136e220d04cb",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/system/libvintf/+/df89ad736e14ac375f61d50fa543ae7cd746a140/VintfObject.cpp"
+    },
+    {
+      "repo": "platform/system/netd",
+      "commit": "43c893c7f33de178d6edaf5be49aed0794b3a917",
+      "path": "server/FirewallController.cpp",
+      "sha256": "474841d25d4f3cdba1042690fcac54f6bf77ca4e5c56ce68d6c8cbe917376b04",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/system/netd/+/43c893c7f33de178d6edaf5be49aed0794b3a917/server/FirewallController.cpp"
+    },
+    {
+      "repo": "platform/system/netd",
+      "commit": "43c893c7f33de178d6edaf5be49aed0794b3a917",
+      "path": "server/NetdNativeService.cpp",
+      "sha256": "326e15eb45e10c874f23217dbd86fac7b21ac6683332d74fe0bf1c99009860de",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/system/netd/+/43c893c7f33de178d6edaf5be49aed0794b3a917/server/NetdNativeService.cpp"
+    },
+    {
+      "repo": "platform/system/netd",
+      "commit": "8d4a0b7420e67cec340dc37a88815d99a16abfa7",
+      "path": "server/FirewallController.cpp",
+      "sha256": "474841d25d4f3cdba1042690fcac54f6bf77ca4e5c56ce68d6c8cbe917376b04",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/system/netd/+/8d4a0b7420e67cec340dc37a88815d99a16abfa7/server/FirewallController.cpp"
+    },
+    {
+      "repo": "platform/system/netd",
+      "commit": "8d4a0b7420e67cec340dc37a88815d99a16abfa7",
+      "path": "server/NetdNativeService.cpp",
+      "sha256": "b2d41dec1a79e02012fe74665de28dfd89c0799bba0598f43d7442619602f8b4",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/system/netd/+/8d4a0b7420e67cec340dc37a88815d99a16abfa7/server/NetdNativeService.cpp"
+    },
+    {
+      "repo": "platform/system/security",
+      "commit": "882e4a2102348cf7c320737d4e21b39c25d3a422",
+      "path": "keystore2/src/security_level.rs",
+      "sha256": "8c1c9c587254c88da920684f4e7aa5bff490aae7bc130a3dd936d5aa0689e4cd",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/system/security/+/882e4a2102348cf7c320737d4e21b39c25d3a422/keystore2/src/security_level.rs"
+    },
+    {
+      "repo": "platform/system/security",
+      "commit": "882e4a2102348cf7c320737d4e21b39c25d3a422",
+      "path": "keystore2/src/service.rs",
+      "sha256": "6e7109516b0ba7502caf174ab32bc7e96091bad45068c12f9a2630015bb0f944",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/system/security/+/882e4a2102348cf7c320737d4e21b39c25d3a422/keystore2/src/service.rs"
+    },
+    {
+      "repo": "platform/system/security",
+      "commit": "cbb2ef1617a94d6cdf2dc2ccb7a545575dbb20cb",
+      "path": "keystore2/src/security_level.rs",
+      "sha256": "e280721d06488d957a6d9b300ad0130497057f959222829c77c161be5b2095fd",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/system/security/+/cbb2ef1617a94d6cdf2dc2ccb7a545575dbb20cb/keystore2/src/security_level.rs"
+    },
+    {
+      "repo": "platform/system/security",
+      "commit": "cbb2ef1617a94d6cdf2dc2ccb7a545575dbb20cb",
+      "path": "keystore2/src/service.rs",
+      "sha256": "6e7109516b0ba7502caf174ab32bc7e96091bad45068c12f9a2630015bb0f944",
+      "licence": "Apache-2.0",
+      "url": "https://android.googlesource.com/platform/system/security/+/cbb2ef1617a94d6cdf2dc2ccb7a545575dbb20cb/keystore2/src/service.rs"
+    },
+    {
+      "repo": "platform/system/sepolicy",
+      "commit": "43e4494a5a78317819dcc2766a11927c12ef3dfd",
+      "path": "NOTICE",
+      "sha256": "b47111d28fd993d66e60fcfd547c07b66ace8d7039c75844fd800325128b7fa9",
+      "licence": "LicenseRef-AOSP-sepolicy-public-domain",
+      "url": "https://android.googlesource.com/platform/system/sepolicy/+/43e4494a5a78317819dcc2766a11927c12ef3dfd/NOTICE",
+      "licenceBasis": "Same-commit NOTICE."
+    },
+    {
+      "repo": "platform/system/sepolicy",
+      "commit": "43e4494a5a78317819dcc2766a11927c12ef3dfd",
+      "path": "private/app.te",
+      "sha256": "d600f5614e92dc2994f70651c6ecf03a50b3593ab020f31e25eb87e3518d5bfc",
+      "licence": "LicenseRef-AOSP-sepolicy-public-domain",
+      "url": "https://android.googlesource.com/platform/system/sepolicy/+/43e4494a5a78317819dcc2766a11927c12ef3dfd/private/app.te",
+      "licenceBasis": "Same-commit NOTICE describes the sepolicy configuration as public domain."
+    },
+    {
+      "repo": "platform/system/sepolicy",
+      "commit": "43e4494a5a78317819dcc2766a11927c12ef3dfd",
+      "path": "private/domain.te",
+      "sha256": "698041ba5162c4c92e62069cc6c471a10e64cff727f5f45e3ac8cc13792a53b6",
+      "licence": "LicenseRef-AOSP-sepolicy-public-domain",
+      "url": "https://android.googlesource.com/platform/system/sepolicy/+/43e4494a5a78317819dcc2766a11927c12ef3dfd/private/domain.te",
+      "licenceBasis": "Same-commit NOTICE describes the sepolicy configuration as public domain."
+    },
+    {
+      "repo": "platform/system/sepolicy",
+      "commit": "43e4494a5a78317819dcc2766a11927c12ef3dfd",
+      "path": "private/seapp_contexts",
+      "sha256": "e0c8f6d9f32040bfd4bb358c16cda902ed9f1ebe9b27721b6d7278b56c687821",
+      "licence": "LicenseRef-AOSP-sepolicy-public-domain",
+      "url": "https://android.googlesource.com/platform/system/sepolicy/+/43e4494a5a78317819dcc2766a11927c12ef3dfd/private/seapp_contexts",
+      "licenceBasis": "Same-commit NOTICE describes the sepolicy configuration as public domain."
+    },
+    {
+      "repo": "platform/system/sepolicy",
+      "commit": "43e4494a5a78317819dcc2766a11927c12ef3dfd",
+      "path": "private/untrusted_app_all.te",
+      "sha256": "565f19cf87297ec0b2bd500653ae86b3927ecbbe69a11445334a8587c3f2d000",
+      "licence": "LicenseRef-AOSP-sepolicy-public-domain",
+      "url": "https://android.googlesource.com/platform/system/sepolicy/+/43e4494a5a78317819dcc2766a11927c12ef3dfd/private/untrusted_app_all.te",
+      "licenceBasis": "Same-commit NOTICE describes the sepolicy configuration as public domain."
+    },
+    {
+      "repo": "platform/system/sepolicy",
+      "commit": "e066568e98d86db31a9346d30977f3632fa7073c",
+      "path": "NOTICE",
+      "sha256": "b47111d28fd993d66e60fcfd547c07b66ace8d7039c75844fd800325128b7fa9",
+      "licence": "LicenseRef-AOSP-sepolicy-public-domain",
+      "url": "https://android.googlesource.com/platform/system/sepolicy/+/e066568e98d86db31a9346d30977f3632fa7073c/NOTICE",
+      "licenceBasis": "Same-commit NOTICE."
+    },
+    {
+      "repo": "platform/system/sepolicy",
+      "commit": "e066568e98d86db31a9346d30977f3632fa7073c",
+      "path": "private/app.te",
+      "sha256": "6a18ae176e35cf19ab022cc75887a5c77aae55f00e8a1ebddd7ebd75aea64525",
+      "licence": "LicenseRef-AOSP-sepolicy-public-domain",
+      "url": "https://android.googlesource.com/platform/system/sepolicy/+/e066568e98d86db31a9346d30977f3632fa7073c/private/app.te",
+      "licenceBasis": "Same-commit NOTICE describes the sepolicy configuration as public domain."
+    },
+    {
+      "repo": "platform/system/sepolicy",
+      "commit": "e066568e98d86db31a9346d30977f3632fa7073c",
+      "path": "private/domain.te",
+      "sha256": "793eb29f8621bc3318cdb9c40cce39f954999d2152b2bd45b812955ce5b1de16",
+      "licence": "LicenseRef-AOSP-sepolicy-public-domain",
+      "url": "https://android.googlesource.com/platform/system/sepolicy/+/e066568e98d86db31a9346d30977f3632fa7073c/private/domain.te",
+      "licenceBasis": "Same-commit NOTICE describes the sepolicy configuration as public domain."
+    },
+    {
+      "repo": "platform/system/sepolicy",
+      "commit": "e066568e98d86db31a9346d30977f3632fa7073c",
+      "path": "private/seapp_contexts",
+      "sha256": "3aa66e127e6941eb2dfda03dc1cff9519fa0ec0f4237e87e033ce357b535379d",
+      "licence": "LicenseRef-AOSP-sepolicy-public-domain",
+      "url": "https://android.googlesource.com/platform/system/sepolicy/+/e066568e98d86db31a9346d30977f3632fa7073c/private/seapp_contexts",
+      "licenceBasis": "Same-commit NOTICE describes the sepolicy configuration as public domain."
+    },
+    {
+      "repo": "platform/system/sepolicy",
+      "commit": "e066568e98d86db31a9346d30977f3632fa7073c",
+      "path": "private/su.te",
+      "sha256": "d85c7002685b51fa978cff435ad563b048890353e7898a2536289943cd9953ac",
+      "licence": "LicenseRef-AOSP-sepolicy-public-domain",
+      "url": "https://android.googlesource.com/platform/system/sepolicy/+/e066568e98d86db31a9346d30977f3632fa7073c/private/su.te",
+      "licenceBasis": "Same-commit NOTICE."
+    },
+    {
+      "repo": "platform/system/sepolicy",
+      "commit": "e066568e98d86db31a9346d30977f3632fa7073c",
+      "path": "private/untrusted_app_all.te",
+      "sha256": "c0a3f00205519925e1c05119dfef03016650c1e0acc71046952d63001ae5dbb5",
+      "licence": "LicenseRef-AOSP-sepolicy-public-domain",
+      "url": "https://android.googlesource.com/platform/system/sepolicy/+/e066568e98d86db31a9346d30977f3632fa7073c/private/untrusted_app_all.te",
+      "licenceBasis": "Same-commit NOTICE describes the sepolicy configuration as public domain."
+    },
+    {
+      "repo": "platform/system/update_engine",
+      "commit": "4591637f51644f5429f9e2fe589ab22b92f61842",
+      "path": "README.md",
+      "sha256": "df9fa17618e791d3d053ab4565f6a36940c5dccb550c3f76080bffd8b4d5e56d",
+      "licence": "unknown",
+      "url": "https://android.googlesource.com/platform/system/update_engine/+/4591637f51644f5429f9e2fe589ab22b92f61842/README.md"
+    }
+  ],
+  "documentation": [
+    {
+      "url": "https://source.android.com/docs/core/ota/ab",
+      "dateRead": "2026-12-05",
+      "publishedOrUpdated": "2026-12-01",
+      "sha256": "194dd341d61b8c8c1b24d0f3b27dbffe624d80d44aa0dd71ba54e4ccf55255a4",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "url": "https://source.android.com/docs/core/ota/apex",
+      "dateRead": "2026-12-05",
+      "publishedOrUpdated": "2026-12-01",
+      "sha256": "1908e2a52bc755398a0dd2403b4eb520d51ade7a935890356990fb4e08af7550",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "url": "https://source.android.com/docs/compatibility/cdd",
+      "dateRead": "2026-12-05",
+      "publishedOrUpdated": "2026-06-17",
+      "sha256": "51e7bc11f1a1fe8555e897ac0ee04eed34fe403336719fcb10d1e356c555129e",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "url": "https://android-rom-compat.peng.ly/about/",
+      "dateRead": "2026-12-05",
+      "publishedOrUpdated": null,
+      "sha256": "9ee6b08f06eac608d2ad492bee3ff5376f5c4dda05abdb8cab8a5615085d0e9a",
+      "licence": "CC-BY-SA-4.0"
+    },
+    {
+      "url": "https://android-rom-compat.peng.ly/",
+      "dateRead": "2026-12-05",
+      "publishedOrUpdated": null,
+      "sha256": "07e90fa5f273e891f726d45f6226b3a0a12f7e0dc2a82749c90d0fd8b85ec908",
+      "licence": "CC-BY-SA-4.0"
+    },
+    {
+      "url": "https://android-rom-compat.peng.ly/devices/oneplus/13/",
+      "dateRead": "2026-12-05",
+      "publishedOrUpdated": null,
+      "sha256": "0d4df72c7ef6624c1aafc366b44133b9f05eb923755c178549faa4188d64bcc2",
+      "licence": "CC-BY-SA-4.0"
+    },
+    {
+      "url": "https://source.android.com/docs/core/architecture/vintf/fcm",
+      "dateRead": "2026-12-05",
+      "publishedOrUpdated": "2026-12-01",
+      "sha256": "49f987c246115ce449529b30de1b9b20437d15df4c9e36d92037d0b7a121fe67",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "url": "https://source.android.com/docs/core/architecture/kernel/generic-kernel-image",
+      "dateRead": "2026-12-05",
+      "publishedOrUpdated": "2026-12-01",
+      "sha256": "5fccd7ec3b28af7feddf075584e869947146e2aca38a5aa172baacd108ccb559",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "url": "https://source.android.com/docs/core/tests/vts/gsi",
+      "dateRead": "2026-12-05",
+      "publishedOrUpdated": "2026-12-01",
+      "sha256": "c9ada85bae1136487d69819c758642bdea44adb6c28fca5c8b43b6647c55617e",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "url": "https://source.android.com/docs/core/ota/modular-system",
+      "dateRead": "2026-12-05",
+      "publishedOrUpdated": "2026-12-01",
+      "sha256": "e110da2f317d1ab75ca53febba3a8a420afa3e72044e78fe3b6e516f86daa54b",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "url": "https://source.android.com/docs/core/architecture/vintf/match-rules",
+      "dateRead": "2026-12-05",
+      "publishedOrUpdated": "2026-12-01",
+      "sha256": "2b42737b1361cc137e3fa1419c63a55921bf548e3f932d2eac29d50ad955a729",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "url": "https://source.android.com/docs/core/architecture/kernel/modules",
+      "dateRead": "2026-12-05",
+      "publishedOrUpdated": "2026-12-01",
+      "sha256": "8de91cc72733138ca8af2a7640e1f1618b8eb31c1b71637385d7902b3272d252",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "url": "https://wiki.nura.eco/wiki/Devices",
+      "dateRead": "2026-12-05",
+      "publishedOrUpdated": null,
+      "sha256": "f6c19a741cca61d6654b96936cc8ea77d4f2a1588bb7fb461574eaf00cd49b0b",
+      "licence": "CC-BY-SA-4.0"
+    },
+    {
+      "url": "https://wiki.nura.eco/wiki/Template:Infobox_device",
+      "dateRead": "2026-12-05",
+      "publishedOrUpdated": null,
+      "sha256": "445dcd1eec875840f74ef47f425170babbe5fb53b255a7cca7c119cbc90d32e0",
+      "licence": "CC-BY-SA-4.0"
+    },
+    {
+      "url": "https://wiki.nura.eco/index.php?title=Template:Infobox_device&oldid=112497",
+      "dateRead": "2026-12-05",
+      "publishedOrUpdated": null,
+      "sha256": "599c171d6a8b16f1b32a379dd322f427fd40646399e36fe582f85af9d855150a",
+      "licence": "CC-BY-SA-4.0",
+      "revision": "112497"
+    },
+    {
+      "url": "https://source.android.com/docs/core/permissions/perms-allowlist",
+      "dateRead": "2026-12-05",
+      "publishedOrUpdated": "2026-12-01",
+      "sha256": "9c448eb380ea0c068b55fa822c66016cf520a1664f0be11e4cefe9b07f8f3813",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "url": "https://source.android.com/docs/security/bulletin",
+      "dateRead": "2026-12-05",
+      "publishedOrUpdated": "2026-12-04",
+      "sha256": "90c1404810da37cc31a8b40af167bc539436798e85d80937dd44fc5253b88cfa",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "url": "https://source.android.com/docs/core/ota/sign_builds",
+      "dateRead": "2026-12-05",
+      "publishedOrUpdated": "2026-12-01",
+      "sha256": "597a0ab6ecf75b9333b4a47faf70bfebc4467e611063af67e7b70e223013ac8a",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "url": "https://source.android.com/docs/core/architecture/kernel/stable-kmi",
+      "dateRead": "2026-12-05",
+      "publishedOrUpdated": "2026-12-01",
+      "sha256": "96696a08e21c30cfc61cfc65a4b8bb42f43a9dc822848fb49e4df4b76034f19f",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "url": "https://source.android.com/docs/core/architecture/partitions",
+      "dateRead": "2026-12-05",
+      "publishedOrUpdated": "2026-12-01",
+      "sha256": "21cdf8b4fba3da8a6674eb557d72a6eb14ac25bff76d082162a4a6d83e890469",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "url": "https://source.android.com/docs/security/features/verifiedboot/device-state",
+      "dateRead": "2026-12-05",
+      "publishedOrUpdated": "2026-09-30",
+      "sha256": "3fb4458e42ba0cf17605922f70ff7e381c9688f4634a4b108e5814737ef34359",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "url": "https://source.android.com/docs/core/architecture/vintf",
+      "dateRead": "2026-12-05",
+      "publishedOrUpdated": "2026-10-09",
+      "sha256": "57254968dbebe1743db495569eceeb483f0c30b949dd53fb6d4fbfad70ff888d",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "url": "https://source.android.com/docs/core/ota/virtual_ab",
+      "dateRead": "2026-12-05",
+      "publishedOrUpdated": "2026-12-01",
+      "sha256": "390b5803c82aa984ca579568012d3fa1cfdaeac7d3ed98b0ec8eb71948a8e96f",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "url": "https://wiki.lineageos.org/devices/FP6/",
+      "dateRead": "2026-12-05",
+      "publishedOrUpdated": null,
+      "sha256": "3146f52b8f5f0d5d483bb6dfe4c7cd2e45c19a7a490d1e4134eeb6cc84457c3c",
+      "licence": "unknown"
+    },
+    {
+      "url": "https://wiki.lineageos.org/devices/dodge/",
+      "dateRead": "2026-12-05",
+      "publishedOrUpdated": null,
+      "sha256": "e796928c3dee902afff2193a7b9a3a8bc737d7c8849bdd34623fb061d877a1af",
+      "licence": "unknown"
+    },
+    {
+      "url": "https://wiki.lineageos.org/devices/FP6/install/",
+      "dateRead": "2026-12-05",
+      "publishedOrUpdated": null,
+      "sha256": "b3897ec193e3d4d6a790648b2fbf11e70c88a4f99589194231d489f2b03a7565",
+      "licence": "unknown"
+    },
+    {
+      "url": "https://wiki.lineageos.org/devices/dodge/install/",
+      "dateRead": "2026-12-05",
+      "publishedOrUpdated": null,
+      "sha256": "36097ab3b1a96532424c5eac278ead1dceb5c13e8b27aa68f1344e416e355af1",
+      "licence": "unknown"
+    }
+  ],
+  "metadataOnlyVendorTrees": [
+    {
+      "repo": "TheMuppets/proprietary_vendor_fairphone_FP6",
+      "commit": "e78a9529617af8094749acdf9e55bca2550fcdd5",
+      "tree": "b20a770ddfdfb5faf2907763b59115b32146091d",
+      "access": "GitHub commit and root tree object metadata only",
+      "rootEntries": [
+        ".gitattributes",
+        ".lfsconfig",
+        "Android.bp",
+        "Android.mk",
+        "BoardConfigVendor.mk",
+        "FP6-vendor.mk",
+        "proprietary",
+        "radio"
+      ]
+    },
+    {
+      "repo": "TheMuppets/proprietary_vendor_oneplus_dodge",
+      "commit": "7f276bc7e949235879a38d5756701b2181422d9d",
+      "tree": "3dac0d4accbe16c2327b85bc1d7f756b65ad0497",
+      "access": "GitHub commit and root tree object metadata only",
+      "rootEntries": [
+        ".gitattributes",
+        ".lfsconfig",
+        "Android.bp",
+        "Android.mk",
+        "BoardConfigVendor.mk",
+        "dodge-vendor.mk",
+        "proprietary",
+        "radio"
+      ]
+    },
+    {
+      "repo": "TheMuppets/proprietary_vendor_oneplus_sm8750-common",
+      "commit": "7f907ffcc2832d029e0b8430431b7c421732ddcc",
+      "tree": "087a130f890f704335929d23ebc0b2c0b10b1882",
+      "access": "GitHub commit and root tree object metadata only",
+      "rootEntries": [
+        ".lfsconfig",
+        "Android.bp",
+        "Android.mk",
+        "BoardConfigVendor.mk",
+        "proprietary",
+        "sm8750-common-vendor.mk"
+      ]
+    }
+  ]
+}

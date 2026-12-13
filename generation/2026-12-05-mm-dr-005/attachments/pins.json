@@ -1,0 +1,35 @@
+{
+  "read": "2026-12-05, git ls-remote on refs/heads/lineage-24.0 and the AOSP manifest tag; moving branches, so the generator records the commit it actually reads",
+  "aosp": {
+    "manifest": "https://android.googlesource.com/platform/manifest",
+    "tag": "android-17.0.0_r1",
+    "note": "the tag LineageOS/android lineage-24.0 default.xml names for AOSP projects (read)"
+  },
+  "lineage": {
+    "LineageOS/android": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+  },
+  "devices": {
+    "dodge (OnePlus 13)": {
+      "LineageOS/android_device_oneplus_dodge": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "LineageOS/android_device_oneplus_sm8750-common": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "LineageOS/android_kernel_oneplus_sm8750": "01ee97578159bc9cb2a60f559d20510ce33add6a",
+      "TheMuppets/proprietary_vendor_oneplus_dodge": "7f276bc7e949235879a38d5756701b2181422d9d",
+      "TheMuppets/proprietary_vendor_oneplus_sm8750-common": "7f907ffcc2832d029e0b8430431b7c421732ddcc",
+      "also_depends": [
+        "LineageOS/android_hardware_oplus",
+        "LineageOS/android_kernel_oneplus_sm8750-devicetrees",
+        "LineageOS/android_kernel_oneplus_sm8750-modules"
+      ]
+    },
+    "FP6 (Fairphone 6)": {
+      "LineageOS/android_device_fairphone_FP6": "85d886e133906af7e70b038247b6e7e16d592d02",
+      "TheMuppets/proprietary_vendor_fairphone_FP6": "e78a9529617af8094749acdf9e55bca2550fcdd5",
+      "also_depends": [
+        "LineageOS/android_hardware_samsung_slsi_nfc",
+        "LineageOS/android_kernel_fairphone_sm7635",
+        "LineageOS/android_kernel_fairphone_sm7635-devicetrees",
+        "LineageOS/android_kernel_fairphone_sm7635-modules"
+      ]
+    }
+  }
+}
