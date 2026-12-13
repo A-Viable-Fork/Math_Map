@@ -1,0 +1,100 @@
+[
+ {
+  "what": "LineageOS active install statistics, for audience sizes",
+  "where": "https://stats.lineageos.org/",
+  "result": "200, a 742-byte JavaScript shell with no figures",
+  "note": "audience sizes stay GENERATED",
+  "date": "2026-12-05"
+ },
+ {
+  "what": "postmarketOS device table",
+  "where": "https://wiki.postmarketos.org/wiki/Devices",
+  "result": "200, an anti-scraper proof-of-work page (Anubis) with no content",
+  "note": "DIR-19 prior art read only through MM-DR-005's earlier reading",
+  "date": "2026-12-05"
+ },
+ {
+  "what": "postmarketOS device table under its other host",
+  "where": "https://wiki.nura.eco/wiki/Devices",
+  "result": "200, the same anti-scraper page",
+  "note": "as above",
+  "date": "2026-12-05"
+ },
+ {
+  "what": "FTC press release on Deere",
+  "where": "https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-states-sue-deere-co-protect-farmers-unfair-corporate-tactics-high-repair-costs",
+  "result": "404",
+  "note": "URL guessed from memory; replaced by a news report and the Commission's own statement, which was read but is not cited because its file name carries a person's name",
+  "date": "2026-12-05"
+ },
+ {
+  "what": "FTC case page on Deere",
+  "where": "https://www.ftc.gov/legal-library/browse/cases-proceedings/deere-company-ftc-v",
+  "result": "404",
+  "note": "guessed URL",
+  "date": "2026-12-05"
+ },
+ {
+  "what": "NPR report on the Deere suit",
+  "where": "https://www.npr.org/2025/01/15/nx-s1-5260895/john-deere-ftc-lawsuit-right-to-repair-tractors",
+  "result": "no response within 40 seconds",
+  "note": "",
+  "date": "2026-12-05"
+ },
+ {
+  "what": "Android Enterprise Recommended device list",
+  "where": "https://androidenterprise.google/devices/",
+  "result": "no response (connection failed twice)",
+  "note": "would have been a further DIR-10 source",
+  "date": "2026-12-05"
+ },
+ {
+  "what": "GitHub repository metadata for six projects",
+  "where": "https://api.github.com/repos/... (AgIsoStack-plus-plus, xDrip, Meshtastic-Android, ATAK-CIV, usb-serial-for-android, iSpindel)",
+  "result": "403, unauthenticated API rate limit",
+  "note": "READMEs read through raw.githubusercontent.com instead",
+  "date": "2026-12-05"
+ },
+ {
+  "what": "Meshtastic Android installation documentation",
+  "where": "https://meshtastic.org/docs/software/android/installation/",
+  "result": "404",
+  "note": "guessed URL; no per-phone compatibility list found",
+  "date": "2026-12-05"
+ },
+ {
+  "what": "formal verification of libavb or Android verified boot",
+  "where": "web search 'formal verification Android Verified Boot libavb'",
+  "result": "no verification work found; only AOSP documentation",
+  "note": "absence of evidence, not evidence of absence",
+  "date": "2026-12-05"
+ },
+ {
+  "what": "a LineageOS device-tree lint or maintainer CI check",
+  "where": "web search 'LineageOS device tree linter check script maintainers CI'",
+  "result": "nothing LineageOS-specific found; general devicetree linters (dts files) only",
+  "note": "DIR-13 has no direct prior art found",
+  "date": "2026-12-05"
+ },
+ {
+  "what": "a per-phone list of satellite messaging and Wi-Fi Aware support",
+  "where": "not attempted",
+  "result": "not attempted for time",
+  "note": "DIR-17 prior art incomplete",
+  "date": "2026-12-05"
+ },
+ {
+  "what": "Treble GSI compatibility list",
+  "where": "not attempted",
+  "result": "not attempted; MM-DR-005 candidate 2 recorded it as HTTP 403",
+  "note": "",
+  "date": "2026-12-05"
+ },
+ {
+  "what": "audience sizes for every direction",
+  "where": "not attempted beyond the LineageOS statistics page",
+  "result": "no source read",
+  "note": "every audience figure in directions.json is GENERATED",
+  "date": "2026-12-05"
+ }
+]

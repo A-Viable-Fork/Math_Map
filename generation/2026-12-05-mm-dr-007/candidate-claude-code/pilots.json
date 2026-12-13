@@ -1,0 +1,40 @@
+{
+ "round": "MM-DR-007",
+ "robustReading": "Leaders under most stated weightings: M-13 (top two in all eight), M-14 (top six in all eight, first in two), M-02 (top five in five). M-04 and M-10 reach the top five in five weightings with unknown as low. See weightings.json.",
+ "order": "P-A first: cheapest, reuses MM-DR-005 data with no new fetch beyond the two pinned trees, and tests the failure that most threatens the robust leader.",
+ "pilots": [
+  {
+   "id": "P-A",
+   "separates": ["M-13", "M-14", "M-02"],
+   "days": 2,
+   "build": "A method-level diff over the MM-DR-005 re-pin: for each of the 63 binding sources that changed between android-16.0.0_r4 and android-17.0.0_r1 (grading.md), and the 13 fork paths that differ, extract the enforcement method each D9 binding cites and diff that method alone.",
+   "reuses": "MM-DR-005 repin.json (82 paths, 164 reproduced hashes, 34 project commits) and the 70 fork paths.",
+   "measure": "The share of the 27 bound entries whose cited enforcement method changed, against 19 of 27 flagged by whole-file hashing.",
+   "raises": "M-13 as a public report if the method-level share is under a third: the signal beats file hashing and resists flag fatigue.",
+   "kills": "M-13 as a public product if nearly all flagged entries change at the method: it stays an internal tool needing a person per release, and the robust lead passes to M-14 under the value weightings and to M-02 under fit.",
+   "label": "GENERATED design; the thresholds follow C2 DIR-03's own test"
+  },
+  {
+   "id": "P-B",
+   "separates": ["M-14", "M-06", "M-11"],
+   "days": 4,
+   "build": "Six one-way-cost fields (unlock availability, wipe on unlock, custom-key relock, anti-rollback mechanism and trigger, carrier or region lock, attestation consequence) for ten lineage-24.0 devices across at least four vendors, from read sources only, each cell graded READ, SECONDARY or unknown; then compared cell by cell with ROM Compat's devices.json for the same devices.",
+   "reuses": "MM-DR-005's dodge anti-rollback row and verified-boot readings for dodge and FP6.",
+   "measure": "Cells that are device-specific, sourced at SECONDARY or better, and absent from ROM Compat; and whether one such row is accepted by ROM Compat's contribution process within the week.",
+   "raises": "M-14 as its own register if at least half the cells add device-specific sourced facts ROM Compat lacks. M-06 if the row is accepted with its source kept.",
+   "kills": "M-14 as a separate site if ROM Compat already holds most cells: it collapses into M-06 (contribute the fields). M-11 loses its remaining case if the comparison shows ROM Compat's fields answer the chooser's criteria.",
+   "label": "GENERATED design; C2 DIR-04's test, extended with the comparison this round's ROM Compat reading calls for"
+  },
+  {
+   "id": "P-C",
+   "separates": ["M-02", "M-16", "M-22"],
+   "days": 5,
+   "build": "MM-DR-005 candidate 2's derivation with a closure taken from the LineageOS manifest and a Soong overlay step, run on ten lineage-24.0 devices from at least four vendors (the wiki lists Xiaomi, Motorola, OnePlus, Samsung and Google as the largest families).",
+   "reuses": "derive.mjs, its 45 rules and the two reproduced tables as regression fixtures; the intake's dodge VoLTE finding as a known-answer test.",
+   "measure": "Decided fraction per device; 20 sampled 'present' rows checked by hand against the tree; whether dodge's VoLTE and Wi-Fi calling rows now resolve.",
+   "raises": "M-02 above 70 percent decided with no wrong 'present'; then M-16 is ten more rules on the same run.",
+   "kills": "M-02 to one vendor family below 50 percent decided or on any wrong 'present'; M-16 inherits the limit.",
+   "label": "GENERATED design; thresholds are C2 DIR-02's"
+  }
+ ]
+}

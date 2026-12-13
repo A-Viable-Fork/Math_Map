@@ -1,0 +1,588 @@
+{
+ "read": "2026-12-05",
+ "note": "Every lookup that found nothing, failed, or was not attempted for a stated reason. Paths outside the closure are listed once per device build that includes them.",
+ "lookups": [
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/bionic +log/f22516cbc67e81c13cf943ce02f01b8929a98726..06356e41c5ed7b12220b24c05ba4fdb873b126a7/libc/SYSCALLS.TXT",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/av +log/22fd1c5d895e45a49df5582a4b345d8e3b75e46b..475269ec44acec82792be6b01fb8e16357d4d2c8/av/services/audiopolicy/service/AudioPolicyInterfaceImpl.cpp",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/core/java/android/app/AppOpsManager.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/core/java/android/app/ContextImpl.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/core/java/android/app/PendingIntent.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/core/java/android/app/admin/DevicePolicyManager.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/core/java/android/app/appfunctions/AppFunctionManager.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/core/java/android/app/appfunctions/AppFunctionService.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/core/java/android/app/appfunctions/ExecuteAppFunctionRequest.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/core/java/android/content/ContentProvider.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/core/java/android/content/ContentResolver.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/core/java/android/content/Context.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/core/java/android/content/pm/PackageManager.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/core/java/android/hardware/SensorManager.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/core/java/android/hardware/SystemSensorManager.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/core/java/android/os/Binder.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/core/java/android/os/BinderProxy.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/core/java/android/os/IBinder.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/core/java/android/os/SharedMemory.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/core/java/android/os/UserHandle.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/core/java/android/os/UserManager.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/core/java/android/view/accessibility/AccessibilityNodeInfo.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/core/res/AndroidManifest.xml",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/keystore/java/android/security/keystore2/AndroidKeyStoreSignatureSpiBase.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/location/java/android/location/LocationManager.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/media/java/android/media/AudioRecord.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/services/appfunctions/java/com/android/server/appfunctions/AppFunctionManagerServiceImpl.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/services/appfunctions/java/com/android/server/appfunctions/CallerValidatorImpl.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/services/appfunctions/java/com/android/server/appfunctions/MetadataSyncAdapter.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/services/core/java/com/android/server/am/ActiveServices.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/services/core/java/com/android/server/am/ActivityManagerService.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/services/core/java/com/android/server/am/BroadcastController.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/services/core/java/com/android/server/am/BroadcastSkipPolicy.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/services/core/java/com/android/server/am/PendingIntentRecord.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/services/core/java/com/android/server/appop/AppOpsService.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/services/core/java/com/android/server/clipboard/ClipboardService.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/services/core/java/com/android/server/location/LocationManagerService.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/services/core/java/com/android/server/pm/UserManagerService.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/services/core/java/com/android/server/pm/UserTypeFactory.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/services/core/java/com/android/server/pm/permission/PermissionManagerService.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/services/core/java/com/android/server/uri/UriGrantsManagerService.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/base +log/45034f0663f960d9ee5fb0a101a4732b71f6e2f4..94b4c163b7dfe5ce3607f7bb8456f9573f7de57d/base/services/permission/java/com/android/server/permission/access/permission/PermissionService.kt",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/native +log/fcbde2bcff56ca1d7bec9cabf8bdca5e288bf103..ae266dcb706d083868578cfedce381ef44488a07/native/libs/binder/IPCThreadState.cpp",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/native +log/fcbde2bcff56ca1d7bec9cabf8bdca5e288bf103..ae266dcb706d083868578cfedce381ef44488a07/native/libs/binder/Parcel.cpp",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/native +log/fcbde2bcff56ca1d7bec9cabf8bdca5e288bf103..ae266dcb706d083868578cfedce381ef44488a07/native/services/sensorservice/SensorEventConnection.cpp",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/frameworks/native +log/fcbde2bcff56ca1d7bec9cabf8bdca5e288bf103..ae266dcb706d083868578cfedce381ef44488a07/native/services/sensorservice/SensorService.cpp",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/libcore +log/1c599b67bcd3de5c50c79d0622e40b6de99b4cb4..4ebfb391ee0109d16abe6e2bc965724b940928c5/ojluni/src/main/java/java/lang/Thread.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/libcore +log/1c599b67bcd3de5c50c79d0622e40b6de99b4cb4..4ebfb391ee0109d16abe6e2bc965724b940928c5/ojluni/src/main/java/java/util/concurrent/atomic/AtomicReference.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/manifest +log/15128c9e27cfa599c48d294babd39286ee8f1426..5bc9a7ce1cd78dd53613bbfd0ebf506e1e4adb0f/default.xml",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/packages/modules/AppSearch +log/66fdb746655f01346649c34d380faf5dad593b98..85ee215beafd0236559a12b8764d6f78421db215/modules/AppSearch/service/java/com/android/server/appsearch/appsindexer/AppFunctionDocumentParserImpl.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/packages/modules/AppSearch +log/66fdb746655f01346649c34d380faf5dad593b98..85ee215beafd0236559a12b8764d6f78421db215/modules/AppSearch/service/java/com/android/server/appsearch/appsindexer/AppFunctionSchemaParser.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/packages/modules/AppSearch +log/66fdb746655f01346649c34d380faf5dad593b98..85ee215beafd0236559a12b8764d6f78421db215/modules/AppSearch/service/java/com/android/server/appsearch/appsindexer/appsearchtypes/AppFunctionStaticMetadata.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/packages/modules/Connectivity +log/f930245ec39a510f37a9a7dfaded96d287491a61..347fbd34b368d19f0d87e908ea101eed3601a731/modules/Connectivity/service/src/com/android/server/BpfNetMaps.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/packages/modules/Connectivity +log/f930245ec39a510f37a9a7dfaded96d287491a61..347fbd34b368d19f0d87e908ea101eed3601a731/modules/Connectivity/service/src/com/android/server/ConnectivityService.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/packages/providers/MediaProvider +log/217515852d78543d1d7da39bd69d4e03957ee118..773ea53100eeb1e97c223826ca59054a58cd74ff/providers/MediaProvider/src/com/android/providers/media/MediaProvider.java",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/system/netd +log/8d4a0b7420e67cec340dc37a88815d99a16abfa7..43c893c7f33de178d6edaf5be49aed0794b3a917/netd/server/NetdNativeService.cpp",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/system/security +log/882e4a2102348cf7c320737d4e21b39c25d3a422..cbb2ef1617a94d6cdf2dc2ccb7a545575dbb20cb/security/keystore2/src/security_level.rs",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/system/sepolicy +log/43e4494a5a78317819dcc2766a11927c12ef3dfd..e066568e98d86db31a9346d30977f3632fa7073c/sepolicy/private/app.te",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/system/sepolicy +log/43e4494a5a78317819dcc2766a11927c12ef3dfd..e066568e98d86db31a9346d30977f3632fa7073c/sepolicy/private/domain.te",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/system/sepolicy +log/43e4494a5a78317819dcc2766a11927c12ef3dfd..e066568e98d86db31a9346d30977f3632fa7073c/sepolicy/private/seapp_contexts",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "commit log for the change between the tags",
+   "where": "android.googlesource.com/platform/system/sepolicy +log/43e4494a5a78317819dcc2766a11927c12ef3dfd..e066568e98d86db31a9346d30977f3632fa7073c/sepolicy/private/untrusted_app_all.te",
+   "result": "HTTP 401 from gitiles through this network (one retry loop of 4 per path)",
+   "note": "replaced by a locally computed unified diff; repin.json carries its size and hash"
+  },
+  {
+   "what": "platform security patch in build/make",
+   "where": "LineageOS/android_build 90d006387398ae6899145e6531a304500cfa0f70 core/version_defaults.mk",
+   "result": "path does not exist at this commit",
+   "note": "the value lives in release flags: vendor/lineage release/flag_values/cp2a and build/release flag_values/cp2a"
+  },
+  {
+   "what": "platform security patch at the release root",
+   "where": "android.googlesource.com/platform/build/release android-17.0.0_r1 flag_values/root/RELEASE_PLATFORM_SECURITY_PATCH.textproto",
+   "result": "not found (gitiles returned no decodable file)"
+  },
+  {
+   "what": "LICENSE of the LineageOS wiki",
+   "where": "LineageOS/lineage_wiki 827851cf9d938907b2b6218a2856313a830bc9b8 LICENSE",
+   "result": "HTTP 404"
+  },
+  {
+   "what": "forum threads (maintainers threads for dodge and FP6)",
+   "where": "https://xdaforums.com/",
+   "result": "HTTP 403 through this network",
+   "note": "no forum report could be read"
+  },
+  {
+   "what": "tracker reports for FP6",
+   "where": "https://gitlab.com/api/v4/projects/LineageOS%2Fissues%2Fandroid/issues?search=FP6 and ?search=Fairphone 6, read 2026-12-05",
+   "result": "no issue for the FP6 device; hits were other Fairphone devices or platform issues"
+  },
+  {
+   "what": "tracker reports for dodge on lineage-24",
+   "where": "same tracker, ?search=dodge and ?search=OnePlus 13, read 2026-12-05",
+   "result": "every dodge issue found is labelled lineage-23 or names a 23.x build; none names lineage-24"
+  },
+  {
+   "what": "config_device_volte_available for dodge",
+   "where": "overlays included by the dodge closure at the commits in table-dodge.json",
+   "result": "not set in any included overlay",
+   "note": "may be set outside the closure (vendor/lineage, hardware/qcom-caf/common overlays); not read"
+  },
+  {
+   "what": "AVB handling in vendor/lineage",
+   "where": "LineageOS/android_vendor_lineage 1696e9a3c9680d5f11f98a825a6f6ac2ade2adbb config/*.mk, build/core/*.mk, build/tasks/*.mk",
+   "result": "no AVB, WITH_AVB, vbmeta or --flags line",
+   "note": "checked so that BF-13a is not misread; the release signing step outside the tree was not read"
+  },
+  {
+   "what": "AB_OTA_UPDATER in the FP6 tree",
+   "where": "LineageOS/android_device_fairphone_FP6 85d886e133906af7e70b038247b6e7e16d592d02 BoardConfig.mk, device.mk",
+   "result": "not assigned",
+   "note": "rule R-33-abparts added; see report Q4"
+  },
+  {
+   "what": "StrongBox, IR, face unlock, PowerShare, anti-rollback postinstall in the FP6 closure",
+   "where": "LineageOS/android_device_fairphone_FP6 85d886e133906af7e70b038247b6e7e16d592d02 and its dependencies",
+   "result": "no rule matched",
+   "note": "recorded as unknown, never absent"
+  },
+  {
+   "what": "makefile included by the device build",
+   "where": "$(SRC_TARGET_DIR)/product/core_64_bit_only.mk (from android_device_oneplus_dodge/lineage_dodge.mk)",
+   "result": "not read: unexpanded variable",
+   "note": "outside the lineage.dependencies closure; its contribution to the table is unknown"
+  },
+  {
+   "what": "makefile included by the device build",
+   "where": "$(SRC_TARGET_DIR)/product/full_base_telephony.mk (from android_device_oneplus_dodge/lineage_dodge.mk)",
+   "result": "not read: unexpanded variable",
+   "note": "outside the lineage.dependencies closure; its contribution to the table is unknown"
+  },
+  {
+   "what": "makefile included by the device build",
+   "where": "vendor/lineage/config/common_full_phone.mk (from android_device_oneplus_dodge/lineage_dodge.mk)",
+   "result": "not read: outside the closure",
+   "note": "outside the lineage.dependencies closure; its contribution to the table is unknown"
+  },
+  {
+   "what": "makefile included by the device build",
+   "where": "device/qcom/sepolicy_vndr/SEPolicy.mk (from android_device_oneplus_sm8750-common/BoardConfigCommon.mk)",
+   "result": "not read: outside the closure",
+   "note": "outside the lineage.dependencies closure; its contribution to the table is unknown"
+  },
+  {
+   "what": "makefile included by the device build",
+   "where": "vendor/lineage/config/BoardConfigReservedSize.mk (from android_device_oneplus_sm8750-common/BoardConfigCommon.mk)",
+   "result": "not read: outside the closure",
+   "note": "outside the lineage.dependencies closure; its contribution to the table is unknown"
+  },
+  {
+   "what": "makefile included by the device build",
+   "where": "$(SRC_TARGET_DIR)/product/emulated_storage.mk (from android_device_oneplus_sm8750-common/common.mk)",
+   "result": "not read: unexpanded variable",
+   "note": "outside the lineage.dependencies closure; its contribution to the table is unknown"
+  },
+  {
+   "what": "makefile included by the device build",
+   "where": "$(SRC_TARGET_DIR)/product/generic_ramdisk.mk (from android_device_oneplus_sm8750-common/common.mk)",
+   "result": "not read: unexpanded variable",
+   "note": "outside the lineage.dependencies closure; its contribution to the table is unknown"
+  },
+  {
+   "what": "makefile included by the device build",
+   "where": "$(SRC_TARGET_DIR)/product/virtual_ab_ota/launch_with_vendor_ramdisk.mk (from android_device_oneplus_sm8750-common/common.mk)",
+   "result": "not read: unexpanded variable",
+   "note": "outside the lineage.dependencies closure; its contribution to the table is unknown"
+  },
+  {
+   "what": "makefile included by the device build",
+   "where": "frameworks/native/build/phone-xhdpi-6144-dalvik-heap.mk (from android_device_oneplus_sm8750-common/common.mk)",
+   "result": "not read: outside the closure",
+   "note": "outside the lineage.dependencies closure; its contribution to the table is unknown"
+  },
+  {
+   "what": "makefile included by the device build",
+   "where": "hardware/qcom-caf/common/common.mk (from android_device_oneplus_sm8750-common/common.mk)",
+   "result": "not read: outside the closure",
+   "note": "outside the lineage.dependencies closure; its contribution to the table is unknown"
+  },
+  {
+   "what": "makefile included by the device build",
+   "where": "packages/modules/Virtualization/apex/product_packages.mk (from android_device_oneplus_sm8750-common/common.mk)",
+   "result": "not read: outside the closure",
+   "note": "outside the lineage.dependencies closure; its contribution to the table is unknown"
+  },
+  {
+   "what": "makefile included by the device build",
+   "where": "device/lineage/sepolicy/libperfmgr/sepolicy.mk (from android_hardware_oplus/sepolicy/qti/SEPolicy.mk)",
+   "result": "not read: outside the closure",
+   "note": "outside the lineage.dependencies closure; its contribution to the table is unknown"
+  },
+  {
+   "what": "makefile included by the device build",
+   "where": "device/qcom/sepolicy_vndr/SEPolicy.mk (from android_device_fairphone_FP6/BoardConfig.mk)",
+   "result": "not read: outside the closure",
+   "note": "outside the lineage.dependencies closure; its contribution to the table is unknown"
+  },
+  {
+   "what": "makefile included by the device build",
+   "where": "vendor/lineage/config/BoardConfigReservedSize.mk (from android_device_fairphone_FP6/BoardConfig.mk)",
+   "result": "not read: outside the closure",
+   "note": "outside the lineage.dependencies closure; its contribution to the table is unknown"
+  },
+  {
+   "what": "makefile included by the device build",
+   "where": "$(SRC_TARGET_DIR)/product/core_64_bit_only.mk (from android_device_fairphone_FP6/device.mk)",
+   "result": "not read: unexpanded variable",
+   "note": "outside the lineage.dependencies closure; its contribution to the table is unknown"
+  },
+  {
+   "what": "makefile included by the device build",
+   "where": "$(SRC_TARGET_DIR)/product/emulated_storage.mk (from android_device_fairphone_FP6/device.mk)",
+   "result": "not read: unexpanded variable",
+   "note": "outside the lineage.dependencies closure; its contribution to the table is unknown"
+  },
+  {
+   "what": "makefile included by the device build",
+   "where": "$(SRC_TARGET_DIR)/product/full_base_telephony.mk (from android_device_fairphone_FP6/device.mk)",
+   "result": "not read: unexpanded variable",
+   "note": "outside the lineage.dependencies closure; its contribution to the table is unknown"
+  },
+  {
+   "what": "makefile included by the device build",
+   "where": "$(SRC_TARGET_DIR)/product/generic_ramdisk.mk (from android_device_fairphone_FP6/device.mk)",
+   "result": "not read: unexpanded variable",
+   "note": "outside the lineage.dependencies closure; its contribution to the table is unknown"
+  },
+  {
+   "what": "makefile included by the device build",
+   "where": "$(SRC_TARGET_DIR)/product/virtual_ab_ota/launch_with_vendor_ramdisk.mk (from android_device_fairphone_FP6/device.mk)",
+   "result": "not read: unexpanded variable",
+   "note": "outside the lineage.dependencies closure; its contribution to the table is unknown"
+  },
+  {
+   "what": "makefile included by the device build",
+   "where": "frameworks/native/build/phone-xhdpi-6144-dalvik-heap.mk (from android_device_fairphone_FP6/device.mk)",
+   "result": "not read: outside the closure",
+   "note": "outside the lineage.dependencies closure; its contribution to the table is unknown"
+  },
+  {
+   "what": "makefile included by the device build",
+   "where": "hardware/qcom-caf/common/common.mk (from android_device_fairphone_FP6/device.mk)",
+   "result": "not read: outside the closure",
+   "note": "outside the lineage.dependencies closure; its contribution to the table is unknown"
+  },
+  {
+   "what": "makefile included by the device build",
+   "where": "packages/modules/Virtualization/apex/product_packages.mk (from android_device_fairphone_FP6/device.mk)",
+   "result": "not read: outside the closure",
+   "note": "outside the lineage.dependencies closure; its contribution to the table is unknown"
+  },
+  {
+   "what": "makefile included by the device build",
+   "where": "vendor/lineage/config/common_full_phone.mk (from android_device_fairphone_FP6/lineage_FP6.mk)",
+   "result": "not read: outside the closure",
+   "note": "outside the lineage.dependencies closure; its contribution to the table is unknown"
+  },
+  {
+   "what": "Treble GSI compatibility list",
+   "where": "https://github.com/phhusson/treble_experimentations/wiki/Generic-System-Image-%28GSI%29-list",
+   "result": "HTTP 403 through this network"
+  },
+  {
+   "what": "LineageOS wiki device page layout (to see how the wiki renders device data)",
+   "where": "LineageOS/lineage_wiki 827851cf9d938907b2b6218a2856313a830bc9b8 _layouts/device.html",
+   "result": "HTTP 404"
+  }
+ ]
+}

@@ -1,0 +1,408 @@
+{
+  "round": "MM-DR-006",
+  "mergedBy": "the intake, 2026-12-05",
+  "rule": "Directions a reader would build the same thing from are merged; each keeps every candidate id that proposed it and that candidate's verdict (after prior art where given). Merging records no agreement-based grade.",
+  "directions": [
+    {
+      "id": "M-01",
+      "name": "The full capability map, as the design note writes it",
+      "proposedBy": [
+        {
+          "candidate": "chatgpt",
+          "id": "DIR-01",
+          "name": "Full capability map",
+          "verdict": "NEEDS REFINEMENT"
+        },
+        {
+          "candidate": "claude-code",
+          "id": "DIR-01",
+          "name": "The capability map as the design note writes it",
+          "verdict": "NEEDS REFINEMENT"
+        }
+      ],
+      "intakeNote": "Same direction in both."
+    },
+    {
+      "id": "M-02",
+      "name": "Derived build presence for many devices (receipt compiler)",
+      "proposedBy": [
+        {
+          "candidate": "chatgpt",
+          "id": "DIR-02",
+          "name": "Build receipt compiler",
+          "verdict": "MARGINAL"
+        },
+        {
+          "candidate": "claude-code",
+          "id": "DIR-02",
+          "name": "Derived presence table for every LineageOS device",
+          "verdict": "MARGINAL"
+        }
+      ],
+      "intakeNote": "Same direction; the candidate 1 framing stresses conditional witnesses per product."
+    },
+    {
+      "id": "M-03",
+      "name": "Goal-first route cards for owners",
+      "proposedBy": [
+        {
+          "candidate": "chatgpt",
+          "id": "DIR-03",
+          "name": "Owner decision cards",
+          "verdict": "PLAUSIBLE"
+        }
+      ],
+      "intakeNote": "Candidate 2 merged routes into M-01; kept separate here because candidate 1 builds a different first artifact."
+    },
+    {
+      "id": "M-04",
+      "name": "Proofs about small critical components",
+      "proposedBy": [
+        {
+          "candidate": "chatgpt",
+          "id": "DIR-04",
+          "name": "Small trust claims",
+          "verdict": "PLAUSIBLE"
+        },
+        {
+          "candidate": "claude-code",
+          "id": "DIR-05",
+          "name": "Proofs about small critical components",
+          "verdict": "PLAUSIBLE"
+        }
+      ],
+      "intakeNote": "Same direction; candidate 2 read the first target (xbl_config_arb_check), re-read by the intake."
+    },
+    {
+      "id": "M-05",
+      "name": "One device's trust chain to the edge of what is known",
+      "proposedBy": [
+        {
+          "candidate": "claude-code",
+          "id": "DIR-06",
+          "name": "One device's trust chain to the edge",
+          "verdict": "NEEDS REFINEMENT"
+        }
+      ],
+      "intakeNote": "Depth counterpart of M-04."
+    },
+    {
+      "id": "M-06",
+      "name": "Contribute to the tables and guides that exist",
+      "proposedBy": [
+        {
+          "candidate": "chatgpt",
+          "id": "DIR-05",
+          "name": "Improve existing phone guides",
+          "verdict": "PLAUSIBLE"
+        },
+        {
+          "candidate": "claude-code",
+          "id": "DIR-12",
+          "name": "Contribute to the tables that exist",
+          "verdict": "PLAUSIBLE"
+        }
+      ],
+      "intakeNote": "Same direction."
+    },
+    {
+      "id": "M-07",
+      "name": "A local inspector app answering questions about the phone in hand",
+      "proposedBy": [
+        {
+          "candidate": "chatgpt",
+          "id": "DIR-06",
+          "name": "Local phone inspector",
+          "verdict": "PLAUSIBLE"
+        }
+      ],
+      "intakeNote": "Serves the person holding the phone; differs from M-08, which produces shared evidence."
+    },
+    {
+      "id": "M-08",
+      "name": "Observations: an on-phone recorder and a portable observation format",
+      "proposedBy": [
+        {
+          "candidate": "claude-code",
+          "id": "DIR-07",
+          "name": "An observation recorder on the phone",
+          "verdict": "PLAUSIBLE"
+        },
+        {
+          "candidate": "chatgpt",
+          "id": "DIR-11",
+          "name": "Observation exchange format",
+          "verdict": "PLAUSIBLE"
+        }
+      ],
+      "intakeNote": "Recorder (candidate 2) and exchange format (candidate 1) merged: one produces the records the other carries."
+    },
+    {
+      "id": "M-09",
+      "name": "Agent authority: map and evaluation tasks",
+      "proposedBy": [
+        {
+          "candidate": "chatgpt",
+          "id": "DIR-07",
+          "name": "Agent authority test lab",
+          "verdict": "PLAUSIBLE"
+        },
+        {
+          "candidate": "claude-code",
+          "id": "DIR-08",
+          "name": "Agent authority map and evaluation tasks",
+          "verdict": "MARGINAL"
+        }
+      ],
+      "intakeNote": "Same direction; heavily covered by prior work (intake resolved all eight cited papers)."
+    },
+    {
+      "id": "M-10",
+      "name": "A gate for actions taken in the person's name",
+      "proposedBy": [
+        {
+          "candidate": "chatgpt",
+          "id": "DIR-16",
+          "name": "On-device approval broker",
+          "verdict": "NEEDS REFINEMENT"
+        },
+        {
+          "candidate": "claude-code",
+          "id": "DIR-09",
+          "name": "A gate for actions taken in the person's name",
+          "verdict": "MARGINAL"
+        }
+      ],
+      "intakeNote": "Same direction."
+    },
+    {
+      "id": "M-11",
+      "name": "A phone chooser by owner control",
+      "proposedBy": [
+        {
+          "candidate": "chatgpt",
+          "id": "DIR-08",
+          "name": "Phone purchase constraints",
+          "verdict": "NEEDS REFINEMENT"
+        },
+        {
+          "candidate": "claude-code",
+          "id": "DIR-10",
+          "name": "A phone chooser for owner control",
+          "verdict": "MARGINAL"
+        }
+      ],
+      "intakeNote": "Same direction."
+    },
+    {
+      "id": "M-12",
+      "name": "An owner-control disclosure schema for makers",
+      "proposedBy": [
+        {
+          "candidate": "claude-code",
+          "id": "DIR-11",
+          "name": "An owner-control disclosure schema",
+          "verdict": "NEEDS REFINEMENT"
+        }
+      ],
+      "intakeNote": "Standard form; adoption outside the project's control."
+    },
+    {
+      "id": "M-13",
+      "name": "Release drift: sentinel and review queue",
+      "proposedBy": [
+        {
+          "candidate": "claude-code",
+          "id": "DIR-03",
+          "name": "Enforcement drift sentinel",
+          "verdict": "CONFIRMED"
+        },
+        {
+          "candidate": "chatgpt",
+          "id": "DIR-13",
+          "name": "Release change review queue",
+          "verdict": "MARGINAL"
+        }
+      ],
+      "intakeNote": "Same mechanism; candidate 2 flags enforcement points, candidate 1 queues claims for review."
+    },
+    {
+      "id": "M-14",
+      "name": "A one-way costs register",
+      "proposedBy": [
+        {
+          "candidate": "claude-code",
+          "id": "DIR-04",
+          "name": "One-way costs register",
+          "verdict": "PLAUSIBLE"
+        }
+      ],
+      "intakeNote": "Fields Android ROM Compat lacks (anti-rollback, wipe, custom-key relock)."
+    },
+    {
+      "id": "M-15",
+      "name": "A device-tree lint for maintainers",
+      "proposedBy": [
+        {
+          "candidate": "claude-code",
+          "id": "DIR-13",
+          "name": "A device-tree lint for maintainers",
+          "verdict": "PLAUSIBLE"
+        }
+      ],
+      "intakeNote": ""
+    },
+    {
+      "id": "M-16",
+      "name": "An interface atlas: the phone's ports to other technology",
+      "proposedBy": [
+        {
+          "candidate": "claude-code",
+          "id": "DIR-14",
+          "name": "Interface atlas: the phone's ports to other technology",
+          "verdict": "PLAUSIBLE"
+        }
+      ],
+      "intakeNote": "Foundation of M-17 to M-20."
+    },
+    {
+      "id": "M-17",
+      "name": "Farm equipment and vehicles: the owner's read access",
+      "proposedBy": [
+        {
+          "candidate": "chatgpt",
+          "id": "DIR-09",
+          "name": "Farm equipment service access",
+          "verdict": "UNVERIFIED"
+        },
+        {
+          "candidate": "claude-code",
+          "id": "DIR-15",
+          "name": "The phone as the owner's key to farm equipment and vehicles",
+          "verdict": "NEEDS REFINEMENT"
+        }
+      ],
+      "intakeNote": "Same direction; write paths to motion are dead under the defensive rule."
+    },
+    {
+      "id": "M-18",
+      "name": "Health devices: the read path and data portability",
+      "proposedBy": [
+        {
+          "candidate": "chatgpt",
+          "id": "DIR-10",
+          "name": "Health data portability",
+          "verdict": "UNVERIFIED"
+        },
+        {
+          "candidate": "claude-code",
+          "id": "DIR-16",
+          "name": "Health devices on a phone the owner changed: the read path",
+          "verdict": "NEEDS REFINEMENT"
+        }
+      ],
+      "intakeNote": "Same direction; therapy actuation dead under the defensive rule."
+    },
+    {
+      "id": "M-19",
+      "name": "Off-grid field operations",
+      "proposedBy": [
+        {
+          "candidate": "claude-code",
+          "id": "DIR-17",
+          "name": "Off-grid field operations: what works when the network is gone",
+          "verdict": "PLAUSIBLE"
+        }
+      ],
+      "intakeNote": ""
+    },
+    {
+      "id": "M-20",
+      "name": "Instruments, bench and cellar",
+      "proposedBy": [
+        {
+          "candidate": "chatgpt",
+          "id": "DIR-15",
+          "name": "Scientific instrument conformance kit",
+          "verdict": "PLAUSIBLE"
+        },
+        {
+          "candidate": "claude-code",
+          "id": "DIR-18",
+          "name": "Bench and cellar: the phone as hub for instruments and production sensors",
+          "verdict": "PLAUSIBLE"
+        }
+      ],
+      "intakeNote": "Candidate 1 builds a conformance oracle, candidate 2 a dataset; same domain and audience."
+    },
+    {
+      "id": "M-21",
+      "name": "A hardware and repair atlas",
+      "proposedBy": [
+        {
+          "candidate": "chatgpt",
+          "id": "DIR-14",
+          "name": "Hardware and repair atlas",
+          "verdict": "UNVERIFIED"
+        }
+      ],
+      "intakeNote": "Physical parts to function."
+    },
+    {
+      "id": "M-22",
+      "name": "Hardware from mainline kernel device trees",
+      "proposedBy": [
+        {
+          "candidate": "claude-code",
+          "id": "DIR-19",
+          "name": "What the hardware can do, from mainline kernel device trees",
+          "verdict": "PLAUSIBLE"
+        }
+      ],
+      "intakeNote": "For mainline porters."
+    },
+    {
+      "id": "M-23",
+      "name": "Build nothing public: keep the work private to one phone",
+      "proposedBy": [
+        {
+          "candidate": "chatgpt",
+          "id": "DIR-12",
+          "name": "Private owner notebook",
+          "verdict": "CONFIRMED"
+        },
+        {
+          "candidate": "claude-code",
+          "id": "DIR-21",
+          "name": "Build nothing public: keep the work on the person's own phone",
+          "verdict": "CONFIRMED"
+        }
+      ],
+      "intakeNote": "The null direction; CONFIRMED by both."
+    }
+  ],
+  "dead": [
+    {
+      "proposedBy": [
+        {
+          "candidate": "chatgpt",
+          "id": "DIR-17",
+          "name": "Source-only works catalog",
+          "verdict": "DEAD"
+        }
+      ],
+      "reason": "a sound source-only works claim is impossible: one build recipe faces different external states (carrier, provisioning)"
+    },
+    {
+      "proposedBy": [
+        {
+          "candidate": "claude-code",
+          "id": "DIR-20",
+          "name": "Automated reach finder",
+          "verdict": "DEAD"
+        }
+      ],
+      "reason": "its value is composed attack paths, which the defensive rule forbids"
+    }
+  ]
+}

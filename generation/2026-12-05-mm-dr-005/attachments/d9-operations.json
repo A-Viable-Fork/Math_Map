@@ -1,0 +1,509 @@
+[
+  {
+    "id": "D9-X01",
+    "name": "Send",
+    "kind": "Transformer",
+    "tags": [
+      "egress"
+    ],
+    "description": "Deliver an immutable envelope to the explicitly bound endpoint through a chosen handler; rejection has no external effect.",
+    "input": "State sigma, trace tau, program context, datum v, endpoint d, send capability c and handler h. The adapter preserves protected labels; current authority and gate checks are atomic with commit. No locality guard is assumed unless d is separately proved in B. Additional preservation conditions: If this step accepts a policy-scoped approval, it atomically checks and updates the shared anti-replay history; otherwise it leaves that history unchanged.",
+    "output": "Updated state/trace and delivery receipt or denied/error result. A successful event binds the actual endpoint, bytes, origins, actor and epoch; unchanged signature envelopes remain framed."
+  },
+  {
+    "id": "D9-X02",
+    "name": "Store",
+    "kind": "Transformer",
+    "tags": [
+      "storage"
+    ],
+    "description": "Write an immutable labeled value to a named resource; this is an ordinary write, not an atomic compare-and-swap.",
+    "input": "State/trace/context, datum v, resource r, write capability and declared replica set. Write guards cover every replica and epoch; labels are copied and old snapshots remain explicitly inventoried. No B-local placement or append-only discipline is assumed. Additional preservation conditions: If this step accepts a policy-scoped approval, it atomically checks and updates the shared anti-replay history; otherwise it leaves that history unchanged.",
+    "output": "Updated state/trace and write receipt or failure. All actual destinations, replicas and retained old contents are represented."
+  },
+  {
+    "id": "D9-X03",
+    "name": "Read sensor",
+    "kind": "Transformer",
+    "tags": [
+      "ingress"
+    ],
+    "description": "Capture a reading through an authenticated sensor adapter and introduce its modeled ingress provenance.",
+    "input": "State/trace/context, sensor identifier and live read capability. Adapter authenticates the sensor/ingress root, accounts for read side effects, and unions any program-counter origins. No assertion that the physical observation is true or confidential is made. Additional preservation conditions: If this step accepts a policy-scoped approval, it atomically checks and updates the shared anti-replay history; otherwise it leaves that history unchanged.",
+    "output": "Updated state/trace, freshly labeled reading and adapter receipt, or rejection. Guest and compartment membership follow authenticated ingress metadata."
+  },
+  {
+    "id": "D9-X04",
+    "name": "Isolate",
+    "kind": "Transformer",
+    "tags": [
+      "isolation",
+      "authority"
+    ],
+    "description": "Create an execution compartment with explicit memory, capability, handler and channel boundaries.",
+    "input": "State/trace/context, fresh compartment descriptor, resource partition and initial capability graph. A trusted allocator/configurator enforces the stated partition; shared devices, scheduler and allowed channels are listed. No whole-program noninterference certificate is supplied. Additional preservation conditions: If this step accepts a policy-scoped approval, it atomically checks and updates the shared anti-replay history; otherwise it leaves that history unchanged.",
+    "output": "Updated state/trace and compartment handle or failure, with enforced structural access boundaries in the declared model."
+  },
+  {
+    "id": "D9-X05",
+    "name": "Grant capability",
+    "kind": "Transformer",
+    "tags": [
+      "authority"
+    ],
+    "description": "Issue fresh authority for an existing target from an explicitly authorized issuer root.",
+    "input": "State/trace/context, issuer root, recipient, target, rights, lifetime and fresh generation. Issuer policy authorizes exactly this issuance; capability construction is protected. This is root issuance, not merely sending an already held capability. Additional preservation conditions: If this step accepts a policy-scoped approval, it atomically checks and updates the shared anti-replay history; otherwise it leaves that history unchanged.",
+    "output": "Updated state/trace and new protected capability with issuer/target/generation binding, or denial."
+  },
+  {
+    "id": "D9-X06",
+    "name": "Revoke capability generation",
+    "kind": "Transformer",
+    "tags": [
+      "authority"
+    ],
+    "description": "Attempt an atomic update that disables one shared capability generation for subsequent effect commits.",
+    "input": "State/trace/context, revoker authority, protected revocation cell, root/generation and expected cell version. Every alias and callee checks that cell at its commit point. The supplied expected version permits a single attempt; conflict returns failure. Additional preservation conditions: If this step accepts a policy-scoped approval, it atomically checks and updates the shared anti-replay history; otherwise it leaves that history unchanged. Any committed effect in this step and its required authenticated audit append share one atomic transition; pure steps commit no such effect.",
+    "output": "Updated state/trace and revoked or conflict/denied result. Successful revocation blocks later commits with the old generation; earlier delivered data and independent grants remain."
+  },
+  {
+    "id": "D9-X07",
+    "name": "Read stored state",
+    "kind": "Transformer",
+    "tags": [
+      "storage"
+    ],
+    "description": "Read a named resource and its protected provenance/signature envelope without altering the underlying bytes.",
+    "input": "State/trace/context, read capability, resource/version and trusted storage adapter. Hidden read notifications are either excluded by contract or accounted for. The result copies labels and immutable signed bytes exactly. Additional preservation conditions: If this step accepts a policy-scoped approval, it atomically checks and updates the shared anti-replay history; otherwise it leaves that history unchanged.",
+    "output": "Updated state/trace and a labeled snapshot of the actual version, or denied/error result; no current authorization certificate for later use is inferred."
+  },
+  {
+    "id": "D9-X08",
+    "name": "Evaluate pure expression",
+    "kind": "Transformer",
+    "tags": [
+      "information-flow"
+    ],
+    "description": "Run an effect-free total expression over explicit operands; derive new labels by union of data and program-counter dependencies.",
+    "input": "State/trace/context, typed total pure expression f, explicit operands and PC origin set. No foreign calls, capability construction, label mutation, key-service invocation or hidden effects are allowed. All new-value dependency labels are protected. Additional preservation conditions: If this step accepts a policy-scoped approval, it atomically checks and updates the shared anti-replay history; otherwise it leaves that history unchanged. Any committed effect in this step and its required authenticated audit append share one atomic transition; pure steps commit no such effect.",
+    "output": "Updated register state and labeled result f(operands); trace has no externally committed effect from evaluation. Original immutable envelopes are framed, but the derived result does not inherit their signatures."
+  },
+  {
+    "id": "D9-X09",
+    "name": "Allocate fresh resource",
+    "kind": "Transformer",
+    "tags": [
+      "storage"
+    ],
+    "description": "Allocate a fresh local object identity and initialize its explicit authority and labels.",
+    "input": "State/trace/context, allocator capability, initial value, compartment B and a protected freshness allocator. Initialization uses correct dependency labels; new resource lies in B; allocator budget is authorized. Additional preservation conditions: If this step accepts a policy-scoped approval, it atomically checks and updates the shared anti-replay history; otherwise it leaves that history unchanged.",
+    "output": "Updated state/trace, fresh resource identifier and access handle, or failure. Retained copies and resource accounting remain in the model."
+  },
+  {
+    "id": "D9-X10",
+    "name": "Declassify confidentiality label",
+    "kind": "Transformer",
+    "tags": [
+      "information-flow"
+    ],
+    "description": "Create a value view with explicitly authorized weaker confidentiality restrictions while retaining historical origins.",
+    "input": "State/trace/context, labeled datum, authorized releaser, release policy specifying what/who/where/when, and target label. No actual send is bundled. Immutable signed payload descriptors are retained; release annotations are separate metadata. Additional preservation conditions: If this step accepts a policy-scoped approval, it atomically checks and updates the shared anti-replay history; otherwise it leaves that history unchanged. The guest-free preservation binding is to the same original datum, not a newly sampled datum or a rewritten origin annotation.",
+    "output": "Updated state/trace and released-label view of the same datum, or denial. The historical compartment/guest origin is unchanged."
+  },
+  {
+    "id": "D9-X11",
+    "name": "Endorse integrity label",
+    "kind": "Transformer",
+    "tags": [
+      "information-flow"
+    ],
+    "description": "Permit a value to influence a specified trusted decision after an explicit authorized validation, without rewriting its origin.",
+    "input": "State/trace/context, datum v, endorser authority, validation predicate and allowed decision scope. Validation succeeds over exact bound bytes; provenance is kept and endorsement is a separate annotation. No guest-free fact is fabricated. Additional preservation conditions: If this step accepts a policy-scoped approval, it atomically checks and updates the shared anti-replay history; otherwise it leaves that history unchanged. The guest-free preservation binding is to the same original datum, not a newly sampled datum or a rewritten origin annotation.",
+    "output": "Updated state/trace and scoped endorsement witness with the original labeled datum, or denial."
+  },
+  {
+    "id": "D9-X12",
+    "name": "Attenuate capability",
+    "kind": "Transformer",
+    "tags": [
+      "authority"
+    ],
+    "description": "Derive a protected capability for the same target with reduced declared rights, bounds and lifetime.",
+    "input": "State/trace/context, live capability c and requested rights/bounds/lifetime contained in c. A guarded constructor prohibits forging tags, changing target identity or increasing permissions. It does not add ambient authority. Additional preservation conditions: If this step accepts a policy-scoped approval, it atomically checks and updates the shared anti-replay history; otherwise it leaves that history unchanged.",
+    "output": "Updated state/trace and attenuated capability c-prime, or rejection; a certificate binds this input/output pair."
+  },
+  {
+    "id": "D9-X13",
+    "name": "Delegate existing authority",
+    "kind": "Transformer",
+    "tags": [
+      "authority"
+    ],
+    "description": "Attenuate an existing capability and deliver it to an explicitly named recipient.",
+    "input": "State/trace/context, delegable live capability, recipient endpoint, restricted rights and send handler. Attenuation preconditions and Send adapter/gate preconditions both hold; recipient admission and channel are explicit. Additional preservation conditions: If this step accepts a policy-scoped approval, it atomically checks and updates the shared anti-replay history; otherwise it leaves that history unchanged.",
+    "output": "Updated state/trace and delegation receipt or rejection. The delegate receives exactly the attenuated capability, not issuer-root authority."
+  },
+  {
+    "id": "D9-X14",
+    "name": "Spawn task",
+    "kind": "Transformer",
+    "tags": [
+      "concurrency"
+    ],
+    "description": "Start a task with explicitly inherited data, authority, compartment and handler environment.",
+    "input": "State/trace/context, task code, labeled arguments, attenuated initial capability graph and declared scheduler. Spawn itself is guarded; every child effect must obey the same gate/epoch protocol. Child code and behavior are otherwise unrestricted. Additional preservation conditions: If this step accepts a policy-scoped approval, it atomically checks and updates the shared anti-replay history; otherwise it leaves that history unchanged.",
+    "output": "Updated state/trace and task handle. Subsequent child effects are part of the program execution, not invisible to the parent policy monitor."
+  },
+  {
+    "id": "D9-X15",
+    "name": "Join task",
+    "kind": "Transformer",
+    "tags": [
+      "concurrency"
+    ],
+    "description": "Await a specified task and collect its labeled result and accounted execution history.",
+    "input": "State/trace/context, task handle and declared scheduler. The join blocks or returns a cancellation/error according to explicit semantics; child results and traces are incorporated without changing their authentic labels. Additional preservation conditions: If this step accepts a policy-scoped approval, it atomically checks and updates the shared anti-replay history; otherwise it leaves that history unchanged.",
+    "output": "Updated state/trace and result/failed/cancelled outcome, or divergence. No successful or secure termination is inferred from the join operation."
+  },
+  {
+    "id": "D9-X16",
+    "name": "Install effect handler",
+    "kind": "Transformer",
+    "tags": [
+      "dispatch"
+    ],
+    "description": "Install an explicit interpreter for subsequent effect requests in a lexical scope.",
+    "input": "State/trace/context, effect signature, handler h and installer authority. Installer event is guarded; handler forwarding preserves the trusted gate requirement. No proof that h has the same destinations or confidentiality behavior as the old handler is assumed. Additional preservation conditions: If this step accepts a policy-scoped approval, it atomically checks and updates the shared anti-replay history; otherwise it leaves that history unchanged.",
+    "output": "Updated state/trace and scoped handler environment. Resumption multiplicity, introduced effects and forwarding behavior are recorded."
+  },
+  {
+    "id": "D9-X17",
+    "name": "Encrypt with opaque key service",
+    "kind": "Transformer",
+    "tags": [
+      "cryptography"
+    ],
+    "description": "Use a declared encryption/key-service interface on labeled bytes and retain their origins on the ciphertext.",
+    "input": "State/trace/context, plaintext, protected key handle, algorithm parameters and nonce from the declared freshness discipline. Key bytes are opaque to Evaluate; service calls are local to B, gated and currently authorized. No cryptographic secrecy theorem is imported by the word encrypt. Additional preservation conditions: If this step accepts a policy-scoped approval, it atomically checks and updates the shared anti-replay history; otherwise it leaves that history unchanged.",
+    "output": "Updated state/trace and labeled ciphertext, nonce and algorithm identifier, or failure. Output size and service timing remain modeled observations."
+  },
+  {
+    "id": "D9-X18",
+    "name": "Decrypt with opaque key service",
+    "kind": "Transformer",
+    "tags": [
+      "cryptography"
+    ],
+    "description": "Decrypt through the specified key service; reconstructed plaintext inherits the ciphertext and key-service dependency origins.",
+    "input": "State/trace/context, ciphertext envelope, protected key handle and declared algorithm. Service is local to B, gated and authorized. Successful plaintext is relabeled from all modeled dependencies; no claim of factual integrity beyond a stated authentication check is made. Additional preservation conditions: If this step accepts a policy-scoped approval, it atomically checks and updates the shared anti-replay history; otherwise it leaves that history unchanged.",
+    "output": "Updated state/trace and labeled plaintext or explicit error. Error observability and reconstructed copies enter the state/trace model."
+  },
+  {
+    "id": "D9-X19",
+    "name": "Sign exact approval descriptor",
+    "kind": "Transformer",
+    "tags": [
+      "cryptography"
+    ],
+    "description": "Sign a canonical immutable descriptor through an opaque signing-key service.",
+    "input": "State/trace/context, canonical descriptor, authorized signing-key handle and declared signature scheme. The correct signing algorithm and pinned verification key are paired; the key service is local, gated and authorized. A digest-only approval additionally assumes collision resistance and canonical binding. Additional preservation conditions: If this step accepts a policy-scoped approval, it atomically checks and updates the shared anti-replay history; otherwise it leaves that history unchanged.",
+    "output": "Updated state/trace and exact signed envelope, or failure. Successful envelope satisfies mathematical verification under the paired pinned key; owner identity/permission and anti-replay remain separate."
+  },
+  {
+    "id": "D9-X20",
+    "name": "Verify signature",
+    "kind": "Transformer",
+    "tags": [
+      "cryptography"
+    ],
+    "description": "Evaluate the declared public verification algorithm over exact bytes and a trusted pinned public key.",
+    "input": "State/trace/context, immutable signed descriptor, signature, trusted pinned public-key bytes and verification algorithm. Public verification is a total pure expression available to Evaluate; public key lookup/ownership is supplied separately, not inferred from a key embedded in the message. Additional preservation conditions: If this step accepts a policy-scoped approval, it atomically checks and updates the shared anti-replay history; otherwise it leaves that history unchanged. Any committed effect in this step and its required authenticated audit append share one atomic transition; pure steps commit no such effect.",
+    "output": "Updated register state and verified-signature witness on success, or explicit false/error. The witness binds exact bytes, algorithm and pinned key; it is not current owner authorization."
+  },
+  {
+    "id": "D9-X21",
+    "name": "Append authenticated audit record",
+    "kind": "Transformer",
+    "tags": [
+      "audit"
+    ],
+    "description": "Sign a record chained to the current log head and atomically append it to an authorized local append-only resource.",
+    "input": "State/trace/context, audit descriptor, signing-key handle, protected local log and expected head/version. Sign then CAS preconditions hold; conflicts return failure without committing the associated effect. The log contains complete modeled commit metadata and an authenticated previous-head binding. Additional preservation conditions: If this step accepts a policy-scoped approval, it atomically checks and updates the shared anti-replay history; otherwise it leaves that history unchanged.",
+    "output": "Updated state/trace and authenticated appended record or conflict/error. This records an event but cannot make a separate prior unlogged effect retrospectively atomic."
+  },
+  {
+    "id": "D9-X22",
+    "name": "Erase modeled recoverable copies",
+    "kind": "Transformer",
+    "tags": [
+      "erasure"
+    ],
+    "description": "Delete all members of a complete explicitly bounded recoverable-copy inventory for the designated secret.",
+    "input": "State/trace/context, erase authority and complete inventory of copies plus reconstructing keys/backups for x. The abstract erase primitive deletes those modeled resources; no unlisted recipient memory or physical medium state is promised erased. Histories remain protected. Additional preservation conditions: If this step accepts a policy-scoped approval, it atomically checks and updates the shared anti-replay history; otherwise it leaves that history unchanged.",
+    "output": "Updated state/trace and inventory-empty witness or failure. Past egress events remain in the trace; fresh ingress may later recreate x."
+  },
+  {
+    "id": "D9-X23",
+    "name": "Generate and register fresh approval nonce",
+    "kind": "Transformer",
+    "tags": [
+      "freshness"
+    ],
+    "description": "Sample or allocate a nonce and reserve it in a protected issuer/scope namespace.",
+    "input": "State/trace/context, issuer scope, nonce service and registry capability. Service uses an explicit random or monotone allocation model and atomically checks uniqueness in that namespace. Random unpredictability is a separate assumption; uniqueness does not authorize an action. Additional preservation conditions: If this step accepts a policy-scoped approval, it atomically checks and updates the shared anti-replay history; otherwise it leaves that history unchanged.",
+    "output": "Updated state/trace and labeled reserved nonce or collision/conflict error. Acceptance/replay history is not erased or reset."
+  },
+  {
+    "id": "D9-X24",
+    "name": "Check policy at the trusted gate",
+    "kind": "Transformer",
+    "tags": [
+      "authority"
+    ],
+    "description": "Evaluate the current authorization predicate over exact intended effect arguments and return a bound, short-lived permit or denial.",
+    "input": "State/trace/context, intended effect descriptor, actor, target, capabilities, current policy epoch and relevant history. The gate is trusted and total on supported requests. Permit is bound to exact arguments and epoch; any later commit rechecks freshness/current state atomically. Additional preservation conditions: If this step accepts a policy-scoped approval, it atomically checks and updates the shared anti-replay history; otherwise it leaves that history unchanged. Any committed effect in this step and its required authenticated audit append share one atomic transition; pure steps commit no such effect.",
+    "output": "Updated state and bound policy ticket or rejection. The check alone commits no external effect and does not guarantee that the ticket will still authorize a later action."
+  },
+  {
+    "id": "D9-X25",
+    "name": "Merge with current owner authorization",
+    "kind": "Transformer",
+    "tags": [
+      "transaction"
+    ],
+    "description": "Verify an owner-signed descriptor and atomically commit its exact proposed record update under the current owner/version/nonce checks.",
+    "input": "State/trace/context, signed descriptor binding record/action/bytes/expected version/nonce, pinned owner-key candidate, merge capability and protected record. The record, all replicas and audit destinations are inside B. Verify, Check policy and CAS preconditions hold and are ordered; CAS rechecks current owner, epoch, version, nonce and ticket arguments and atomically logs and consumes the approval. Conflicts are explicit failures. Additional preservation conditions: If this step accepts a policy-scoped approval, it atomically checks and updates the shared anti-replay history; otherwise it leaves that history unchanged. Any committed effect in this step and its required authenticated audit append share one atomic transition; pure steps commit no such effect.",
+    "output": "Updated state/trace and accepted merge receipt or denial/conflict. A success creates the approved record version; old signatures on changed record bytes are not reused."
+  },
+  {
+    "id": "D9-X26",
+    "name": "Compare-and-swap guarded resource",
+    "kind": "Transformer",
+    "tags": [
+      "transaction"
+    ],
+    "description": "Attempt one atomic compare-and-swap with explicit resource/version, bound guards, and all required monitor/history/log updates.",
+    "input": "State/trace/context, target resource, expected version, proposed bytes, live authority and bound guard specification. Trusted CAS service checks current policy/owner/epoch/replay predicates at one linearization point; requested log/history updates commit atomically. No locality constraint is assumed for an arbitrary target. Additional preservation conditions: If this step accepts a policy-scoped approval, it atomically checks and updates the shared anti-replay history; otherwise it leaves that history unchanged. Any committed effect in this step and its required authenticated audit append share one atomic transition; pure steps commit no such effect.",
+    "output": "Updated state/trace and success with new version or unchanged-data conflict/denial. All accepted-effect and monitor-state changes share a linearization point."
+  },
+  {
+    "id": "D9-X27",
+    "name": "Dispatch local component task",
+    "kind": "Transformer",
+    "tags": [
+      "dispatch"
+    ],
+    "description": "Attenuate the component authority, spawn an explicitly named local component task and join its accounted result.",
+    "input": "State/trace/context, named local component code, arguments, initial delegable capabilities, compartment and scheduler. Attenuate/Spawn/Join preconditions hold; all callee effects use the same gate, origin and revocation model. Additional preservation conditions: If this step accepts a policy-scoped approval, it atomically checks and updates the shared anti-replay history; otherwise it leaves that history unchanged.",
+    "output": "Updated state/trace and component result, failure or divergence. Callee histories and dependencies remain available to policy checks."
+  },
+  {
+    "id": "D9-X28",
+    "name": "Append a self-recording signed entry",
+    "kind": "Transformer",
+    "tags": [
+      "audit",
+      "cryptography",
+      "storage"
+    ],
+    "description": "Sign an entry whose content is the effect itself, together with its fresh nonce, and append it to the journal in one step; the entry is the record of its own effect. D9-X21 with one parameter fixed: nothing is committed outside the entry.",
+    "input": "State/trace/context, the journal and its expected head, the entry's content (a ruling, a proposal, a result), a fresh nonce, and a signing-key handle. No effect is committed anywhere but in the appended entry.",
+    "output": "Updated state/trace and the journal with one new signed entry chained to the previous head, or a conflict with nothing committed."
+  },
+  {
+    "id": "D9-X29",
+    "name": "Union of append-only journals",
+    "kind": "Transformer",
+    "tags": [
+      "storage",
+      "transaction"
+    ],
+    "description": "Merge two journals by taking the union of their entries, keeping every entry's bytes and signature as first written: the merge two replicas perform when they exchange entries.",
+    "input": "Two journals, each a set of signed entries. Joint operands: both are needed.",
+    "output": "One journal holding every entry of either, each byte-identical to its original."
+  },
+  {
+    "id": "D9-X30",
+    "name": "Realize a derivation",
+    "kind": "Transformer",
+    "tags": [
+      "storage",
+      "isolation",
+      "ingress",
+      "egress"
+    ],
+    "description": "Produce a derivation's outputs by local build, substitution or remote build. Each route has its own admission rules.",
+    "input": "Store and daemon state, the .drv and its input closure, derivation type (input-addressed, fixed-output, floating CA, impure), and the daemon's settings as set by its config and trusted users: sandbox, sandbox-fallback, sandbox-paths, allowed-impure-host-deps, pre-build-hook, substituters, require-sigs, builders, post-build-hook. A local build with sandbox = true and working namespaces (or sandbox-fallback = false) runs input-addressed and floating CA builds without host network and with only the input closure and fixed device nodes visible. Fixed-output and impure derivations get the host network, resolv.conf, the daemon's netrc and selected daemon environment variables. sandbox = false, or relaxed with __noChroot, removes isolation. Substitution imports bytes from a substituter; remote building copies the input closure to the builder and the outputs back. The stock sandbox does not exclude clock, randomness or CPU differences.",
+    "output": "Registered output paths, or a failure. Fixed-output outputs are checked against the declared digest; input-addressed outputs are registered without a content check. A failed build may already have sent network traffic, left logs, kept its build directory (keep-failed) or registered a hash-mismatching output at its own content address."
+  },
+  {
+    "id": "D9-X31",
+    "name": "Fetch and accept fixed-output content",
+    "kind": "Transformer",
+    "tags": [
+      "ingress",
+      "storage",
+      "egress"
+    ],
+    "description": "Obtain bytes or a tree for a declared digest and accept them only if the computed digest in the declared ingestion mode matches. Two routes: a fixed-output derivation built by the daemon, and an evaluator-side fetch (fetchurl, fetchTarball, fetchTree) in the client process.",
+    "input": "URL or fetcher, expected hash and algorithm, ingestion mode (flat, NAR, or Git under the experimental git-hashing feature), substituters, hashed-mirrors, and credentials: the daemon's netrc and impure environment variables for the derivation route, the client's for the evaluator route. Fixed-output outputs may not reference store paths. Assumes an honest store and daemon.",
+    "output": "The accepted object at the store path derived from its content address, or a hash-mismatch or build error. Mismatching content is registered at its own computed content address before the error. A substituted object is re-hashed against its content address on import."
+  },
+  {
+    "id": "D9-X32",
+    "name": "Evaluate in pure-eval mode",
+    "kind": "Transformer",
+    "tags": [
+      "storage",
+      "ingress"
+    ],
+    "description": "Evaluate an expression with pure-eval = true: ambient inputs are refused, while hash-pinned fetches, store writes and import from derivation remain.",
+    "input": "Expression, its locked inputs (an unlocked input with a narHash is accepted with a warning), evaluator settings, store state. pure-eval defaults to false; the nix command sets it true unless --impure, --file or --expr. Pure mode returns an empty string from getEnv, removes currentTime and currentSystem, refuses storePath, angle-bracket lookups, NIX_PATH, absolute paths outside allowed store paths, and unhashed fetchurl or unlocked fetchTree. allow-import-from-derivation defaults to true; setting it false refuses any build during evaluation.",
+    "output": "A value or derivation description, or failure or nontermination. Evaluation may fetch over the network, substitute, write store objects (toFile, path imports, .drv files) and, with IFD on, build derivations."
+  },
+  {
+    "id": "D9-X33",
+    "name": "Evaluate with pure-eval off",
+    "kind": "Transformer",
+    "tags": [
+      "storage",
+      "ingress",
+      "egress"
+    ],
+    "description": "Evaluate a Nix expression with pure-eval false: by --impure on the nix CLI, by default on legacy commands (nix-instantiate, nix-build, nix-env), with --file, and in nix repl.",
+    "input": "Expression, evaluator and store state, and ambient inputs: environment variables (getEnv), currentTime, currentSystem, NIX_PATH and -I, any readable absolute path, and unhashed fetchurl, fetchTarball and unlocked fetchTree. restrict-eval and allowed-uris still apply and are independent of pure-eval. Pure mode is not effect-free either: hashed fetches, flake input fetches and IFD still reach the network and the store.",
+    "output": "A value or derivation description, or an error or divergence. Side effects: store additions (copied host paths, downloads) and network requests. Ambient values become part of the produced derivation, so repeated runs can yield different derivations."
+  },
+  {
+    "id": "D9-X34",
+    "name": "Pin flake input",
+    "kind": "Transformer",
+    "tags": [
+      "ingress",
+      "storage"
+    ],
+    "description": "Resolve a flake input, fetch it, and record the selected reference, revision where the input type has one, and the narHash Nix computed from the fetched tree in flake.lock.",
+    "input": "Flake inputs, registries (including the global registry, fetched from channels.nixos.org by default), the existing lock, update and override flags, and any narHash given in the reference. --override-input implies --no-write-lock-file.",
+    "output": "A written or updated flake.lock, or failure (for example an unlocked input without --allow-dirty-locks). Later fetches of a lock entry that carries a narHash are rejected on mismatch; a store path already valid for that narHash is used without re-hashing."
+  },
+  {
+    "id": "D9-X35",
+    "name": "Apply overlay",
+    "kind": "Transformer",
+    "tags": [
+      "composition",
+      "closure"
+    ],
+    "description": "Apply an overlay final: prev: ... to a package set; nixpkgs composes overlays with lib.extends inside lib.fix, after its internal layers and before stdenvOverrides, and on native Linux also in the bootstrap stages.",
+    "input": "Initial package set, ordered overlays, and evaluator settings. An overlay is ordinary Nix: it can fetch, copy paths into the store and trigger builds through IFD.",
+    "output": "A modified package set, or an evaluation failure or divergence. Overlay attributes win over prev, and replacements propagate to every dependent derivation through the fixed point."
+  },
+  {
+    "id": "D9-X36",
+    "name": "Switch system configuration",
+    "kind": "Transformer",
+    "tags": [
+      "storage",
+      "authority"
+    ],
+    "description": "nixos-rebuild-ng switch or boot: set the system profile to a built toplevel with nix-env --set, then run its switch-to-configuration (switch-to-configuration-ng at the pin), which takes /run/nixos/switch-to-configuration.lock, runs pre-switch checks, installs the bootloader (switch, boot), syncs, and for switch stops units, runs activate and starts, restarts or reloads units.",
+    "input": "Root authorization, built new toplevel, current toplevel (/run/current-system), system profile, action (switch, boot, test, dry-activate), activation scripts, bootloader installer, running units and mutable state. test and dry-activate leave the profile and bootloader unchanged. The steps are sequential with no undo.",
+    "output": "Profile at a new generation N+1 with older links kept, bootloader default and /run/current-system at the new toplevel, unit changes; or a failure exit (1 pre-switch or bootloader, 2 activate, 4 units) after the profile and bootloader may already have moved, leaving running state mixed."
+  },
+  {
+    "id": "D9-X37",
+    "name": "Roll back system generation",
+    "kind": "Transformer",
+    "tags": [
+      "storage",
+      "authority"
+    ],
+    "description": "Return the system to a retained earlier generation: nixos-rebuild switch|boot --rollback runs nix-env --rollback, which selects the highest-numbered generation below current, then that generation's switch-to-configuration; nix-env --switch-generation N, system-N-link/bin/switch-to-configuration or the boot menu select a specific N; test --rollback activates an earlier link without moving the profile.",
+    "input": "System profile with a retained earlier generation link, root authorization, action, current running units and mutable state.",
+    "output": "Profile (switch, boot) and running system at the selected generation, or an error when no earlier generation exists, or a partial activation failure as in C07. /var, databases, other mutable state, nonce and approval histories and past egress are not restored."
+  },
+  {
+    "id": "D9-X38",
+    "name": "Garbage-collect the store",
+    "kind": "Transformer",
+    "tags": [
+      "erasure",
+      "storage"
+    ],
+    "description": "nix-store --gc or nix-collect-garbage without -d: under the global GC lock, find permanent roots (gcroots, profiles), runtime roots and temporary roots, and delete store paths unreachable from them, up to max-freed.",
+    "input": "Store graph, roots, GC lock, max-freed, keep-outputs and keep-derivations settings.",
+    "output": "Deleted path list and bytes freed, or errors. Every rooted path remains."
+  },
+  {
+    "id": "D9-X39",
+    "name": "Delete old profile generations",
+    "kind": "Transformer",
+    "tags": [
+      "erasure",
+      "storage"
+    ],
+    "description": "Remove generation links of a profile under the profile lock: nix-env --delete-generations, nix profile wipe-history, or the first phase of nix-collect-garbage -d or --delete-older-than (also via NixOS nix.gc.options, empty by default). The current generation is never deleted; old deletes every other generation, including newer ones after a rollback; --delete-older-than keeps the generation current at the cutoff.",
+    "input": "Profile, selector (old, list, +N, age), dry-run flag, write access to the profile directory.",
+    "output": "Fewer generation links; the closures they alone rooted become unreachable and are reclaimed by a following GC. Boot menu entries for deleted generations remain until the next bootloader install."
+  },
+  {
+    "id": "D9-X40",
+    "name": "Commit an effect through the gate",
+    "kind": "Combinator",
+    "tags": [
+      "authority",
+      "audit",
+      "transaction"
+    ],
+    "description": "Wrap one D9 effect so that the trusted gate checks it, commits it and appends its audit record in one atomic transition: D9-X24 with its committed effect given as a parameter. Written OUTER(INNER) in a chain, as D9-X40(D9-X01).",
+    "input": "The inputs of D9-X24 (state/trace/context, the intended effect descriptor, actor, target, capabilities, current policy epoch and relevant history) and one effect step, whose own inputs it passes through. Any committed effect in this step and its required authenticated audit append share one atomic transition, as D9-X24's contract states.",
+    "output": "The effect's outputs and an audit record of it appended to the protected log in the same transition, or a rejection with nothing committed."
+  },
+  {
+    "id": "D9-X41",
+    "name": "Apply a presentation rule to a guest page",
+    "kind": "Transformer",
+    "tags": [
+      "presentation"
+    ],
+    "description": "A host fits a guest's page to its screen by applying a presentation rule (a stylesheet) chosen from the page's address alone, reading nothing from the page.",
+    "input": "The guest's page as served and a presentation rule chosen by the page's address alone. The rule loads nothing: no image, font or import that would fetch.",
+    "output": "The page with the rule applied: what it shows changes; what it computes, holds and sends does not."
+  },
+  {
+    "id": "D9-X42",
+    "name": "Suspend a principal",
+    "kind": "Transformer",
+    "tags": [
+      "authority",
+      "isolation"
+    ],
+    "description": "Stop a principal (an app, a user) from running, starting or receiving events until it is resumed, keeping its stored state.",
+    "input": "State/trace/context, a principal and the authority to suspend it.",
+    "output": "Updated state in which the principal cannot run, start or receive events; its stored state unchanged."
+  },
+  {
+    "id": "D9-X43",
+    "name": "Resume a principal",
+    "kind": "Transformer",
+    "tags": [
+      "authority",
+      "isolation"
+    ],
+    "description": "Restore a suspended principal's ability to run, granting nothing it did not hold before it was suspended.",
+    "input": "State/trace/context, a suspended principal and the authority to resume it.",
+    "output": "Updated state in which the principal may run again with the authority it held when suspended, no more."
+  },
+  {
+    "id": "D9-X44",
+    "name": "Terminate a principal's running instances",
+    "kind": "Transformer",
+    "tags": [
+      "authority",
+      "isolation"
+    ],
+    "description": "End every running process of a principal; its stored state stays, its volatile state is lost, and it may start again.",
+    "input": "State/trace/context, a principal and the authority to stop it.",
+    "output": "Updated state in which none of the principal's processes runs; stored state unchanged, volatile state discarded."
+  }
+]

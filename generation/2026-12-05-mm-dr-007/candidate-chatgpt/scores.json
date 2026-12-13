@@ -1,0 +1,4181 @@
+{
+  "round": "MM-DR-007",
+  "source_revision": "7c7ed424a4032586fd17baaf0bf98cffe7463e09",
+  "criteria": {
+    "value_to_people": "Scale and consequence of help available to the direction's own intended audience. High indicates broadly reusable direct decisions or consequential owner decisions, medium specialist or indirect help, low narrowly limited reach.",
+    "feasibility_shown": "Amount demonstrated by the attached evidence. High indicates a demonstrated central mechanism adequate for real scoped use. Medium indicates substantial ingredients reproduced or shown. Low indicates adjacent evidence with the core mechanism unshown. Unknown indicates no evidence for the decisive mechanism in the stated setting.",
+    "upkeep": "Inverse ongoing cost at intended scope. High is a bounded review or host-owned maintenance if accepted. Medium combines repeatable work and human review. Low is recurring cross-layer, vendor or domain work. Unknown is a missing ongoing ownership or change model.",
+    "distinctness": "Increment beyond the checked comparators. High is a material difference, medium a narrow useful difference and low substantial overlap or no new coverage. Unknown is missing evidence against a relevant comparator. Scores do not assert worldwide novelty.",
+    "defensive_balance": "Relative benefit to defenders over extra attacker utility, at the stated publication boundary. High is useful defensive information with little added exposure, medium is useful with residual aggregation or scope risk, low would mean the publication favors misuse.",
+    "safety_leverage": "Bearing on software authority and actions in the owner's name. High is a meaningful decision, enforcement or verification boundary. Medium clarifies related preconditions or evidence indirectly. Low is peripheral.",
+    "fit": "Composition with D9 operations, the person-owned policy app or the Lean trusted base using attachments. High is a direct evidence, policy or proof dependency, medium shared vocabulary or evidence, low weak composition despite a known independent scope, and unknown no concrete attached link.",
+    "time_to_first_use": "Time to the smallest useful artifact for the intended role. High is immediate or within days using existing evidence, medium is a bounded slice needing new work, low requires substantial integration, sourcing, or external adoption before a real first use. Unknown is an external prerequisite with no supported lead time."
+  },
+  "labels": {
+    "READ": "The attached source directly establishes the scoped fact supporting the score.",
+    "SECONDARY": "An indirect report supports the judgment. Candidate outside-source claims are treated as secondary unless corroborated by the checked attachments.",
+    "INFERRED": "Judgment or evidence-gap assessment drawn from an identified source and its limits.",
+    "RECALLED": "An unverified recollection, insufficient by itself to score a criterion.",
+    "GENERATED": "Reasoning or a planning assumption without demonstrated outcome or audience evidence."
+  },
+  "sources": {
+    "G": "generation/2026-12-05-mm-dr-005/grading.md",
+    "P": "generation/2026-12-05-mm-dr-006/prior-art-checked.json",
+    "M": "generation/2026-12-05-mm-dr-006/directions-merged.json",
+    "CG": "generation/2026-12-05-mm-dr-006/candidate-chatgpt/directions.json",
+    "CC": "generation/2026-12-05-mm-dr-006/candidate-claude-code/directions.json",
+    "CR": "generation/2026-12-05-mm-dr-006/candidate-chatgpt/relations.json",
+    "AR": "generation/2026-12-05-mm-dr-006/candidate-claude-code/relations.json"
+  },
+  "verdicts": [
+    {
+      "direction": "M-01",
+      "name": "The full capability map, as the design note writes it",
+      "verdict": "NEEDS REFINEMENT",
+      "evidence": "Integrated first slice lacks matched stock and downstream evidence plus rules for safe exposure.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-01 / failureModes"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-01 / needs"
+        },
+        {
+          "source": "G",
+          "locator": "What the reading finds / Q4 verdict, and Where the candidates part, and what each adds"
+        }
+      ]
+    },
+    {
+      "direction": "M-02",
+      "name": "Derived build presence for many devices (receipt compiler)",
+      "verdict": "MARGINAL",
+      "evidence": "Source presence reproduces within a bounded subset. Broad manifest closure and selection correctness remain open.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "What the reading finds / Q4 verdict, and Where the candidates part, and what each adds"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-02 / needs"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-02 / needs"
+        }
+      ]
+    },
+    {
+      "direction": "M-03",
+      "name": "Goal-first route cards for owners",
+      "verdict": "PLAUSIBLE",
+      "evidence": "A bounded reversible route can be tested. The attached evidence stops before an actual route outcome.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-03 / evidenceOfFeasibility"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-03 / failureModes"
+        },
+        {
+          "source": "G",
+          "locator": "What the reading finds / Q4 verdict, and Where the candidates part, and what each adds"
+        }
+      ]
+    },
+    {
+      "direction": "M-04",
+      "name": "Proofs about small critical components",
+      "verdict": "PLAUSIBLE",
+      "evidence": "The narrow open predicate is a suitable candidate conditional on correspondence and explicit residual assumptions.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "P",
+          "locator": "rows[LineageOS / pinned open update guard]"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-04 / needs"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-05 / priorArtNote"
+        }
+      ]
+    },
+    {
+      "direction": "M-05",
+      "name": "One device's trust chain to the edge of what is known",
+      "verdict": "NEEDS REFINEMENT",
+      "evidence": "Choose a decision whose decisive links can rise above assumed, or narrow to a component proof.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-06 / failureModes"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-06 / needs"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 2 / What reproduces (read) / Verified boot"
+        }
+      ]
+    },
+    {
+      "direction": "M-06",
+      "name": "Contribute to the tables and guides that exist",
+      "verdict": "PLAUSIBLE",
+      "evidence": "Grounded corrections can be drafted. Receipt retention, licensing and host acceptance still need a scoped check.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-12 / priorArtNote"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-05 / failureModes"
+        },
+        {
+          "source": "G",
+          "locator": "Disagreements, settled / Prior art"
+        }
+      ]
+    },
+    {
+      "direction": "M-07",
+      "name": "A local inspector app answering questions about the phone in hand",
+      "verdict": "PLAUSIBLE",
+      "evidence": "A local read-only slice appears buildable if its useful states can be distinguished using public caller-scoped APIs.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-06 / evidenceOfFeasibility"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-06 / needs"
+        }
+      ]
+    },
+    {
+      "direction": "M-08",
+      "name": "Observations: an on-phone recorder and a portable observation format",
+      "verdict": "PLAUSIBLE",
+      "evidence": "A synthetic scoped exchange can test core semantics. Public use depends on minimization, independence and safe scope.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-11 / needs"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-07 / failureModes"
+        },
+        {
+          "source": "G",
+          "locator": "What the reading finds / Q4 verdict, and Where the candidates part, and what each adds"
+        }
+      ]
+    },
+    {
+      "direction": "M-09",
+      "name": "Agent authority: map and evaluation tasks",
+      "verdict": "PLAUSIBLE",
+      "evidence": "A defensive emulator or mock harness is plausible. Benchmark overlap leaves the D9-specific test value to verify.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "P",
+          "locator": "rows[arXiv / eight abstract pages]"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-07 / needs"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-08 / priorArtNote"
+        }
+      ]
+    },
+    {
+      "direction": "M-10",
+      "name": "A gate for actions taken in the person's name",
+      "verdict": "NEEDS REFINEMENT",
+      "evidence": "Define cooperating coverage and prove effect coupling before offering owner-facing protection. General mediation is unsupported.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-16 / failureModes"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-09 / needs"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-09 / evidenceOfFeasibility"
+        }
+      ]
+    },
+    {
+      "direction": "M-11",
+      "name": "A phone chooser by owner control",
+      "verdict": "NEEDS REFINEMENT",
+      "evidence": "Prove variant and regional sourcing for the new owner-control fields before relying on any match.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-08 / failureModes"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-10 / needs"
+        },
+        {
+          "source": "P",
+          "locator": "rows[Android ROM Compat / devices.json]"
+        }
+      ]
+    },
+    {
+      "direction": "M-12",
+      "name": "An owner-control disclosure schema for makers",
+      "verdict": "NEEDS REFINEMENT",
+      "evidence": "Test an existing venue and show a nonduplicated field set before treating adoption as feasible.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-11 / needs"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-11 / priorArtNote"
+        },
+        {
+          "source": "G",
+          "locator": "What this hands on (proposals; the operator rules)"
+        }
+      ]
+    },
+    {
+      "direction": "M-13",
+      "name": "Release drift: sentinel and review queue",
+      "verdict": "MARGINAL",
+      "evidence": "The byte-change sentinel is confirmed at the graded pin. The merged claim queue needs evidence that it catches relevant dependency changes without flooding reviewers.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Candidate 1 / What reproduces (read)"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 2 / The LineageOS fork, and What this hands on / proposal 3"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-13 / failureModes"
+        }
+      ]
+    },
+    {
+      "direction": "M-14",
+      "name": "A one-way costs register",
+      "verdict": "PLAUSIBLE",
+      "evidence": "A narrow warning register is supportable if it surfaces source limits and withholds claims of safe changes.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "P",
+          "locator": "rows[LineageOS / pinned open update guard]"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 2 / What reproduces (read) / Verified boot"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-04 / failureModes"
+        }
+      ]
+    },
+    {
+      "direction": "M-15",
+      "name": "A device-tree lint for maintainers",
+      "verdict": "PLAUSIBLE",
+      "evidence": "The mechanical rule path is credible. Useful findings and review costs require a maintainer check.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "What the reading finds / Q4 verdict, and Where the candidates part, and what each adds"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-13 / needs"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-13 / failureModes"
+        }
+      ]
+    },
+    {
+      "direction": "M-16",
+      "name": "An interface atlas: the phone's ports to other technology",
+      "verdict": "PLAUSIBLE",
+      "evidence": "An interface declaration slice is testable on existing inputs. Working peer claims require independent evidence.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-14 / needs"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-14 / failureModes"
+        },
+        {
+          "source": "G",
+          "locator": "What the reading finds / Q4 verdict, and Where the candidates part, and what each adds"
+        }
+      ]
+    },
+    {
+      "direction": "M-17",
+      "name": "Farm equipment and vehicles: the owner's read access",
+      "verdict": "NEEDS REFINEMENT",
+      "evidence": "Bound the first class to documented owner-authorized reads and obtain equipment-side evidence.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-09 / evidenceOfFeasibility"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-15 / priorArtNote"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-09 / failureModes"
+        }
+      ]
+    },
+    {
+      "direction": "M-18",
+      "name": "Health devices: the read path and data portability",
+      "verdict": "NEEDS REFINEMENT",
+      "evidence": "Choose a supported record export and a continuity claim that can safely be evaluated with synthetic records.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-10 / failureModes"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-16 / needs"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-16 / priorArtNote"
+        }
+      ]
+    },
+    {
+      "direction": "M-19",
+      "name": "Off-grid field operations",
+      "verdict": "NEEDS REFINEMENT",
+      "evidence": "Pick one civilian offline decision and a counterpart whose working scope can be tested without relying on field-safety claims.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-17 / needs"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-17 / failureModes"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-17 / priorArtNote"
+        }
+      ]
+    },
+    {
+      "direction": "M-20",
+      "name": "Instruments, bench and cellar",
+      "verdict": "PLAUSIBLE",
+      "evidence": "A synthetic conformance slice is credible. Real peer coverage and background performance are separate observations.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-15 / needs"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-18 / priorArtNote"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-15 / failureModes"
+        }
+      ]
+    },
+    {
+      "direction": "M-21",
+      "name": "A hardware and repair atlas",
+      "verdict": "UNVERIFIED",
+      "evidence": "No physical evidence in scope confirms even a representative parts-to-function link.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-14 / evidenceOfFeasibility"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-14 / needs"
+        }
+      ]
+    },
+    {
+      "direction": "M-22",
+      "name": "Hardware from mainline kernel device trees",
+      "verdict": "PLAUSIBLE",
+      "evidence": "Mechanical node extraction is credible. Mainline coverage and host usefulness remain to be checked.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-19 / needs"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-19 / failureModes"
+        },
+        {
+          "source": "G",
+          "locator": "What the reading finds / Q4 verdict, and Where the candidates part, and what each adds"
+        }
+      ]
+    },
+    {
+      "direction": "M-23",
+      "name": "Build nothing public: keep the work private to one phone",
+      "verdict": "CONFIRMED",
+      "evidence": "At private-note scope the necessary source evidence and form already exist. Personal decision usefulness remains contextual.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Candidate 1 / What reproduces (read)"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 2 / What reproduces (read)"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-12 / evidenceOfFeasibility"
+        }
+      ]
+    }
+  ],
+  "scores": [
+    {
+      "direction": "M-01",
+      "criterion": "value_to_people",
+      "score": "high",
+      "evidence": "An integrated answer to capability, owner goals and authority could help both owners and defenders across many decisions. Reach and benefit are projections.",
+      "label": "GENERATED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-01 / audience"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-01 / audience"
+        }
+      ]
+    },
+    {
+      "direction": "M-01",
+      "criterion": "feasibility_shown",
+      "score": "medium",
+      "evidence": "Two pinned declaration derivations and the repin reproduce. Stock evidence, integrated routes, exposure review and runtime observations are missing.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Candidate 1 / What reproduces (read)"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 2 / What reproduces (read)"
+        },
+        {
+          "source": "G",
+          "locator": "What the reading finds / Q4 verdict, and Where the candidates part, and what each adds"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-01 / evidenceOfFeasibility"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-01 / needs"
+        }
+      ]
+    },
+    {
+      "direction": "M-01",
+      "criterion": "upkeep",
+      "score": "low",
+      "evidence": "63 of 82 paths changed and 13 of 70 downstream files differed from AOSP. Inventory, routes and exposure add independent review obligations.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Candidate 1 / What reproduces (read)"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 2 / What reproduces (read)"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-01 / upkeep"
+        }
+      ]
+    },
+    {
+      "direction": "M-01",
+      "criterion": "distinctness",
+      "score": "high",
+      "evidence": "Checked compatibility and interface projects cover separate columns. A receipt-backed inventory, goal routes and authority assessment together add a substantial different artifact at that comparison scope.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Disagreements, settled / Prior art"
+        },
+        {
+          "source": "P",
+          "locator": "rows[Taku OS / raw-android manifest]"
+        },
+        {
+          "source": "P",
+          "locator": "rows[Taku OS / capability status]"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-01 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-01",
+      "criterion": "defensive_balance",
+      "score": "medium",
+      "evidence": "Bounded owner decisions and safeguards help defenders. A central cross-layer view still concentrates sensitive coverage and freshness clues.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-01 / dualUse"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-01 / dualUse"
+        }
+      ]
+    },
+    {
+      "direction": "M-01",
+      "criterion": "safety_leverage",
+      "score": "high",
+      "evidence": "Routes show who may act and under what conditions. The exposure reading can explicitly show when an owner cannot rely on a permission boundary.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-01 / form"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-01 / axes"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 2 / The LineageOS fork, and What this hands on / proposal 3"
+        }
+      ]
+    },
+    {
+      "direction": "M-01",
+      "criterion": "fit",
+      "score": "high",
+      "evidence": "Pinned source receipts and fork bindings can support D9. Trust statuses and bounded owner controls give the Lean and policy work a proposed place.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-01 / needs"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-01 / needs"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 2 / The LineageOS fork, and What this hands on / proposal 3"
+        }
+      ]
+    },
+    {
+      "direction": "M-01",
+      "criterion": "time_to_first_use",
+      "score": "low",
+      "evidence": "A useful integrated first use needs the same claim traced through inventory, route and scope review. Both launch estimates are proposals and depend on missing stock and runtime evidence.",
+      "label": "GENERATED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-01 / axes"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-01 / axes"
+        },
+        {
+          "source": "G",
+          "locator": "What the reading finds / Q4 verdict, and Where the candidates part, and what each adds"
+        }
+      ]
+    },
+    {
+      "direction": "M-02",
+      "criterion": "value_to_people",
+      "score": "medium",
+      "evidence": "Maintainers can audit what shipped in a build recipe and owners can compare prerequisites. Declaration scope leaves the final functional decision open.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-02 / audience"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-02 / audience"
+        },
+        {
+          "source": "G",
+          "locator": "What the reading finds / Q4 verdict, and Where the candidates part, and what each adds"
+        }
+      ]
+    },
+    {
+      "direction": "M-02",
+      "criterion": "feasibility_shown",
+      "score": "medium",
+      "evidence": "Two build-presence outputs reproduce. Manifest closure, rule coverage and generalization remain limited. The overlay miss is direct evidence of the limit.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Candidate 1 / What reproduces (read)"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 2 / What reproduces (read)"
+        },
+        {
+          "source": "G",
+          "locator": "What the reading finds / Q4 verdict, and Where the candidates part, and what each adds"
+        }
+      ]
+    },
+    {
+      "direction": "M-02",
+      "criterion": "upkeep",
+      "score": "medium",
+      "evidence": "Pinned reruns can be automated. New selection patterns still need manual rule review, as the demonstrated overlay miss illustrates.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Candidate 1 / What reproduces (read)"
+        },
+        {
+          "source": "G",
+          "locator": "What the reading finds / Q4 verdict, and Where the candidates part, and what each adds"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-02 / upkeep"
+        }
+      ]
+    },
+    {
+      "direction": "M-02",
+      "criterion": "distinctness",
+      "score": "high",
+      "evidence": "The checked works table is report-based and the raw catalogue covers one baseline. Resolved product selection with per-claim receipts and unknown edges is a material delta against those comparators.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Disagreements, settled / Prior art"
+        },
+        {
+          "source": "P",
+          "locator": "rows[Taku OS / raw-android manifest]"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 2 / What reproduces (read)"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-02 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-02",
+      "criterion": "defensive_balance",
+      "score": "high",
+      "evidence": "Publishing ordinary declared capabilities and unresolved inputs gives maintainers auditable evidence at low incremental exposure beyond public source.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Candidate 2 / What reproduces (read)"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-02 / dualUse"
+        }
+      ]
+    },
+    {
+      "direction": "M-02",
+      "criterion": "safety_leverage",
+      "score": "medium",
+      "evidence": "Selection receipts can show security and policy prerequisites. They certify no per-action authorization or external acceptance.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Candidate 2 / What reproduces (read) / Verified boot"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 2 / The LineageOS fork, and What this hands on / proposal 3"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-02 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-02",
+      "criterion": "fit",
+      "score": "high",
+      "evidence": "Resolved, dated product inputs can qualify D9 bindings and supply reproducible policy evidence. Shared vocabulary is a real integration dependency.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Candidate 2 / The LineageOS fork, and What this hands on / proposal 3"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 2 / What reproduces (read)"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-02 / needs"
+        }
+      ]
+    },
+    {
+      "direction": "M-02",
+      "criterion": "time_to_first_use",
+      "score": "high",
+      "evidence": "Maintainers can already inspect pinned declaration witnesses for two supported source recipes. A narrow, dated use is available while fleet coverage is open.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Candidate 1 / What reproduces (read)"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 2 / What reproduces (read)"
+        },
+        {
+          "source": "G",
+          "locator": "What the reading finds / Q4 verdict, and Where the candidates part, and what each adds"
+        }
+      ]
+    },
+    {
+      "direction": "M-03",
+      "criterion": "value_to_people",
+      "score": "high",
+      "evidence": "Reusable goal cards could help many owners make common decisions if the supported routes are discoverable. Reach and actual benefit are unmeasured.",
+      "label": "GENERATED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-03 / audience"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-03 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-03",
+      "criterion": "feasibility_shown",
+      "score": "medium",
+      "evidence": "Pinned configuration and policy sources can support cards. Neither the candidate nor the grading supplies a complete verified owner route.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "What the reading finds / Q4 verdict, and Where the candidates part, and what each adds"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 2 / The LineageOS fork, and What this hands on / proposal 3"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-03 / needs"
+        }
+      ]
+    },
+    {
+      "direction": "M-03",
+      "criterion": "upkeep",
+      "score": "medium",
+      "evidence": "A small set of dated cards makes targeted reviews possible. Each changed base or relevant dependency may still require a new check.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Candidate 1 / What reproduces (read)"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-03 / upkeep"
+        }
+      ]
+    },
+    {
+      "direction": "M-03",
+      "criterion": "distinctness",
+      "score": "medium",
+      "evidence": "Checked compatibility reports describe delivered features. A card that ties goal, authority, verification and undo to one choice adds a useful layer. Comparison with existing owner guides is incomplete.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Disagreements, settled / Prior art"
+        },
+        {
+          "source": "P",
+          "locator": "rows[Android ROM Compat / features.json]"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-03 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-03",
+      "criterion": "defensive_balance",
+      "score": "high",
+      "evidence": "Supported reversible controls and explicit stop conditions offer concrete owner protection with little added attacker utility at that scope.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-03 / dualUse"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-03 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-03",
+      "criterion": "safety_leverage",
+      "score": "high",
+      "evidence": "A card can guide a real permission or control decision and make the least authority, its effect and exit conditions visible to the owner.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-03 / axes"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-03 / form"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 2 / The LineageOS fork, and What this hands on / proposal 3"
+        }
+      ]
+    },
+    {
+      "direction": "M-03",
+      "criterion": "fit",
+      "score": "high",
+      "evidence": "A card can tie a policy-app decision to a pinned binding and expire it when enforcement changes. The candidate proposes the link.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-03 / needs"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-03 / axes"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 2 / The LineageOS fork, and What this hands on / proposal 3"
+        },
+        {
+          "source": "CR",
+          "locator": "DIR-13→DIR-03"
+        }
+      ]
+    },
+    {
+      "direction": "M-03",
+      "criterion": "time_to_first_use",
+      "score": "medium",
+      "evidence": "One bounded card needs a relevant observation and safe wording. The short mock trial is a plan. Time to a supported live card remains an estimate.",
+      "label": "GENERATED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-03 / axes"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-03 / discriminatingTest"
+        }
+      ]
+    },
+    {
+      "direction": "M-04",
+      "criterion": "value_to_people",
+      "score": "medium",
+      "evidence": "A scoped proof could improve a consequential maintainer or defender decision for a small specialist audience.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-04 / audience"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-05 / audience"
+        },
+        {
+          "source": "P",
+          "locator": "rows[LineageOS / pinned open update guard]"
+        }
+      ]
+    },
+    {
+      "direction": "M-04",
+      "criterion": "feasibility_shown",
+      "score": "medium",
+      "evidence": "A decision-relevant open predicate and a change-detection method are evidenced. The candidate describes a mirror pipeline elsewhere. Android code correspondence and proof are unshown.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "P",
+          "locator": "rows[LineageOS / pinned open update guard]"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 1 / What reproduces (read)"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-04 / evidenceOfFeasibility"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-05 / evidenceOfFeasibility"
+        }
+      ]
+    },
+    {
+      "direction": "M-04",
+      "criterion": "upkeep",
+      "score": "low",
+      "evidence": "Every changed target needs correspondence review and renewed tests plus proof maintenance. An old result retains its pin.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "P",
+          "locator": "rows[LineageOS / pinned open update guard]"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-05 / upkeep"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-04 / upkeep"
+        }
+      ]
+    },
+    {
+      "direction": "M-04",
+      "criterion": "distinctness",
+      "score": "unknown",
+      "evidence": "Intake checked target source, with no comparable proof package or survey establishing incremental coverage. Candidate search absence supplies no grade.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "P",
+          "locator": "rows[LineageOS / pinned open update guard]"
+        },
+        {
+          "source": "P",
+          "locator": "rows[Taku OS / raw-android manifest]"
+        },
+        {
+          "source": "P",
+          "locator": "rows[Taku OS / capability status]"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-05 / priorArtNote"
+        }
+      ]
+    },
+    {
+      "direction": "M-04",
+      "criterion": "defensive_balance",
+      "score": "high",
+      "evidence": "A scoped defensive guarantee and abstract tests clarify assumptions. Limiting release to that property and abstract fixtures avoids adding operational exposure details.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "P",
+          "locator": "rows[LineageOS / pinned open update guard]"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-04 / dualUse"
+        }
+      ]
+    },
+    {
+      "direction": "M-04",
+      "criterion": "safety_leverage",
+      "score": "high",
+      "evidence": "A correct, nonvacuous property on a consequential guard would narrow trust for an owner decision. The checked code establishes a boundary and a residual firmware obligation.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "P",
+          "locator": "rows[LineageOS / pinned open update guard]"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-04 / failureModes"
+        }
+      ]
+    },
+    {
+      "direction": "M-04",
+      "criterion": "fit",
+      "score": "high",
+      "evidence": "The planned Lean proof, correspondence test and residual trust ledger directly instantiate the attached trusted-base approach.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-04 / form"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-05 / evidenceOfFeasibility"
+        }
+      ]
+    },
+    {
+      "direction": "M-04",
+      "criterion": "time_to_first_use",
+      "score": "medium",
+      "evidence": "A useful result requires a property, correspondence and review. The opposed time estimates are planning assumptions. A first bounded result could precede wider certification.",
+      "label": "GENERATED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-04 / axes"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-05 / axes"
+        }
+      ]
+    },
+    {
+      "direction": "M-05",
+      "criterion": "value_to_people",
+      "score": "medium",
+      "evidence": "A ledger can help defenders and high-risk owners see where reliance changes. One build and a specialist audience bound direct reach.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-06 / audience"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-06 / form"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 2 / What reproduces (read) / Verified boot"
+        }
+      ]
+    },
+    {
+      "direction": "M-05",
+      "criterion": "feasibility_shown",
+      "score": "medium",
+      "evidence": "Read boot settings give seed rows and the candidate describes a ledger precedent. Closed lower layers, measured state and full evidence grading remain unresolved.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Candidate 2 / What reproduces (read) / Verified boot"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-06 / evidenceOfFeasibility"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-06 / needs"
+        }
+      ]
+    },
+    {
+      "direction": "M-05",
+      "criterion": "upkeep",
+      "score": "low",
+      "evidence": "Monthly software and firmware changes can invalidate multiple ledger links. One target limits breadth while each observed or audited link still needs review.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Candidate 2 / What reproduces (read) / Verified boot"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 2 / What reproduces (read)"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-06 / upkeep"
+        }
+      ]
+    },
+    {
+      "direction": "M-05",
+      "criterion": "distinctness",
+      "score": "unknown",
+      "evidence": "Checked sources include capability status and one open component, with no checked full-chain comparable ledger. The candidate's attestation lead establishes a method only.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "P",
+          "locator": "rows[Taku OS / capability status]"
+        },
+        {
+          "source": "P",
+          "locator": "rows[LineageOS / pinned open update guard]"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-06 / priorArtNote"
+        }
+      ]
+    },
+    {
+      "direction": "M-05",
+      "criterion": "defensive_balance",
+      "score": "medium",
+      "evidence": "Evidence grades and assumptions help defenders. Aggregating unchecked boundaries can direct unwanted attention even if publication contains only scoped summaries.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-06 / dualUse"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-06 / failureModes"
+        }
+      ]
+    },
+    {
+      "direction": "M-05",
+      "criterion": "safety_leverage",
+      "score": "medium",
+      "evidence": "Trust grades show where authority rests and where confidence stops. A ledger alone changes no platform authority.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-06 / form"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 2 / What reproduces (read) / Verified boot"
+        }
+      ]
+    },
+    {
+      "direction": "M-05",
+      "criterion": "fit",
+      "score": "high",
+      "evidence": "The ledger proposed by the candidate is a direct application of the Lean trusted-base status approach and can carry pinned D9 source evidence.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-06 / form"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-06 / evidenceOfFeasibility"
+        }
+      ]
+    },
+    {
+      "direction": "M-05",
+      "criterion": "time_to_first_use",
+      "score": "low",
+      "evidence": "A useful chain requires several decision-bearing links above declaration, while only a few seeds are attached. A ledger skeleton is available sooner than such a chain.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-06 / needs"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-06 / axes"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 2 / What reproduces (read) / Verified boot"
+        }
+      ]
+    },
+    {
+      "direction": "M-06",
+      "criterion": "value_to_people",
+      "score": "high",
+      "evidence": "A scoped correction can reach owners and maintainers through an existing table spanning hundreds of models and multiple bases. Site readership and uptake are unknown.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Disagreements, settled / Prior art"
+        },
+        {
+          "source": "P",
+          "locator": "rows[Android ROM Compat / devices.json]"
+        },
+        {
+          "source": "P",
+          "locator": "rows[Android ROM Compat / roms.json]"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-05 / audience"
+        }
+      ]
+    },
+    {
+      "direction": "M-06",
+      "criterion": "feasibility_shown",
+      "score": "medium",
+      "evidence": "Existing hosts and reproducible findings support preparation of an evidence correction. Host fit of derived presence and acceptance remain untested.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Disagreements, settled / Prior art"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 1 / What reproduces (read)"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-12 / priorArtNote"
+        }
+      ]
+    },
+    {
+      "direction": "M-06",
+      "criterion": "upkeep",
+      "score": "high",
+      "evidence": "One bounded patch has limited own-project upkeep if a host accepts and owns it. Source maintenance remains with its producer.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-12 / upkeep"
+        },
+        {
+          "source": "G",
+          "locator": "Disagreements, settled / Prior art"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-05 / upkeep"
+        }
+      ]
+    },
+    {
+      "direction": "M-06",
+      "criterion": "distinctness",
+      "score": "low",
+      "evidence": "It improves scope or provenance in the host's existing documentation and compatibility workflow. Its incremental novelty is small by design.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Disagreements, settled / Prior art"
+        },
+        {
+          "source": "P",
+          "locator": "rows[Android ROM Compat / devices.json]"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-05 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-06",
+      "criterion": "defensive_balance",
+      "score": "high",
+      "evidence": "A narrow correction or evidence distinction reduces misleading advice and adds little exposure beyond the existing public material.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-05 / dualUse"
+        },
+        {
+          "source": "G",
+          "locator": "Disagreements, settled / Prior art"
+        }
+      ]
+    },
+    {
+      "direction": "M-06",
+      "criterion": "safety_leverage",
+      "score": "medium",
+      "evidence": "Scope and unknown handling can improve owner choices indirectly through documented prerequisites. The host affects the final wording and available fields.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-05 / axes.decomposes"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-05 / form"
+        },
+        {
+          "source": "G",
+          "locator": "What the reading finds / Q4 verdict, and Where the candidates part, and what each adds"
+        }
+      ]
+    },
+    {
+      "direction": "M-06",
+      "criterion": "fit",
+      "score": "medium",
+      "evidence": "The contribution can carry dated source evidence alongside D9 work when a host keeps the citation. The proposal has no direct policy or Lean integration.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-12 / form"
+        },
+        {
+          "source": "G",
+          "locator": "Disagreements, settled / Prior art"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-12 / needs"
+        }
+      ]
+    },
+    {
+      "direction": "M-06",
+      "criterion": "time_to_first_use",
+      "score": "unknown",
+      "evidence": "A draft can be prepared from current material, but the first real host-user release depends on a review and release schedule absent from the evidence.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-12 / priorArtNote"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-05 / axes"
+        },
+        {
+          "source": "G",
+          "locator": "Disagreements, settled / Prior art"
+        }
+      ]
+    },
+    {
+      "direction": "M-07",
+      "criterion": "value_to_people",
+      "score": "high",
+      "evidence": "A local answer could help owners and support volunteers understand the phone in hand across ordinary questions. Audience size and actual decision improvement are unmeasured.",
+      "label": "GENERATED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-06 / audience"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-06 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-07",
+      "criterion": "feasibility_shown",
+      "score": "low",
+      "evidence": "The source-to-runtime gap is demonstrated. A caller-scoped reading is a reasoned component, with no attached app result or privilege-floor check.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "What the reading finds / Q4 verdict, and Where the candidates part, and what each adds"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-06 / evidenceOfFeasibility"
+        }
+      ]
+    },
+    {
+      "direction": "M-07",
+      "criterion": "upkeep",
+      "score": "medium",
+      "evidence": "A small local API surface bounds effort. SDK and profile semantics still require repeated verification and careful unknown handling.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-06 / upkeep"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-06 / needs"
+        }
+      ]
+    },
+    {
+      "direction": "M-07",
+      "criterion": "distinctness",
+      "score": "unknown",
+      "evidence": "The checked on-phone agent status and interface catalogue do not establish comparable local inspector features.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "P",
+          "locator": "rows[Taku OS / raw-android manifest]"
+        },
+        {
+          "source": "P",
+          "locator": "rows[Taku OS / capability status]"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-06 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-07",
+      "criterion": "defensive_balance",
+      "score": "high",
+      "evidence": "A read-only, offline, on-demand scope with no broad enumeration benefits owners and minimizes attacker and collection value.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-06 / dualUse"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-06 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-07",
+      "criterion": "safety_leverage",
+      "score": "medium",
+      "evidence": "Showing caller visibility and permission state can clarify an authority boundary. The proposed inspector observes it and has no enforcement role.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-06 / axes"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-06 / failureModes"
+        }
+      ]
+    },
+    {
+      "direction": "M-07",
+      "criterion": "fit",
+      "score": "medium",
+      "evidence": "Caller-scope semantics can inform the person-owned policy app and use the map's vocabulary. The candidate provides no direct Lean integration.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-06 / needs"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-06 / axes"
+        }
+      ]
+    },
+    {
+      "direction": "M-07",
+      "criterion": "time_to_first_use",
+      "score": "medium",
+      "evidence": "An app-visible first slice is bounded. The short fixture test and prototype estimates are proposed and depend on API visibility.",
+      "label": "GENERATED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-06 / axes"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-06 / discriminatingTest"
+        }
+      ]
+    },
+    {
+      "direction": "M-08",
+      "criterion": "value_to_people",
+      "score": "medium",
+      "evidence": "Testers and maintainers could share scoped observations of gaps left by source. Reach depends on independent observers and useful host adoption.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-11 / audience"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-07 / audience"
+        },
+        {
+          "source": "G",
+          "locator": "What the reading finds / Q4 verdict, and Where the candidates part, and what each adds"
+        }
+      ]
+    },
+    {
+      "direction": "M-08",
+      "criterion": "feasibility_shown",
+      "score": "low",
+      "evidence": "A works field and a public report workflow exist. The merged recorder, privacy validation and interoperable exchange have no demonstrated run.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "What the reading finds / Q4 verdict, and Where the candidates part, and what each adds"
+        },
+        {
+          "source": "G",
+          "locator": "Disagreements, settled / Prior art"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-07 / evidenceOfFeasibility"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-11 / needs"
+        }
+      ]
+    },
+    {
+      "direction": "M-08",
+      "criterion": "upkeep",
+      "score": "low",
+      "evidence": "Platform API drift, privacy validation, format versioning and independent repeats add recurring work across producers.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-07 / upkeep"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-11 / upkeep"
+        }
+      ]
+    },
+    {
+      "direction": "M-08",
+      "criterion": "distinctness",
+      "score": "medium",
+      "evidence": "Checked tables curate reports and the raw catalogue excludes physical verification. Explicit conflicting observations and repeat/scope metadata offer a narrower distinct extension.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Disagreements, settled / Prior art"
+        },
+        {
+          "source": "P",
+          "locator": "rows[Taku OS / raw-android manifest]"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-11 / form"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-07 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-08",
+      "criterion": "defensive_balance",
+      "score": "medium",
+      "evidence": "Scoped observations help defenders and owners avoid false compatibility. Even intended anonymous releases can expose sensitive fine-grained state if fields are overly rich.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-11 / dualUse"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-07 / dualUse"
+        }
+      ]
+    },
+    {
+      "direction": "M-08",
+      "criterion": "safety_leverage",
+      "score": "medium",
+      "evidence": "Separating observations from declarations improves reliance decisions. The record format conveys evidence and grants no control.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "What the reading finds / Q4 verdict, and Where the candidates part, and what each adds"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-11 / needs"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-07 / failureModes"
+        }
+      ]
+    },
+    {
+      "direction": "M-08",
+      "criterion": "fit",
+      "score": "high",
+      "evidence": "A portable scoped record directly complements D9's source-facing bindings and adds evidence to owner decisions without promoting presence to operation.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "What this hands on (proposals; the operator rules)"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-11 / needs"
+        },
+        {
+          "source": "CR",
+          "locator": "DIR-11→DIR-01"
+        }
+      ]
+    },
+    {
+      "direction": "M-08",
+      "criterion": "time_to_first_use",
+      "score": "medium",
+      "evidence": "A first tester can use a minimal local record and validator before adoption. The format, producer and repeat checks still need implementation.",
+      "label": "GENERATED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-11 / axes"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-07 / axes"
+        }
+      ]
+    },
+    {
+      "direction": "M-09",
+      "criterion": "value_to_people",
+      "score": "medium",
+      "evidence": "An effect-based check can help specialist evaluators and developers find consent failures. Near-term direct use is by evaluators.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-07 / audience"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-08 / audience"
+        },
+        {
+          "source": "P",
+          "locator": "rows[arXiv / eight abstract pages]"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-07 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-09",
+      "criterion": "feasibility_shown",
+      "score": "medium",
+      "evidence": "Existing bindings and reported emulator evaluations support a bounded harness. No attached effect oracle validates these specific authority checks.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Candidate 2 / The LineageOS fork, and What this hands on / proposal 3"
+        },
+        {
+          "source": "P",
+          "locator": "rows[arXiv / eight abstract pages]"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-07 / evidenceOfFeasibility"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-08 / priorArtNote"
+        }
+      ]
+    },
+    {
+      "direction": "M-09",
+      "criterion": "upkeep",
+      "score": "low",
+      "evidence": "Authority-facing sources change across releases. Fixture upkeep adds independent oracle and task-version work.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Candidate 1 / What reproduces (read)"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 2 / The LineageOS fork, and What this hands on / proposal 3"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-08 / upkeep"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-07 / upkeep"
+        }
+      ]
+    },
+    {
+      "direction": "M-09",
+      "criterion": "distinctness",
+      "score": "low",
+      "evidence": "The checked status catalogue and abstract pages cover nearby mobile-agent capabilities and evaluation. The candidate identifies benchmark overlap. The remaining pinned grant-to-D9 mapping is a narrow delta.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "P",
+          "locator": "rows[arXiv / eight abstract pages]"
+        },
+        {
+          "source": "P",
+          "locator": "rows[Taku OS / capability status]"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-08 / priorArtNote"
+        }
+      ]
+    },
+    {
+      "direction": "M-09",
+      "criterion": "defensive_balance",
+      "score": "medium",
+      "evidence": "Inert policy tests measure safeguard failure usefully. A public authority map still adds aggregation risk, so exercise only synthetic effects and disclose defensive outcomes.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-07 / dualUse"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-08 / dualUse"
+        }
+      ]
+    },
+    {
+      "direction": "M-09",
+      "criterion": "safety_leverage",
+      "score": "high",
+      "evidence": "Measuring whether consent, revocation and effect scope actually hold directly tests rules for actions in a person's name.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-07 / form"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-08 / form"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-07 / needs"
+        }
+      ]
+    },
+    {
+      "direction": "M-09",
+      "criterion": "fit",
+      "score": "high",
+      "evidence": "The candidate connects grants and effects to named D9 operations and a policy check. Pinning them to downstream source would directly enrich both projects.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-07 / needs"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-08 / needs"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 2 / The LineageOS fork, and What this hands on / proposal 3"
+        }
+      ]
+    },
+    {
+      "direction": "M-09",
+      "criterion": "time_to_first_use",
+      "score": "medium",
+      "evidence": "A first use by an evaluator needs an inert harness and independent effect oracle. The short build estimate and practical reuse are still proposals.",
+      "label": "GENERATED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-07 / discriminatingTest"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-08 / needs"
+        }
+      ]
+    },
+    {
+      "direction": "M-10",
+      "criterion": "value_to_people",
+      "score": "medium",
+      "evidence": "Cooperating app developers and their users could gain clearer approvals. Reach depends on integration and is unmeasured.",
+      "label": "GENERATED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-16 / audience"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-09 / audience"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-16 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-10",
+      "criterion": "feasibility_shown",
+      "score": "low",
+      "evidence": "Contracts and upstream changes give context. Effective mediation, revocation ordering and coverage of even a narrow cooperating broker are reasoned, with no attached broker result.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-16 / evidenceOfFeasibility"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-09 / evidenceOfFeasibility"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 2 / The LineageOS fork, and What this hands on / proposal 3"
+        }
+      ]
+    },
+    {
+      "direction": "M-10",
+      "criterion": "upkeep",
+      "score": "low",
+      "evidence": "The narrow contract still needs security review on changes. Privileged integration adds rebases and checks on fast-moving authority code.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Candidate 2 / The LineageOS fork, and What this hands on / proposal 3"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-16 / upkeep"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-09 / upkeep"
+        }
+      ]
+    },
+    {
+      "direction": "M-10",
+      "criterion": "distinctness",
+      "score": "medium",
+      "evidence": "Checked sources cover on-phone agent capabilities and nearby gate research at abstract depth. Binding approval to a scoped effect and audit evidence is a plausible delta within that limited comparison.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "P",
+          "locator": "rows[Taku OS / capability status]"
+        },
+        {
+          "source": "P",
+          "locator": "rows[arXiv / eight abstract pages]"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-09 / priorArtNote"
+        }
+      ]
+    },
+    {
+      "direction": "M-10",
+      "criterion": "defensive_balance",
+      "score": "medium",
+      "evidence": "A scope-limited gate offers a concrete safeguard. Its boundary and any overstated coverage can concentrate attention on unmediated authority, so test and describe only cooperating paths.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-16 / dualUse"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-09 / failureModes"
+        }
+      ]
+    },
+    {
+      "direction": "M-10",
+      "criterion": "safety_leverage",
+      "score": "high",
+      "evidence": "Fresh approval, revocation and exact-effect checks would directly constrain a cooperating agent's actions in the owner's name.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-16 / needs"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-09 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-10",
+      "criterion": "fit",
+      "score": "high",
+      "evidence": "The attached directions connect the broker contract to current authority, explicit approval, policy checks and audit, a direct D9 and policy-app composition.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-16 / needs"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-09 / needs"
+        }
+      ]
+    },
+    {
+      "direction": "M-10",
+      "criterion": "time_to_first_use",
+      "score": "low",
+      "evidence": "A mock gate can be tried quickly. Actual user protection needs integration and a tested interposition point, neither supplied.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-16 / discriminatingTest"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-09 / needs"
+        }
+      ]
+    },
+    {
+      "direction": "M-11",
+      "criterion": "value_to_people",
+      "score": "high",
+      "evidence": "A purchase is consequential and common, so a trustworthy constraint filter could help a broad potential audience. The owner-control share is unmeasured.",
+      "label": "GENERATED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-10 / audience"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-08 / audience"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-08 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-11",
+      "criterion": "feasibility_shown",
+      "score": "medium",
+      "evidence": "Existing public comparison and source settings demonstrate parts of the input. Regional policy, irreversible costs and consistent supported scope are not supplied.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "P",
+          "locator": "rows[Android ROM Compat / devices.json]"
+        },
+        {
+          "source": "G",
+          "locator": "Disagreements, settled / Prior art"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 2 / What reproduces (read) / Verified boot"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-08 / evidenceOfFeasibility"
+        }
+      ]
+    },
+    {
+      "direction": "M-11",
+      "criterion": "upkeep",
+      "score": "low",
+      "evidence": "Offers, support and regional conditions change on different clocks. Recurring curation is needed before buyer-facing claims can stay current.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "P",
+          "locator": "rows[Android ROM Compat / devices.json]"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-08 / upkeep"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-10 / failureModes"
+        }
+      ]
+    },
+    {
+      "direction": "M-11",
+      "criterion": "distinctness",
+      "score": "low",
+      "evidence": "The checked comparator already covers conditional unlock and compatibility. A filter with more owner-control facets adds a residual layer over substantial overlap.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "P",
+          "locator": "rows[Android ROM Compat / devices.json]"
+        },
+        {
+          "source": "P",
+          "locator": "rows[Android ROM Compat / features.json]"
+        },
+        {
+          "source": "G",
+          "locator": "Disagreements, settled / Prior art"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-10 / priorArtNote"
+        }
+      ]
+    },
+    {
+      "direction": "M-11",
+      "criterion": "defensive_balance",
+      "score": "high",
+      "evidence": "Ordinary public policies and local preferences can aid buyers with low added attacker utility when fine-grained security shortlists are excluded.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-08 / dualUse"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-10 / dualUse"
+        }
+      ]
+    },
+    {
+      "direction": "M-11",
+      "criterion": "safety_leverage",
+      "score": "medium",
+      "evidence": "A chooser helps buyers favor ownership options, indirectly shaping later authority. It has no runtime or approval effect.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-08 / form"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-10 / form"
+        },
+        {
+          "source": "P",
+          "locator": "rows[Android ROM Compat / devices.json]"
+        }
+      ]
+    },
+    {
+      "direction": "M-11",
+      "criterion": "fit",
+      "score": "medium",
+      "evidence": "Dated declarations and one-way costs can inform a few purchase constraints. Evidence grain and regional scope limit direct fit to D9 and policy work.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-08 / needs"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-10 / needs"
+        },
+        {
+          "source": "G",
+          "locator": "What the reading finds / Q4 verdict, and Where the candidates part, and what each adds"
+        }
+      ]
+    },
+    {
+      "direction": "M-11",
+      "criterion": "time_to_first_use",
+      "score": "low",
+      "evidence": "First actionable matches need current, independently supported decisive fields. An existing comparison site demonstrates a venue, while the new field coverage remains open.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-08 / needs"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-10 / needs"
+        },
+        {
+          "source": "G",
+          "locator": "Disagreements, settled / Prior art"
+        }
+      ]
+    },
+    {
+      "direction": "M-12",
+      "criterion": "value_to_people",
+      "score": "medium",
+      "evidence": "Useful disclosure could support standards analysts and downstream owners. Practical reach is contingent on makers adopting it.",
+      "label": "GENERATED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-11 / audience"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-11 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-12",
+      "criterion": "feasibility_shown",
+      "score": "unknown",
+      "evidence": "A draft vocabulary exists, but no venue participation, maker uptake or maintained disclosure is shown.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-11 / evidenceOfFeasibility"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-11 / needs"
+        },
+        {
+          "source": "G",
+          "locator": "What this hands on (proposals; the operator rules)"
+        }
+      ]
+    },
+    {
+      "direction": "M-12",
+      "criterion": "upkeep",
+      "score": "unknown",
+      "evidence": "The burden depends on governance and who updates maker statements. The direction provides neither a supported cadence nor an ownership arrangement.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-11 / upkeep"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-11 / needs"
+        }
+      ]
+    },
+    {
+      "direction": "M-12",
+      "criterion": "distinctness",
+      "score": "unknown",
+      "evidence": "The checked sources cover comparison data and source interfaces. The regulatory and inventory mentions are candidate leads, with no checked field-by-field disclosure comparison.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "P",
+          "locator": "rows[Android ROM Compat / devices.json]"
+        },
+        {
+          "source": "P",
+          "locator": "rows[Taku OS / raw-android manifest]"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-11 / priorArtNote"
+        }
+      ]
+    },
+    {
+      "direction": "M-12",
+      "criterion": "defensive_balance",
+      "score": "high",
+      "evidence": "Published policies and export declarations can clarify owner choices with little incremental exposure when kept at a public product-policy level.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-11 / form"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-11 / dualUse"
+        }
+      ]
+    },
+    {
+      "direction": "M-12",
+      "criterion": "safety_leverage",
+      "score": "medium",
+      "evidence": "Disclosed unlock, export and service-dependency policies can inform owner choices. A schema does not grant or enforce authority.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-11 / form"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-11 / needs"
+        }
+      ]
+    },
+    {
+      "direction": "M-12",
+      "criterion": "fit",
+      "score": "medium",
+      "evidence": "Fields could reuse the map's merged vocabulary after conflicts are resolved. The proposed schema has no concrete operational or Lean linkage.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "What this hands on (proposals; the operator rules)"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-11 / needs"
+        }
+      ]
+    },
+    {
+      "direction": "M-12",
+      "criterion": "time_to_first_use",
+      "score": "low",
+      "evidence": "Drafting fields can precede public use. Intended use depends on a venue and external adoption, missing from present plans.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-11 / needs"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-11 / discriminatingTest"
+        }
+      ]
+    },
+    {
+      "direction": "M-13",
+      "criterion": "value_to_people",
+      "score": "medium",
+      "evidence": "Downstream reviewers can identify evidence needing review and owners gain fresher guidance indirectly. Direct users are a specialist group.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-13 / audience"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-03 / audience"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 2 / The LineageOS fork, and What this hands on / proposal 3"
+        }
+      ]
+    },
+    {
+      "direction": "M-13",
+      "criterion": "feasibility_shown",
+      "score": "high",
+      "evidence": "164 of 164 file hashes and 34 of 34 AOSP project commits reproduced. All 70 sampled fork files matched recorded hashes. This shows the core sentinel, while the claim queue's triage remains untested.",
+      "label": "READ",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Candidate 1 / What reproduces (read)"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 2 / What reproduces (read)"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 2 / The LineageOS fork, and What this hands on / proposal 3"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-13 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-13",
+      "criterion": "upkeep",
+      "score": "medium",
+      "evidence": "Hashing is cheap to repeat. 63 of 82 changed paths and 13 fork differences show that interpreting flags is a recurring human obligation.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Candidate 1 / What reproduces (read)"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 2 / The LineageOS fork, and What this hands on / proposal 3"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-13 / upkeep"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-03 / upkeep"
+        }
+      ]
+    },
+    {
+      "direction": "M-13",
+      "criterion": "distinctness",
+      "score": "medium",
+      "evidence": "The checked comparators expose capability status and raw inventory. A pinned claim review across AOSP and forks is a specific additional workflow, with wider monitor coverage unchecked.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "P",
+          "locator": "rows[Taku OS / capability status]"
+        },
+        {
+          "source": "P",
+          "locator": "rows[Taku OS / raw-android manifest]"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 2 / The LineageOS fork, and What this hands on / proposal 3"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-13 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-13",
+      "criterion": "defensive_balance",
+      "score": "high",
+      "evidence": "Maintainers get current defensive review signals. Public status can be coarse while detailed deltas stay with maintainers, limiting extra exposure.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-13 / dualUse"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-03 / dualUse"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 2 / The LineageOS fork, and What this hands on / proposal 3"
+        }
+      ]
+    },
+    {
+      "direction": "M-13",
+      "criterion": "safety_leverage",
+      "score": "high",
+      "evidence": "Re-review tied to changed enforcement can retire misleading authority guidance before it is used. This is leverage over decisions about enforcement, with no runtime gate claimed.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Candidate 2 / The LineageOS fork, and What this hands on / proposal 3"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-13 / form"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-03 / needs"
+        }
+      ]
+    },
+    {
+      "direction": "M-13",
+      "criterion": "fit",
+      "score": "high",
+      "evidence": "Fork-aware re-pins directly maintain D9 source bindings and can invalidate policy or Lean correspondence claims when a dependency changes.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Candidate 2 / The LineageOS fork, and What this hands on / proposal 3"
+        },
+        {
+          "source": "G",
+          "locator": "What this hands on (proposals; the operator rules)"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-13 / needs"
+        }
+      ]
+    },
+    {
+      "direction": "M-13",
+      "criterion": "time_to_first_use",
+      "score": "high",
+      "evidence": "The reproduced re-pin and fork tables are usable by maintainers as a dated review input now. A minimal queue can be exercised against recorded changes.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Candidate 1 / What reproduces (read)"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 2 / What reproduces (read)"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-13 / discriminatingTest"
+        }
+      ]
+    },
+    {
+      "direction": "M-14",
+      "criterion": "value_to_people",
+      "score": "high",
+      "evidence": "People near an ownership or base-change decision gain consequential warnings about irreversible costs. The decision class is reusable and its population is unmeasured.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Candidate 2 / What reproduces (read) / Verified boot"
+        },
+        {
+          "source": "P",
+          "locator": "rows[Android ROM Compat / devices.json]"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-04 / audience"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-04 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-14",
+      "criterion": "feasibility_shown",
+      "score": "medium",
+      "evidence": "Open update-guard behavior and build-side verified-boot settings supply scoped example rows. Closed acceptance and actual compatibility remain unverified.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "P",
+          "locator": "rows[LineageOS / pinned open update guard]"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 2 / What reproduces (read) / Verified boot"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-04 / needs"
+        }
+      ]
+    },
+    {
+      "direction": "M-14",
+      "criterion": "upkeep",
+      "score": "medium",
+      "evidence": "A small set of sourced fields can be maintained per supported scope. Firmware and policy changes still need manual review, with expiry for unchecked claims.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Candidate 2 / What reproduces (read) / Verified boot"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-04 / upkeep"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-04 / failureModes"
+        }
+      ]
+    },
+    {
+      "direction": "M-14",
+      "criterion": "distinctness",
+      "score": "high",
+      "evidence": "The checked compatibility data already covers unlock status. The candidate locates missing wipe, custom-key acceptance and rollback fields, a material delta at that comparator.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "P",
+          "locator": "rows[Android ROM Compat / devices.json]"
+        },
+        {
+          "source": "P",
+          "locator": "rows[Android ROM Compat / features.json]"
+        },
+        {
+          "source": "G",
+          "locator": "Disagreements, settled / Prior art"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-04 / priorArtNote"
+        }
+      ]
+    },
+    {
+      "direction": "M-14",
+      "criterion": "defensive_balance",
+      "score": "high",
+      "evidence": "Dated cautions and explicit unknowns can prevent irreversible loss. A warning-only publication without procedural or targeting detail has low incremental attacker utility.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-04 / dualUse"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-04 / failureModes"
+        },
+        {
+          "source": "P",
+          "locator": "rows[LineageOS / pinned open update guard]"
+        }
+      ]
+    },
+    {
+      "direction": "M-14",
+      "criterion": "safety_leverage",
+      "score": "high",
+      "evidence": "Warnings can prevent an owner surrendering data or control at an irreversible boundary. Neither source settings nor an open guard can certify the whole chain.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Candidate 2 / What reproduces (read) / Verified boot"
+        },
+        {
+          "source": "P",
+          "locator": "rows[LineageOS / pinned open update guard]"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-04 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-14",
+      "criterion": "fit",
+      "score": "medium",
+      "evidence": "One-way costs supply owner decision inputs and can use trust labels. The attached direction offers no enforcement or formal proof dependency.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Candidate 2 / What reproduces (read) / Verified boot"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-04 / needs"
+        },
+        {
+          "source": "AR",
+          "locator": "DIR-04→DIR-01"
+        }
+      ]
+    },
+    {
+      "direction": "M-14",
+      "criterion": "time_to_first_use",
+      "score": "medium",
+      "evidence": "Public sources support a few caution rows. Checking decisive firmware or policy facts and giving dated scope still precedes actionable breadth.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "P",
+          "locator": "rows[LineageOS / pinned open update guard]"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 2 / What reproduces (read) / Verified boot"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-04 / discriminatingTest"
+        }
+      ]
+    },
+    {
+      "direction": "M-15",
+      "criterion": "value_to_people",
+      "score": "medium",
+      "evidence": "A quiet lint could save maintainer reviews and reduce declaration mistakes. Direct audience is specialized.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-13 / audience"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-13 / form"
+        },
+        {
+          "source": "G",
+          "locator": "What the reading finds / Q4 verdict, and Where the candidates part, and what each adds"
+        }
+      ]
+    },
+    {
+      "direction": "M-15",
+      "criterion": "feasibility_shown",
+      "score": "medium",
+      "evidence": "Rule extraction works on two trees. The reported spelling mismatch was in the extractor, so it is evidence of a regression case, with no device-tree lint defect established.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Candidate 2 / What reproduces (read)"
+        },
+        {
+          "source": "G",
+          "locator": "What the reading finds / Q4 verdict, and Where the candidates part, and what each adds"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 2 / What reproduces (read) / Verified boot"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-13 / evidenceOfFeasibility"
+        }
+      ]
+    },
+    {
+      "direction": "M-15",
+      "criterion": "upkeep",
+      "score": "medium",
+      "evidence": "Existing rule machinery is reusable. New vendor conventions and intentional exceptions need manual tuning and disposition.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "What the reading finds / Q4 verdict, and Where the candidates part, and what each adds"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-13 / upkeep"
+        }
+      ]
+    },
+    {
+      "direction": "M-15",
+      "criterion": "distinctness",
+      "score": "unknown",
+      "evidence": "The checked raw inventory is a different artifact and the candidate's comparable lint lookup failed, leaving current build checks unbenchmarked.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "P",
+          "locator": "rows[Taku OS / raw-android manifest]"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-13 / priorArtNote"
+        }
+      ]
+    },
+    {
+      "direction": "M-15",
+      "criterion": "defensive_balance",
+      "score": "high",
+      "evidence": "Private validation of declaration quality and generic issue classes benefits maintainers with little new exposure.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-13 / form"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-13 / dualUse"
+        },
+        {
+          "source": "G",
+          "locator": "What the reading finds / Q4 verdict, and Where the candidates part, and what each adds"
+        }
+      ]
+    },
+    {
+      "direction": "M-15",
+      "criterion": "safety_leverage",
+      "score": "medium",
+      "evidence": "Rules can ask for review of authority-relevant defaults. Maintainability and intention checks are indirect and do not change runtime policy.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Candidate 2 / What reproduces (read) / Verified boot"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-13 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-15",
+      "criterion": "fit",
+      "score": "medium",
+      "evidence": "The lint can reuse the map's derivation and receipts. No direct policy enforcement or formal proof link is proposed.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-13 / needs"
+        },
+        {
+          "source": "AR",
+          "locator": "DIR-02→DIR-13"
+        },
+        {
+          "source": "G",
+          "locator": "What the reading finds / Q4 verdict, and Where the candidates part, and what each adds"
+        }
+      ]
+    },
+    {
+      "direction": "M-15",
+      "criterion": "time_to_first_use",
+      "score": "medium",
+      "evidence": "A few rules could be repurposed in a short sprint. Time to useful maintainer-facing results depends on precision and confirmed intent.",
+      "label": "GENERATED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-13 / discriminatingTest"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-13 / needs"
+        }
+      ]
+    },
+    {
+      "direction": "M-16",
+      "criterion": "value_to_people",
+      "score": "medium",
+      "evidence": "An atlas can give several specialist groups a common phone-side starting point. Peer behavior and access still decide direct value.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-14 / audience"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-14 / form"
+        },
+        {
+          "source": "G",
+          "locator": "What the reading finds / Q4 verdict, and Where the candidates part, and what each adds"
+        }
+      ]
+    },
+    {
+      "direction": "M-16",
+      "criterion": "feasibility_shown",
+      "score": "medium",
+      "evidence": "Pinned feature and kernel configuration extraction and an existing interface catalogue support part of the substrate. Interface class coverage and peer checks remain unshown.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Candidate 2 / What reproduces (read)"
+        },
+        {
+          "source": "G",
+          "locator": "What the reading finds / Q4 verdict, and Where the candidates part, and what each adds"
+        },
+        {
+          "source": "P",
+          "locator": "rows[Taku OS / raw-android manifest]"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-14 / evidenceOfFeasibility"
+        }
+      ]
+    },
+    {
+      "direction": "M-16",
+      "criterion": "upkeep",
+      "score": "medium",
+      "evidence": "Reuse of selection machinery and a stable taxonomy can contain upkeep. Vendor configuration and availability still require new rules and evidence.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "What the reading finds / Q4 verdict, and Where the candidates part, and what each adds"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-14 / upkeep"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-14 / needs"
+        }
+      ]
+    },
+    {
+      "direction": "M-16",
+      "criterion": "distinctness",
+      "score": "medium",
+      "evidence": "Checked sources already catalogue many Android interfaces and selected user features. A product-scoped external interface and layer view adds a narrower contextual layer.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "P",
+          "locator": "rows[Taku OS / raw-android manifest]"
+        },
+        {
+          "source": "P",
+          "locator": "rows[Android ROM Compat / features.json]"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-14 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-16",
+      "criterion": "defensive_balance",
+      "score": "high",
+      "evidence": "Broad interface classes and clear source limits provide a defensive reference with little exposure beyond public declarations.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-14 / dualUse"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-14 / form"
+        },
+        {
+          "source": "P",
+          "locator": "rows[Taku OS / raw-android manifest]"
+        }
+      ]
+    },
+    {
+      "direction": "M-16",
+      "criterion": "safety_leverage",
+      "score": "low",
+      "evidence": "The atlas describes available interfaces. Peer authorization and owner consent lie outside the proposed declaration rows.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-14 / form"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-14 / failureModes"
+        }
+      ]
+    },
+    {
+      "direction": "M-16",
+      "criterion": "fit",
+      "score": "medium",
+      "evidence": "Interface rules extend the map's own derivation. The attached record supplies no direct policy action or Lean correspondence.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-14 / needs"
+        },
+        {
+          "source": "AR",
+          "locator": "DIR-02→DIR-14"
+        },
+        {
+          "source": "G",
+          "locator": "What the reading finds / Q4 verdict, and Where the candidates part, and what each adds"
+        }
+      ]
+    },
+    {
+      "direction": "M-16",
+      "criterion": "time_to_first_use",
+      "score": "medium",
+      "evidence": "A small fixture set could precede a wider atlas. The time and value of useful coverage depend on rule writing and an explicit peer boundary.",
+      "label": "GENERATED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-14 / axes"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-14 / discriminatingTest"
+        }
+      ]
+    },
+    {
+      "direction": "M-17",
+      "criterion": "value_to_people",
+      "score": "medium",
+      "evidence": "Authorized diagnostics could help repair and maintenance decisions in specialized settings. Phone-eligible readership and actual entitlement coverage remain unmeasured.",
+      "label": "GENERATED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-09 / audience"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-15 / audience"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-09 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-17",
+      "criterion": "feasibility_shown",
+      "score": "unknown",
+      "evidence": "The attached contract and reported public access sources do not establish an authorized handset-to-equipment read pairing.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-09 / evidenceOfFeasibility"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-15 / priorArtNote"
+        },
+        {
+          "source": "G",
+          "locator": "What the reading finds / Q4 verdict, and Where the candidates part, and what each adds"
+        }
+      ]
+    },
+    {
+      "direction": "M-17",
+      "criterion": "upkeep",
+      "score": "low",
+      "evidence": "Slow equipment turnover still leaves vendor authorization, firmware and jurisdictional changes. A domain steward is needed to keep scopes correct.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-09 / upkeep"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-15 / upkeep"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-15 / priorArtNote"
+        }
+      ]
+    },
+    {
+      "direction": "M-17",
+      "criterion": "distinctness",
+      "score": "unknown",
+      "evidence": "The checked Android inventory cannot compare authorized cross-equipment directories. The existing stack and legal leads do not establish a comparable phone matrix.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "P",
+          "locator": "rows[Taku OS / raw-android manifest]"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-15 / priorArtNote"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-09 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-17",
+      "criterion": "defensive_balance",
+      "score": "medium",
+      "evidence": "Documented owner-authorized reads offer value. Precise reach and control details would increase misuse, so the scored scope is read and entitlement status with synthetic records.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-09 / dualUse"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-15 / dualUse"
+        }
+      ]
+    },
+    {
+      "direction": "M-17",
+      "criterion": "safety_leverage",
+      "score": "medium",
+      "evidence": "The map identifies who controls diagnostic access and possible owner entitlements. It covers external read authority only.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-09 / form"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-15 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-17",
+      "criterion": "fit",
+      "score": "medium",
+      "evidence": "D9 authenticated ingress and the atlas offer a phone-side vocabulary. No attached material demonstrates a legal or equipment-side composition.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-09 / needs"
+        },
+        {
+          "source": "AR",
+          "locator": "DIR-14→DIR-15"
+        }
+      ]
+    },
+    {
+      "direction": "M-17",
+      "criterion": "time_to_first_use",
+      "score": "unknown",
+      "evidence": "A fictional documentation trial has a timebox. Access to a useful authorized read path for a real operator has no supported lead time.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-09 / needs"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-15 / needs"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-09 / discriminatingTest"
+        }
+      ]
+    },
+    {
+      "direction": "M-18",
+      "criterion": "value_to_people",
+      "score": "medium",
+      "evidence": "Authorized records portability can matter to owners facing continuity or migration. The affected audience for changed phones is unmeasured.",
+      "label": "GENERATED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-10 / audience"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-16 / audience"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-10 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-18",
+      "criterion": "feasibility_shown",
+      "score": "unknown",
+      "evidence": "Phone-side declarations and synthetic design leave actual authorized read/export and companion behavior across bases undemonstrated.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-10 / evidenceOfFeasibility"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-16 / evidenceOfFeasibility"
+        },
+        {
+          "source": "G",
+          "locator": "What the reading finds / Q4 verdict, and Where the candidates part, and what each adds"
+        }
+      ]
+    },
+    {
+      "direction": "M-18",
+      "criterion": "upkeep",
+      "score": "low",
+      "evidence": "Companion, platform and format changes can invalidate scope and continuity. Each supported connector needs recurrent domain and privacy review.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-10 / upkeep"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-16 / upkeep"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-16 / failureModes"
+        }
+      ]
+    },
+    {
+      "direction": "M-18",
+      "criterion": "distinctness",
+      "score": "unknown",
+      "evidence": "Integrity and interface catalogues are partial comparators. The attached candidate's other lead concerns a different intended use, leaving no checked export matrix comparison.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "P",
+          "locator": "rows[Android ROM Compat / features.json]"
+        },
+        {
+          "source": "P",
+          "locator": "rows[Taku OS / raw-android manifest]"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-16 / priorArtNote"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-10 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-18",
+      "criterion": "defensive_balance",
+      "score": "high",
+      "evidence": "Documented user-authorized export paths and synthetic records support portability with little added attacker access at that scope.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-10 / dualUse"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-16 / dualUse"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-10 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-18",
+      "criterion": "safety_leverage",
+      "score": "medium",
+      "evidence": "Portability and provenance improve owners' control of records and make external authority visible. The scored read path changes no device controls.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-10 / form"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-16 / needs"
+        }
+      ]
+    },
+    {
+      "direction": "M-18",
+      "criterion": "fit",
+      "score": "medium",
+      "evidence": "The candidate maps storage and ingress concepts to scoped evidence and observations. Clinical and connector assurance are outside that composition.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-10 / needs"
+        },
+        {
+          "source": "AR",
+          "locator": "DIR-07→DIR-16"
+        }
+      ]
+    },
+    {
+      "direction": "M-18",
+      "criterion": "time_to_first_use",
+      "score": "unknown",
+      "evidence": "Fixture validation has a proposed short timebox. A useful connector still depends on documentation and authorization absent from the comparison.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-10 / needs"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-16 / needs"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-10 / discriminatingTest"
+        }
+      ]
+    },
+    {
+      "direction": "M-19",
+      "criterion": "value_to_people",
+      "score": "medium",
+      "evidence": "Offline compatibility could help specialized field teams plan. Practically useful breadth and readership are unmeasured.",
+      "label": "GENERATED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-17 / audience"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-17 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-19",
+      "criterion": "feasibility_shown",
+      "score": "low",
+      "evidence": "Phone declaration inputs and reported existing peers give adjacent evidence. Field conditions, interoperability and offline availability remain untested.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "P",
+          "locator": "rows[Taku OS / raw-android manifest]"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-17 / needs"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-17 / priorArtNote"
+        }
+      ]
+    },
+    {
+      "direction": "M-19",
+      "criterion": "upkeep",
+      "score": "medium",
+      "evidence": "Some interface rows change slowly. Carrier and firmware availability plus field-verification needs require a standing domain reviewer.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-17 / upkeep"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-17 / needs"
+        }
+      ]
+    },
+    {
+      "direction": "M-19",
+      "criterion": "distinctness",
+      "score": "unknown",
+      "evidence": "The checked Android inventory and compatibility fields leave actual overlap with existing field-facing coverage unresolved.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "P",
+          "locator": "rows[Taku OS / raw-android manifest]"
+        },
+        {
+          "source": "P",
+          "locator": "rows[Android ROM Compat / features.json]"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-17 / priorArtNote"
+        }
+      ]
+    },
+    {
+      "direction": "M-19",
+      "criterion": "defensive_balance",
+      "score": "medium",
+      "evidence": "Generic civilian capability scopes can help planning. Sensitive operations invite aggregation risk, so benefit assumes no communications or deployment details.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-17 / dualUse"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-17 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-19",
+      "criterion": "safety_leverage",
+      "score": "low",
+      "evidence": "It primarily informs offline performance and compatibility. It has limited bearing on authorization to act for an owner.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-17 / form"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-17 / failureModes"
+        }
+      ]
+    },
+    {
+      "direction": "M-19",
+      "criterion": "fit",
+      "score": "unknown",
+      "evidence": "The attached relation establishes an interface-atlas dependency. It gives no concrete composition with policy, Lean or a named D9 operation.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "AR",
+          "locator": "DIR-14→DIR-17"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-17 / needs"
+        }
+      ]
+    },
+    {
+      "direction": "M-19",
+      "criterion": "time_to_first_use",
+      "score": "unknown",
+      "evidence": "The source sketch is specifiable. Time to a field-useful capability or partner check is unsupported.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-17 / needs"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-17 / discriminatingTest"
+        }
+      ]
+    },
+    {
+      "direction": "M-20",
+      "criterion": "value_to_people",
+      "score": "medium",
+      "evidence": "Logging fidelity and scoped compatibility can help labs, small producers and educators. Each instrument class reaches a specialized audience.",
+      "label": "GENERATED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-15 / audience"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-18 / audience"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-15 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-20",
+      "criterion": "feasibility_shown",
+      "score": "low",
+      "evidence": "Phone-side transport evidence and candidate-reported libraries supply analogues. No attached adapter conformance or background-logging outcome reproduces.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "What the reading finds / Q4 verdict, and Where the candidates part, and what each adds"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-15 / evidenceOfFeasibility"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-18 / priorArtNote"
+        }
+      ]
+    },
+    {
+      "direction": "M-20",
+      "criterion": "upkeep",
+      "score": "medium",
+      "evidence": "Instrument profiles can be stable, while Android background rules and fixture coverage still require repeated validation.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-18 / upkeep"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-15 / upkeep"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-15 / needs"
+        }
+      ]
+    },
+    {
+      "direction": "M-20",
+      "criterion": "distinctness",
+      "score": "unknown",
+      "evidence": "The intake-checked sources are general Android or compatibility catalogues. Candidate library leads lack a checked comparison to per-base logging or the proposed conformance kit.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "P",
+          "locator": "rows[Taku OS / raw-android manifest]"
+        },
+        {
+          "source": "P",
+          "locator": "rows[Android ROM Compat / features.json]"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-18 / priorArtNote"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-15 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-20",
+      "criterion": "defensive_balance",
+      "score": "high",
+      "evidence": "Generated observation-only streams and completeness checks give integration help with low incremental attacker utility.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-15 / dualUse"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-18 / dualUse"
+        }
+      ]
+    },
+    {
+      "direction": "M-20",
+      "criterion": "safety_leverage",
+      "score": "low",
+      "evidence": "The direction concerns data integrity and transport reliability. Owner action authorization is peripheral.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-15 / form"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-18 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-20",
+      "criterion": "fit",
+      "score": "medium",
+      "evidence": "Authenticated ingress and scoped observation records can represent transport fidelity. They establish no measurement truth or policy action.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-15 / needs"
+        },
+        {
+          "source": "AR",
+          "locator": "DIR-14→DIR-18"
+        }
+      ]
+    },
+    {
+      "direction": "M-20",
+      "criterion": "time_to_first_use",
+      "score": "medium",
+      "evidence": "A first useful fixture may be feasible within a short sprint. A dependable real instrument match takes additional adapter and background testing.",
+      "label": "GENERATED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-15 / discriminatingTest"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-18 / discriminatingTest"
+        }
+      ]
+    },
+    {
+      "direction": "M-21",
+      "criterion": "value_to_people",
+      "score": "medium",
+      "evidence": "Parts-to-function explanations could help repair and refurbishment decisions. The affected audience and task benefit remain unmeasured.",
+      "label": "GENERATED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-14 / audience"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-14 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-21",
+      "criterion": "feasibility_shown",
+      "score": "unknown",
+      "evidence": "The grading covers software declarations only. No attached teardown or variant-level physical evidence traces a representative link.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "What the reading finds / Q4 verdict, and Where the candidates part, and what each adds"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-14 / evidenceOfFeasibility"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-14 / needs"
+        }
+      ]
+    },
+    {
+      "direction": "M-21",
+      "criterion": "upkeep",
+      "score": "low",
+      "evidence": "Board and part revisions need variant-specific sourcing and cross-checks by repair specialists. Reusing a dated record gives limited coverage of new revisions.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-14 / upkeep"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-14 / needs"
+        }
+      ]
+    },
+    {
+      "direction": "M-21",
+      "criterion": "distinctness",
+      "score": "unknown",
+      "evidence": "Checked sources cover software interfaces and compatibility, leaving overlap with existing attributed physical and repair documentation unresolved.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "P",
+          "locator": "rows[Taku OS / raw-android manifest]"
+        },
+        {
+          "source": "G",
+          "locator": "Disagreements, settled / Prior art"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-14 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-21",
+      "criterion": "defensive_balance",
+      "score": "medium",
+      "evidence": "Public repair eligibility and part-function provenance can help defenders and owners. More granular physical mapping adds potential misuse and merits restriction.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-14 / dualUse"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-14 / failureModes"
+        }
+      ]
+    },
+    {
+      "direction": "M-21",
+      "criterion": "safety_leverage",
+      "score": "low",
+      "evidence": "Replaceability affects ownership options indirectly. The candidate has little bearing on software or agent authority.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-14 / form"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-14 / needs"
+        }
+      ]
+    },
+    {
+      "direction": "M-21",
+      "criterion": "fit",
+      "score": "unknown",
+      "evidence": "The relation supplies physical inventory to the full map, with no attached concrete composition with D9, the policy app or a Lean proof.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-14 / needs"
+        },
+        {
+          "source": "CR",
+          "locator": "DIR-14→DIR-01"
+        }
+      ]
+    },
+    {
+      "direction": "M-21",
+      "criterion": "time_to_first_use",
+      "score": "unknown",
+      "evidence": "A chart could be drafted if diagrams exist. Availability of sufficiently reliable variant evidence for first use is absent.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-14 / needs"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-14 / axes"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-14 / discriminatingTest"
+        }
+      ]
+    },
+    {
+      "direction": "M-22",
+      "criterion": "value_to_people",
+      "score": "medium",
+      "evidence": "A mapping of declared peripherals and possible mainline driver coverage could save porter investigation and indirectly help users of older phones.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-19 / audience"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-19 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-22",
+      "criterion": "feasibility_shown",
+      "score": "low",
+      "evidence": "Prior grading reproduced config derivation. The relevant device-tree inventories and driver matches have no attached reproduced results.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "What the reading finds / Q4 verdict, and Where the candidates part, and what each adds"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-19 / evidenceOfFeasibility"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-19 / needs"
+        }
+      ]
+    },
+    {
+      "direction": "M-22",
+      "criterion": "upkeep",
+      "score": "medium",
+      "evidence": "Merged trees can be relatively steady and extraction repeatable. Driver correspondence and firmware prerequisites still need manual checks across updates.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-19 / upkeep"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-19 / needs"
+        }
+      ]
+    },
+    {
+      "direction": "M-22",
+      "criterion": "distinctness",
+      "score": "unknown",
+      "evidence": "The checked catalogues cover Android, and the candidate could not read the closest mainline device-page comparator.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "P",
+          "locator": "rows[Taku OS / raw-android manifest]"
+        },
+        {
+          "source": "G",
+          "locator": "Disagreements, settled / Prior art"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-19 / priorArtNote"
+        }
+      ]
+    },
+    {
+      "direction": "M-22",
+      "criterion": "defensive_balance",
+      "score": "high",
+      "evidence": "A generic, declaration-only peripheral and driver inventory helps porters with little extra exposure beyond public trees.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-19 / dualUse"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-19 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-22",
+      "criterion": "safety_leverage",
+      "score": "low",
+      "evidence": "Driver inventory can support longevity decisions. It has little bearing on consent, delegation or actions in the person's name.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-19 / form"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-19 / failureModes"
+        }
+      ]
+    },
+    {
+      "direction": "M-22",
+      "criterion": "fit",
+      "score": "low",
+      "evidence": "The candidate uses a separate mainline inventory source and target venue. The relation records competition for scope, with no direct D9 operation, policy action or Lean proof.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-19 / needs"
+        },
+        {
+          "source": "AR",
+          "locator": "DIR-19→DIR-02"
+        }
+      ]
+    },
+    {
+      "direction": "M-22",
+      "criterion": "time_to_first_use",
+      "score": "medium",
+      "evidence": "A small hardware extraction could be built first. A useful driver match needs vocabulary and validation beyond the proposed parser.",
+      "label": "GENERATED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-19 / axes"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-19 / discriminatingTest"
+        }
+      ]
+    },
+    {
+      "direction": "M-23",
+      "criterion": "value_to_people",
+      "score": "low",
+      "evidence": "By scope the beneficiary is one owner. A private note can provide narrow direct use and no shared reach.",
+      "label": "READ",
+      "sources": [
+        {
+          "source": "M",
+          "locator": "M-23"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-12 / audience"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-21 / audience"
+        }
+      ]
+    },
+    {
+      "direction": "M-23",
+      "criterion": "feasibility_shown",
+      "score": "high",
+      "evidence": "Pinned readings and working derivations already exist to support a single-owner notebook using dated notes and links.",
+      "label": "READ",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Candidate 1 / What reproduces (read)"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 2 / What reproduces (read)"
+        },
+        {
+          "source": "G",
+          "locator": "Disagreements, settled / Prior art"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-12 / needs"
+        }
+      ]
+    },
+    {
+      "direction": "M-23",
+      "criterion": "upkeep",
+      "score": "high",
+      "evidence": "One owner can revisit a single set of pins on decisions and updates. There is no public freshness obligation to sustain.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-12 / upkeep"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-21 / upkeep"
+        }
+      ]
+    },
+    {
+      "direction": "M-23",
+      "criterion": "distinctness",
+      "score": "low",
+      "evidence": "The scope reuses existing evidence for one owner and creates no public artifact with incremental coverage.",
+      "label": "READ",
+      "sources": [
+        {
+          "source": "M",
+          "locator": "M-23"
+        },
+        {
+          "source": "G",
+          "locator": "Disagreements, settled / Prior art"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-12 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-23",
+      "criterion": "defensive_balance",
+      "score": "high",
+      "evidence": "Private notes avoid public aggregation and can help the owner's defensive decisions. Local storage still needs ordinary minimization.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-12 / dualUse"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-21 / dualUse"
+        }
+      ]
+    },
+    {
+      "direction": "M-23",
+      "criterion": "safety_leverage",
+      "score": "medium",
+      "evidence": "The notebook can focus one owner's approval and trust decisions. It creates no shared or platform enforcement.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CG",
+          "locator": "DIR-12 / form"
+        },
+        {
+          "source": "CC",
+          "locator": "DIR-21 / form"
+        }
+      ]
+    },
+    {
+      "direction": "M-23",
+      "criterion": "fit",
+      "score": "medium",
+      "evidence": "Private source notes can inform the owner's policy choices using D9 and trust concepts. Shared tooling and evidence contributions are excluded by design.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "CC",
+          "locator": "DIR-21 / form"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-12 / needs"
+        },
+        {
+          "source": "G",
+          "locator": "What this hands on (proposals; the operator rules)"
+        }
+      ]
+    },
+    {
+      "direction": "M-23",
+      "criterion": "time_to_first_use",
+      "score": "high",
+      "evidence": "The owner can use a dated private checklist with existing receipts immediately and record evidence gaps as stops.",
+      "label": "INFERRED",
+      "sources": [
+        {
+          "source": "G",
+          "locator": "Candidate 1 / What reproduces (read)"
+        },
+        {
+          "source": "G",
+          "locator": "Candidate 2 / What reproduces (read)"
+        },
+        {
+          "source": "CG",
+          "locator": "DIR-12 / needs"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3796 @@
+{
+  "input": {
+    "device": "dodge",
+    "base": {
+      "project": "LineageOS",
+      "branch": "lineage-24.0",
+      "aospTag": "android-17.0.0_r1",
+      "manifest": {
+        "repo": "LineageOS/android",
+        "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+      }
+    },
+    "rootRepo": "LineageOS/android_device_oneplus_dodge",
+    "productFile": "lineage_dodge.mk",
+    "makeVariables": {
+      "TARGET_IS_TABLET": "false",
+      "SRC_TARGET_DIR": "build/make/target"
+    },
+    "repositories": [
+      {
+        "repo": "LineageOS/android_device_oneplus_dodge",
+        "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+        "pinOrigin": "attachment",
+        "targetPath": "device/oneplus/dodge",
+        "access": "source"
+      },
+      {
+        "repo": "LineageOS/android_device_oneplus_sm8750-common",
+        "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+        "pinOrigin": "attachment",
+        "targetPath": "device/oneplus/sm8750-common",
+        "access": "source"
+      },
+      {
+        "repo": "LineageOS/android_hardware_oplus",
+        "commit": "09e74c2aae835eb6c6f66d2b3b234fec06900daa",
+        "pinOrigin": "additional lineage-24.0 ref",
+        "targetPath": "hardware/oplus",
+        "access": "source"
+      },
+      {
+        "repo": "LineageOS/android_kernel_oneplus_sm8750",
+        "commit": "01ee97578159bc9cb2a60f559d20510ce33add6a",
+        "pinOrigin": "attachment",
+        "targetPath": "kernel/oneplus/sm8750",
+        "access": "source"
+      },
+      {
+        "repo": "LineageOS/android_kernel_oneplus_sm8750-devicetrees",
+        "commit": "d77b6851f0db0d2dcf8cae500489316353ee51d6",
+        "pinOrigin": "additional lineage-24.0 ref",
+        "targetPath": "kernel/oneplus/sm8750-devicetrees",
+        "access": "source"
+      },
+      {
+        "repo": "LineageOS/android_kernel_oneplus_sm8750-modules",
+        "commit": "95464088e045bdbe2c81d2f8e27dcfc8698a0df1",
+        "pinOrigin": "additional lineage-24.0 ref",
+        "targetPath": "kernel/oneplus/sm8750-modules",
+        "access": "source"
+      },
+      {
+        "repo": "TheMuppets/proprietary_vendor_oneplus_dodge",
+        "commit": "7f276bc7e949235879a38d5756701b2181422d9d",
+        "pinOrigin": "attachment",
+        "targetPath": "vendor/oneplus/dodge",
+        "access": "metadata",
+        "tree": "3dac0d4accbe16c2327b85bc1d7f756b65ad0497"
+      },
+      {
+        "repo": "TheMuppets/proprietary_vendor_oneplus_sm8750-common",
+        "commit": "7f907ffcc2832d029e0b8430431b7c421732ddcc",
+        "pinOrigin": "attachment",
+        "targetPath": "vendor/oneplus/sm8750-common",
+        "access": "metadata",
+        "tree": "087a130f890f704335929d23ebc0b2c0b10b1882"
+      }
+    ]
+  },
+  "provenance": "executed",
+  "observedSourceFiles": [
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "AndroidProducts.mk",
+      "kind": "makefile",
+      "licence": "Apache-2.0",
+      "sha256": "9fd10d8dc2374e726b60859b2fddf13991203b7fc670c7a35130ec5383079b95"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "BoardConfig.mk",
+      "kind": "makefile",
+      "licence": "Apache-2.0",
+      "sha256": "43e025acfc7e738f9096f3b3239fc954f5f4c612de2b72c507a90fa27354a837"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "device.mk",
+      "kind": "makefile",
+      "licence": "Apache-2.0",
+      "sha256": "4da8771a00d1fba4682cb979b584bf148c4b8163126a6dbc2027818f4f2313bf"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "lineage.dependencies",
+      "kind": "other",
+      "licence": "unknown",
+      "sha256": "86735a516d2cf8eba28b23b6979e1803bb942c37d56f94bc59ac3192faa671bc"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "lineage_dodge.mk",
+      "kind": "makefile",
+      "licence": "Apache-2.0",
+      "sha256": "d20fa9e4fae9404ac61d7e486657a178154e3f8ac4d2be8fa9a6538121e7ff82"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "overlay-lineage/lineage-sdk/lineage/res/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "b18e839b671bfdce6b1478f25e2aa8a80516a269511ac72638b35b3b22e641ab"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "overlay-lineage/packages/apps/Aperture/app/src/main/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "409fb50278087cfe14ef85393d86f3166317ff40aaf5136f1a484509e3afb803"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "overlay/EuiccPolicyResTarget/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "75e3761a4fc244508a577d22416d820bdadbd83c79432c7eed447995799a1880"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "overlay/FrameworksResTargetEuicc/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "ee6c51d63bbc0a7d5afef9a35d81887ce6519ecc787d1dacf0d5c91a3e70a2bd"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "overlay/KeyHandlerResTarget/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "6dd25a74197c57b591a24cbb2507a6453c8dce982eafbe87f912a269c2115b87"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "overlay/KeyHandlerResTarget/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "9fba8ce21d2cd56045ae7b5eb698c3f86528d82fcd3b845d628e44de28aa887f"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "overlay/OPlusFrameworksResTarget/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "c72b35206b4c22438147f7673d75650389d40f866886df87872d57124b2dc675"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "overlay/OPlusFrameworksResTarget/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "1fbdace17ceb853f5bba4af7480cc2bdfb27266ea06af6d863bc7ad8f7ba24b5"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "overlay/OPlusSettingsProviderResTarget/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "66971fcf18a148c867f52c159ce2ee96e1d07aa9adc51adc066b528d1fd7691b"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "overlay/OPlusSettingsResTarget/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "2b7f6ae5373273a1989c7f3edd2bd8414bc8ca69b7e20c6eded02721a5e772c8"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "overlay/OPlusSettingsResTarget/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "9a5b68086f7c3286f95ea1b57f673cfd7dfd785e814c2bf46b33444fc7784807"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "overlay/OPlusSystemUIResTarget/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "2a178b95b19353d1895a6cd060faca2c0697ef8dc28f3f586b9726b12392bce2"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "overlay/OPlusSystemUIResTarget/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "0a175bd022f69fe775d34ad6d38f0a52c4bbab7e3dc3cfd98fc64f8b2d062338"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "overlay/SecureElement/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "99313649ff43e95a02d964697efc5cd5913eca03b47da33fdf1765e119813f46"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "overlay/SecureElement/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "unknown",
+      "sha256": "886c9501a0da9c33c6a6fc33edbbfd73620b31e50dfe94d986d8a31a305d6e9e"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "proprietary-files-thermal-engine.txt",
+      "kind": "blob inventory",
+      "licence": "unknown",
+      "sha256": "98e9fc1c4744460b4d2a718bab392d0ceb080e3871330e7b52326850ee900881"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "proprietary-files.txt",
+      "kind": "blob inventory",
+      "licence": "unknown",
+      "sha256": "4e642b22a3859e131e2d279047797a72d00fdd2c5adae9bf76e899af893ec41a"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "proprietary-firmware.txt",
+      "kind": "blob inventory",
+      "licence": "unknown",
+      "sha256": "6f98e9df7c441f555e752d982f8cfab22a1b5850598b94bec8c741f2faaef675"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "BoardConfigCommon.mk",
+      "kind": "makefile",
+      "licence": "Apache-2.0",
+      "sha256": "7ba8c229173be51ec049d2887d66d9c95f6c65baf77109f60c15147359e3df88"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "common.mk",
+      "kind": "makefile",
+      "licence": "Apache-2.0",
+      "sha256": "e9b2e3aee1792490e624f61d684324e2b0e5dc11f93534ec0a4602c6550de36a"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "lineage.dependencies",
+      "kind": "other",
+      "licence": "unknown",
+      "sha256": "d078cdd94b7b2417687a3231691f5132891467fbe137c90cd51a60b5d86fc334"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "overlay-lineage/lineage-sdk/lineage/res/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "13674e515525bc3d631782692e71402f61c79fcb9d486e96dbac959fdcdd69a8"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "overlay-lineage/packages/apps/Settings/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "6489e5354f6a49d6480f9208f36da2f672873a83a22cc251116b88ad2eb792d9"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "overlay/CarrierConfigResCommon/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "1fecca314355f7148dc0a84d1226ad5a543c41cebc4d09363bb9559efc28db82"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "overlay/FrameworksResTargetCommon/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "70ca3a83d5f4957196df725ee416135fc03ed439f60042b29ee510ec9904d805"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "overlay/FrameworksResTargetCommon/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "c7444441e545f5e28d6fe10686d0bc14a688aff07045b489a161e2994821d79e"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "overlay/FrameworksResTargetPhone/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "66173d67bbc05538a036bb46e0b126376e4b4c49e5fb6cd17deb4ab272f9d471"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "overlay/FrameworksResTargetPhone/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "0b59fcab51ad0c1fcb983a424d78efe3e623d25ab8b217655a9f975eefcee54a"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "overlay/NfcResCommon_Sys/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "ad5f0d9e2f0e874b6c70caed85425228cb0196478555b5c51479d3d1568daa84"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "overlay/NfcResCommon_Sys/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "unknown",
+      "sha256": "f1ab1e65f1f21186434ef0a6d2f64fa81ab6e89b2d8b0d9c1ad8eaaf6865c5b4"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "overlay/OPlusFrameworksResCommon/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "c5ea004d164757210981b05065ac079a6fdbcbe8eb2d09398c4b8fcfdd80748f"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "overlay/OPlusFrameworksResCommon/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "41f4909aae0d99220395a3ee5d03fcda936d7f5ceff9347d52bc2899c23e24f6"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "overlay/OPlusSettingsResCommon/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "72dce9f063d2972ba65620390157aa5cf30ed78a743bbf8be0945ef2b412c57b"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "overlay/OPlusSettingsResCommon/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "c3cb1033be7fd52e6b9142bbb2ff95451a552d5361f6520316652aaa2125638b"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "overlay/OplusDozeResCommon/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "686dcf8763277a8e510f041ed0df0190c43fe704758d2d2ef68256c294ab372f"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "overlay/OplusDozeResCommon/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "17fe14ce1b9237d9a76a1fad1acfcc9d88dcd03489993b67eec2367cba7a8a18"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "overlay/WifiResTarget/Android.bp",
+      "kind": "other",
+      "licence": "Apache-2.0",
+      "sha256": "0067740d014a881ec0819e2339488ad57fcf40f40e3945843f0bc6a63856dc45"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "overlay/WifiResTarget/res/values/config.xml",
+      "kind": "overlay",
+      "licence": "Apache-2.0",
+      "sha256": "a84de826bf8b0f9e8cc95dc9138ccb90e4a8179af6da74d31d2a206a9b45a6d8"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "proprietary-files-phone.txt",
+      "kind": "blob inventory",
+      "licence": "unknown",
+      "sha256": "56e45f39195a5f55ea1c9a2339de55d5b0dff2941bee10a14eeb46a586d0ffeb"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "proprietary-files.txt",
+      "kind": "blob inventory",
+      "licence": "unknown",
+      "sha256": "957ef03a6608c6066530af7f308bed1cb7db3df24f33ff812aa8b6f129afb0d7"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "vintf/manifest_sun.xml",
+      "kind": "manifest",
+      "licence": "BSD-3-Clause",
+      "sha256": "b20aca7083d5147d4235f45d86cb9c5ca9e4d257deb5e253908a8deea40f553b"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "vintf/network_manifest.xml",
+      "kind": "manifest",
+      "licence": "BSD-3-Clause",
+      "sha256": "13263b10faf16dc16facbefd01c6f73f19e760692cfb93123b75755404e24bca"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "vintf/network_manifest_odm.xml",
+      "kind": "manifest",
+      "licence": "BSD-3-Clause",
+      "sha256": "a7a68ebc959590823149bd2954c65aefa817107308a632fa925602769b734605"
+    },
+    {
+      "repo": "LineageOS/android_hardware_oplus",
+      "commit": "09e74c2aae835eb6c6f66d2b3b234fec06900daa",
+      "path": "oplus-fwk/oplus-fwk.mk",
+      "kind": "makefile",
+      "licence": "Apache-2.0",
+      "sha256": "99e1c5d4dd0922342d16bcc7ac2db4b48b403cdfd97a4c1d073c3d260f33ad4b"
+    },
+    {
+      "repo": "LineageOS/android_hardware_oplus",
+      "commit": "09e74c2aae835eb6c6f66d2b3b234fec06900daa",
+      "path": "overlay/generic/generic.mk",
+      "kind": "makefile",
+      "licence": "Apache-2.0",
+      "sha256": "d447aa86c433d080cc534a54cdd01cf385abbd7a652958af39cf559ca192a550"
+    },
+    {
+      "repo": "LineageOS/android_hardware_oplus",
+      "commit": "09e74c2aae835eb6c6f66d2b3b234fec06900daa",
+      "path": "overlay/qssi/qssi.mk",
+      "kind": "makefile",
+      "licence": "Apache-2.0",
+      "sha256": "d73e3dc6e48aa44f6158653f974280ad21baf7e28b6e2e9b27ca76834108ab73"
+    },
+    {
+      "repo": "LineageOS/android_hardware_oplus",
+      "commit": "09e74c2aae835eb6c6f66d2b3b234fec06900daa",
+      "path": "sepolicy/qti/SEPolicy.mk",
+      "kind": "makefile",
+      "licence": "Apache-2.0",
+      "sha256": "57c38594e0c365071761c11d71ef69a045babed7ca3722827c8eeff4b66c5cbb"
+    },
+    {
+      "repo": "LineageOS/android_kernel_oneplus_sm8750",
+      "commit": "01ee97578159bc9cb2a60f559d20510ce33add6a",
+      "path": "arch/arm64/configs/gki_defconfig",
+      "kind": "kernel config",
+      "licence": "unknown",
+      "sha256": "8cd95a18850c5a3565cb1f57721b52806af17dab54a6c59d506dd01c22b3c03e"
+    },
+    {
+      "repo": "LineageOS/android_kernel_oneplus_sm8750",
+      "commit": "01ee97578159bc9cb2a60f559d20510ce33add6a",
+      "path": "arch/arm64/configs/vendor/oplus/sun_perf.config",
+      "kind": "kernel config",
+      "licence": "unknown",
+      "sha256": "b98f1bc33af62e7de3cbcae0b76aad49ed0cabc1349323a0951dbcac25db0a60"
+    },
+    {
+      "repo": "LineageOS/android_kernel_oneplus_sm8750",
+      "commit": "01ee97578159bc9cb2a60f559d20510ce33add6a",
+      "path": "arch/arm64/configs/vendor/sun_perf.config",
+      "kind": "kernel config",
+      "licence": "unknown",
+      "sha256": "efcb90a6bf5c995cb3178d330b0f2f840c1c021288935c62b9cf692ee0385c66"
+    }
+  ],
+  "rows": [
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-01",
+      "components": [
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "AndroidProducts.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "9fd10d8dc2374e726b60859b2fddf13991203b7fc670c7a35130ec5383079b95",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "device.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "4da8771a00d1fba4682cb979b584bf148c4b8163126a6dbc2027818f4f2313bf",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "lineage_dodge.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "d20fa9e4fae9404ac61d7e486657a178154e3f8ac4d2be8fa9a6538121e7ff82",
+          "matches": [
+            {
+              "type": "inherit",
+              "value": "build/make/target/product/full_base_telephony.mk",
+              "line": 8
+            }
+          ]
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_sm8750-common",
+          "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+          "path": "common.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "e9b2e3aee1792490e624f61d684324e2b0e5dc11f93534ec0a4602c6550de36a",
+          "matches": [
+            {
+              "type": "copy",
+              "value": "$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.telephony.cdma.xml",
+              "line": 447,
+              "qualifier": "ifneq ($(TARGET_IS_TABLET),true)"
+            },
+            {
+              "type": "copy",
+              "value": "$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.telephony.gsm.xml",
+              "line": 447,
+              "qualifier": "ifneq ($(TARGET_IS_TABLET),true)"
+            }
+          ]
+        }
+      ],
+      "present": "present",
+      "presentEvidence": {
+        "label": "INFERRED",
+        "rules": [
+          "radio-telephony"
+        ],
+        "scope": [
+          "Core cellular integration recipe"
+        ],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "Source declarations at the stated product and conditions.",
+      "verdict": "CONFIRMED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-02",
+      "components": [
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "AndroidProducts.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "9fd10d8dc2374e726b60859b2fddf13991203b7fc670c7a35130ec5383079b95",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "device.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "4da8771a00d1fba4682cb979b584bf148c4b8163126a6dbc2027818f4f2313bf",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "lineage_dodge.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "d20fa9e4fae9404ac61d7e486657a178154e3f8ac4d2be8fa9a6538121e7ff82",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "proprietary-files.txt",
+          "kind": "blob inventory",
+          "licence": "unknown",
+          "sha256": "4e642b22a3859e131e2d279047797a72d00fdd2c5adae9bf76e899af893ec41a",
+          "matches": [
+            {
+              "type": "blob",
+              "value": "vendor/bin/hw/vendor.qti.camera.provider-service_64",
+              "line": 1036,
+              "listedBlob": {
+                "path": "vendor/bin/hw/vendor.qti.camera.provider-service_64",
+                "destination": "vendor/bin/hw/vendor.qti.camera.provider-service_64",
+                "declaredDigest": null,
+                "licence": "proprietary: path and hash only"
+              }
+            },
+            {
+              "type": "blob",
+              "value": "vendor/etc/vintf/manifest/vendor.qti.camera.provider.xml",
+              "line": 1040,
+              "listedBlob": {
+                "path": "vendor/etc/vintf/manifest/vendor.qti.camera.provider.xml",
+                "destination": "vendor/etc/vintf/manifest/vendor.qti.camera.provider.xml",
+                "declaredDigest": null,
+                "licence": "proprietary: path and hash only"
+              }
+            }
+          ]
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_sm8750-common",
+          "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+          "path": "common.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "e9b2e3aee1792490e624f61d684324e2b0e5dc11f93534ec0a4602c6550de36a",
+          "matches": [
+            {
+              "type": "copy",
+              "value": "$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.camera.flash-autofocus.xml",
+              "line": 131
+            },
+            {
+              "type": "copy",
+              "value": "$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.camera.front.xml",
+              "line": 131
+            },
+            {
+              "type": "copy",
+              "value": "$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.camera.full.xml",
+              "line": 131
+            }
+          ]
+        }
+      ],
+      "present": "present",
+      "presentEvidence": {
+        "label": "INFERRED",
+        "rules": [
+          "camera-provider"
+        ],
+        "scope": [
+          "Camera provider listing and advertised capture feature"
+        ],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "Source declarations at the stated product and conditions.",
+      "verdict": "CONFIRMED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-03",
+      "components": [
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "AndroidProducts.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "9fd10d8dc2374e726b60859b2fddf13991203b7fc670c7a35130ec5383079b95",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "device.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "4da8771a00d1fba4682cb979b584bf148c4b8163126a6dbc2027818f4f2313bf",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "lineage_dodge.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "d20fa9e4fae9404ac61d7e486657a178154e3f8ac4d2be8fa9a6538121e7ff82",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_sm8750-common",
+          "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+          "path": "common.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "e9b2e3aee1792490e624f61d684324e2b0e5dc11f93534ec0a4602c6550de36a",
+          "matches": [
+            {
+              "type": "copy",
+              "value": "$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.bluetooth.xml",
+              "line": 121
+            },
+            {
+              "type": "package",
+              "value": "android.hardware.bluetooth.audio-impl",
+              "line": 114
+            }
+          ]
+        }
+      ],
+      "present": "present",
+      "presentEvidence": {
+        "label": "INFERRED",
+        "rules": [
+          "bluetooth-radio-audio"
+        ],
+        "scope": [
+          "Bluetooth radio and audio recipe"
+        ],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "Source declarations at the stated product and conditions.",
+      "verdict": "CONFIRMED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-04",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-05",
+      "components": [
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "AndroidProducts.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "9fd10d8dc2374e726b60859b2fddf13991203b7fc670c7a35130ec5383079b95",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "device.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "4da8771a00d1fba4682cb979b584bf148c4b8163126a6dbc2027818f4f2313bf",
+          "matches": [
+            {
+              "type": "package",
+              "value": "android.hardware.nfc-service.nxp",
+              "line": 56
+            }
+          ]
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "lineage_dodge.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "d20fa9e4fae9404ac61d7e486657a178154e3f8ac4d2be8fa9a6538121e7ff82",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_sm8750-common",
+          "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+          "path": "common.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "e9b2e3aee1792490e624f61d684324e2b0e5dc11f93534ec0a4602c6550de36a",
+          "matches": [
+            {
+              "type": "copy",
+              "value": "$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.nfc.xml",
+              "line": 318,
+              "qualifier": "ifneq ($(TARGET_IS_TABLET),true)"
+            }
+          ]
+        }
+      ],
+      "present": "present",
+      "presentEvidence": {
+        "label": "INFERRED",
+        "rules": [
+          "nfc-radio"
+        ],
+        "scope": [
+          "NFC feature and targeted HAL recipe"
+        ],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "Source declarations at the stated product and conditions.",
+      "verdict": "CONFIRMED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-06",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-07",
+      "components": [
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "AndroidProducts.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "9fd10d8dc2374e726b60859b2fddf13991203b7fc670c7a35130ec5383079b95",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "device.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "4da8771a00d1fba4682cb979b584bf148c4b8163126a6dbc2027818f4f2313bf",
+          "matches": [
+            {
+              "type": "package",
+              "value": "KeyHandler",
+              "line": 11
+            },
+            {
+              "type": "package",
+              "value": "tri-state-key-calibrate",
+              "line": 11
+            }
+          ]
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "lineage_dodge.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "d20fa9e4fae9404ac61d7e486657a178154e3f8ac4d2be8fa9a6538121e7ff82",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "overlay-lineage/lineage-sdk/lineage/res/res/values/config.xml",
+          "kind": "overlay",
+          "licence": "Apache-2.0",
+          "sha256": "b18e839b671bfdce6b1478f25e2aa8a80516a269511ac72638b35b3b22e641ab",
+          "matches": [
+            {
+              "type": "overlay",
+              "value": "config_deviceKeyHandlerLibs=/system_ext/app/KeyHandler/KeyHandler.apk"
+            }
+          ]
+        }
+      ],
+      "present": "present",
+      "presentEvidence": {
+        "label": "INFERRED",
+        "rules": [
+          "slider-overlay"
+        ],
+        "scope": [
+          "Key-handler package and framework resource routing"
+        ],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "Source declarations at the stated product and conditions.",
+      "verdict": "CONFIRMED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-10",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-11",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-12",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-13",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-14",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-15",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-16",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-17",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [
+        "D9-X21"
+      ],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-20",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-21",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [
+        "D9-X04",
+        "D9-X06",
+        "D9-X24"
+      ],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-22",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [
+        "D9-X05",
+        "D9-X06",
+        "D9-X12",
+        "D9-X24"
+      ],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-23",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-24",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [
+        "D9-X03",
+        "D9-X06",
+        "D9-X24"
+      ],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-25",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [
+        "D9-X27"
+      ],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-26",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [
+        "D9-X03"
+      ],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-27",
+      "components": [
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "AndroidProducts.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "9fd10d8dc2374e726b60859b2fddf13991203b7fc670c7a35130ec5383079b95",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "device.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "4da8771a00d1fba4682cb979b584bf148c4b8163126a6dbc2027818f4f2313bf",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "lineage_dodge.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "d20fa9e4fae9404ac61d7e486657a178154e3f8ac4d2be8fa9a6538121e7ff82",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_sm8750-common",
+          "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+          "path": "common.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "e9b2e3aee1792490e624f61d684324e2b0e5dc11f93534ec0a4602c6550de36a",
+          "matches": [
+            {
+              "type": "package",
+              "value": "vendor.lineage.health-service.default",
+              "line": 291
+            },
+            {
+              "type": "soong",
+              "value": "lineage_health.charging_control_charging_path=/sys/class/oplus_chg/battery/mmi_charging_enable",
+              "line": 294
+            }
+          ]
+        }
+      ],
+      "present": "present",
+      "presentEvidence": {
+        "label": "INFERRED",
+        "rules": [
+          "charge-actuator"
+        ],
+        "scope": [
+          "Lineage Health and a configured charge enable/disable actuator"
+        ],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "Source declarations at the stated product and conditions.",
+      "verdict": "CONFIRMED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-28",
+      "components": [
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "AndroidProducts.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "9fd10d8dc2374e726b60859b2fddf13991203b7fc670c7a35130ec5383079b95",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "device.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "4da8771a00d1fba4682cb979b584bf148c4b8163126a6dbc2027818f4f2313bf",
+          "matches": [
+            {
+              "type": "package",
+              "value": "android.hardware.security.keymint3-service.strongbox.nxp",
+              "line": 31
+            }
+          ]
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "lineage_dodge.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "d20fa9e4fae9404ac61d7e486657a178154e3f8ac4d2be8fa9a6538121e7ff82",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_sm8750-common",
+          "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+          "path": "proprietary-files.txt",
+          "kind": "blob inventory",
+          "licence": "unknown",
+          "sha256": "957ef03a6608c6066530af7f308bed1cb7db3df24f33ff812aa8b6f129afb0d7",
+          "matches": [
+            {
+              "type": "blob",
+              "value": "vendor/bin/hw/android.hardware.security.keymint-service-qti",
+              "line": 383,
+              "listedBlob": {
+                "path": "vendor/bin/hw/android.hardware.security.keymint-service-qti",
+                "destination": "vendor/bin/hw/android.hardware.security.keymint-service-qti",
+                "declaredDigest": null,
+                "licence": "proprietary: path and hash only"
+              }
+            }
+          ]
+        }
+      ],
+      "present": "present",
+      "presentEvidence": {
+        "label": "INFERRED",
+        "rules": [
+          "keymint-declaration"
+        ],
+        "scope": [
+          "KeyMint service backing candidate"
+        ],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [
+        "D9-X19",
+        "D9-X20"
+      ],
+      "note": "Source declarations at the stated product and conditions.",
+      "verdict": "CONFIRMED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-29",
+      "components": [
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "AndroidProducts.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "9fd10d8dc2374e726b60859b2fddf13991203b7fc670c7a35130ec5383079b95",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "device.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "4da8771a00d1fba4682cb979b584bf148c4b8163126a6dbc2027818f4f2313bf",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "lineage_dodge.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "d20fa9e4fae9404ac61d7e486657a178154e3f8ac4d2be8fa9a6538121e7ff82",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_sm8750-common",
+          "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+          "path": "common.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "e9b2e3aee1792490e624f61d684324e2b0e5dc11f93534ec0a4602c6550de36a",
+          "matches": [
+            {
+              "type": "package",
+              "value": "android.hardware.usb-service.qti",
+              "line": 482
+            },
+            {
+              "type": "copy",
+              "value": "$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.usb.host.xml",
+              "line": 492
+            }
+          ]
+        }
+      ],
+      "present": "present",
+      "presentEvidence": {
+        "label": "INFERRED",
+        "rules": [
+          "usb-role-service"
+        ],
+        "scope": [
+          "USB HAL and host feature recipe"
+        ],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "Source declarations at the stated product and conditions.",
+      "verdict": "CONFIRMED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-30",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-31",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-32",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-33",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-34",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-35",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-40",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-41",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-42",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-43",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-50",
+      "components": [
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "AndroidProducts.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "9fd10d8dc2374e726b60859b2fddf13991203b7fc670c7a35130ec5383079b95",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "device.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "4da8771a00d1fba4682cb979b584bf148c4b8163126a6dbc2027818f4f2313bf",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "lineage_dodge.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "d20fa9e4fae9404ac61d7e486657a178154e3f8ac4d2be8fa9a6538121e7ff82",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_sm8750-common",
+          "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+          "path": "common.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "e9b2e3aee1792490e624f61d684324e2b0e5dc11f93534ec0a4602c6550de36a",
+          "matches": [
+            {
+              "type": "copy",
+              "value": "$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.telephony.ims.xml",
+              "line": 447,
+              "qualifier": "ifneq ($(TARGET_IS_TABLET),true)"
+            }
+          ]
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_sm8750-common",
+          "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+          "path": "proprietary-files-phone.txt",
+          "kind": "blob inventory",
+          "licence": "unknown",
+          "sha256": "56e45f39195a5f55ea1c9a2339de55d5b0dff2941bee10a14eeb46a586d0ffeb",
+          "matches": [
+            {
+              "type": "blob",
+              "value": "system_ext/priv-app/ims/ims.apk",
+              "line": 283,
+              "listedBlob": {
+                "path": "system_ext/priv-app/ims/ims.apk",
+                "destination": "system_ext/priv-app/ims/ims.apk",
+                "declaredDigest": null,
+                "licence": "proprietary: path and hash only"
+              }
+            }
+          ]
+        }
+      ],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": [
+          "voice-over-lte"
+        ]
+      },
+      "works": [],
+      "d9": [],
+      "note": "Matched only part of a rule. See component matches.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-51",
+      "components": [
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "AndroidProducts.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "9fd10d8dc2374e726b60859b2fddf13991203b7fc670c7a35130ec5383079b95",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "device.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "4da8771a00d1fba4682cb979b584bf148c4b8163126a6dbc2027818f4f2313bf",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "lineage_dodge.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "d20fa9e4fae9404ac61d7e486657a178154e3f8ac4d2be8fa9a6538121e7ff82",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_sm8750-common",
+          "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+          "path": "common.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "e9b2e3aee1792490e624f61d684324e2b0e5dc11f93534ec0a4602c6550de36a",
+          "matches": [
+            {
+              "type": "copy",
+              "value": "$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.telephony.ims.xml",
+              "line": 447,
+              "qualifier": "ifneq ($(TARGET_IS_TABLET),true)"
+            }
+          ]
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_sm8750-common",
+          "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+          "path": "proprietary-files-phone.txt",
+          "kind": "blob inventory",
+          "licence": "unknown",
+          "sha256": "56e45f39195a5f55ea1c9a2339de55d5b0dff2941bee10a14eeb46a586d0ffeb",
+          "matches": [
+            {
+              "type": "blob",
+              "value": "system_ext/priv-app/ims/ims.apk",
+              "line": 283,
+              "listedBlob": {
+                "path": "system_ext/priv-app/ims/ims.apk",
+                "destination": "system_ext/priv-app/ims/ims.apk",
+                "declaredDigest": null,
+                "licence": "proprietary: path and hash only"
+              }
+            }
+          ]
+        }
+      ],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": [
+          "voice-over-wifi"
+        ]
+      },
+      "works": [],
+      "d9": [],
+      "note": "Matched only part of a rule. See component matches.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-52",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-53",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [
+        "D9-X20"
+      ],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-54",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-55",
+      "components": [
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "AndroidProducts.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "9fd10d8dc2374e726b60859b2fddf13991203b7fc670c7a35130ec5383079b95",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "device.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "4da8771a00d1fba4682cb979b584bf148c4b8163126a6dbc2027818f4f2313bf",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "lineage_dodge.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "d20fa9e4fae9404ac61d7e486657a178154e3f8ac4d2be8fa9a6538121e7ff82",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_sm8750-common",
+          "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+          "path": "common.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "e9b2e3aee1792490e624f61d684324e2b0e5dc11f93534ec0a4602c6550de36a",
+          "matches": [
+            {
+              "type": "copy",
+              "value": "$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.fingerprint.xml",
+              "line": 205,
+              "qualifier": "ifneq ($(TARGET_IS_TABLET),true)"
+            }
+          ]
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_sm8750-common",
+          "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+          "path": "proprietary-files-phone.txt",
+          "kind": "blob inventory",
+          "licence": "unknown",
+          "sha256": "56e45f39195a5f55ea1c9a2339de55d5b0dff2941bee10a14eeb46a586d0ffeb",
+          "matches": [
+            {
+              "type": "blob",
+              "value": "odm/bin/hw/vendor.oplus.hardware.biometrics.fingerprint@2.1-service_uff",
+              "line": 149,
+              "listedBlob": {
+                "path": "odm/bin/hw/vendor.oplus.hardware.biometrics.fingerprint@2.1-service_uff",
+                "destination": "odm/bin/hw/vendor.oplus.hardware.biometrics.fingerprint@2.1-service_uff",
+                "declaredDigest": null,
+                "licence": "proprietary: path and hash only"
+              }
+            }
+          ]
+        }
+      ],
+      "present": "present",
+      "presentEvidence": {
+        "label": "INFERRED",
+        "rules": [
+          "fingerprint-service"
+        ],
+        "scope": [
+          "Fingerprint feature and service wiring"
+        ],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "Source declarations at the stated product and conditions.",
+      "verdict": "CONFIRMED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-56",
+      "components": [
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "AndroidProducts.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "9fd10d8dc2374e726b60859b2fddf13991203b7fc670c7a35130ec5383079b95",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "device.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "4da8771a00d1fba4682cb979b584bf148c4b8163126a6dbc2027818f4f2313bf",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "lineage_dodge.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "d20fa9e4fae9404ac61d7e486657a178154e3f8ac4d2be8fa9a6538121e7ff82",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_sm8750-common",
+          "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+          "path": "common.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "e9b2e3aee1792490e624f61d684324e2b0e5dc11f93534ec0a4602c6550de36a",
+          "matches": [
+            {
+              "type": "copy",
+              "value": "$(TARGET_COPY_OUT_ODM)/etc/permissions/android.hardware.consumerir.xml",
+              "line": 253,
+              "qualifier": "ifneq ($(TARGET_IS_TABLET),true)"
+            },
+            {
+              "type": "package",
+              "value": "android.hardware.ir-service.oplus",
+              "line": 250,
+              "qualifier": "ifneq ($(TARGET_IS_TABLET),true)"
+            }
+          ]
+        }
+      ],
+      "present": "present",
+      "presentEvidence": {
+        "label": "INFERRED",
+        "rules": [
+          "consumer-ir"
+        ],
+        "scope": [
+          "Consumer IR feature and targeted service"
+        ],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "Source declarations at the stated product and conditions.",
+      "verdict": "CONFIRMED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-57",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-58",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [
+        "D9-X04",
+        "D9-X06"
+      ],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-59",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-60",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [
+        "D9-X42",
+        "D9-X43"
+      ],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-61",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [
+        "D9-X44"
+      ],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-62",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [
+        "D9-X03"
+      ],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-63",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-64",
+      "components": [
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "BoardConfig.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "43e025acfc7e738f9096f3b3239fc954f5f4c612de2b72c507a90fa27354a837",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_sm8750-common",
+          "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+          "path": "BoardConfigCommon.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "7ba8c229173be51ec049d2887d66d9c95f6c65baf77109f60c15147359e3df88",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_kernel_oneplus_sm8750",
+          "commit": "01ee97578159bc9cb2a60f559d20510ce33add6a",
+          "path": "arch/arm64/configs/gki_defconfig",
+          "kind": "kernel config",
+          "licence": "unknown",
+          "sha256": "8cd95a18850c5a3565cb1f57721b52806af17dab54a6c59d506dd01c22b3c03e",
+          "matches": [
+            {
+              "type": "kernel",
+              "value": "CONFIG_KVM=y",
+              "qualifier": "selected fragment: gki_defconfig"
+            }
+          ]
+        }
+      ],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": [
+          "ordinary-vm-config"
+        ]
+      },
+      "works": [],
+      "d9": [],
+      "note": "Matched only part of a rule. See component matches.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-65",
+      "components": [
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "AndroidProducts.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "9fd10d8dc2374e726b60859b2fddf13991203b7fc670c7a35130ec5383079b95",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "device.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "4da8771a00d1fba4682cb979b584bf148c4b8163126a6dbc2027818f4f2313bf",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "lineage_dodge.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "d20fa9e4fae9404ac61d7e486657a178154e3f8ac4d2be8fa9a6538121e7ff82",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_sm8750-common",
+          "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+          "path": "common.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "e9b2e3aee1792490e624f61d684324e2b0e5dc11f93534ec0a4602c6550de36a",
+          "matches": [
+            {
+              "type": "copy",
+              "value": "$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.wifi.xml",
+              "line": 533
+            },
+            {
+              "type": "package",
+              "value": "android.hardware.wifi-service",
+              "line": 525
+            }
+          ]
+        }
+      ],
+      "present": "present",
+      "presentEvidence": {
+        "label": "INFERRED",
+        "rules": [
+          "wifi-station"
+        ],
+        "scope": [
+          "Wi-Fi station feature and HAL recipe"
+        ],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "Source declarations at the stated product and conditions.",
+      "verdict": "CONFIRMED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-66",
+      "components": [
+        {
+          "repo": "LineageOS/android_device_oneplus_sm8750-common",
+          "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+          "path": "proprietary-files-phone.txt",
+          "kind": "blob inventory",
+          "licence": "unknown",
+          "sha256": "56e45f39195a5f55ea1c9a2339de55d5b0dff2941bee10a14eeb46a586d0ffeb",
+          "matches": [
+            {
+              "type": "blob",
+              "value": "vendor/bin/hw/android.hardware.gnss-aidl-service-qti",
+              "line": 176,
+              "listedBlob": {
+                "path": "vendor/bin/hw/android.hardware.gnss-aidl-service-qti",
+                "destination": "vendor/bin/hw/android.hardware.gnss-aidl-service-qti",
+                "declaredDigest": null,
+                "licence": "proprietary: path and hash only"
+              }
+            }
+          ]
+        }
+      ],
+      "present": "present",
+      "presentEvidence": {
+        "label": "INFERRED",
+        "rules": [
+          "gnss-service"
+        ],
+        "scope": [
+          "GNSS service or GPS feature with provider wiring"
+        ],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "Source declarations at the stated product and conditions.",
+      "verdict": "CONFIRMED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-67",
+      "components": [
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "AndroidProducts.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "9fd10d8dc2374e726b60859b2fddf13991203b7fc670c7a35130ec5383079b95",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "device.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "4da8771a00d1fba4682cb979b584bf148c4b8163126a6dbc2027818f4f2313bf",
+          "matches": [
+            {
+              "type": "copy",
+              "value": "$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/android.hardware.telephony.euicc.xml",
+              "line": 95
+            }
+          ]
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "lineage_dodge.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "d20fa9e4fae9404ac61d7e486657a178154e3f8ac4d2be8fa9a6538121e7ff82",
+          "matches": []
+        }
+      ],
+      "present": "present",
+      "presentEvidence": {
+        "label": "INFERRED",
+        "rules": [
+          "euicc-feature"
+        ],
+        "scope": [
+          "eUICC feature XML copied to the product"
+        ],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "Source declarations at the stated product and conditions.",
+      "verdict": "CONFIRMED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-68",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-69",
+      "components": [
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "BoardConfig.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "43e025acfc7e738f9096f3b3239fc954f5f4c612de2b72c507a90fa27354a837",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_sm8750-common",
+          "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+          "path": "BoardConfigCommon.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "7ba8c229173be51ec049d2887d66d9c95f6c65baf77109f60c15147359e3df88",
+          "matches": [
+            {
+              "type": "variable",
+              "value": "BOARD_AVB_ENABLE=true",
+              "line": 230
+            }
+          ]
+        }
+      ],
+      "present": "present",
+      "presentEvidence": {
+        "label": "INFERRED",
+        "rules": [
+          "avb-config"
+        ],
+        "scope": [
+          "Board AVB enabled in build rules"
+        ],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "Source declarations at the stated product and conditions.",
+      "verdict": "CONFIRMED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-70",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [
+        "D9-X01",
+        "D9-X13",
+        "D9-X27"
+      ],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-71",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [
+        "D9-X02",
+        "D9-X07",
+        "D9-X09",
+        "D9-X22",
+        "D9-X25",
+        "D9-X26"
+      ],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-72",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [
+        "D9-X08",
+        "D9-X14",
+        "D9-X15",
+        "D9-X16"
+      ],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-73",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [
+        "D9-X17",
+        "D9-X18",
+        "D9-X19",
+        "D9-X20",
+        "D9-X23"
+      ],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-74",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [
+        "D9-X10",
+        "D9-X11",
+        "D9-X24",
+        "D9-X40"
+      ],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-75",
+      "components": [
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "AndroidProducts.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "9fd10d8dc2374e726b60859b2fddf13991203b7fc670c7a35130ec5383079b95",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "BoardConfig.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "43e025acfc7e738f9096f3b3239fc954f5f4c612de2b72c507a90fa27354a837",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "device.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "4da8771a00d1fba4682cb979b584bf148c4b8163126a6dbc2027818f4f2313bf",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "lineage_dodge.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "d20fa9e4fae9404ac61d7e486657a178154e3f8ac4d2be8fa9a6538121e7ff82",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_sm8750-common",
+          "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+          "path": "BoardConfigCommon.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "7ba8c229173be51ec049d2887d66d9c95f6c65baf77109f60c15147359e3df88",
+          "matches": [
+            {
+              "type": "variable",
+              "value": "AB_OTA_PARTITIONS=boot      dtbo      init_boot      odm      product      recovery      system      system_dlkm      system_ext      vbmeta      vbmeta_system      vbmeta_vendor      vendor      vendor_boot      vendor_dlkm",
+              "line": 11
+            }
+          ]
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_sm8750-common",
+          "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+          "path": "common.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "e9b2e3aee1792490e624f61d684324e2b0e5dc11f93534ec0a4602c6550de36a",
+          "matches": [
+            {
+              "type": "inherit",
+              "value": "build/make/target/product/virtual_ab_ota/launch_with_vendor_ramdisk.mk",
+              "line": 10
+            }
+          ]
+        }
+      ],
+      "present": "present",
+      "presentEvidence": {
+        "label": "INFERRED",
+        "rules": [
+          "ab-config"
+        ],
+        "scope": [
+          "Virtual A/B launch recipe and declared A/B partition list"
+        ],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "Source declarations at the stated product and conditions.",
+      "verdict": "CONFIRMED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-76",
+      "components": [
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "AndroidProducts.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "9fd10d8dc2374e726b60859b2fddf13991203b7fc670c7a35130ec5383079b95",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "device.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "4da8771a00d1fba4682cb979b584bf148c4b8163126a6dbc2027818f4f2313bf",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "lineage_dodge.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "d20fa9e4fae9404ac61d7e486657a178154e3f8ac4d2be8fa9a6538121e7ff82",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_sm8750-common",
+          "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+          "path": "common.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "e9b2e3aee1792490e624f61d684324e2b0e5dc11f93534ec0a4602c6550de36a",
+          "matches": [
+            {
+              "type": "inherit",
+              "value": "packages/modules/Virtualization/apex/product_packages.mk",
+              "line": 522
+            }
+          ]
+        }
+      ],
+      "present": "present",
+      "presentEvidence": {
+        "label": "INFERRED",
+        "rules": [
+          "avf-userspace"
+        ],
+        "scope": [
+          "Android Virtualization product package inheritance"
+        ],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "Source declarations at the stated product and conditions.",
+      "verdict": "CONFIRMED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-77",
+      "components": [
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "AndroidProducts.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "9fd10d8dc2374e726b60859b2fddf13991203b7fc670c7a35130ec5383079b95",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "device.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "4da8771a00d1fba4682cb979b584bf148c4b8163126a6dbc2027818f4f2313bf",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "lineage_dodge.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "d20fa9e4fae9404ac61d7e486657a178154e3f8ac4d2be8fa9a6538121e7ff82",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_sm8750-common",
+          "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+          "path": "common.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "e9b2e3aee1792490e624f61d684324e2b0e5dc11f93534ec0a4602c6550de36a",
+          "matches": [
+            {
+              "type": "copy",
+              "value": "$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.telephony.ims.xml",
+              "line": 447,
+              "qualifier": "ifneq ($(TARGET_IS_TABLET),true)"
+            },
+            {
+              "type": "package",
+              "value": "ims-ext-common",
+              "line": 426,
+              "qualifier": "ifneq ($(TARGET_IS_TABLET),true)"
+            }
+          ]
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_sm8750-common",
+          "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+          "path": "proprietary-files-phone.txt",
+          "kind": "blob inventory",
+          "licence": "unknown",
+          "sha256": "56e45f39195a5f55ea1c9a2339de55d5b0dff2941bee10a14eeb46a586d0ffeb",
+          "matches": [
+            {
+              "type": "blob",
+              "value": "system_ext/priv-app/ims/ims.apk",
+              "line": 283,
+              "listedBlob": {
+                "path": "system_ext/priv-app/ims/ims.apk",
+                "destination": "system_ext/priv-app/ims/ims.apk",
+                "declaredDigest": null,
+                "licence": "proprietary: path and hash only"
+              }
+            }
+          ]
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_sm8750-common",
+          "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+          "path": "vintf/network_manifest.xml",
+          "kind": "manifest",
+          "licence": "BSD-3-Clause",
+          "sha256": "13263b10faf16dc16facbefd01c6f73f19e760692cfb93123b75755404e24bca",
+          "matches": [
+            {
+              "type": "hal",
+              "value": "vendor.qti.hardware.radio.ims",
+              "qualifier": "ifneq ($(TARGET_IS_TABLET),true) / DEVICE_MANIFEST_FILE"
+            }
+          ]
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_sm8750-common",
+          "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+          "path": "vintf/network_manifest_odm.xml",
+          "kind": "manifest",
+          "licence": "BSD-3-Clause",
+          "sha256": "a7a68ebc959590823149bd2954c65aefa817107308a632fa925602769b734605",
+          "matches": [
+            {
+              "type": "hal",
+              "value": "vendor.oplus.hardware.ims",
+              "qualifier": "ifneq ($(TARGET_IS_TABLET),true) / ODM_MANIFEST_FILES"
+            }
+          ]
+        }
+      ],
+      "present": "present",
+      "presentEvidence": {
+        "label": "INFERRED",
+        "rules": [
+          "ims-integration"
+        ],
+        "scope": [
+          "IMS feature, listed IMS APK and IMS implementation declaration"
+        ],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "Source declarations at the stated product and conditions.",
+      "verdict": "CONFIRMED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-78",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-79",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-80",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-81",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-82",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-83",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-84",
+      "components": [
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "AndroidProducts.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "9fd10d8dc2374e726b60859b2fddf13991203b7fc670c7a35130ec5383079b95",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "device.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "4da8771a00d1fba4682cb979b584bf148c4b8163126a6dbc2027818f4f2313bf",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_dodge",
+          "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+          "path": "lineage_dodge.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "d20fa9e4fae9404ac61d7e486657a178154e3f8ac4d2be8fa9a6538121e7ff82",
+          "matches": []
+        },
+        {
+          "repo": "LineageOS/android_device_oneplus_sm8750-common",
+          "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+          "path": "common.mk",
+          "kind": "makefile",
+          "licence": "Apache-2.0",
+          "sha256": "e9b2e3aee1792490e624f61d684324e2b0e5dc11f93534ec0a4602c6550de36a",
+          "matches": [
+            {
+              "type": "copy",
+              "value": "$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.usb.host.xml",
+              "line": 492
+            },
+            {
+              "type": "copy",
+              "value": "$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.usb.accessory.xml",
+              "line": 492
+            }
+          ]
+        }
+      ],
+      "present": "present",
+      "presentEvidence": {
+        "label": "INFERRED",
+        "rules": [
+          "usb-host-accessory"
+        ],
+        "scope": [
+          "USB host and accessory features advertised"
+        ],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "Source declarations at the stated product and conditions.",
+      "verdict": "CONFIRMED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-85",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-86",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [
+        "D9-X20",
+        "D9-X24"
+      ],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-87",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [
+        "D9-X04",
+        "D9-X12",
+        "D9-X24"
+      ],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-88",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-89",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "device": "dodge",
+      "base": {
+        "project": "LineageOS",
+        "branch": "lineage-24.0",
+        "aospTag": "android-17.0.0_r1",
+        "manifest": {
+          "repo": "LineageOS/android",
+          "commit": "4843590fdd7a4eff6b0e97f68643cffce352b3dd"
+        }
+      },
+      "function": "BF-90",
+      "components": [],
+      "present": "unknown",
+      "presentEvidence": {
+        "label": "UNKNOWN",
+        "rules": [],
+        "scope": [],
+        "partialRules": []
+      },
+      "works": [],
+      "d9": [],
+      "note": "No rule established scoped source presence.",
+      "verdict": "UNVERIFIED"
+    }
+  ],
+  "failures": [],
+  "unresolvedMakeReferences": [
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "lineage_dodge.mk",
+      "line": 7,
+      "reference": "build/make/target/product/core_64_bit_only.mk"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "lineage_dodge.mk",
+      "line": 8,
+      "reference": "build/make/target/product/full_base_telephony.mk"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "common.mk",
+      "line": 7,
+      "reference": "hardware/qcom-caf/common/common.mk"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "common.mk",
+      "line": 10,
+      "reference": "build/make/target/product/virtual_ab_ota/launch_with_vendor_ramdisk.mk"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "common.mk",
+      "line": 145,
+      "reference": "frameworks/native/build/phone-xhdpi-6144-dalvik-heap.mk"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "common.mk",
+      "line": 190,
+      "reference": "build/make/target/product/generic_ramdisk.mk"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "common.mk",
+      "line": 422,
+      "reference": "build/make/target/product/emulated_storage.mk"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "common.mk",
+      "line": 522,
+      "reference": "packages/modules/Virtualization/apex/product_packages.mk"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "common.mk",
+      "line": 546,
+      "reference": "vendor/oneplus/sm8750-common/sm8750-common-vendor.mk"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "device.mk",
+      "line": 116,
+      "reference": "vendor/oneplus/dodge/dodge-vendor.mk"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "lineage_dodge.mk",
+      "line": 14,
+      "reference": "vendor/lineage/config/common_full_phone.mk"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "BoardConfigCommon.mk",
+      "line": 186,
+      "reference": "vendor/lineage/config/BoardConfigReservedSize.mk"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "BoardConfigCommon.mk",
+      "line": 226,
+      "reference": "device/qcom/sepolicy_vndr/SEPolicy.mk"
+    },
+    {
+      "repo": "LineageOS/android_hardware_oplus",
+      "commit": "09e74c2aae835eb6c6f66d2b3b234fec06900daa",
+      "path": "sepolicy/qti/SEPolicy.mk",
+      "line": 32,
+      "reference": "device/lineage/sepolicy/libperfmgr/sepolicy.mk"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_sm8750-common",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "path": "BoardConfigCommon.mk",
+      "line": 282,
+      "reference": "vendor/oneplus/sm8750-common/BoardConfigVendor.mk"
+    },
+    {
+      "repo": "LineageOS/android_device_oneplus_dodge",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "path": "BoardConfig.mk",
+      "line": 32,
+      "reference": "vendor/oneplus/dodge/BoardConfigVendor.mk"
+    }
+  ]
+}

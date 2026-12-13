@@ -44,7 +44,21 @@
     "docs/rounds": "Generators reports landed verbatim from rounds whose own branch kept them outside generation/; each is hashed in its round record.",
     "generation/2026-12-08-abc-routes": "The ABC-ROUTES-001 round (chatgpt runner): 62 D10 entries on routes to the abc conjecture, its receipts, record and grading, landed verbatim; merged into ABC-MERGE-001.",
     "generation/2026-12-09-abc-claude-001": "The ABC-CLAUDE-001 round (claude runner): 66 D10 entries on routes to the abc conjecture, its report, record, grading and Crossref readings, landed verbatim; merged into ABC-MERGE-001.",
-    "generation/2026-12-09-abc-merge": "The ABC-MERGE-001 round: the two abc rounds matched by concept and merged into one D10 of 88 entries, with the match table, the id map, the decisions, the record and the grading."
+    "generation/2026-12-09-abc-merge": "The ABC-MERGE-001 round: the two abc rounds matched by concept and merged into one D10 of 88 entries, with the match table, the id map, the decisions, the record and the grading.",
+    "generation/2026-12-05-mm-dr-005": "The MM-DR-005 round: a public map of Android bases (seams, base functions, a per-device table derived from LineageOS source, the D9 re-pin to android-17.0.0_r1), sent to two generators.",
+    "generation/2026-12-05-mm-dr-005/attachments": "What MM-DR-005 sent with its prompt: the base-function seed, the D9 operations, the Android binding pin, and the trees' heads.",
+    "generation/2026-12-05-mm-dr-005/candidate-chatgpt": "ChatGPT's MM-DR-005 package, landed verbatim from branch chatgpt/mm-dr-005-generator at 8211251.",
+    "generation/2026-12-05-mm-dr-005/candidate-claude-code": "The Claude Code session's MM-DR-005 package, landed verbatim from branch claude/mm-dr-005-claude-generator at 20cdd64.",
+    "generation/2026-12-05-mm-dr-006": "The MM-DR-006 round: directions for an open map of phones, generated widely before any is chosen, to be evaluated in MM-DR-007.",
+    "generation/2026-12-05-mm-dr-006/candidate-chatgpt": "ChatGPT's MM-DR-006 package, landed verbatim from branch chatgpt/mm-dr-006-generator at bcb17fd.",
+    "generation/2026-12-05-mm-dr-006/candidate-claude-code": "The Claude Code session's MM-DR-006 package, landed verbatim from branch claude/kind-cray-4lfj5m at cf95f57.",
+    "generation/2026-12-05-mm-dr-007": "The MM-DR-007 round: MM-DR-006's directions scored without weights, the rankings each weighting gives, and the pilots that would decide.",
+    "generation/2026-12-05-mm-dr-007/candidate-chatgpt": "ChatGPT's MM-DR-007 package, landed verbatim from branch chatgpt/mm-dr-007-generator at 6e78ad5.",
+    "generation/2026-12-05-mm-dr-007/candidate-claude-code": "The Claude Code session's MM-DR-007 package, landed verbatim from branch claude/sweet-hamilton-szp9sp at 567046a.",
+    "generation/2026-12-05-mm-dr-008": "The MM-DR-008 round: the pilot for M-14, a register of one-way costs for eleven devices compared cell by cell with Android ROM Compat.",
+    "generation/2026-12-05-mm-dr-008/candidate-chatgpt": "ChatGPT's MM-DR-008 package, landed verbatim from branch chatgpt/mm-dr-008-generator at e905336.",
+    "generation/2026-12-05-mm-dr-008/candidate-claude-code": "The Claude Code session's MM-DR-008 package, landed verbatim from branch claude/gallant-allen-zwq5ps at 4865f5d.",
+    "generation/2026-12-06-mm-dr-009": "The MM-DR-009 round: the pilot for M-13, drift in each Android binding's enforcement read at the method across the re-pin, against whole-file hashes."
   },
   "docs": {
     "CLAUDE.md": "Standing instructions for agents: the checks, the layout, and the rules for origins, receipts, flags, rounds and bindings; imports the kit's shared conventions.",
@@ -120,7 +134,17 @@
     "generation/2026-12-09-abc-claude-001/crossref.json": "The Crossref readings ABC-CLAUDE-001 made for its catalogue rows, landed verbatim.",
     "generation/2026-12-09-abc-merge/idmap.json": "Each round old D10 id mapped to its merged D10-X id (written by merge.mjs).",
     "generation/2026-12-09-abc-merge/matches.md": "The match table: pairs, claude only, chatgpt only, conflicts and dropped links, one line each on why (written by merge.mjs).",
-    "generation/2026-12-09-abc-merge/merged.json": "The merged D10 entries and Mathlib links that mapfill/d10-abc.js loads (written by merge.mjs; hashed in the round row)."
+    "generation/2026-12-09-abc-merge/merged.json": "The merged D10 entries and Mathlib links that mapfill/d10-abc.js loads (written by merge.mjs; hashed in the round row).",
+    "generation/2026-12-05-mm-dr-005/attachments/android-binding-pin.json": "The pin, the 82 hashed source rows and the 27 bound entries of mapfill/android.js, exported for MM-DR-005's re-pin question.",
+    "generation/2026-12-05-mm-dr-005/attachments/base-functions-seed.json": "A seed vocabulary of 35 base functions, generic and generated, for MM-DR-005 to test, split, merge or extend.",
+    "generation/2026-12-05-mm-dr-005/attachments/d9-operations.json": "The 44 D9 operations of mapfill/generated.js (id, name, kind, tags, description, input, output), exported for MM-DR-005.",
+    "generation/2026-12-05-mm-dr-005/attachments/pins.json": "The AOSP tag and the lineage-24.0 heads of the trees MM-DR-005 reads, by git ls-remote on 2026-12-05.",
+    "generation/2026-12-05-mm-dr-005/grading.md": "The intake's grading of MM-DR-005: what each candidate's hashes, commits and derivation reproduce, and what reading the trees finds.",
+    "generation/2026-12-05-mm-dr-006/grading.md": "The intake of MM-DR-006: the merge, what the intake re-read, and the generators' portfolios recorded.",
+    "generation/2026-12-05-mm-dr-006/directions-merged.json": "MM-DR-006's 38 candidate directions merged into 23 live and 2 dead, each naming the candidates that proposed it; MM-DR-007's attachment.",
+    "generation/2026-12-05-mm-dr-006/prior-art-checked.json": "Prior art the MM-DR-006 intake re-read itself, with hashes of the bytes as served.",
+    "generation/2026-12-05-mm-dr-007/grading.md": "The intake of MM-DR-007: where the two evaluations agree, the disagreements settled, a correction to MM-DR-006, and the pilots recommended.",
+    "generation/2026-12-05-mm-dr-008/grading.md": "The intake of MM-DR-008: the fold of M-14 into contributing to Android ROM Compat, how firm it is, and what survives."
   },
   "families": {
     "domains/D*.md": "One domain of the map, readable (generated by scripts/build.mjs).",
@@ -170,6 +194,10 @@
     "excerpts/kurims-*.txt": "Verbatim windows from a PDF on the RIMS Kyoto web pages, with the PDF hash as fetched.",
     "excerpts/numdam-*.txt": "Verbatim windows from a Numdam PDF, with the PDF hash as fetched.",
     "excerpts/scholze-*.txt": "Verbatim windows from a manuscript on a mathematician web page, with the PDF hash as fetched.",
-    "prompts/ABC-*.md": "One prompt of the abc-routes rounds, as its runner received it."
+    "prompts/ABC-*.md": "One prompt of the abc-routes rounds, as its runner received it.",
+    "generation/2026-12-05-mm-dr-005/candidate-*/*": "One file of an MM-DR-005 generator's package (report, seams, functions, schema, derivation and rules, device tables, re-pin, receipts, failed lookups), landed verbatim from its delivery branch and hashed in the round's record.",
+    "generation/2026-12-05-mm-dr-006/candidate-*/*": "One file of an MM-DR-006 generator's package (report, directions, relations, prior art, failed lookups), landed verbatim and hashed in the round's record.",
+    "generation/2026-12-05-mm-dr-007/candidate-*/*": "One file of an MM-DR-007 generator's package (report, scores, weightings, portfolios, pilots), landed verbatim and hashed in the round's record.",
+    "generation/2026-12-05-mm-dr-008/candidate-*/*": "One file of an MM-DR-008 generator's package (report, cells, comparison, sources, held list), landed verbatim and hashed in the round's record."
   }
 }

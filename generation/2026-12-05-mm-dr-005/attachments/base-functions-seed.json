@@ -1,0 +1,341 @@
+{
+  "status": "GENERATED seed, 2026-12-05: a proposal to test, split, merge or extend; nothing here is verified",
+  "addable": "soft = root, a module or an app; build = needs the framework from source; no = below the framework, the device decides",
+  "functions": [
+    {
+      "id": "BF-01",
+      "function": "Carrier calls, texts and mobile data, including voice over LTE and Wi-Fi calling",
+      "group": "carrying the day",
+      "layers": [
+        "vendor",
+        "firmware",
+        "framework"
+      ],
+      "addable": "no"
+    },
+    {
+      "id": "BF-02",
+      "function": "The camera: sensors, image processing, the vendor's camera features",
+      "group": "carrying the day",
+      "layers": [
+        "vendor"
+      ],
+      "addable": "no"
+    },
+    {
+      "id": "BF-03",
+      "function": "Bluetooth, audio over Bluetooth included",
+      "group": "carrying the day",
+      "layers": [
+        "framework",
+        "vendor"
+      ],
+      "addable": "soft"
+    },
+    {
+      "id": "BF-04",
+      "function": "Privileged app services (Google's, microG, or none), push delivery, integrity verdicts",
+      "group": "carrying the day",
+      "layers": [
+        "services",
+        "framework"
+      ],
+      "addable": "soft for services; integrity set by the bootloader state"
+    },
+    {
+      "id": "BF-05",
+      "function": "NFC, tap-to-pay included",
+      "group": "carrying the day",
+      "layers": [
+        "services",
+        "framework",
+        "vendor"
+      ],
+      "addable": "partly"
+    },
+    {
+      "id": "BF-06",
+      "function": "Battery life and standby",
+      "group": "carrying the day",
+      "layers": [
+        "vendor",
+        "kernel"
+      ],
+      "addable": "partly soft"
+    },
+    {
+      "id": "BF-07",
+      "function": "Device-specific hardware: IR transmitter, hardware switches, fingerprint reader",
+      "group": "carrying the day",
+      "layers": [
+        "vendor"
+      ],
+      "addable": "no"
+    },
+    {
+      "id": "BF-10",
+      "function": "Framework security patches",
+      "group": "security floor",
+      "layers": [
+        "framework"
+      ],
+      "addable": "build"
+    },
+    {
+      "id": "BF-11",
+      "function": "Kernel security patches",
+      "group": "security floor",
+      "layers": [
+        "kernel"
+      ],
+      "addable": "build"
+    },
+    {
+      "id": "BF-12",
+      "function": "Vendor and firmware security patches",
+      "group": "security floor",
+      "layers": [
+        "vendor",
+        "firmware"
+      ],
+      "addable": "no"
+    },
+    {
+      "id": "BF-13",
+      "function": "Verified boot with a user-set key",
+      "group": "security floor",
+      "layers": [
+        "firmware"
+      ],
+      "addable": "no; device-dependent"
+    },
+    {
+      "id": "BF-14",
+      "function": "A user build with the debug surface off",
+      "group": "security floor",
+      "layers": [
+        "build"
+      ],
+      "addable": "build"
+    },
+    {
+      "id": "BF-15",
+      "function": "At-rest protections: auto-reboot to the sealed state, USB data blocked while locked, a lockdown action",
+      "group": "security floor",
+      "layers": [
+        "framework"
+      ],
+      "addable": "build, partly soft"
+    },
+    {
+      "id": "BF-16",
+      "function": "No vendor phone-home; network endpoints (captive portal, time, location assistance) settable",
+      "group": "security floor",
+      "layers": [
+        "services",
+        "framework"
+      ],
+      "addable": "soft for removals, build for endpoints"
+    },
+    {
+      "id": "BF-17",
+      "function": "A readable security record (intrusion logging or an equivalent audit)",
+      "group": "security floor",
+      "layers": [
+        "framework",
+        "root"
+      ],
+      "addable": "soft"
+    },
+    {
+      "id": "BF-20",
+      "function": "Root, or a privileged system component installed by the user",
+      "group": "control surface",
+      "layers": [
+        "root",
+        "build"
+      ],
+      "addable": "soft (root); build (system placement)"
+    },
+    {
+      "id": "BF-21",
+      "function": "Per-app network rules in the kernel",
+      "group": "control surface",
+      "layers": [
+        "kernel",
+        "root"
+      ],
+      "addable": "soft"
+    },
+    {
+      "id": "BF-22",
+      "function": "Permission revocation, app ops, suspend, disable, force-stop",
+      "group": "control surface",
+      "layers": [
+        "framework",
+        "root"
+      ],
+      "addable": "soft"
+    },
+    {
+      "id": "BF-23",
+      "function": "Several user profiles running at once",
+      "group": "control surface",
+      "layers": [
+        "framework"
+      ],
+      "addable": "soft up to the platform limit; build beyond it"
+    },
+    {
+      "id": "BF-24",
+      "function": "Sensor access gated per app",
+      "group": "control surface",
+      "layers": [
+        "framework",
+        "root"
+      ],
+      "addable": "soft"
+    },
+    {
+      "id": "BF-25",
+      "function": "Calling apps through AppFunctions",
+      "group": "control surface",
+      "layers": [
+        "framework"
+      ],
+      "addable": "build, or root as a system app"
+    },
+    {
+      "id": "BF-26",
+      "function": "Reading the screen or the accessibility tree",
+      "group": "control surface",
+      "layers": [
+        "framework"
+      ],
+      "addable": "soft"
+    },
+    {
+      "id": "BF-27",
+      "function": "Charge control: a charge limit, and telling a data port from a charger",
+      "group": "control surface",
+      "layers": [
+        "vendor",
+        "kernel"
+      ],
+      "addable": "soft where the kernel exposes it"
+    },
+    {
+      "id": "BF-28",
+      "function": "A hardware-backed signing key",
+      "group": "control surface",
+      "layers": [
+        "firmware",
+        "framework"
+      ],
+      "addable": "no below the framework; soft above"
+    },
+    {
+      "id": "BF-29",
+      "function": "Control of the USB port's role",
+      "group": "control surface",
+      "layers": [
+        "kernel",
+        "framework"
+      ],
+      "addable": "soft"
+    },
+    {
+      "id": "BF-30",
+      "function": "Framework departures (changes only a source build can make)",
+      "group": "changing the system",
+      "layers": [
+        "framework"
+      ],
+      "addable": "build"
+    },
+    {
+      "id": "BF-31",
+      "function": "A build the user's own machines can produce",
+      "group": "changing the system",
+      "layers": [
+        "build"
+      ],
+      "addable": "build"
+    },
+    {
+      "id": "BF-32",
+      "function": "Pinned and reproducible builds",
+      "group": "changing the system",
+      "layers": [
+        "build"
+      ],
+      "addable": "build"
+    },
+    {
+      "id": "BF-33",
+      "function": "Test boots in the inactive slot with fallback",
+      "group": "changing the system",
+      "layers": [
+        "firmware",
+        "build"
+      ],
+      "addable": "build, bounded by anti-rollback"
+    },
+    {
+      "id": "BF-34",
+      "function": "Virtualization (protected or not)",
+      "group": "changing the system",
+      "layers": [
+        "kernel",
+        "firmware"
+      ],
+      "addable": "soft if the kernel and firmware carry it"
+    },
+    {
+      "id": "BF-35",
+      "function": "The user's own update channel, offline included",
+      "group": "changing the system",
+      "layers": [
+        "build"
+      ],
+      "addable": "build"
+    },
+    {
+      "id": "BF-40",
+      "function": "Support beyond the vendor's schedule",
+      "group": "horizon",
+      "layers": [
+        "all"
+      ],
+      "addable": "partly"
+    },
+    {
+      "id": "BF-41",
+      "function": "One base across several devices and a virtual device",
+      "group": "horizon",
+      "layers": [
+        "framework"
+      ],
+      "addable": "build"
+    },
+    {
+      "id": "BF-42",
+      "function": "Installing apps without registering with a store or developer program",
+      "group": "horizon",
+      "layers": [
+        "services"
+      ],
+      "addable": "soft on a base without the vendor's verifier"
+    },
+    {
+      "id": "BF-43",
+      "function": "One-way costs (anti-rollback fuses, wipes) known before they are paid",
+      "group": "horizon",
+      "layers": [
+        "firmware",
+        "data"
+      ],
+      "addable": "no"
+    }
+  ]
+}

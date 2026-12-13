@@ -1,0 +1,1567 @@
+{
+  "read_on": "2026-12-05",
+  "rom_compat": {
+    "source_id": "rc",
+    "expected_sha256": "1cfa50da62751de272c3469c304c29a8c3d9ba3a1d5859b54ad04140e44d57da",
+    "served_sha256": "1cfa50da62751de272c3469c304c29a8c3d9ba3a1d5859b54ad04140e44d57da",
+    "license": "CC BY-SA 4.0"
+  },
+  "trees": [
+    {
+      "id": "dodge",
+      "repository": "https://github.com/LineageOS/android_device_oneplus_dodge",
+      "branch": "lineage-24.0",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "files": [
+        {
+          "path": "BoardConfig.mk",
+          "sha256": "43e025acfc7e738f9096f3b3239fc954f5f4c612de2b72c507a90fa27354a837"
+        },
+        {
+          "path": "device.mk",
+          "sha256": "4da8771a00d1fba4682cb979b584bf148c4b8163126a6dbc2027818f4f2313bf"
+        },
+        {
+          "path": "extract-files.py",
+          "sha256": "4e9f6287e3d3b8af2247a53072ab22d3f1071f9f5032e1601a52d66d3badd054"
+        },
+        {
+          "path": "lineage.dependencies",
+          "sha256": "86735a516d2cf8eba28b23b6979e1803bb942c37d56f94bc59ac3192faa671bc"
+        },
+        {
+          "path": "lineage_dodge.mk",
+          "sha256": "d20fa9e4fae9404ac61d7e486657a178154e3f8ac4d2be8fa9a6538121e7ff82"
+        },
+        {
+          "path": "proprietary-firmware.txt",
+          "sha256": "6f98e9df7c441f555e752d982f8cfab22a1b5850598b94bec8c741f2faaef675"
+        }
+      ]
+    },
+    {
+      "id": "akita",
+      "repository": "https://github.com/LineageOS/android_device_google_akita",
+      "branch": "lineage-24.0",
+      "commit": "858f7569eeca987d2c577ceb6a1a8cc78fdc377a",
+      "files": [
+        {
+          "path": "akita/BoardConfig.mk",
+          "sha256": "5b5cd2a52c26ecefac376c0d347b856cae779882c4fe207d50085f0ff31465ac"
+        },
+        {
+          "path": "akita/extract-files.py",
+          "sha256": "6c46bc59c7b3fd52e19e8ba0c12379634fcf8d634dbd6714bc18c8b569d1a0a2"
+        },
+        {
+          "path": "akita/proprietary-firmware.txt",
+          "sha256": "15c3b8836721df432ae2f6adc0f694219d6394d2a887b0ee9de5e519fe008f48"
+        },
+        {
+          "path": "device-akita.mk",
+          "sha256": "1cd67ce8b1ffd894047e4eaa849883ce6543e12e2f11a87688ced8a8f3f91d87"
+        },
+        {
+          "path": "extract-files.py",
+          "sha256": "2920c1cd52b3053a2d4396723dd5677ba90c87594ea80c45d6c7d8c48db06bc0"
+        },
+        {
+          "path": "lineage.dependencies",
+          "sha256": "f94a67ec4dbce96bb2e6762268d67dfa18af03c20125c8f00acc81e93e34060f"
+        },
+        {
+          "path": "lineage_akita.mk",
+          "sha256": "0fdcae630bc620fc7472f236bc43e6f0a9de5392640e69753d1d2bf60c75d6f5"
+        }
+      ]
+    },
+    {
+      "id": "FP5",
+      "repository": "https://github.com/LineageOS/android_device_fairphone_FP5",
+      "branch": "lineage-24.0",
+      "commit": "55f29c31d10ec583fadd464a80c9ba5d5937d70e",
+      "files": [
+        {
+          "path": "BoardConfig.mk",
+          "sha256": "fc58d53cd57036f250a1a69efff356a365f5a959e620d5ec2682981c59c8d064"
+        },
+        {
+          "path": "device.mk",
+          "sha256": "31f2f7810c5306f05252903262e6f5158fb09471c9bcd6e0ff98c91453ab4a78"
+        },
+        {
+          "path": "extract-files.py",
+          "sha256": "9f42dfed972e89948b45cb97ea55224dae045ff3713fac34a61698fb9d83fc25"
+        },
+        {
+          "path": "lineage.dependencies",
+          "sha256": "0d0b33519f3c5875868da803fb9a73503a463546c55867096e23384d89d17fc2"
+        },
+        {
+          "path": "lineage_FP5.mk",
+          "sha256": "2fb805ad8979370759a69c4ee946bceebbdd89d847dbfca3f13c9700c7a9a633"
+        },
+        {
+          "path": "proprietary-files.txt",
+          "sha256": "7319811fda57fc82e33e9490897bd4a8b1643e17dfa2862527ff3e265f8db33e"
+        },
+        {
+          "path": "proprietary-firmware.txt",
+          "sha256": "05be635c81c850594db9bf704f8fb8a04771eabe153fd03fb4484416cc354026"
+        }
+      ]
+    },
+    {
+      "id": "FP6",
+      "repository": "https://github.com/LineageOS/android_device_fairphone_FP6",
+      "branch": "lineage-23.2",
+      "commit": "bbd5af1ac5dde805500073055e965f400d598732",
+      "files": [
+        {
+          "path": "BoardConfig.mk",
+          "sha256": "db62e2034daab89570cb5446538c87df6bf5ca0f4f97001c09a674f970bf1795"
+        },
+        {
+          "path": "device.mk",
+          "sha256": "e6e70581585120744c30d29eaaa39dbbfec346c5f78886dbaaa5af1cb067a3e2"
+        },
+        {
+          "path": "extract-files.py",
+          "sha256": "de2d8a72de12c8ef2e4225d186d99c8a51fcbec2742ef76631521990a2fd00cb"
+        },
+        {
+          "path": "lineage.dependencies",
+          "sha256": "0cf31a4959b7a7d8e3313bc5e46641d3be3a6e1d23f02cecf0f2e80bd6ef30a6"
+        },
+        {
+          "path": "lineage_FP6.mk",
+          "sha256": "3395bd507370939edeba30a83a957711c48c127b11ed8a901fd1ad397df2efdd"
+        },
+        {
+          "path": "proprietary-files.txt",
+          "sha256": "1483042ea9414a5f642c59e943404cb30a7496698325a77b405c99dd610c39bd"
+        },
+        {
+          "path": "proprietary-firmware.txt",
+          "sha256": "ccc8d08270b5bed3748fa094118509523ba079bb06a58480c8365b68872365c8"
+        }
+      ]
+    },
+    {
+      "id": "fuxi",
+      "repository": "https://github.com/LineageOS/android_device_xiaomi_fuxi",
+      "branch": "lineage-24.0",
+      "commit": "c9b2c8f78d072ffc97749a9d35881df74a33e511",
+      "files": [
+        {
+          "path": "BoardConfig.mk",
+          "sha256": "cfa43a2444e26b18bdaef4acbe66fdd0348fce8f6bdab63033016ffcbfd2c1d0"
+        },
+        {
+          "path": "device.mk",
+          "sha256": "447d4c09dddfe95c8705b581861d1bfb99bc4f309013d6d4b80ef1be443dc7dd"
+        },
+        {
+          "path": "extract-files.py",
+          "sha256": "5d6e96499425f4bb2feb7c0d38eb41f40db90dad27bf2a702ed8d27d514c4913"
+        },
+        {
+          "path": "lineage.dependencies",
+          "sha256": "2121cab7ea6c914f5e3c7a95494a9edfcc5193f5a552c5b9e69a6c97d4033ce0"
+        },
+        {
+          "path": "lineage_fuxi.mk",
+          "sha256": "655329a3018ddeb9d64eea65b57d74812ab69f810583dcf8ef353acad6887bcc"
+        },
+        {
+          "path": "proprietary-files.txt",
+          "sha256": "ff970aa6a3b519c09a3a4e5be07d76c0d4b91634036e828262c2b51c4f2f4c3e"
+        }
+      ]
+    },
+    {
+      "id": "dm1q",
+      "repository": "https://github.com/LineageOS/android_device_samsung_dm1q",
+      "branch": "lineage-24.0",
+      "commit": "3c5098d1c72018070ffa39ae6e73387ea53e0caa",
+      "files": [
+        {
+          "path": "BoardConfig.mk",
+          "sha256": "e016db7f85db786bd27489f5218f7286b85e3b04ab16524154efd03aadcf1342"
+        },
+        {
+          "path": "device.mk",
+          "sha256": "420bbf3600951af25669b40a48d07b8b97ec706f9e7953d20948a5605f822cbe"
+        },
+        {
+          "path": "extract-files.py",
+          "sha256": "3d270ec7f14f03f5fa4bdda75b27280efbb5f3c8eb402902aa4f88c3504cd844"
+        },
+        {
+          "path": "lineage.dependencies",
+          "sha256": "52d0ab453439b8010c1a5e953c8d8c82fbeb2e768bbd11a558a6dc3a493d808b"
+        },
+        {
+          "path": "lineage_dm1q.mk",
+          "sha256": "2a3fda01753551abb285b5c8f2469f33cb6d5c617f1a0bcb6f74264fd27b6736"
+        }
+      ]
+    },
+    {
+      "id": "pdx225",
+      "repository": "https://github.com/LineageOS/android_device_sony_pdx225",
+      "branch": "lineage-24.0",
+      "commit": "ce7ff0dc993bde2bbc1ef2393a43b9c4a6e6f1fd",
+      "files": [
+        {
+          "path": "BoardConfig.mk",
+          "sha256": "16b49c2a7be1073476a220953205656f470dd4fb0132ce6d9c52252c381c62a1"
+        },
+        {
+          "path": "device.mk",
+          "sha256": "603fe1e80a1b1ebe66fbc4d778f2e6db9898148a5a6a6c369dd152de1a0e1047"
+        },
+        {
+          "path": "extract-files.py",
+          "sha256": "e936241a840d2b1dabb70cb6965e5c0abf3ada1dfd1ef4b9931e8418964cfa89"
+        },
+        {
+          "path": "lineage.dependencies",
+          "sha256": "24c7dec8b86bb8f0c21b1f9758f18ed6974fcaaa6950f77b4d46a20dba095565"
+        },
+        {
+          "path": "lineage_pdx225.mk",
+          "sha256": "5493f7df5edb1216595c4108ed8f2bff79511d17b7802561e883d7ab0604473e"
+        }
+      ]
+    },
+    {
+      "id": "bangkk",
+      "repository": "https://github.com/LineageOS/android_device_motorola_bangkk",
+      "branch": "lineage-24.0",
+      "commit": "9446e89fdf018f51f54172fc292d87ad34dd7418",
+      "files": [
+        {
+          "path": "BoardConfig.mk",
+          "sha256": "b2dfd12c9823ac5a83412e6008e3475d9e9a88d09914a11d5c8de7fd432d04fe"
+        },
+        {
+          "path": "device.mk",
+          "sha256": "1faedd9f60d614c10a091eeaf5d26915e46b7827cbbe91a5809b32a0a5bbe32a"
+        },
+        {
+          "path": "extract-files.py",
+          "sha256": "b69ce8051dbb7e9f4972c680295e14a54c8fbc91da9659ac85a54bce142941e5"
+        },
+        {
+          "path": "lineage.dependencies",
+          "sha256": "9cac702a2ef042e94e3ebbdbafaec9ecbf0177fed203f90858b671246759e5c6"
+        },
+        {
+          "path": "lineage_bangkk.mk",
+          "sha256": "69cff45cd47b76f2cbf773ac8163f25a9db6ad69e1c9d4b183d4314aa53c8f2b"
+        },
+        {
+          "path": "proprietary-files.txt",
+          "sha256": "fc40c596d318ac241e1299d6f751bd0ac47ad94ce4a750f3a64ec36e401db3b4"
+        },
+        {
+          "path": "proprietary-firmware.txt",
+          "sha256": "b759dfbf8e8109575e1c113ada16a185b5e76591507d6d0ad43a3e802e6e9908"
+        }
+      ]
+    },
+    {
+      "id": "Spacewar",
+      "repository": "https://github.com/LineageOS/android_device_nothing_Spacewar",
+      "branch": "lineage-24.0",
+      "commit": "02595ffcc113f6664f87772cdbeedc30c74267f2",
+      "files": [
+        {
+          "path": "BoardConfig.mk",
+          "sha256": "0cdc8889bdc8afffc63e3555f39f5907673cf5f0187e102420b8d4ab53766cd9"
+        },
+        {
+          "path": "device.mk",
+          "sha256": "efd5dd9de7cddb8e26d0a2fb4611cbd8145f198b3283458a1460192ff26ff77f"
+        },
+        {
+          "path": "extract-files.py",
+          "sha256": "fe6e444884bb1dad9f0c3b1ee35185bcfb0e1dd42fe1ee838fea735340007beb"
+        },
+        {
+          "path": "lineage.dependencies",
+          "sha256": "0970fba23990d3b1c266b99904753a89aeeb58489646bd11ba55393b10514129"
+        },
+        {
+          "path": "lineage_Spacewar.mk",
+          "sha256": "0977f1501f7551a0277208d8a7ac21207c39876e29dab48361648b0d8753b972"
+        },
+        {
+          "path": "proprietary-firmware.txt",
+          "sha256": "6c50fbb0a37b6419b37170b39afe267d3946512e499aa833b0dbb352605d9fd6"
+        }
+      ]
+    },
+    {
+      "id": "pista",
+      "repository": "https://github.com/LineageOS/android_device_realme_pista",
+      "branch": "lineage-24.0",
+      "commit": "b4beaef1b5fa393191d20d94a908c6e955f6398b",
+      "files": [
+        {
+          "path": "BoardConfig.mk",
+          "sha256": "c9f1c1d2fa31a73298be3c0b0aabd2ae2ec37e5eb619b7ec302fa4f841891e11"
+        },
+        {
+          "path": "device.mk",
+          "sha256": "9229cf7fd5c351c25f8b103baaee2bccd8cc36c4c9d2f6a671ffdee876ce30c8"
+        },
+        {
+          "path": "extract-files.py",
+          "sha256": "82a4ed1079abab91c3d8dcf8e4dcf832718bbb39cdfd62e406a9f047034b1d8a"
+        },
+        {
+          "path": "lineage.dependencies",
+          "sha256": "86735a516d2cf8eba28b23b6979e1803bb942c37d56f94bc59ac3192faa671bc"
+        },
+        {
+          "path": "lineage_pista.mk",
+          "sha256": "6125922d8a2d2c02cc92a99162c8cb2bcf7f9c99c33df790fca7591eb8c264d8"
+        },
+        {
+          "path": "proprietary-firmware.txt",
+          "sha256": "ba4ec67c2cef9a1deac58865a5281af27109db7e438a49581b8ca03acc7840ef"
+        }
+      ]
+    },
+    {
+      "id": "sake",
+      "repository": "https://github.com/LineageOS/android_device_asus_sake",
+      "branch": "lineage-24.0",
+      "commit": "f125771f22eae4c3baaf595876266202f639db02",
+      "files": [
+        {
+          "path": "BoardConfig.mk",
+          "sha256": "19de9ba950e89cbccc1c2a23b34dd0975ae2a6f9b5e811e99ac5e7dfa9f2201b"
+        },
+        {
+          "path": "device.mk",
+          "sha256": "1ed86d0fbd5dbed4e3e76edb9cc7297ffeff5821225b8270cb87462de0cecc8b"
+        },
+        {
+          "path": "extract-files.py",
+          "sha256": "c3942d471c3989f828a001c44903860f9efd0ce7a23cd08d01bd1f2bdc849b00"
+        },
+        {
+          "path": "lineage.dependencies",
+          "sha256": "39fcf70d962303cebb709fcbe0dbd0665452c26948c2fd50444c318f833bcb1a"
+        },
+        {
+          "path": "lineage_sake.mk",
+          "sha256": "4197b5bc86dd41382a57dd53b8e06c3864111a58d44e895bdbea445a18c8b394"
+        },
+        {
+          "path": "proprietary-firmware.txt",
+          "sha256": "8ee35ff1e771f73202c7e67d96f603b5bc64dea0d5179c0d1870ecb7eca6c9cb"
+        }
+      ]
+    },
+    {
+      "id": "oneplus-sm8750",
+      "repository": "https://github.com/LineageOS/android_device_oneplus_sm8750-common",
+      "branch": "lineage-24.0",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
+      "files": [
+        {
+          "path": "BoardConfigCommon.mk",
+          "sha256": "7ba8c229173be51ec049d2887d66d9c95f6c65baf77109f60c15147359e3df88"
+        },
+        {
+          "path": "common.mk",
+          "sha256": "e9b2e3aee1792490e624f61d684324e2b0e5dc11f93534ec0a4602c6550de36a"
+        },
+        {
+          "path": "extract-files.py",
+          "sha256": "ac4171be8998f9ef23c55c76dbb8eb02ac762c3cb9e09a8e4ccb74af1ba92eed"
+        },
+        {
+          "path": "lineage.dependencies",
+          "sha256": "d078cdd94b7b2417687a3231691f5132891467fbe137c90cd51a60b5d86fc334"
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-sm8550",
+      "repository": "https://github.com/LineageOS/android_device_xiaomi_sm8550-common",
+      "branch": "lineage-24.0",
+      "commit": "5608beeafde370f00242f0accc1271e6553b6343",
+      "files": [
+        {
+          "path": "BoardConfigCommon.mk",
+          "sha256": "f1d515b285e7b079c5f40f18d20d166beadd4bd7423056de581cadfcea9c12ce"
+        },
+        {
+          "path": "common.mk",
+          "sha256": "cc5c12cf0eead6766420d6a2453c01c3a687722d750e9674d9fe1f2bd0893457"
+        },
+        {
+          "path": "extract-files.py",
+          "sha256": "4f5243c98c55981ba6d17522c4fbb4b6d6a604e8f67a864e8266c99ebf22ed7d"
+        },
+        {
+          "path": "lineage.dependencies",
+          "sha256": "cc1258a588d6529b3444f9eb664df6ad4ad9702d7a1744ca69251e5d285d71a6"
+        }
+      ]
+    },
+    {
+      "id": "samsung-sm8550",
+      "repository": "https://github.com/LineageOS/android_device_samsung_sm8550-common",
+      "branch": "lineage-24.0",
+      "commit": "d7fa3c6bc2266081281c6b21c6d5225f4a544456",
+      "files": [
+        {
+          "path": "BoardConfigCommon.mk",
+          "sha256": "67a98fde7488af26806bcd847099862a34f87aa2936812c25befa039f98dc663"
+        },
+        {
+          "path": "common.mk",
+          "sha256": "d28b256759b7af15fa24e590fc7c15dbf0616d26c785622ffc6f7d3a400b7bda"
+        },
+        {
+          "path": "extract-files.py",
+          "sha256": "1f6011ede0b6ddfffb8e6ab33da60e0b3bad9070a25d2c19c848d037858f8fb8"
+        },
+        {
+          "path": "lineage.dependencies",
+          "sha256": "a7924ef87a5e78b5bebe079d936631c53f084c097b6886f73c3d0cfa84c15ce1"
+        }
+      ]
+    },
+    {
+      "id": "sony-sm6375",
+      "repository": "https://github.com/LineageOS/android_device_sony_sm6375-common",
+      "branch": "lineage-24.0",
+      "commit": "74e3bed9267673964eb0954c9d97386d4fec3f0f",
+      "files": [
+        {
+          "path": "BoardConfigCommon.mk",
+          "sha256": "0164d87204b804af9c82221de0604108c3c8ab0ae3d44109176458913e3cdac5"
+        },
+        {
+          "path": "common.mk",
+          "sha256": "7f1603afcd7646f10f8b0097f18f36b61dcbe94d20776ce2f4d3b9d4e3db98fb"
+        },
+        {
+          "path": "extract-files.py",
+          "sha256": "266ac34e070a5755d513979ad74196b4341c363915b0cfaa24e51d4bf49d6ec8"
+        },
+        {
+          "path": "lineage.dependencies",
+          "sha256": "faf3cb7b1bb025e18f8415a434a8193825aae43c2dc46bcefdd5c5fe74caeddb"
+        }
+      ]
+    },
+    {
+      "id": "motorola-sm6375",
+      "repository": "https://github.com/LineageOS/android_device_motorola_sm6375-common",
+      "branch": "lineage-24.0",
+      "commit": "ea3f75db6a3e037ed4286c0890ffb433072e0540",
+      "files": [
+        {
+          "path": "BoardConfigCommon.mk",
+          "sha256": "16e310495bf0cc26ad54c337fcffced2847e02238a723d9fff39858ec203c6a2"
+        },
+        {
+          "path": "common.mk",
+          "sha256": "325210d8bbb7ec1f3aa9bb2feac5dde621fb20a77403f44a02c05607084618a3"
+        },
+        {
+          "path": "extract-files.py",
+          "sha256": "086e33b8508d5f43e1f4687d3093f104b5b79504a231a3c230e0876e4967346e"
+        },
+        {
+          "path": "lineage.dependencies",
+          "sha256": "2ab4b7d6447bf02e9f72937a5b84c2ed18491d1c3e13c078a21b504d7053a336"
+        }
+      ]
+    },
+    {
+      "id": "google-zuma",
+      "repository": "https://github.com/LineageOS/android_device_google_zuma",
+      "branch": "lineage-24.0",
+      "commit": "749173a2057cd65c8edb2bae7169d082920c180f",
+      "files": [
+        {
+          "path": "BoardConfig-common.mk",
+          "sha256": "3048ca9ebebf04971f24bf6c32690dcf3eee41c2fbfb8baaf589f26a20684397"
+        },
+        {
+          "path": "common.mk",
+          "sha256": "29c812532186da096ca95da9a3ebedba57da0a053b64894a445d6529ff098543"
+        }
+      ]
+    },
+    {
+      "id": "vendor-dodge",
+      "repository": "https://github.com/TheMuppets/proprietary_vendor_oneplus_dodge",
+      "branch": "lineage-24.0",
+      "commit": "7f276bc7e949235879a38d5756701b2181422d9d",
+      "files": [
+        {
+          "path": "BoardConfigVendor.mk",
+          "sha256": "81f80ef442b676026579808d74bcd3d09c40c8aecd164f620e1472beb4a8e38f"
+        },
+        {
+          "path": "dodge-vendor.mk",
+          "sha256": "d6b7d1d438240d3bc385f306f18247747546c87beedcaf8ba15b6f5dcd82c718"
+        }
+      ]
+    },
+    {
+      "id": "vendor-akita",
+      "repository": "https://github.com/TheMuppets/proprietary_vendor_google_akita",
+      "branch": "lineage-24.0",
+      "commit": "0226e37ea117f361d3482b37f6a6d9797966f518",
+      "files": [
+        {
+          "path": "BoardConfigVendor.mk",
+          "sha256": "848d45d034c7f0d60830c81cce2af47c13374548ce38a0b1373915ab20fd0e9a"
+        },
+        {
+          "path": "akita-vendor.mk",
+          "sha256": "dd97fadc525c8aba10305a5e81681913932d5bb7854b4e46d47db24078ab4640"
+        }
+      ]
+    },
+    {
+      "id": "vendor-FP5",
+      "repository": "https://github.com/TheMuppets/proprietary_vendor_fairphone_FP5",
+      "branch": "lineage-24.0",
+      "commit": "28897a45e089d90a5c9379729f10b24f1cc6c999",
+      "files": [
+        {
+          "path": "BoardConfigVendor.mk",
+          "sha256": "378f64c914106dba3601551fb46142642a28114a3d3f1686917e753799d3caaa"
+        },
+        {
+          "path": "FP5-vendor.mk",
+          "sha256": "773a04b51a271aff84b41907f8de9d3ee06ef3a554b62b6a3753fa9562a7dfa9"
+        }
+      ]
+    },
+    {
+      "id": "vendor-FP6",
+      "repository": "https://github.com/TheMuppets/proprietary_vendor_fairphone_FP6",
+      "branch": "lineage-23.2",
+      "commit": "1c3c05c11c74e03889fca2c75ca0fcf4498ceb91",
+      "files": [
+        {
+          "path": "BoardConfigVendor.mk",
+          "sha256": "4b481db64314a4baacb84fa4ca176079ed27909d7c2af9bc265542b529b6adc6"
+        },
+        {
+          "path": "FP6-vendor.mk",
+          "sha256": "246838e1f59a8ef04a1fdb6d6b2cb129ecb64f9593fbc0facccf1bfc84ecb98e"
+        }
+      ]
+    },
+    {
+      "id": "vendor-fuxi",
+      "repository": "https://github.com/TheMuppets/proprietary_vendor_xiaomi_fuxi",
+      "branch": "lineage-24.0",
+      "commit": "24085d5ae330e335996b67867f5498f7b83aa51a",
+      "files": [
+        {
+          "path": "BoardConfigVendor.mk",
+          "sha256": "d273c57417e1c3fd539e063115c1a41aea692a6b411188fca653892850798900"
+        },
+        {
+          "path": "fuxi-vendor.mk",
+          "sha256": "e47533b549818503532f6c6e159557d04ab4b623212a7ad6fe3a4bdb0db758c6"
+        }
+      ]
+    },
+    {
+      "id": "vendor-dm1q",
+      "repository": "https://github.com/TheMuppets/proprietary_vendor_samsung_dm1q",
+      "branch": "lineage-24.0",
+      "commit": "6bb247f50d5a693295c6336e3aea3814719616a5",
+      "files": [
+        {
+          "path": "BoardConfigVendor.mk",
+          "sha256": "31932b8ede523a06046fb6287bdaf6495bf50508dd849cb619aec7ea7d61bdec"
+        },
+        {
+          "path": "dm1q-vendor.mk",
+          "sha256": "1dd86090e2a260ef11d96974a703990b2465f16b40f1563cb2e4b3692ce0a22c"
+        }
+      ]
+    },
+    {
+      "id": "vendor-pdx225",
+      "repository": "https://github.com/TheMuppets/proprietary_vendor_sony_pdx225",
+      "branch": "lineage-24.0",
+      "commit": "077c6e598d7e3d940ac99ed6d59fdd0ca63a1030",
+      "files": [
+        {
+          "path": "BoardConfigVendor.mk",
+          "sha256": "31932b8ede523a06046fb6287bdaf6495bf50508dd849cb619aec7ea7d61bdec"
+        },
+        {
+          "path": "pdx225-vendor.mk",
+          "sha256": "d6b1ae2a65da9db1374f14bad0ddf9146a5256b284e85b16b52decd19ad2c3c0"
+        }
+      ]
+    },
+    {
+      "id": "vendor-bangkk",
+      "repository": "https://github.com/TheMuppets/proprietary_vendor_motorola_bangkk",
+      "branch": "lineage-24.0",
+      "commit": "82aa3907b6bb4fbb21c9f226e8a1269d87fb037b",
+      "files": [
+        {
+          "path": "BoardConfigVendor.mk",
+          "sha256": "88b2a253b304f1e5504ed141ce6556fc3d24a6d6e45a22a5facfb6c4123f8270"
+        },
+        {
+          "path": "bangkk-vendor.mk",
+          "sha256": "94488618be79c7d998b17d431769a4f9aa2af42e4acdd5c7d4c4b3fb337fd862"
+        }
+      ]
+    },
+    {
+      "id": "vendor-Spacewar",
+      "repository": "https://github.com/TheMuppets/proprietary_vendor_nothing_Spacewar",
+      "branch": "lineage-24.0",
+      "commit": "dfb1065b3bb43b9c9b00a7efde5e50b12a59ad24",
+      "files": [
+        {
+          "path": "BoardConfigVendor.mk",
+          "sha256": "0974915062073d4486525fc51a6a3304f9c32e74dba8ed7814854c2c0bff57fd"
+        },
+        {
+          "path": "Spacewar-vendor.mk",
+          "sha256": "342fc9df52f61da7f58f51fe3cc57018a1256669ec183120601b3d9907175283"
+        }
+      ]
+    },
+    {
+      "id": "vendor-pista",
+      "repository": "https://github.com/TheMuppets/proprietary_vendor_realme_pista",
+      "branch": "lineage-24.0",
+      "commit": "88c98867406288c81a33e704349ee06a5b6be19f",
+      "files": [
+        {
+          "path": "BoardConfigVendor.mk",
+          "sha256": "4164c2fa6ba4e6997c31cb4288cb5261fce145b751ccfd0b6a3e9704cf3915e0"
+        },
+        {
+          "path": "pista-vendor.mk",
+          "sha256": "5e84f5bf049c5384763d0fa6ade7dc98f28a6c836761cd0703bc1f414e2a315c"
+        }
+      ]
+    },
+    {
+      "id": "vendor-sake",
+      "repository": "https://github.com/TheMuppets/proprietary_vendor_asus_sake",
+      "branch": "lineage-24.0",
+      "commit": "0e9e7be68c4a31fe9bb08115e5c299d17d1017ab",
+      "files": [
+        {
+          "path": "BoardConfigVendor.mk",
+          "sha256": "1b9dca3250c8e44a9aea36a86d8f086a57643767f3e9bd445561229cc2a26418"
+        },
+        {
+          "path": "sake-vendor.mk",
+          "sha256": "a782460ca2fdf57e15f47fd863d4ea5c6e5e8ffa02ceed7bb6791fac5c5e8378"
+        }
+      ]
+    },
+    {
+      "id": "vendor-oneplus-sm8750",
+      "repository": "https://github.com/TheMuppets/proprietary_vendor_oneplus_sm8750-common",
+      "branch": "lineage-24.0",
+      "commit": "7f907ffcc2832d029e0b8430431b7c421732ddcc",
+      "files": [
+        {
+          "path": "BoardConfigVendor.mk",
+          "sha256": "31932b8ede523a06046fb6287bdaf6495bf50508dd849cb619aec7ea7d61bdec"
+        },
+        {
+          "path": "sm8750-common-vendor.mk",
+          "sha256": "7088c1c1073c2657d3ae12490c8575e5d28869f5796dadee678bee7cd2e4f0aa"
+        }
+      ]
+    },
+    {
+      "id": "vendor-xiaomi-sm8550",
+      "repository": "https://github.com/TheMuppets/proprietary_vendor_xiaomi_sm8550-common",
+      "branch": "lineage-24.0",
+      "commit": "9be19796cc4d08f390b9f7c32b236ffc18b751af",
+      "files": [
+        {
+          "path": "BoardConfigVendor.mk",
+          "sha256": "31932b8ede523a06046fb6287bdaf6495bf50508dd849cb619aec7ea7d61bdec"
+        },
+        {
+          "path": "sm8550-common-vendor.mk",
+          "sha256": "dce3a4b531b68437e13d77a90f5df2465f349a5a27a4617fa29dce0dcba05dae"
+        }
+      ]
+    },
+    {
+      "id": "vendor-motorola-sm6375",
+      "repository": "https://github.com/TheMuppets/proprietary_vendor_motorola_sm6375-common",
+      "branch": "lineage-24.0",
+      "commit": "7af62bf7e023f4ba9ab6fcb1164a079d3750a38c",
+      "files": [
+        {
+          "path": "BoardConfigVendor.mk",
+          "sha256": "31932b8ede523a06046fb6287bdaf6495bf50508dd849cb619aec7ea7d61bdec"
+        },
+        {
+          "path": "sm6375-common-vendor.mk",
+          "sha256": "1238edd500edb62641c0da32207d6719fc9337013bb914770c726b1838fb82ba"
+        }
+      ]
+    },
+    {
+      "id": "vendor-sony-sm6375",
+      "repository": "https://github.com/TheMuppets/proprietary_vendor_sony_sm6375-common",
+      "branch": "lineage-24.0",
+      "commit": "2114108d5adfe787503ad0c87508d78123551991",
+      "files": [
+        {
+          "path": "BoardConfigVendor.mk",
+          "sha256": "31932b8ede523a06046fb6287bdaf6495bf50508dd849cb619aec7ea7d61bdec"
+        },
+        {
+          "path": "sm6375-common-vendor.mk",
+          "sha256": "fc58774d6c95c3f3ebdf7eadc9c2dcc829152cbe86fed9672703aca200d69559"
+        }
+      ]
+    },
+    {
+      "id": "vendor-samsung-sm8550",
+      "repository": "https://github.com/TheMuppets/proprietary_vendor_samsung_sm8550-common",
+      "branch": "lineage-24.0",
+      "commit": "3d54461dc974ec972ebbbb3adde192563c49f1d9",
+      "files": [
+        {
+          "path": "BoardConfigVendor.mk",
+          "sha256": "31932b8ede523a06046fb6287bdaf6495bf50508dd849cb619aec7ea7d61bdec"
+        },
+        {
+          "path": "sm8550-common-vendor.mk",
+          "sha256": "24d326207deb22cf1eda60f4e6c4a9106ceecde8b2d0aae3dfd4c8c359ebae1b"
+        }
+      ]
+    },
+    {
+      "id": "build-24",
+      "repository": "https://github.com/LineageOS/android_build",
+      "branch": "lineage-24.0",
+      "commit": "90d006387398ae6899145e6531a304500cfa0f70",
+      "files": [
+        {
+          "path": "core/Makefile",
+          "sha256": "9eb413b3ac0eea5f111698495c8ea8d9631f76f5e6f5a8fe99647ee17d071be2"
+        },
+        {
+          "path": "target/board/BoardConfigMainlineCommon.mk",
+          "sha256": "cfa2bbd393751f4372fce03cd68023eddf828a5ed8e7b07375b9ec5569db011b"
+        }
+      ]
+    },
+    {
+      "id": "build-23",
+      "repository": "https://github.com/LineageOS/android_build",
+      "branch": "lineage-23.2",
+      "commit": "e5aaa62172df0f321e68133fa30f42316376bfe8",
+      "files": [
+        {
+          "path": "core/Makefile",
+          "sha256": "fec7d1d596af088e3c75e6eff5ee355ee3a62bd09565be377fbc24a4030d15d0"
+        }
+      ]
+    },
+    {
+      "id": "avb-24",
+      "repository": "https://github.com/LineageOS/android_external_avb",
+      "branch": "lineage-24.0",
+      "commit": "01ecfc9c3df4fbe3e785185742f3313252e70a18",
+      "files": [
+        {
+          "path": "avbtool.py",
+          "sha256": "aa080bb3dd613cbbcaea410a8cff62225811fc79a4af05613a63ec3acec7ab92"
+        }
+      ]
+    },
+    {
+      "id": "hudson",
+      "repository": "https://github.com/LineageOS/hudson",
+      "branch": null,
+      "commit": "39e888fa8c5f547be0020064fe7279b2c10a1541",
+      "files": [
+        {
+          "path": "lineage-build-targets",
+          "sha256": "5903a5b33132ada92e3f11f350a9380eb743ed8332ba6a33d7e63de8c61d817b"
+        }
+      ]
+    },
+    {
+      "id": "commission",
+      "repository": "https://github.com/A-Viable-Fork/math_map",
+      "branch": "claude/trusting-knuth-9d9r5m",
+      "commit": "7397021433cac1087bcef26f4993d46d040a88a8",
+      "files": [
+        {
+          "path": "generation/2026-12-05-mm-dr-005/grading.md",
+          "sha256": "8249f3c20cc4eb690f98be2e6f62f2d82f6a52b800011177f1279d6aa7fc0269"
+        },
+        {
+          "path": "generation/2026-12-05-mm-dr-006/prior-art-checked.json",
+          "sha256": "d629e8671de1ed1a8185fcfc519a8be30e24cdaddddf8e5ca98a0c768bef9562"
+        },
+        {
+          "path": "generation/2026-12-05-mm-dr-007/grading.md",
+          "sha256": "1aa92e94ee2ef5ea6f14d531c518d262b84e29719f930299bf6da3eed9dfc9c1"
+        },
+        {
+          "path": "generation/2026-12-05-mm-dr-008/record.md",
+          "sha256": "c35a406e2e04f9ccd5d92420d1f7b1398eff6716c7f86118926dc43d2ea7dd1b"
+        },
+        {
+          "path": "prompts/MM-DR-008-one-way-costs-pilot.md",
+          "scope": "exact bytes preceding the Scaffold Update Notes heading",
+          "bytes": 8197,
+          "sha256": "6685f78b1f3103fd5361bb1eab566d95751a13449f2ef472368557eff33e46d4"
+        }
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "id": "dodge",
+      "url": "https://wiki.lineageos.org/devices/dodge/",
+      "effective_url": "https://wiki.lineageos.org/devices/dodge/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "e796928c3dee902afff2193a7b9a3a8bc737d7c8849bdd34623fb061d877a1af"
+    },
+    {
+      "id": "dodge-install",
+      "url": "https://wiki.lineageos.org/devices/dodge/install/",
+      "effective_url": "https://wiki.lineageos.org/devices/dodge/install/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "36097ab3b1a96532424c5eac278ead1dceb5c13e8b27aa68f1344e416e355af1"
+    },
+    {
+      "id": "akita",
+      "url": "https://wiki.lineageos.org/devices/akita/",
+      "effective_url": "https://wiki.lineageos.org/devices/akita/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "fda2995cb3fceae9e0150efab86febcfcd8a34719482e801cf24022dde34dd94"
+    },
+    {
+      "id": "akita-install",
+      "url": "https://wiki.lineageos.org/devices/akita/install/",
+      "effective_url": "https://wiki.lineageos.org/devices/akita/install/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "52df4e7f6cc2dea659a9af8f0d6199bc2ab736554a19cde394dd2971e7d5224f"
+    },
+    {
+      "id": "FP5",
+      "url": "https://wiki.lineageos.org/devices/FP5/",
+      "effective_url": "https://wiki.lineageos.org/devices/FP5/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "d8aa94bea451d2e8881bccefe923c495c95076da96d41e0afc9b0cd6ee4ece9e"
+    },
+    {
+      "id": "FP5-install",
+      "url": "https://wiki.lineageos.org/devices/FP5/install/",
+      "effective_url": "https://wiki.lineageos.org/devices/FP5/install/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "32971e183005d41d919669877150a6b29a24be556495462b52f942005458469e"
+    },
+    {
+      "id": "FP6",
+      "url": "https://wiki.lineageos.org/devices/FP6/",
+      "effective_url": "https://wiki.lineageos.org/devices/FP6/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "3146f52b8f5f0d5d483bb6dfe4c7cd2e45c19a7a490d1e4134eeb6cc84457c3c"
+    },
+    {
+      "id": "FP6-install",
+      "url": "https://wiki.lineageos.org/devices/FP6/install/",
+      "effective_url": "https://wiki.lineageos.org/devices/FP6/install/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "b3897ec193e3d4d6a790648b2fbf11e70c88a4f99589194231d489f2b03a7565"
+    },
+    {
+      "id": "fuxi",
+      "url": "https://wiki.lineageos.org/devices/fuxi/",
+      "effective_url": "https://wiki.lineageos.org/devices/fuxi/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "fc90be9acbf4d00619f0916748335cbb92ca1f1c2365ed921dd904e6ff104894"
+    },
+    {
+      "id": "fuxi-install",
+      "url": "https://wiki.lineageos.org/devices/fuxi/install/",
+      "effective_url": "https://wiki.lineageos.org/devices/fuxi/install/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "edd899194411042e5ec8c01e12997212713129e87c5307de6b95d943d484d27a"
+    },
+    {
+      "id": "dm1q",
+      "url": "https://wiki.lineageos.org/devices/dm1q/",
+      "effective_url": "https://wiki.lineageos.org/devices/dm1q/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "92ce8e49935483b672cb658721395ccce77fb638930a156ae0e28bf61216b10f"
+    },
+    {
+      "id": "dm1q-install",
+      "url": "https://wiki.lineageos.org/devices/dm1q/install/",
+      "effective_url": "https://wiki.lineageos.org/devices/dm1q/install/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "a0165e6e5f2811642b59be73472929f851807d9365f9fa405d66a7c3491b73f5"
+    },
+    {
+      "id": "pdx225",
+      "url": "https://wiki.lineageos.org/devices/pdx225/",
+      "effective_url": "https://wiki.lineageos.org/devices/pdx225/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "95d0e5b78b44193a2e01654e1e31fb00f70044f24c5c20f911a8805e800dcab6"
+    },
+    {
+      "id": "pdx225-install",
+      "url": "https://wiki.lineageos.org/devices/pdx225/install/",
+      "effective_url": "https://wiki.lineageos.org/devices/pdx225/install/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "4ffc6a3852f3cd6e54bdfb279d3ac898c311d104e82962a6043f6b8cf1fa9a7d"
+    },
+    {
+      "id": "bangkk",
+      "url": "https://wiki.lineageos.org/devices/bangkk/",
+      "effective_url": "https://wiki.lineageos.org/devices/bangkk/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "77b60d55768d6fe03c1f8f78bc50be075f16b9882370a2da85fe8f7012ea600a"
+    },
+    {
+      "id": "bangkk-install",
+      "url": "https://wiki.lineageos.org/devices/bangkk/install/",
+      "effective_url": "https://wiki.lineageos.org/devices/bangkk/install/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "1b2899c3d1f68eb8bed059cc70aeaa2a410a8cd32f41f4476252b7b6f8b21eb7"
+    },
+    {
+      "id": "Spacewar",
+      "url": "https://wiki.lineageos.org/devices/Spacewar/",
+      "effective_url": "https://wiki.lineageos.org/devices/Spacewar/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "e17cb5ab9889a7f6029580b1084cd23987d93d69c0aae9fe2736e92836ec9d7c"
+    },
+    {
+      "id": "Spacewar-install",
+      "url": "https://wiki.lineageos.org/devices/Spacewar/install/",
+      "effective_url": "https://wiki.lineageos.org/devices/Spacewar/install/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "f3b61d87420e90badba3bfe98fcc028f2c091cf063579cea4abf015abf14872d"
+    },
+    {
+      "id": "pista",
+      "url": "https://wiki.lineageos.org/devices/pista/",
+      "effective_url": "https://wiki.lineageos.org/devices/pista/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "8c8c68f181c537a69e28345b1a9af9077bf97c8ce8616c5d7927b2cd70609cf1"
+    },
+    {
+      "id": "pista-install",
+      "url": "https://wiki.lineageos.org/devices/pista/install/",
+      "effective_url": "https://wiki.lineageos.org/devices/pista/install/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "95ead8d961254906b3f509b402b5a1c9ca67c5b60a72e7f6c27d9ce91c805f61"
+    },
+    {
+      "id": "sake",
+      "url": "https://wiki.lineageos.org/devices/sake/",
+      "effective_url": "https://wiki.lineageos.org/devices/sake/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "4fbafdee54fdecd7b1e2029fe344bd995309eec8b10900d3447b6b9151f2955a"
+    },
+    {
+      "id": "sake-install",
+      "url": "https://wiki.lineageos.org/devices/sake/install/",
+      "effective_url": "https://wiki.lineageos.org/devices/sake/install/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "f8445b6d4a76191ce6f069a7bc238aaf2a7a15917980c97922272d3400292a7d"
+    },
+    {
+      "id": "dodge-fw",
+      "url": "https://wiki.lineageos.org/devices/dodge/fw_update/",
+      "effective_url": "https://wiki.lineageos.org/devices/dodge/fw_update/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "62656e6b67ee10574ff1a6a3ce680e4c53c9e654db2f87e0c91e6150c12bc146"
+    },
+    {
+      "id": "fuxi-fw",
+      "url": "https://wiki.lineageos.org/devices/fuxi/fw_update/",
+      "effective_url": "https://wiki.lineageos.org/devices/fuxi/fw_update/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "a38eda2f80b0cd74bc87b001993bade59545c4283fa41c18036ab8f3a79ab04d"
+    },
+    {
+      "id": "google-images",
+      "url": "https://developers.google.com/android/images",
+      "effective_url": "https://developers.google.com/android/images",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "e6a4f2171c9e231e0afd83c4fad16617e70cf8c33d488813fd0f782be63de6d0"
+    },
+    {
+      "id": "google-graphene",
+      "url": "https://grapheneos.org/install/web",
+      "effective_url": "https://grapheneos.org/install/web",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "2a163ef7551eea34bc8ae5a7a201bccc75c2efe39f1db42cef27b5bcc81b5ab4"
+    },
+    {
+      "id": "google-avb",
+      "url": "https://android.googlesource.com/platform/external/avb/+/android-17.0.0_r1/README.md",
+      "effective_url": "https://android.googlesource.com/platform/external/avb/+/android-17.0.0_r1/README.md",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "7d2fe9dc838c89de4029f2ff874ed0abc69618d186f8d4d8cbc311b8881cfc37"
+    },
+    {
+      "id": "fp-unlock",
+      "url": "https://support.fairphone.com/hc/en-us/articles/10492476238865-Manage-the-bootloader",
+      "effective_url": "https://support.fairphone.com/hc/en-us/articles/10492476238865-How-to-unlock-or-lock-your-Fairphone-s-bootloader",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "6870ade455eaacf7d467f51f0980651cc50e7bee109d6351005ca8b9453906a3"
+    },
+    {
+      "id": "fp-stock",
+      "url": "https://support.fairphone.com/hc/en-us/articles/18896094650513-How-to-manually-install-the-Android-operating-system-on-your-Fairphone",
+      "effective_url": "https://support.fairphone.com/hc/en-us/articles/18896094650513-How-to-manually-install-Android-on-your-Fairphone",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "2f32a2a83e8fe2f39292747f29621648f18228990b93628c01738d6a22166730"
+    },
+    {
+      "id": "mi-unlock",
+      "url": "https://www.mi.com/global/support/faq/details/KA-523727/",
+      "effective_url": "https://www.mi.com/global/support/faq/details/KA-523727/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "6e2df4e177e55bebd0f59c05d0153d9e4268c9f5eb976e5894957ca1dbfcd059"
+    },
+    {
+      "id": "sony-unlock",
+      "url": "https://opendevices.sony.net/aosp-on-xperia-open-devices/get-started/unlock-bootloader",
+      "effective_url": "https://opendevices.sony.net/aosp-on-xperia-open-devices/get-started/unlock-bootloader",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "f0637a0e7a075fa8d4285154808496ac2b404b8c42c7d9d997f79b7500b7635d"
+    },
+    {
+      "id": "sony-restore",
+      "url": "https://developer.sony.com/open-source/aosp-on-xperia-open-devices/get-started/flash-tool",
+      "effective_url": "https://opendevices.sony.net/aosp-on-xperia-open-devices/get-started/flash-tool",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "66ef4d8dd458efad3ccfcbb82d5902352156575ab374869499bce68155ebb6b7"
+    },
+    {
+      "id": "knox",
+      "url": "https://docs.samsungknox.com/admin/knox-platform-for-enterprise/faq/",
+      "effective_url": "https://docs.samsungknox.com/admin/knox-platform-for-enterprise/faq/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "e365ec466100cc24dafecd4df682993edddb10092a79b153ba53bc8f6003d687"
+    },
+    {
+      "id": "knox-bit",
+      "url": "https://docs.samsungknox.com/admin/knox-platform-for-enterprise/kbas/kba-360039230233/",
+      "effective_url": "https://docs.samsungknox.com/admin/knox-platform-for-enterprise/kbas/kba-360039230233/",
+      "http_status": 404,
+      "read_on": "2026-12-05",
+      "sha256": "e457339a104d35bdeb73a477425bfb6b3ff6ea01647982481590159a2547c32a"
+    },
+    {
+      "id": "moto-unlock",
+      "url": "https://en-us.support.motorola.com/app/standalone/bootloader/unlock-your-device-a",
+      "effective_url": "https://en-us.support.motorola.com/app/standalone/bootloader/unlock-your-device-a",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "2b796984b81afd6a425eadb85687e287667148de7fa8e8583ace9a7afa4cd3f1"
+    },
+    {
+      "id": "moto-rescue",
+      "url": "https://en-us.support.motorola.com/app/softwarefix",
+      "effective_url": "https://en-us.support.motorola.com/app/softwarefix",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "438ea856f785e83c30e26c7fc5bbb96a1332ea92aaa2e19ad5b6e160e3301fb1"
+    },
+    {
+      "id": "sony-e",
+      "url": "https://doc.e.foundation/devices/pdx225",
+      "effective_url": "https://doc.e.foundation/devices/pdx225/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "7c7677f4a84817043045b81fbfdceb1dda3c1297a43bc99da35d016edbc764db"
+    },
+    {
+      "id": "fp6-e",
+      "url": "https://doc.e.foundation/devices/FP6/install",
+      "effective_url": "https://doc.e.foundation/devices/FP6/install/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "cd0c6b5a2ff5c35dac0272b0a9922aed504d4701e4a0fe60e6f6679c09df759c"
+    },
+    {
+      "id": "rc",
+      "url": "https://android-rom-compat.peng.ly/api/devices.json",
+      "effective_url": "https://android-rom-compat.peng.ly/api/devices.json",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "1cfa50da62751de272c3469c304c29a8c3d9ba3a1d5859b54ad04140e44d57da"
+    },
+    {
+      "id": "fp-warranty",
+      "url": "https://support.fairphone.com/hc/en-us/articles/14487777708946-How-alternative-operating-systems-affect-your-Fairphone-warranty",
+      "effective_url": "https://support.fairphone.com/hc/en-us/articles/14487777708946-How-alternative-operating-systems-affect-your-Fairphone-warranty",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "2c5dda19079d01210025bb2ce1a277c2e831ff99a746ea0ff1718802cbbdfaf4"
+    },
+    {
+      "id": "fp5-unlock-release",
+      "url": "https://support.fairphone.com/hc/en-us/articles/18682800465169-Fairphone-5-release-notes",
+      "effective_url": "https://support.fairphone.com/hc/en-us/articles/18682800465169-Fairphone-5-release-notes",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "69f761a9dbe8f65c43a2079cca01837e518096cfeaca4e14adcf31aaeb5fe44f"
+    },
+    {
+      "id": "knox-hardware",
+      "url": "https://docs.samsungknox.com/admin/fundamentals/whitepaper/samsung-knox-mobile-security/system-security/hw-backed-security/",
+      "effective_url": "https://docs.samsungknox.com/admin/fundamentals/whitepaper/samsung-knox-mobile-security/system-security/hw-backed-security/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "9a73db27b9abc34fd1deccc2fee97900fe24039c9e97539a1bbba0c5f5df441b"
+    },
+    {
+      "id": "knox-models",
+      "url": "https://www.samsungknox.com/en/knox-platform/supported-devices/2.4%2B%2B",
+      "effective_url": "https://www.samsungknox.com/en/knox-platform/supported-devices/2.4%2B%2B",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "743030e09de3cf6fc918c44cebf17adf514e097297543eaa04394cb15cf8f93e"
+    },
+    {
+      "id": "sony-xperia-help",
+      "url": "https://helpguide.sony.net/mobile/xperia-10m4/v1/en/contents/TP1001099856.html",
+      "effective_url": "https://helpguide.sony.net/mobile/xperia-10m4/v1/en/contents/TP1001099856.html",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "9ab4ecb5492d96c43ab5e0d4514bb17f319f477b188000194eb1f773b64dd41d"
+    },
+    {
+      "id": "oneplus-arb",
+      "url": "https://www.androidauthority.com/oneplus-brick-phones-statement-3635475/",
+      "effective_url": "https://www.androidauthority.com/oneplus-brick-phones-statement-3635475/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "f42a2bc7c37afa3053336448837bc58bef0d788d9fc0e238276b2b8f2b10941c"
+    },
+    {
+      "id": "oneplus-token",
+      "url": "https://www.oneplus.com/us/unlock_token",
+      "effective_url": "https://www.oneplus.com/us/unlock_token",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "047e618b07da6aa6682574f257de8b6d560f89b471c6949f4936656d6a3bf8bc"
+    },
+    {
+      "id": "los-faq",
+      "url": "https://wiki.lineageos.org/faq",
+      "effective_url": "https://wiki.lineageos.org/faq",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "27f1038b6aa6dcf1fa81964dc526059b9bd4c8802a364869f7d91f3daaec2fad"
+    },
+    {
+      "id": "mi-bootloader",
+      "url": "https://www.mi.com/global/support/faq/details/KA-154185/",
+      "effective_url": "https://www.mi.com/global/errors/404",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "adcc2fc59fdc60964b754adb276d0f6f2f3bf49ac7a7973daed1744f6c3ba12f"
+    },
+    {
+      "id": "moto-terms",
+      "url": "https://en-us.support.motorola.com/app/standalone/bootloader/legal",
+      "effective_url": "https://en-us.support.motorola.com/app/standalone/bootloader/legal",
+      "http_status": 404,
+      "read_on": "2026-12-05",
+      "sha256": "17e26d3209b44301ff0fad19631d2881f2d209c850c8a9a27528948ac6814828"
+    },
+    {
+      "id": "samsung-s23-bi",
+      "url": "https://www.sammobile.com/samsung/galaxy-s23/firmware/SM-S911B/",
+      "effective_url": "https://www.sammobile.com/samsung/galaxy-s23/firmware/#SM-S911B",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "979b6e1df71b283fb6feda606ffe5ee99c9e5d4140d977274dcf3fd25e45ab2a"
+    },
+    {
+      "id": "asus-firmware",
+      "url": "https://www.asus.com/mobile-handhelds/phones/zenfone/zenfone-8/helpdesk_bios/",
+      "effective_url": "https://www.asus.com/mobile-handhelds/phones/zenfone/zenfone-8/helpdesk_bios?model2Name=Zenfone-8",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "442b7c42eb35684880fc8d9926b85c309ba9f02f4657880faf1ca48b2ac0ac58"
+    },
+    {
+      "id": "sony-open-list",
+      "url": "https://developer.sony.com/open-source/aosp-on-xperia-open-devices/supported-devices-and-functionality",
+      "effective_url": "https://www.sony.com/en/",
+      "http_status": 403,
+      "read_on": "2026-12-05",
+      "sha256": "30156e643818e461332b99ab03c4ece3218bd19ee5fbed88660b54bb09752a98"
+    },
+    {
+      "id": "nothing-warranty",
+      "url": "https://nothing.tech/pages/warranty-policy",
+      "effective_url": "https://nothing.tech/pages/warranty-policy",
+      "http_status": 404,
+      "read_on": "2026-12-05",
+      "sha256": "0fe2744e8febe4b2820a60ec7893369e196439c994a8573bb0e238c19a7b36e6"
+    },
+    {
+      "id": "akita-android",
+      "url": "https://source.android.com/docs/security/features/verifiedboot/device-state",
+      "effective_url": "https://source.android.com/docs/security/features/verifiedboot/device-state",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "adacc7c7375a9fea38fd7b1e46344e059a328c0b8d1c257b44fac6eb7ad4c203"
+    },
+    {
+      "id": "avbroot-299",
+      "url": "https://github.com/chenxiaolong/avbroot/issues/299",
+      "effective_url": "https://github.com/chenxiaolong/avbroot/issues/299",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "0e3f248791f61683710697217dbe8f1cee493ba5692ae35a68c15add3e4016bb"
+    },
+    {
+      "id": "avbroot-295",
+      "url": "https://github.com/chenxiaolong/avbroot/pull/295",
+      "effective_url": "https://github.com/chenxiaolong/avbroot/pull/295",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "62d6879d24182cc51ac162a8c4c39934c81cc6560c8bdac1116b945cb7daf111"
+    },
+    {
+      "id": "calyx-bangkk",
+      "url": "https://calyxos.org/news/2025/05/28/new-motorola-device-support/",
+      "effective_url": "https://calyxos.org/news/2025/05/28/new-motorola-device-support/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "5eacd8d44e5bba41111637ab4b3d4c6133616f1298a9873d8d2ae8f4dccf10cc"
+    },
+    {
+      "id": "calyx-stock",
+      "url": "https://calyxos.org/install/stock/",
+      "effective_url": "https://calyxos.org/install/stock/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "b5842b5d1f83540e43f02f01bba0797f8529f806b9fa2374f28cffdc1b6d9a80"
+    },
+    {
+      "id": "moto-legal-pdf",
+      "url": "https://motorola-global-portal.custhelp.com/euf/assets/docs/Bootloader-Legal_Agreement_and_Warning.pdf",
+      "effective_url": "https://en-us.support.motorola.com/euf/assets/docs/Bootloader-Legal_Agreement_and_Warning.pdf",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "83571f50d5423986c94851f1a0cffdbaa467e8fadb5aa195b92fbedefa8586b7"
+    },
+    {
+      "id": "moto-limited",
+      "url": "https://help.motorola.com/hc/apps/settings/legal/global/en-us/CGT1507061106.html",
+      "effective_url": "https://help.motorola.com/hc/apps/settings/legal/global/en-us/CGT1507061106.html",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "bfe4deab9fc9ebb1877497416efcd817d109160e0e1f3d77287cea204793faaa"
+    },
+    {
+      "id": "moto-model",
+      "url": "https://help.motorola.com/hc/3484/13/global/en-us/index.html",
+      "effective_url": "https://help.motorola.com/hc/3484/13/global/en-us/index.html",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "8cb547d91cede326cea2ff85ed73eaf64de5d0c21cb3e3abb10b6d6d26c35b2c"
+    },
+    {
+      "id": "nothing-archive",
+      "url": "https://nothingarchive.tech/docs/guides",
+      "effective_url": "https://nothingarchive.tech/docs/guides",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "ff522500123e04417884ba934a1b79e6b7a7eb58128d73bf4b391e67a023fee0"
+    },
+    {
+      "id": "nothing-archive-model",
+      "url": "https://nothingarchive.tech/devices/spacewar",
+      "effective_url": "https://nothingarchive.tech/devices/spacewar",
+      "http_status": 404,
+      "read_on": "2026-12-05",
+      "sha256": "1a44b14f396279763c25f28d298d1b0dc5ffb0ca5f21c8bdf50081e6a2f6b3ca"
+    },
+    {
+      "id": "nothing-community",
+      "url": "https://nothing.community/d/44153-enable-widevine-l1-support-for-custom-roms-on-nothing-phone-1",
+      "effective_url": "https://nothing.community/d/44153-enable-widevine-l1-support-for-custom-roms-on-nothing-phone-1",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "0d6dc1c833e7390a75d0900504f5e3cd851d973d933e52fee858b23d5566ec4f"
+    },
+    {
+      "id": "nothing-stock",
+      "url": "https://github.com/Bert-Proesmans/nothing-phone",
+      "effective_url": "https://github.com/Bert-Proesmans/nothing-phone",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "7e2891bbfc03adf5bdd053e81f7ac3f8c821cae19aa8bc01b3c285dbba45fe30"
+    },
+    {
+      "id": "e-fp5",
+      "url": "https://doc.e.foundation/devices/FP5/install/",
+      "effective_url": "https://doc.e.foundation/devices/FP5/install/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "59d2c6160402d7397f4dd9e128d924166de38b488b6390c8d3c8b36fb7b1fce3"
+    },
+    {
+      "id": "e-sony-install",
+      "url": "https://doc.e.foundation/devices/pdx225/install/",
+      "effective_url": "https://doc.e.foundation/devices/pdx225/install/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "03b4e8f8f1028e89982e8ec60d97759e225c0857668f760f21af446f6fe28c0b"
+    },
+    {
+      "id": "knox-models-kme",
+      "url": "https://www.samsungknox.com/en/knox-platform/supported-devices/kme%C2%A0",
+      "effective_url": "https://www.samsungknox.com/en/knox-platform/supported-devices/kme%C2%A0",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "b567a947bf2d6f4a228228edabfc931a5bc1e6deb731856c818d12dc1e92ad05"
+    },
+    {
+      "id": "sony-unlock-support",
+      "url": "https://www.sony.co.uk/electronics/support/articles/SX150401",
+      "effective_url": "https://www.sony.co.uk/electronics/support/articles/SX150401",
+      "http_status": 403,
+      "read_on": "2026-12-05",
+      "sha256": "62419c8e058e78836e5ed0a5df1cd40ed127a80159d0dff12ccab0737a721d04"
+    },
+    {
+      "id": "avbroot-fp5",
+      "url": "https://api.github.com/repos/chenxiaolong/avbroot/issues/comments/2161369977",
+      "effective_url": "https://api.github.com/repos/chenxiaolong/avbroot/issues/comments/2161369977",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "2c45860b330cad7c3e2cacf6e112945f87205467dd335499f2a22c8b28004159"
+    },
+    {
+      "id": "avbroot-bangkk",
+      "url": "https://api.github.com/repos/chenxiaolong/avbroot/issues/comments/3865626205",
+      "effective_url": "https://api.github.com/repos/chenxiaolong/avbroot/issues/comments/3865626205",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "0d1202d118619f07155927c8835530679493338a046870fd11df43a582aac0db"
+    },
+    {
+      "id": "avbroot-fuxi",
+      "url": "https://api.github.com/repos/chenxiaolong/avbroot/issues/comments/4296983515",
+      "effective_url": "https://api.github.com/repos/chenxiaolong/avbroot/issues/comments/4296983515",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "f104dcfe1ddcd53a960a5d0adc842786adb3d8f48056e6d3062d8d1979baddb6"
+    },
+    {
+      "id": "avbroot-spacewar",
+      "url": "https://api.github.com/repos/chenxiaolong/avbroot/issues/comments/2139614184",
+      "effective_url": "https://api.github.com/repos/chenxiaolong/avbroot/issues/comments/2139614184",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "13285a68434775115c3363db3c709b0728c704d2a4a29bca2b1a4a0490181e98"
+    },
+    {
+      "id": "samsung-s23-update",
+      "url": "https://doc.samsungmobile.com/SM-S911B/EUX/doc.html",
+      "effective_url": "https://doc.samsungmobile.com/SM-S911B/EUX/doc.html",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "8385b752d1f3777fef94f511c1ed2b8b29c7a6ef321c04af3371d620ff59fbaa"
+    },
+    {
+      "id": "oneplus-announcement",
+      "url": "https://service.oneplus.com/us/announcement",
+      "effective_url": "https://service.oneplus.com/us/announcement",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "85ada212fcfa7f765da0114ab1c2a301080e5bb347177a9a11487659c93ffc62"
+    },
+    {
+      "id": "oneplus-oem",
+      "url": "https://service.oneplus.com/in/search/search-detail?id=op588",
+      "effective_url": "https://service.oneplus.com/in/search/search-detail?id=op588",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "759185b2c76f7d2245747573383417e02ef48b8fcac998d8e7e5d2f74c4224e1"
+    },
+    {
+      "id": "s23-stock-secondary",
+      "url": "https://is-it-rootable.roufsweb.com/model/sm-s911b/",
+      "effective_url": "https://is-it-rootable.roufsweb.com/model/sm-s911b/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "2f00d1e9249cfa1e8258543a33cb57711998523b53ce8320f55a2a648b44278f"
+    },
+    {
+      "id": "s23-release",
+      "url": "https://doc.samsungmobile.com/SM-S911B/025760230221/eng.html",
+      "effective_url": "https://doc.samsungmobile.com/SM-S911B/025760230221/eng.html",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "aba96ed321a5841141b7939005b88ce45154f7ea9c95088321b632939d4ab3dc"
+    },
+    {
+      "id": "sony-unlock-canonical",
+      "url": "https://developer.sony.com/open-source/aosp-on-xperia-open-devices/get-started/unlock-bootloader",
+      "effective_url": "https://opendevices.sony.net/aosp-on-xperia-open-devices/get-started/unlock-bootloader",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "08c83b7d29312de8c6a4e2e18131e41ec57f46094b2551985a377ab9d71c5ecc"
+    },
+    {
+      "id": "calyx-bangkk-install",
+      "url": "https://calyxos.org/install/devices/bangkk/",
+      "effective_url": "https://calyxos.org/install/devices/bangkk/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "1f18aac791f8857e2166d1297147d30a8550b6bd80cb29e3013147d8b32d52ea"
+    },
+    {
+      "id": "calyx-fp5",
+      "url": "https://calyxos.org/install/devices/FP5/",
+      "effective_url": "https://calyxos.org/install/devices/FP5/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "58175ee9b41bbc131bb379fc7b73d082007ee5439aeea044a2f3e46dfa7ddccb"
+    },
+    {
+      "id": "calyx-fp6",
+      "url": "https://calyxos.org/install/devices/FP6/",
+      "effective_url": "https://calyxos.org/install/devices/FP6/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "854441ce1bb5c383a79e2a90d7ec99cd57f10748a02e8c767f79636581e04ddf"
+    },
+    {
+      "id": "calyx-bangkk-linux",
+      "url": "https://calyxos.org/install/devices/bangkk/linux/",
+      "effective_url": "https://calyxos.org/install/devices/bangkk/linux/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "c877e3160fa90c19edb241a212fa87e9888009c4aa3010bc356aa4bf999d87a3"
+    },
+    {
+      "id": "calyx-relock",
+      "url": "https://calyxos.org/docs/guide/motorola-relock/",
+      "effective_url": "https://calyxos.org/docs/guide/motorola-relock/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "a10979ad96dad6d0fbefde8f285c2b0c8310fc6255602139bda58dc5a91d5bfd"
+    },
+    {
+      "id": "calyx-pending",
+      "url": "https://calyxos.org/install/antirollback-update-pending/",
+      "effective_url": "https://calyxos.org/install/antirollback-update-pending/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "c0de1bbfd490db379affb88fe9734ffdcd90e4e24ac719da3720a0dc53e2efd5"
+    },
+    {
+      "id": "calyx-verify",
+      "url": "https://calyxos.org/install/verify/",
+      "effective_url": "https://calyxos.org/install/verify/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "c081e9fda0d9f2ec6437d0cca97ed74575356b01de9d71a881b56954d9e4f462"
+    },
+    {
+      "id": "moto-model-pdf",
+      "url": "https://help.motorola.com/hc/3484/13/pdf/help-moto-g84-5g-13-global-en-us.pdf",
+      "effective_url": "https://help.motorola.com/hc/3484/13/pdf/help-moto-g84-5g-13-global-en-us.pdf",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "06831311feb9f7e7b86c099c8bff122989118bca8c5fda9f9f4d3f4ece284888"
+    },
+    {
+      "id": "fuxi-firmware-secondary",
+      "url": "https://xiaomifirmware.com/firmware/fuxi/",
+      "effective_url": "https://xiaomifirmware.com/firmware/fuxi/",
+      "http_status": 200,
+      "read_on": "2026-12-05",
+      "sha256": "6d3fa4c99f708ab4f6c0a236dcd2e908d9da48a7115b30d90cc9048fefa207b5"
+    },
+    {
+      "id": "sony-stock-supported",
+      "url": "https://developer.sony.com/open-source/aosp-on-xperia-open-devices/get-started/flash-tool/supported-phones",
+      "effective_url": "https://www.sony.com/en/",
+      "http_status": 403,
+      "read_on": "2026-12-05",
+      "sha256": "d6ae605c747939e94e75e22502da3bd8194587d1f50d3fb30aedf6408541bf9f"
+    },
+    {
+      "id": "nothing-phone-one-index",
+      "url": "https://nothingarchive.tech/firmware/spacewar",
+      "effective_url": "https://nothingarchive.tech/firmware/spacewar",
+      "http_status": 404,
+      "read_on": "2026-12-05",
+      "sha256": "1a44b14f396279763c25f28d298d1b0dc5ffb0ca5f21c8bdf50081e6a2f6b3ca"
+    }
+  ]
+}

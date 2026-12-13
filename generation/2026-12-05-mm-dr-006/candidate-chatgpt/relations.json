@@ -1,0 +1,296 @@
+[
+  {
+    "fromId": "DIR-02",
+    "toId": "DIR-01",
+    "kind": "foundation of",
+    "reason": "INFERRED. The compiler can supply conditional inventory receipts for the same resolved product."
+  },
+  {
+    "fromId": "DIR-02",
+    "toId": "DIR-03",
+    "kind": "foundation of",
+    "reason": "INFERRED. Supported route cards can cite selected build prerequisites where those matter."
+  },
+  {
+    "fromId": "DIR-02",
+    "toId": "DIR-08",
+    "kind": "foundation of",
+    "reason": "INFERRED. A scoped hardware or build declaration can support a purchase filter with separate operational and policy evidence."
+  },
+  {
+    "fromId": "DIR-02",
+    "toId": "DIR-13",
+    "kind": "foundation of",
+    "reason": "INFERRED. Resolved and unresolved witness dependencies can seed the release review graph."
+  },
+  {
+    "fromId": "DIR-03",
+    "toId": "DIR-01",
+    "kind": "foundation of",
+    "reason": "INFERRED. A reviewed goal card can populate the routes reading of a capability column."
+  },
+  {
+    "fromId": "DIR-04",
+    "toId": "DIR-01",
+    "kind": "foundation of",
+    "reason": "INFERRED. A scoped proof and residual assumptions can support the exposure reading."
+  },
+  {
+    "fromId": "DIR-06",
+    "toId": "DIR-11",
+    "kind": "foundation of",
+    "reason": "INFERRED. Opt-in tests with invented or authorized fixtures can inform a minimized exchange record. Private introspection alone provides no shared grade."
+  },
+  {
+    "fromId": "DIR-07",
+    "toId": "DIR-16",
+    "kind": "foundation of",
+    "reason": "INFERRED. The fixture oracle can test denial and revocation effects at a broker adapter."
+  },
+  {
+    "fromId": "DIR-11",
+    "toId": "DIR-01",
+    "kind": "foundation of",
+    "reason": "INFERRED. Dated and scoped observations can support works claims independently of the source reading."
+  },
+  {
+    "fromId": "DIR-11",
+    "toId": "DIR-05",
+    "kind": "foundation of",
+    "reason": "INFERRED. A small evidence exchange can turn corrections into contributions with context if a host adopts it."
+  },
+  {
+    "fromId": "DIR-11",
+    "toId": "DIR-08",
+    "kind": "foundation of",
+    "reason": "INFERRED. Scoped observations can support one must-have on the appropriate release and environment."
+  },
+  {
+    "fromId": "DIR-11",
+    "toId": "DIR-15",
+    "kind": "foundation of",
+    "reason": "INFERRED. Measurement transport tests can encode their exact adapter and outcome with a generic evidence record."
+  },
+  {
+    "fromId": "DIR-13",
+    "toId": "DIR-01",
+    "kind": "foundation of",
+    "reason": "INFERRED. A changed dependency can retire or queue the affected integrated claims."
+  },
+  {
+    "fromId": "DIR-13",
+    "toId": "DIR-03",
+    "kind": "foundation of",
+    "reason": "INFERRED. The queue can drive mandatory route re-review after changed source or configuration inputs."
+  },
+  {
+    "fromId": "DIR-13",
+    "toId": "DIR-04",
+    "kind": "foundation of",
+    "reason": "INFERRED. The queue can invalidate proof correspondence when implementation or assumptions move."
+  },
+  {
+    "fromId": "DIR-13",
+    "toId": "DIR-16",
+    "kind": "foundation of",
+    "reason": "INFERRED. The broker release pipeline can mark mediation scope stale when a receipt dependency moves."
+  },
+  {
+    "fromId": "DIR-14",
+    "toId": "DIR-01",
+    "kind": "foundation of",
+    "reason": "INFERRED. The atlas can support physical inventory where software declarations end."
+  },
+  {
+    "fromId": "DIR-14",
+    "toId": "DIR-08",
+    "kind": "foundation of",
+    "reason": "INFERRED. Scoped repair constraints can inform a purchase decision if current."
+  },
+  {
+    "fromId": "DIR-15",
+    "toId": "DIR-09",
+    "kind": "foundation of",
+    "reason": "INFERRED. Inert fixture design and provenance tests can be reused for authorized service data. No link implies protocol equivalence."
+  },
+  {
+    "fromId": "DIR-15",
+    "toId": "DIR-10",
+    "kind": "foundation of",
+    "reason": "INFERRED. Synthetic loss and unit tests can help check authorized export continuity with domain-specific semantics."
+  },
+  {
+    "fromId": "DIR-01",
+    "toId": "DIR-05",
+    "kind": "competes with",
+    "reason": "INFERRED. The same curation effort can improve one independent site or several established pages."
+  },
+  {
+    "fromId": "DIR-01",
+    "toId": "DIR-08",
+    "kind": "competes with",
+    "reason": "INFERRED. An integrated map and a purchase filter compete for reviewer time while supporting different first decisions."
+  },
+  {
+    "fromId": "DIR-01",
+    "toId": "DIR-14",
+    "kind": "competes with",
+    "reason": "INFERRED. First-year coverage and parts-level depth draw on overlapping device expertise."
+  },
+  {
+    "fromId": "DIR-02",
+    "toId": "DIR-13",
+    "kind": "competes with",
+    "reason": "INFERRED. A small release team can spend its first sprint validating declaration coverage or improving change triage, even though the outputs later compose."
+  },
+  {
+    "fromId": "DIR-03",
+    "toId": "DIR-05",
+    "kind": "competes with",
+    "reason": "INFERRED. Owners could find the same goal guidance in a new handbook or via upstream edits."
+  },
+  {
+    "fromId": "DIR-03",
+    "toId": "DIR-06",
+    "kind": "competes with",
+    "reason": "INFERRED. One answers a decision in advance and the other sees app-visible state today. Both compete for owner-support effort."
+  },
+  {
+    "fromId": "DIR-07",
+    "toId": "DIR-16",
+    "kind": "competes with",
+    "reason": "INFERRED. Evaluator and broker share Android integration staff but ship different artifacts."
+  },
+  {
+    "fromId": "DIR-09",
+    "toId": "DIR-10",
+    "kind": "competes with",
+    "reason": "INFERRED. A small interoperability group can sustain one external authority relationship and release cadence first."
+  },
+  {
+    "fromId": "DIR-09",
+    "toId": "DIR-15",
+    "kind": "competes with",
+    "reason": "INFERRED. Equipment field support competes with a bench fixture kit for transport engineering capacity."
+  },
+  {
+    "fromId": "DIR-10",
+    "toId": "DIR-15",
+    "kind": "competes with",
+    "reason": "INFERRED. A health export validator and laboratory profile tests can share methods while requiring different domain stewards."
+  },
+  {
+    "fromId": "DIR-11",
+    "toId": "DIR-05",
+    "kind": "competes with",
+    "reason": "INFERRED. Schema advocacy spends host maintainer attention that could go to immediate evidence corrections."
+  },
+  {
+    "fromId": "DIR-12",
+    "toId": "DIR-01",
+    "kind": "excludes",
+    "reason": "INFERRED. At the commission level, a commitment to publish nothing excludes this public deliverable. Private note-taking can coexist with someone else’s project."
+  },
+  {
+    "fromId": "DIR-12",
+    "toId": "DIR-02",
+    "kind": "excludes",
+    "reason": "INFERRED. At the commission level, a commitment to publish nothing excludes this public deliverable. Private note-taking can coexist with someone else’s project."
+  },
+  {
+    "fromId": "DIR-12",
+    "toId": "DIR-03",
+    "kind": "excludes",
+    "reason": "INFERRED. At the commission level, a commitment to publish nothing excludes this public deliverable. Private note-taking can coexist with someone else’s project."
+  },
+  {
+    "fromId": "DIR-12",
+    "toId": "DIR-04",
+    "kind": "excludes",
+    "reason": "INFERRED. At the commission level, a commitment to publish nothing excludes this public deliverable. Private note-taking can coexist with someone else’s project."
+  },
+  {
+    "fromId": "DIR-12",
+    "toId": "DIR-05",
+    "kind": "excludes",
+    "reason": "INFERRED. At the commission level, a commitment to publish nothing excludes this public deliverable. Private note-taking can coexist with someone else’s project."
+  },
+  {
+    "fromId": "DIR-12",
+    "toId": "DIR-06",
+    "kind": "excludes",
+    "reason": "INFERRED. At the commission level, a commitment to publish nothing excludes this public deliverable. Private note-taking can coexist with someone else’s project."
+  },
+  {
+    "fromId": "DIR-12",
+    "toId": "DIR-07",
+    "kind": "excludes",
+    "reason": "INFERRED. At the commission level, a commitment to publish nothing excludes this public deliverable. Private note-taking can coexist with someone else’s project."
+  },
+  {
+    "fromId": "DIR-12",
+    "toId": "DIR-08",
+    "kind": "excludes",
+    "reason": "INFERRED. At the commission level, a commitment to publish nothing excludes this public deliverable. Private note-taking can coexist with someone else’s project."
+  },
+  {
+    "fromId": "DIR-12",
+    "toId": "DIR-09",
+    "kind": "excludes",
+    "reason": "INFERRED. At the commission level, a commitment to publish nothing excludes this public deliverable. Private note-taking can coexist with someone else’s project."
+  },
+  {
+    "fromId": "DIR-12",
+    "toId": "DIR-10",
+    "kind": "excludes",
+    "reason": "INFERRED. At the commission level, a commitment to publish nothing excludes this public deliverable. Private note-taking can coexist with someone else’s project."
+  },
+  {
+    "fromId": "DIR-12",
+    "toId": "DIR-11",
+    "kind": "excludes",
+    "reason": "INFERRED. At the commission level, a commitment to publish nothing excludes this public deliverable. Private note-taking can coexist with someone else’s project."
+  },
+  {
+    "fromId": "DIR-12",
+    "toId": "DIR-13",
+    "kind": "excludes",
+    "reason": "INFERRED. At the commission level, a commitment to publish nothing excludes this public deliverable. Private note-taking can coexist with someone else’s project."
+  },
+  {
+    "fromId": "DIR-12",
+    "toId": "DIR-14",
+    "kind": "excludes",
+    "reason": "INFERRED. At the commission level, a commitment to publish nothing excludes this public deliverable. Private note-taking can coexist with someone else’s project."
+  },
+  {
+    "fromId": "DIR-12",
+    "toId": "DIR-15",
+    "kind": "excludes",
+    "reason": "INFERRED. At the commission level, a commitment to publish nothing excludes this public deliverable. Private note-taking can coexist with someone else’s project."
+  },
+  {
+    "fromId": "DIR-12",
+    "toId": "DIR-16",
+    "kind": "excludes",
+    "reason": "INFERRED. At the commission level, a commitment to publish nothing excludes this public deliverable. Private note-taking can coexist with someone else’s project."
+  },
+  {
+    "fromId": "DIR-12",
+    "toId": "DIR-17",
+    "kind": "excludes",
+    "reason": "INFERRED. At the commission level, a commitment to publish nothing excludes this public deliverable. Private note-taking can coexist with someone else’s project."
+  },
+  {
+    "fromId": "DIR-17",
+    "toId": "DIR-01",
+    "kind": "excludes",
+    "reason": "INFERRED. The same works field cannot demand complete source-only yes/no coverage and retain the integrated map’s separate release-scoped observations and unknowns."
+  },
+  {
+    "fromId": "DIR-17",
+    "toId": "DIR-11",
+    "kind": "excludes",
+    "reason": "INFERRED. The source-only contract bans the evidence channel required by the observation-exchange contract for the same operational claim."
+  }
+]

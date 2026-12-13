@@ -1,0 +1,1617 @@
+{
+ "round": "MM-DR-007",
+ "commit": "7c7ed424a4032586fd17baaf0bf98cffe7463e09",
+ "scale": "low, medium, high, unknown. For upkeep, high means little upkeep; for time to first use, high means soon. unknown means no evidence, and is never medium.",
+ "labels": "READ (seen in the source named), SECONDARY (a source says so, unchecked here), INFERRED, RECALLED (a lead, never a basis), GENERATED (reasoning or a candidate's estimate only), unknown.",
+ "sources": {
+  "MERGED": "generation/2026-12-05-mm-dr-006/directions-merged.json",
+  "C1": "generation/2026-12-05-mm-dr-006/candidate-chatgpt/directions.json",
+  "C2": "generation/2026-12-05-mm-dr-006/candidate-claude-code/directions.json",
+  "R1": "generation/2026-12-05-mm-dr-006/candidate-chatgpt/relations.json",
+  "R2": "generation/2026-12-05-mm-dr-006/candidate-claude-code/relations.json",
+  "PA": "generation/2026-12-05-mm-dr-006/prior-art-checked.json",
+  "G5": "generation/2026-12-05-mm-dr-005/grading.md",
+  "RC-DEV": "https://android-rom-compat.peng.ly/api/devices.json, fetched 2026-12-05, sha256 1cfa50da62751de272c3469c304c29a8c3d9ba3a1d5859b54ad04140e44d57da (equal to the intake's hash): 810 devices; field counts: bootloader 810, stock 427 (security_until 425, updates_until 215), unlock_costs 359, relock 109 (each relock row carries custom_key yes/no/unknown with a source)",
+  "RC-FEAT": "https://android-rom-compat.peng.ly/api/features.json, fetched 2026-12-05, sha256 8f9d7adf346f0794291edae704f59a49343fe8efe36ea8bba2a75515b63aa35c (equal to the intake's hash)",
+  "LW": "LineageOS/lineage_wiki at 827851cf9d938907b2b6218a2856313a830bc9b8 (2026-12-05), _data/devices: 793 device files, 288 with current_branch 24.0 (all with maintainers listed; vendors led by Xiaomi 99, Motorola 56, OnePlus 48, Samsung 42, Google 29, Sony 18); no file under _data or _includes contains the string 'rollback'",
+  "ARB": "LineageOS/android_hardware_qcom-caf_common, git log -- xbl_config_arb_check on every branch: one commit, 28e41fa (2026-01-26, 'Introduce xbl_config_arb_check'), on lineage-23.0 to 24.0; main.cpp blob 4d4c0df at 4c13a7e (the intake's pin) equals the lineage-24.0 head (4c13a7e, 2026-11-10)",
+  "ARX": "arXiv API abstracts fetched 2026-12-05 for 2405.14573 (AndroidWorld), 2410.17520 (MobileSafetyBench: agent safety in Android emulators, including misuse and side effects), 2505.12981, 2510.27140 (2,000+ adversarial trials on eight mobile agents), 2602.10915 (Aura, intent-centric agent OS), 2607.00333, 2608.08939 (accessibility-tree prompt injection causing unauthorized device actions), 2610.15502 (a monitor that withholds side-effecting calls by signed source record; blocked the selected attack writes and also withheld benign sends); abstracts only",
+  "AAPS": "https://androidaps.readthedocs.io/en/latest/Getting-Started/Phones.html, fetched 2026-12-05, sha256 92544bb5d0e046d98c7e99363fdf28daa01ef10a6bc1da8ef230270821c0d33d: a form-fed list of tested phone setups for an actuating system",
+  "PMOS": "wiki.postmarketos.org served a bot-check page to this session on 2026-12-05, as it did to MM-DR-006",
+  "D9": "mapfill/generated.js and mapfill/android.js at 7c7ed42: D9-X01 to D9-X27 present with Android bindings (D9-X19 sign exact approval descriptor, D9-X21 append authenticated audit record, D9-X24 check policy at the trusted gate, D9-X27 dispatch local component task)",
+  "FORM-CL": "Formalization CLAUDE.md (session context, not an attachment): kernel claims made on a Lean mirror proved against a specification with a differential test against the compiled code; trusted-base statuses proved, redundant, receipted, assumed, open",
+  "MM-CL": "Math_Map CLAUDE.md at 7c7ed42: the operator's device-observation ruling (one run is a reading; a second, independent observer; observations raise a grade to monitored at most) [ruling: operator, 2026-10-23]"
+ },
+ "noRanking": "Directions appear in id order. No ranking is implied here; rankings appear only in weightings.json under stated weights.",
+ "rows": [
+  {
+   "direction": "M-01",
+   "name": "The full capability map",
+   "criterion": "value",
+   "score": "medium",
+   "label": "INFERRED",
+   "evidence": "Answers three owner questions (C1, C2 DIR-01), but the works column already exists for 810 devices (RC-DEV, PA) and the map is useful only at scale (C2 DIR-01 horizon); audience sizes are GENERATED in both candidates."
+  },
+  {
+   "direction": "M-01",
+   "name": "The full capability map",
+   "criterion": "feasibility",
+   "score": "low",
+   "label": "READ",
+   "evidence": "Only the inventory reading is demonstrated, and only at MARGINAL (G5: two trees reproduced, Soong and closure missing). No route and no exposure row exists (C2 DIR-01 needs); the design's kill criterion is untested."
+  },
+  {
+   "direction": "M-01",
+   "name": "The full capability map",
+   "criterion": "upkeep",
+   "score": "low",
+   "label": "READ",
+   "evidence": "Three clocks (C2 DIR-01). 63 of 82 binding sources changed in one major release (G5); C1 budgets 4 to 8 person-days per release for the first slice (GENERATED)."
+  },
+  {
+   "direction": "M-01",
+   "name": "The full capability map",
+   "criterion": "distinctness",
+   "score": "medium",
+   "label": "READ",
+   "evidence": "Works column exists (RC-DEV); one-way-cost fields now exist there too (RC-DEV: unlock_costs 359, relock 109). Derived presence, routes and a graded exposure ledger were found nowhere checked (PA, G5); postmarketOS unread (PMOS)."
+  },
+  {
+   "direction": "M-01",
+   "name": "The full capability map",
+   "criterion": "defensive_balance",
+   "score": "medium",
+   "label": "INFERRED",
+   "evidence": "Routes that lower a protection are also guides for someone with physical access to another person's phone (C2 DIR-01 failureModes); patch-lag rows restate public bulletins (C2 dualUse)."
+  },
+  {
+   "direction": "M-01",
+   "name": "The full capability map",
+   "criterion": "safety_leverage",
+   "score": "high",
+   "label": "INFERRED",
+   "evidence": "One of its three readings is who holds authority and who else can reach a function (C1, C2 DIR-01 question)."
+  },
+  {
+   "direction": "M-01",
+   "name": "The full capability map",
+   "criterion": "fit",
+   "score": "high",
+   "label": "READ",
+   "evidence": "Built from D9 citations, Math_Map datasets and Formalization's statuses (C2 DIR-01 form); D9 operations present at 7c7ed42 (D9)."
+  },
+  {
+   "direction": "M-01",
+   "name": "The full capability map",
+   "criterion": "time_to_first_use",
+   "score": "medium",
+   "label": "GENERATED",
+   "evidence": "First slice (one device, two goals) within a month (C2 DIR-01 horizon); C1's slice pilot is five days."
+  },
+  {
+   "direction": "M-02",
+   "name": "Derived build presence (receipt compiler)",
+   "criterion": "value",
+   "score": "medium",
+   "label": "INFERRED",
+   "evidence": "A narrow question every base chooser and maintainer has (C2 DIR-02); presence is not works, and readers may take it as works (G5; C1, C2 failureModes)."
+  },
+  {
+   "direction": "M-02",
+   "name": "Derived build presence (receipt compiler)",
+   "criterion": "feasibility",
+   "score": "medium",
+   "label": "READ",
+   "evidence": "Both derivations reproduced byte for byte on two devices (G5); 36 of 48 and 29 of 48 functions decided (C2, not re-read); the grading found a Soong miss in a row a base choice turns on (G5). Graded MARGINAL there."
+  },
+  {
+   "direction": "M-02",
+   "name": "Derived build presence (receipt compiler)",
+   "criterion": "upkeep",
+   "score": "medium",
+   "label": "READ",
+   "evidence": "Mechanical per branch head once the closure works (C2); rules break per vendor family (C2: FP6 broke a rule, not re-read). lineage-24.0 has 288 maintained device files across at least twelve vendors (LW), so per-vendor rule checking is the cost."
+  },
+  {
+   "direction": "M-02",
+   "name": "Derived build presence (receipt compiler)",
+   "criterion": "distinctness",
+   "score": "high",
+   "label": "READ",
+   "evidence": "No checked source derives presence from pinned sources (PA; G5 Prior art: 'novelty statement holds only for the derivation'). postmarketOS unread (PMOS), so the claim is bounded to what was read."
+  },
+  {
+   "direction": "M-02",
+   "name": "Derived build presence (receipt compiler)",
+   "criterion": "defensive_balance",
+   "score": "high",
+   "label": "INFERRED",
+   "evidence": "Restates public source with receipts (C2 dualUse); C1 asks that detailed configuration-weakness triage stay out of the export."
+  },
+  {
+   "direction": "M-02",
+   "name": "Derived build presence (receipt compiler)",
+   "criterion": "safety_leverage",
+   "score": "low",
+   "label": "INFERRED",
+   "evidence": "Decomposes what a base provides; authority is not one of its readings (C2 DIR-02 axes)."
+  },
+  {
+   "direction": "M-02",
+   "name": "Derived build presence (receipt compiler)",
+   "criterion": "fit",
+   "score": "high",
+   "label": "READ",
+   "evidence": "It is Math_Map's own MM-DR-005 derivation and schema carried forward (G5 hand-on items 1 and 2)."
+  },
+  {
+   "direction": "M-02",
+   "name": "Derived build presence (receipt compiler)",
+   "criterion": "time_to_first_use",
+   "score": "medium",
+   "label": "INFERRED",
+   "evidence": "Closure from the manifest and a Soong step come first (G5 item 2); C2 says useful from the first ten devices, within a year for a branch (GENERATED)."
+  },
+  {
+   "direction": "M-03",
+   "name": "Goal-first route cards",
+   "criterion": "value",
+   "score": "medium",
+   "label": "GENERATED",
+   "evidence": "Task-first answers to 'least authority for this result' (C1 DIR-03); no reader test has run; manufacturer help pages may yield the same decision (C1 kill condition)."
+  },
+  {
+   "direction": "M-03",
+   "name": "Goal-first route cards",
+   "criterion": "feasibility",
+   "score": "low",
+   "label": "READ",
+   "evidence": "No route or card has been built (C2 DIR-01 needs: 'any route' missing); the two goals are proposals in the design note (C1 DIR-03 needs)."
+  },
+  {
+   "direction": "M-03",
+   "name": "Goal-first route cards",
+   "criterion": "upkeep",
+   "score": "low",
+   "label": "GENERATED",
+   "evidence": "Half to one day per card per changed base, with an independent reviewer (C1 DIR-03 upkeep); cited sources churn at 63 of 82 per major release (G5, READ)."
+  },
+  {
+   "direction": "M-03",
+   "name": "Goal-first route cards",
+   "criterion": "distinctness",
+   "score": "unknown",
+   "label": "RECALLED",
+   "evidence": "No prior art for owner route cards was checked by either candidate or the intake; help pages, LineageOS guides and forum guides are a recalled lead only."
+  },
+  {
+   "direction": "M-03",
+   "name": "Goal-first route cards",
+   "criterion": "defensive_balance",
+   "score": "high",
+   "label": "INFERRED",
+   "evidence": "Limited to supported, reversible owner controls, with unsafe fallbacks excluded (C1 DIR-03 dualUse)."
+  },
+  {
+   "direction": "M-03",
+   "name": "Goal-first route cards",
+   "criterion": "safety_leverage",
+   "score": "high",
+   "label": "INFERRED",
+   "evidence": "Its question is the least authority to grant for a result (C1 DIR-03)."
+  },
+  {
+   "direction": "M-03",
+   "name": "Goal-first route cards",
+   "criterion": "fit",
+   "score": "medium",
+   "label": "INFERRED",
+   "evidence": "Cards cite source receipts and change hashes (C1 DIR-03 needs) and can populate M-01's routes reading (R1 DIR-03 to DIR-01); no D9 operation is named in the record."
+  },
+  {
+   "direction": "M-03",
+   "name": "Goal-first route cards",
+   "criterion": "time_to_first_use",
+   "score": "high",
+   "label": "GENERATED",
+   "evidence": "Usable cards before any complete inventory (C1 DIR-03 evidence, INFERRED); two cards in a three-day pilot."
+  },
+  {
+   "direction": "M-04",
+   "name": "Proofs about small critical components",
+   "criterion": "value",
+   "score": "low",
+   "label": "INFERRED",
+   "evidence": "Readers in the tens to hundreds (C2 DIR-05, GENERATED). A person's decision rests on the comparator, which is open code (PA), but the person never reads a proof."
+  },
+  {
+   "direction": "M-04",
+   "name": "Proofs about small critical components",
+   "criterion": "feasibility",
+   "score": "medium",
+   "label": "READ",
+   "evidence": "The mirror-and-differential method works for kernel code (FORM-CL). The first target is 167 lines of open code deciding the refusal (PA). No mirror of Android native C++ exists yet (C2 DIR-05 needs)."
+  },
+  {
+   "direction": "M-04",
+   "name": "Proofs about small critical components",
+   "criterion": "upkeep",
+   "score": "high",
+   "label": "READ",
+   "evidence": "A proof is pinned and stays true of its commit (C2). The first target has had one commit on any branch since its introduction on 2026-01-26 and is unchanged at the lineage-24.0 head (ARB)."
+  },
+  {
+   "direction": "M-04",
+   "name": "Proofs about small critical components",
+   "criterion": "distinctness",
+   "score": "high",
+   "label": "SECONDARY",
+   "evidence": "No formal verification of libavb or this comparator was found (C2 DIR-05 priorArtNote; not re-searched here)."
+  },
+  {
+   "direction": "M-04",
+   "name": "Proofs about small critical components",
+   "criterion": "defensive_balance",
+   "score": "medium",
+   "label": "READ",
+   "evidence": "A proof narrows where bugs can be (C2). But the target fails open when a partition cannot be opened and follows header offsets without bounds checks, a held finding (PA); publishing the specification before that finding is handled discloses it."
+  },
+  {
+   "direction": "M-04",
+   "name": "Proofs about small critical components",
+   "criterion": "safety_leverage",
+   "score": "medium",
+   "label": "INFERRED",
+   "evidence": "Bears on whether an update can lower the anti-rollback index, part of the trust chain; it says nothing about agents or apps acting in the person's name."
+  },
+  {
+   "direction": "M-04",
+   "name": "Proofs about small critical components",
+   "criterion": "fit",
+   "score": "high",
+   "label": "READ",
+   "evidence": "Formalization's trusted base and proof pipeline is the organization's Lean work (FORM-CL; C1, C2 name it)."
+  },
+  {
+   "direction": "M-04",
+   "name": "Proofs about small critical components",
+   "criterion": "time_to_first_use",
+   "score": "low",
+   "label": "GENERATED",
+   "evidence": "Within a year per component (C2 DIR-05 horizon); a four-day specification pilot gives a reader nothing usable."
+  },
+  {
+   "direction": "M-05",
+   "name": "One device's trust chain",
+   "criterion": "value",
+   "score": "low",
+   "label": "INFERRED",
+   "evidence": "Thousands of readers (C2 DIR-06, GENERATED); most nodes below the kernel are closed and stay 'assumed' (C2 evidence), which is the design note's own kill criterion."
+  },
+  {
+   "direction": "M-05",
+   "name": "One device's trust chain",
+   "criterion": "feasibility",
+   "score": "medium",
+   "label": "READ",
+   "evidence": "The ledger form works on one target, the Lean kernel (FORM-CL); verified-boot settings and patch levels per tree are read (G5)."
+  },
+  {
+   "direction": "M-05",
+   "name": "One device's trust chain",
+   "criterion": "upkeep",
+   "score": "low",
+   "label": "INFERRED",
+   "evidence": "Moves with every monthly patch and firmware drop (C2 DIR-06 upkeep); bounded by being one device."
+  },
+  {
+   "direction": "M-05",
+   "name": "One device's trust chain",
+   "criterion": "distinctness",
+   "score": "medium",
+   "label": "SECONDARY",
+   "evidence": "Hardware attestation guidance exists (C2 priorArtNote, READ there); no per-device graded ledger was found."
+  },
+  {
+   "direction": "M-05",
+   "name": "One device's trust chain",
+   "criterion": "defensive_balance",
+   "score": "medium",
+   "label": "INFERRED",
+   "evidence": "A ledger of what is unchecked is also a map of where to look; it holds no steps (C2 dualUse)."
+  },
+  {
+   "direction": "M-05",
+   "name": "One device's trust chain",
+   "criterion": "safety_leverage",
+   "score": "high",
+   "label": "INFERRED",
+   "evidence": "Answers what the person is trusting on the phone, from boot ROM to key store (C2 DIR-06)."
+  },
+  {
+   "direction": "M-05",
+   "name": "One device's trust chain",
+   "criterion": "fit",
+   "score": "high",
+   "label": "READ",
+   "evidence": "Uses Formalization's statuses and ledger form (C2 DIR-06 form; FORM-CL)."
+  },
+  {
+   "direction": "M-05",
+   "name": "One device's trust chain",
+   "criterion": "time_to_first_use",
+   "score": "medium",
+   "label": "GENERATED",
+   "evidence": "Depth three for one device in three days (C2 discriminatingTest); full ledger within a year."
+  },
+  {
+   "direction": "M-06",
+   "name": "Contribute to existing tables",
+   "criterion": "value",
+   "score": "high",
+   "label": "INFERRED",
+   "evidence": "Reaches readers that already exist: 810 devices on ROM Compat (RC-DEV), 793 device pages on the LineageOS wiki (LW); C2 judges these larger than any new site would gather (GENERATED)."
+  },
+  {
+   "direction": "M-06",
+   "name": "Contribute to existing tables",
+   "criterion": "feasibility",
+   "score": "medium",
+   "label": "SECONDARY",
+   "evidence": "ROM Compat takes sourced contributions through forms and pull requests and refuses guesses; LineageOS takes patches through Gerrit (C2 DIR-12 priorArtNote). Acceptance of a derived, receipted row is untested."
+  },
+  {
+   "direction": "M-06",
+   "name": "Contribute to existing tables",
+   "criterion": "upkeep",
+   "score": "high",
+   "label": "INFERRED",
+   "evidence": "Borne by the host once accepted; this project keeps only its derivation running (C2 DIR-12 upkeep)."
+  },
+  {
+   "direction": "M-06",
+   "name": "Contribute to existing tables",
+   "criterion": "distinctness",
+   "score": "low",
+   "label": "READ",
+   "evidence": "By construction it adds rows to existing tables; what it adds is receipts and corrections (G5 item 4; RC-DEV)."
+  },
+  {
+   "direction": "M-06",
+   "name": "Contribute to existing tables",
+   "criterion": "defensive_balance",
+   "score": "high",
+   "label": "INFERRED",
+   "evidence": "As M-02 (C2 DIR-12 dualUse)."
+  },
+  {
+   "direction": "M-06",
+   "name": "Contribute to existing tables",
+   "criterion": "safety_leverage",
+   "score": "low",
+   "label": "INFERRED",
+   "evidence": "Presence and compatibility rows; no authority reading."
+  },
+  {
+   "direction": "M-06",
+   "name": "Contribute to existing tables",
+   "criterion": "fit",
+   "score": "low",
+   "label": "READ",
+   "evidence": "Composes with M-02 only. ROM Compat data is CC BY-SA 4.0 (G5), so work contributed there cannot return into Math_Map under its own terms (C2 DIR-12 failureModes); no D9 or Lean link."
+  },
+  {
+   "direction": "M-06",
+   "name": "Contribute to existing tables",
+   "criterion": "time_to_first_use",
+   "score": "high",
+   "label": "GENERATED",
+   "evidence": "One small contribution per host within a week (C2 discriminatingTest); readers use it on acceptance."
+  },
+  {
+   "direction": "M-07",
+   "name": "Local inspector app",
+   "criterion": "value",
+   "score": "medium",
+   "label": "GENERATED",
+   "evidence": "Serves the person holding the phone and support volunteers (C1 DIR-06); no reader test."
+  },
+  {
+   "direction": "M-07",
+   "name": "Local inspector app",
+   "criterion": "feasibility",
+   "score": "low",
+   "label": "INFERRED",
+   "evidence": "No pilot; the design rests on caller-visible public APIs (C1 DIR-06 evidence)."
+  },
+  {
+   "direction": "M-07",
+   "name": "Local inspector app",
+   "criterion": "upkeep",
+   "score": "medium",
+   "label": "GENERATED",
+   "evidence": "One to two days per SDK revision (C1 DIR-06 upkeep)."
+  },
+  {
+   "direction": "M-07",
+   "name": "Local inspector app",
+   "criterion": "distinctness",
+   "score": "unknown",
+   "label": "RECALLED",
+   "evidence": "No prior art was checked by C1 or the intake; existing device-information and attestation apps are a recalled lead only."
+  },
+  {
+   "direction": "M-07",
+   "name": "Local inspector app",
+   "criterion": "defensive_balance",
+   "score": "high",
+   "label": "INFERRED",
+   "evidence": "Local only, no network permission, no package inventories or persistent identifiers (C1 DIR-06 dualUse)."
+  },
+  {
+   "direction": "M-07",
+   "name": "Local inspector app",
+   "criterion": "safety_leverage",
+   "score": "medium",
+   "label": "INFERRED",
+   "evidence": "Shows permission state and what an app can see (C1 DIR-06 form); it inspects, it does not gate."
+  },
+  {
+   "direction": "M-07",
+   "name": "Local inspector app",
+   "criterion": "fit",
+   "score": "medium",
+   "label": "INFERRED",
+   "evidence": "An on-phone, local-only app is the same form as a person-owned policy app; no attachment describes that app, so the fit is inferred from form alone."
+  },
+  {
+   "direction": "M-07",
+   "name": "Local inspector app",
+   "criterion": "time_to_first_use",
+   "score": "medium",
+   "label": "GENERATED",
+   "evidence": "Mock in three days (C1 discriminatingTest); a packaged app with a privacy review takes weeks."
+  },
+  {
+   "direction": "M-08",
+   "name": "Observation recorder and format",
+   "criterion": "value",
+   "score": "medium",
+   "label": "INFERRED",
+   "evidence": "Supplies the works column every map lacks (C2 DIR-07), but only at scale, and presence observed is not function observed (C2 failureModes)."
+  },
+  {
+   "direction": "M-08",
+   "name": "Observation recorder and format",
+   "criterion": "feasibility",
+   "score": "low",
+   "label": "READ",
+   "evidence": "No recorder, stripper or submission path exists (C2 DIR-07 needs: 'everything else'); no pilot has run."
+  },
+  {
+   "direction": "M-08",
+   "name": "Observation recorder and format",
+   "criterion": "upkeep",
+   "score": "medium",
+   "label": "INFERRED",
+   "evidence": "The recorder follows API changes; contributors churn and the column freezes when they stop (C2 DIR-07 upkeep)."
+  },
+  {
+   "direction": "M-08",
+   "name": "Observation recorder and format",
+   "criterion": "distinctness",
+   "score": "medium",
+   "label": "SECONDARY",
+   "evidence": "phyphox records sensors on phones at scale (C2 priorArtNote); ROM Compat takes reports by hand (RC-DEV). Build self-description records were not found."
+  },
+  {
+   "direction": "M-08",
+   "name": "Observation recorder and format",
+   "criterion": "defensive_balance",
+   "score": "medium",
+   "label": "INFERRED",
+   "evidence": "Fingerprints with patch levels help target lagging builds; identifier leakage if the stripper misses a field (C2 DIR-07)."
+  },
+  {
+   "direction": "M-08",
+   "name": "Observation recorder and format",
+   "criterion": "safety_leverage",
+   "score": "low",
+   "label": "INFERRED",
+   "evidence": "Records build self-description, verified-boot state included; not the authority of apps or agents."
+  },
+  {
+   "direction": "M-08",
+   "name": "Observation recorder and format",
+   "criterion": "fit",
+   "score": "high",
+   "label": "READ",
+   "evidence": "Is the evidence path Math_Map's device-observation ruling already governs (MM-CL); the kit's leak check applies to its records (C2 discriminatingTest)."
+  },
+  {
+   "direction": "M-08",
+   "name": "Observation recorder and format",
+   "criterion": "time_to_first_use",
+   "score": "medium",
+   "label": "GENERATED",
+   "evidence": "An adb script within a month (C2 DIR-07 horizon); useful only once a second observer exists (MM-CL)."
+  },
+  {
+   "direction": "M-09",
+   "name": "Agent authority map and evaluation",
+   "criterion": "value",
+   "score": "medium",
+   "label": "GENERATED",
+   "evidence": "Tens of labs and a few hundred researchers (C2 DIR-08); the person on the phone benefits only indirectly."
+  },
+  {
+   "direction": "M-09",
+   "name": "Agent authority map and evaluation",
+   "criterion": "feasibility",
+   "score": "medium",
+   "label": "READ",
+   "evidence": "D9 bindings exist for the agent-facing APIs (D9); emulator agent evaluation is established practice (ARX: AndroidWorld, MobileSafetyBench)."
+  },
+  {
+   "direction": "M-09",
+   "name": "Agent authority map and evaluation",
+   "criterion": "upkeep",
+   "score": "low",
+   "label": "SECONDARY",
+   "evidence": "Agent APIs changed more than any other bound area from 16 to 17 (C2 DIR-08: AppFunctionManagerServiceImpl 1020/353 lines, from the MM-DR-005 re-pin, not re-read here)."
+  },
+  {
+   "direction": "M-09",
+   "name": "Agent authority map and evaluation",
+   "criterion": "distinctness",
+   "score": "low",
+   "label": "READ",
+   "evidence": "Eight cited papers resolve (PA); their abstracts (ARX) include a safety benchmark on Android emulators and several measured attack studies on mobile agents. Distinct only as a grant-to-D9 map pinned at a tag (C2 priorArtNote)."
+  },
+  {
+   "direction": "M-09",
+   "name": "Agent authority map and evaluation",
+   "criterion": "defensive_balance",
+   "score": "medium",
+   "label": "INFERRED",
+   "evidence": "C2 rates its dual use high: a task set of what an agent can do is a training target. Defensive only if tasks score whether a gate held and use inert fixtures (C1, C2 dualUse)."
+  },
+  {
+   "direction": "M-09",
+   "name": "Agent authority map and evaluation",
+   "criterion": "safety_leverage",
+   "score": "high",
+   "label": "READ",
+   "evidence": "Its object is the authority an agent holds over the phone and what it does in the person's name (C1 DIR-07, C2 DIR-08); prior work shows unauthorized actions through accessibility (ARX 2608.08939)."
+  },
+  {
+   "direction": "M-09",
+   "name": "Agent authority map and evaluation",
+   "criterion": "fit",
+   "score": "high",
+   "label": "READ",
+   "evidence": "Maps grants to D9 operations (D9; C2 DIR-08 needs: D9-X19, X24, X27; C1: D9-X01, X04)."
+  },
+  {
+   "direction": "M-09",
+   "name": "Agent authority map and evaluation",
+   "criterion": "time_to_first_use",
+   "score": "medium",
+   "label": "GENERATED",
+   "evidence": "Twelve inert cases in five days (C1 discriminatingTest); evaluator use within a month."
+  },
+  {
+   "direction": "M-10",
+   "name": "Gate for actions in the person's name",
+   "criterion": "value",
+   "score": "medium",
+   "label": "INFERRED",
+   "evidence": "Potentially large, currently small (C2 DIR-09); an app-level gate is bypassed by agents acting through accessibility (C2 evidence, INFERRED; ARX 2608.08939 shows such agents performing unauthorized actions)."
+  },
+  {
+   "direction": "M-10",
+   "name": "Gate for actions in the person's name",
+   "criterion": "feasibility",
+   "score": "medium",
+   "label": "READ",
+   "evidence": "A source-provenance monitor that withholds side-effecting agent calls has been prototyped on Android, at a cost in benign sends withheld (ARX 2610.15502, abstract only). The candidates' own form (role-holding app or ROM patch) is undemonstrated."
+  },
+  {
+   "direction": "M-10",
+   "name": "Gate for actions in the person's name",
+   "criterion": "upkeep",
+   "score": "low",
+   "label": "INFERRED",
+   "evidence": "A ROM patch rebased every release on the most-changed files (C2 DIR-09 upkeep); one person cannot keep it long (C2, INFERRED)."
+  },
+  {
+   "direction": "M-10",
+   "name": "Gate for actions in the person's name",
+   "criterion": "distinctness",
+   "score": "medium",
+   "label": "READ",
+   "evidence": "Prototype monitor (2610.15502) and an intent-centric agent OS (2602.10915) exist (ARX); neither is a person-owned gate bound to signed approval descriptors."
+  },
+  {
+   "direction": "M-10",
+   "name": "Gate for actions in the person's name",
+   "criterion": "defensive_balance",
+   "score": "high",
+   "label": "INFERRED",
+   "evidence": "No offensive use (C2 DIR-09 dualUse)."
+  },
+  {
+   "direction": "M-10",
+   "name": "Gate for actions in the person's name",
+   "criterion": "safety_leverage",
+   "score": "high",
+   "label": "INFERRED",
+   "evidence": "It is the control on actions taken in the person's name (C1 DIR-16, C2 DIR-09)."
+  },
+  {
+   "direction": "M-10",
+   "name": "Gate for actions in the person's name",
+   "criterion": "fit",
+   "score": "high",
+   "label": "READ",
+   "evidence": "Implements D9-X19, X21, X23, X24 (D9; C2 DIR-09 form); C1 cites D9-X01."
+  },
+  {
+   "direction": "M-10",
+   "name": "Gate for actions in the person's name",
+   "criterion": "time_to_first_use",
+   "score": "low",
+   "label": "INFERRED",
+   "evidence": "Needs an interposition point an unprivileged app can hold, or a ROM fork (C2 DIR-09 needs)."
+  },
+  {
+   "direction": "M-11",
+   "name": "Phone chooser by owner control",
+   "criterion": "value",
+   "score": "medium",
+   "label": "INFERRED",
+   "evidence": "The largest audience of any direction, of which a small share weighs owner control (C2 DIR-10, GENERATED); existing tables already serve most of it (RC-DEV)."
+  },
+  {
+   "direction": "M-11",
+   "name": "Phone chooser by owner control",
+   "criterion": "feasibility",
+   "score": "medium",
+   "label": "READ",
+   "evidence": "The core fields are already gathered for hundreds of devices by another project (RC-DEV: unlock 810, stock update dates 427, unlock costs 359, custom-key relock 109), which shows the data can be collected; the chooser itself is unbuilt."
+  },
+  {
+   "direction": "M-11",
+   "name": "Phone chooser by owner control",
+   "criterion": "upkeep",
+   "score": "medium",
+   "label": "GENERATED",
+   "evidence": "New devices each quarter, stable criteria (C2); a regional curator monthly (C1)."
+  },
+  {
+   "direction": "M-11",
+   "name": "Phone chooser by owner control",
+   "criterion": "distinctness",
+   "score": "low",
+   "label": "READ",
+   "evidence": "ROM Compat now carries unlock, unlock costs, custom-key relock and stock support dates per device (RC-DEV); Privacy Guides covers the security-weighted choice (C2 priorArtNote). Open only for repair, charge control and interfaces (C2)."
+  },
+  {
+   "direction": "M-11",
+   "name": "Phone chooser by owner control",
+   "criterion": "defensive_balance",
+   "score": "high",
+   "label": "INFERRED",
+   "evidence": "No material dual use (C2); C1 notes a comparison can point at less-supported models, which is public."
+  },
+  {
+   "direction": "M-11",
+   "name": "Phone chooser by owner control",
+   "criterion": "safety_leverage",
+   "score": "medium",
+   "label": "INFERRED",
+   "evidence": "Choosing a device whose owner can hold the keys bears on authority over the phone, at purchase only."
+  },
+  {
+   "direction": "M-11",
+   "name": "Phone chooser by owner control",
+   "criterion": "fit",
+   "score": "low",
+   "label": "INFERRED",
+   "evidence": "A shallow, stable grain where the design note chose pinned depth (C2 DIR-10 failureModes); MM-DR-005 is the wrong grain for a buyer (C2 needs)."
+  },
+  {
+   "direction": "M-11",
+   "name": "Phone chooser by owner control",
+   "criterion": "time_to_first_use",
+   "score": "high",
+   "label": "GENERATED",
+   "evidence": "Twenty devices from read sources in days (C2 discriminatingTest)."
+  },
+  {
+   "direction": "M-12",
+   "name": "Owner-control disclosure schema",
+   "criterion": "value",
+   "score": "unknown",
+   "label": "GENERATED",
+   "evidence": "Its value is entirely contingent on adoption by makers or regulators, for which no evidence was read (C2 DIR-11 evidence)."
+  },
+  {
+   "direction": "M-12",
+   "name": "Owner-control disclosure schema",
+   "criterion": "feasibility",
+   "score": "low",
+   "label": "GENERATED",
+   "evidence": "No venue read (C2 DIR-11)."
+  },
+  {
+   "direction": "M-12",
+   "name": "Owner-control disclosure schema",
+   "criterion": "upkeep",
+   "score": "high",
+   "label": "GENERATED",
+   "evidence": "Low once adopted (C2); the cost is adoption, outside the project's control."
+  },
+  {
+   "direction": "M-12",
+   "name": "Owner-control disclosure schema",
+   "criterion": "distinctness",
+   "score": "medium",
+   "label": "SECONDARY",
+   "evidence": "EU 2023/1670 mandates update availability and repair information but not unlock, relock or owner authority; CycloneDX covers hardware inventory (C2 priorArtNote; not re-read here)."
+  },
+  {
+   "direction": "M-12",
+   "name": "Owner-control disclosure schema",
+   "criterion": "defensive_balance",
+   "score": "high",
+   "label": "INFERRED",
+   "evidence": "No material dual use (C2)."
+  },
+  {
+   "direction": "M-12",
+   "name": "Owner-control disclosure schema",
+   "criterion": "safety_leverage",
+   "score": "medium",
+   "label": "INFERRED",
+   "evidence": "Would make owner authority visible before purchase, if adopted."
+  },
+  {
+   "direction": "M-12",
+   "name": "Owner-control disclosure schema",
+   "criterion": "fit",
+   "score": "medium",
+   "label": "INFERRED",
+   "evidence": "Its field list is Math_Map's vocabulary (C2 DIR-11 form), which is not yet merged (G5 item 1)."
+  },
+  {
+   "direction": "M-12",
+   "name": "Owner-control disclosure schema",
+   "criterion": "time_to_first_use",
+   "score": "low",
+   "label": "INFERRED",
+   "evidence": "Standards adoption runs to years; nothing usable before a maker publishes."
+  },
+  {
+   "direction": "M-13",
+   "name": "Release drift sentinel and review queue",
+   "criterion": "value",
+   "score": "medium",
+   "label": "GENERATED",
+   "evidence": "Hundreds to low thousands: privileged-app and agent developers, defenders, maintainers merging a release (C2 DIR-03)."
+  },
+  {
+   "direction": "M-13",
+   "name": "Release drift sentinel and review queue",
+   "criterion": "feasibility",
+   "score": "high",
+   "label": "READ",
+   "evidence": "The re-pin reproduces: 164 of 164 hashes, 34 of 34 project commits, 70 of 70 fork paths (G5)."
+  },
+  {
+   "direction": "M-13",
+   "name": "Release drift sentinel and review queue",
+   "criterion": "upkeep",
+   "score": "medium",
+   "label": "READ",
+   "evidence": "Hashing is mechanical; re-reading is the cost: 19 of 27 bound entries needed re-reading for one major release (C2 DIR-03, from MM-DR-005). Flag-only operation is cheap; resolution is not."
+  },
+  {
+   "direction": "M-13",
+   "name": "Release drift sentinel and review queue",
+   "criterion": "distinctness",
+   "score": "medium",
+   "label": "SECONDARY",
+   "evidence": "Patch-lag studies exist (C2: NDSS 2024, abstract); none found that diffs enforcement points per binding. Release diffs themselves are public to anyone."
+  },
+  {
+   "direction": "M-13",
+   "name": "Release drift sentinel and review queue",
+   "criterion": "defensive_balance",
+   "score": "medium",
+   "label": "INFERRED",
+   "evidence": "A list of changed enforcement points is a list of where to look for regressions; attackers diff releases already (C2 DIR-03 dualUse)."
+  },
+  {
+   "direction": "M-13",
+   "name": "Release drift sentinel and review queue",
+   "criterion": "safety_leverage",
+   "score": "high",
+   "label": "READ",
+   "evidence": "Its rows are the enforcement points of the D9 bindings, AppFunctions among them (G5 item 3: six of the 13 fork differences are at an enforcement point)."
+  },
+  {
+   "direction": "M-13",
+   "name": "Release drift sentinel and review queue",
+   "criterion": "fit",
+   "score": "high",
+   "label": "READ",
+   "evidence": "It is the D9 binding re-pin, run per release (G5; D9)."
+  },
+  {
+   "direction": "M-13",
+   "name": "Release drift sentinel and review queue",
+   "criterion": "time_to_first_use",
+   "score": "high",
+   "label": "READ",
+   "evidence": "The mechanism exists and reproduces (G5); a report on the next tag is days of work (C2 horizon: within a month)."
+  },
+  {
+   "direction": "M-14",
+   "name": "One-way costs register",
+   "criterion": "value",
+   "score": "high",
+   "label": "INFERRED",
+   "evidence": "Read at the moment before an irreversible step by everyone who unlocks (C2 DIR-04); prevents the worst failure in the space, a bricked phone (C2 failureModes)."
+  },
+  {
+   "direction": "M-14",
+   "name": "One-way costs register",
+   "criterion": "feasibility",
+   "score": "medium",
+   "label": "READ",
+   "evidence": "One device's anti-rollback guard is read in open code (PA). Another project already collects unlock costs for 359 devices and custom-key relock for 109 (RC-DEV), so the data can be gathered; firmware-side facts still need vendor statements or observation (C2 needs)."
+  },
+  {
+   "direction": "M-14",
+   "name": "One-way costs register",
+   "criterion": "upkeep",
+   "score": "medium",
+   "label": "INFERRED",
+   "evidence": "Low per device once filled (C2); anti-rollback index bumps arrive with unannounced firmware updates (C2, INFERRED). The open guard itself has not changed since January 2026 (ARB)."
+  },
+  {
+   "direction": "M-14",
+   "name": "One-way costs register",
+   "criterion": "distinctness",
+   "score": "medium",
+   "label": "READ",
+   "evidence": "Corrects MM-DR-006: ROM Compat now carries unlock_costs (359 devices, notes mostly brand-level, e.g. rollback warnings, Knox fuse, DRM key loss) and relock with custom_key (109) (RC-DEV). Per-device anti-rollback mechanism from source, wipe on unlock and graded cells remain unfilled there; the LineageOS wiki carries no anti-rollback text (LW)."
+  },
+  {
+   "direction": "M-14",
+   "name": "One-way costs register",
+   "criterion": "defensive_balance",
+   "score": "high",
+   "label": "INFERRED",
+   "evidence": "Tells a person with brief physical access which devices wipe on unlock, which favors the owner (C2 DIR-04 dualUse)."
+  },
+  {
+   "direction": "M-14",
+   "name": "One-way costs register",
+   "criterion": "safety_leverage",
+   "score": "medium",
+   "label": "INFERRED",
+   "evidence": "Custom-key relock is the owner holding the boot authority; the rest is cost of change, not authority of software or agents."
+  },
+  {
+   "direction": "M-14",
+   "name": "One-way costs register",
+   "criterion": "fit",
+   "score": "medium",
+   "label": "READ",
+   "evidence": "Its first source-read row is M-04's proof target (PA; R2 DIR-04 feeds DIR-01); no D9 operation is involved."
+  },
+  {
+   "direction": "M-14",
+   "name": "One-way costs register",
+   "criterion": "time_to_first_use",
+   "score": "high",
+   "label": "GENERATED",
+   "evidence": "Ten devices within a month (C2 DIR-04 horizon), or as fields contributed to an existing table."
+  },
+  {
+   "direction": "M-15",
+   "name": "Device-tree lint",
+   "criterion": "value",
+   "score": "low",
+   "label": "INFERRED",
+   "evidence": "A few hundred maintainers (C2 DIR-13, GENERATED); the declarations it would flag are likely deliberate norms such as test-key signing (C2 evidence)."
+  },
+  {
+   "direction": "M-15",
+   "name": "Device-tree lint",
+   "criterion": "feasibility",
+   "score": "low",
+   "label": "READ",
+   "evidence": "The rule machinery reads declarations (G5), but the one mismatch the round produced was the derivation's own key error, not the tree's (G5; C2 DIR-13 needs). No true positive is shown."
+  },
+  {
+   "direction": "M-15",
+   "name": "Device-tree lint",
+   "criterion": "upkeep",
+   "score": "medium",
+   "label": "INFERRED",
+   "evidence": "Rules need per-vendor tuning; false positives end adoption (C2)."
+  },
+  {
+   "direction": "M-15",
+   "name": "Device-tree lint",
+   "criterion": "distinctness",
+   "score": "unknown",
+   "label": "unknown",
+   "evidence": "Rests on a failed lookup (C2 priorArtNote), which shows nothing either way."
+  },
+  {
+   "direction": "M-15",
+   "name": "Device-tree lint",
+   "criterion": "defensive_balance",
+   "score": "high",
+   "label": "INFERRED",
+   "evidence": "No material dual use (C2)."
+  },
+  {
+   "direction": "M-15",
+   "name": "Device-tree lint",
+   "criterion": "safety_leverage",
+   "score": "low",
+   "label": "INFERRED",
+   "evidence": "Build hygiene; test-key signing bears on boot authority, but the lint would not change it."
+  },
+  {
+   "direction": "M-15",
+   "name": "Device-tree lint",
+   "criterion": "fit",
+   "score": "low",
+   "label": "INFERRED",
+   "evidence": "Reuses the derivation (R2 DIR-02 to DIR-13); no D9 or Lean link."
+  },
+  {
+   "direction": "M-15",
+   "name": "Device-tree lint",
+   "criterion": "time_to_first_use",
+   "score": "medium",
+   "label": "GENERATED",
+   "evidence": "Five rules across the branch is a short pilot (C2); adoption by maintainers is slower."
+  },
+  {
+   "direction": "M-16",
+   "name": "Interface atlas",
+   "criterion": "value",
+   "score": "medium",
+   "label": "INFERRED",
+   "evidence": "Foundation for four domain directions (MERGED; R2); users may read 'USB host present' as 'my equipment works' (C2 failureModes)."
+  },
+  {
+   "direction": "M-16",
+   "name": "Interface atlas",
+   "criterion": "feasibility",
+   "score": "medium",
+   "label": "READ",
+   "evidence": "Feature constants and kernel config fragments are readable per tree (G5); usb-serial-for-android reaches serial hardware without root (C2 priorArtNote, SECONDARY here)."
+  },
+  {
+   "direction": "M-16",
+   "name": "Interface atlas",
+   "criterion": "upkeep",
+   "score": "medium",
+   "label": "INFERRED",
+   "evidence": "As M-02, plus a slowly changing interface vocabulary (C2)."
+  },
+  {
+   "direction": "M-16",
+   "name": "Interface atlas",
+   "criterion": "distinctness",
+   "score": "unknown",
+   "label": "RECALLED",
+   "evidence": "C2's own test asks whether the derivation adds anything over published spec sheets; untested. Spec-sheet databases are a recalled lead."
+  },
+  {
+   "direction": "M-16",
+   "name": "Interface atlas",
+   "criterion": "defensive_balance",
+   "score": "high",
+   "label": "INFERRED",
+   "evidence": "An interface list is a spec sheet (C2)."
+  },
+  {
+   "direction": "M-16",
+   "name": "Interface atlas",
+   "criterion": "safety_leverage",
+   "score": "low",
+   "label": "INFERRED",
+   "evidence": "No authority reading."
+  },
+  {
+   "direction": "M-16",
+   "name": "Interface atlas",
+   "criterion": "fit",
+   "score": "medium",
+   "label": "READ",
+   "evidence": "Extends the Math_Map derivation (R2 DIR-02 to DIR-14); D9-X03 ingress is the contract on the other side (C1 DIR-09, DIR-15)."
+  },
+  {
+   "direction": "M-16",
+   "name": "Interface atlas",
+   "criterion": "time_to_first_use",
+   "score": "medium",
+   "label": "GENERATED",
+   "evidence": "Ten interface rules on ten devices (C2 discriminatingTest), after M-02's closure."
+  },
+  {
+   "direction": "M-17",
+   "name": "Farm equipment and vehicles (read)",
+   "criterion": "value",
+   "score": "medium",
+   "label": "GENERATED",
+   "evidence": "Millions of owners; the share using a phone as the interface is unknown (C2 DIR-15); read access is the smaller part of what owners want (C2 failureModes)."
+  },
+  {
+   "direction": "M-17",
+   "name": "Farm equipment and vehicles (read)",
+   "criterion": "feasibility",
+   "score": "low",
+   "label": "SECONDARY",
+   "evidence": "No equipment-side observation (C1 DIR-09); the open ISOBUS stack read has no Android driver (C2 priorArtNote). Both candidates rate it UNVERIFIED or NEEDS REFINEMENT (MERGED)."
+  },
+  {
+   "direction": "M-17",
+   "name": "Farm equipment and vehicles (read)",
+   "criterion": "upkeep",
+   "score": "medium",
+   "label": "GENERATED",
+   "evidence": "Equipment changes over decades, law by jurisdiction; a domain steward one to two days per family quarterly (C1)."
+  },
+  {
+   "direction": "M-17",
+   "name": "Farm equipment and vehicles (read)",
+   "criterion": "distinctness",
+   "score": "medium",
+   "label": "SECONDARY",
+   "evidence": "Lockout is litigated (C2: FTC v. Deere, news report) and the EU Data Act gives a right of access (C2, READ there); no phone-centered read-access map was found."
+  },
+  {
+   "direction": "M-17",
+   "name": "Farm equipment and vehicles (read)",
+   "criterion": "defensive_balance",
+   "score": "medium",
+   "label": "INFERRED",
+   "evidence": "Real dual use: a bus reachable from a phone is a step toward commanding it; kept to read access and who holds keys (C2 dualUse; MERGED: write paths dead)."
+  },
+  {
+   "direction": "M-17",
+   "name": "Farm equipment and vehicles (read)",
+   "criterion": "safety_leverage",
+   "score": "low",
+   "label": "INFERRED",
+   "evidence": "Concerns the maker's authority over equipment, not software's authority over the phone."
+  },
+  {
+   "direction": "M-17",
+   "name": "Farm equipment and vehicles (read)",
+   "criterion": "fit",
+   "score": "low",
+   "label": "READ",
+   "evidence": "Touches only D9-X03 ingress (C1 DIR-09); nothing from MM-DR-005 beyond the interface layer (C2 needs)."
+  },
+  {
+   "direction": "M-17",
+   "name": "Farm equipment and vehicles (read)",
+   "criterion": "time_to_first_use",
+   "score": "low",
+   "label": "INFERRED",
+   "evidence": "Needs a domain partner and legal reading per jurisdiction (C2)."
+  },
+  {
+   "direction": "M-18",
+   "name": "Health devices (read path)",
+   "criterion": "value",
+   "score": "medium",
+   "label": "GENERATED",
+   "evidence": "High stakes for a small overlap of medical-device users and custom bases (C2 DIR-16)."
+  },
+  {
+   "direction": "M-18",
+   "name": "Health devices (read path)",
+   "criterion": "feasibility",
+   "score": "low",
+   "label": "READ",
+   "evidence": "Nothing built; adjacent data exists: ROM Compat tracks the integrity verdict per ROM and device (RC-FEAT: 'integrity'), and an actuating system keeps a tested-phones list (AAPS), outside the read path."
+  },
+  {
+   "direction": "M-18",
+   "name": "Health devices (read path)",
+   "criterion": "upkeep",
+   "score": "low",
+   "label": "INFERRED",
+   "evidence": "Companion apps update often and can add integrity checks without notice (C2 DIR-16)."
+  },
+  {
+   "direction": "M-18",
+   "name": "Health devices (read path)",
+   "criterion": "distinctness",
+   "score": "medium",
+   "label": "READ",
+   "evidence": "The integrity feature is tracked per ROM (RC-FEAT); no per-companion-app requirement table was found by the candidates."
+  },
+  {
+   "direction": "M-18",
+   "name": "Health devices (read path)",
+   "criterion": "defensive_balance",
+   "score": "high",
+   "label": "INFERRED",
+   "evidence": "The read path gives an attacker nothing beyond public requirements; actuation excluded (MERGED; C2)."
+  },
+  {
+   "direction": "M-18",
+   "name": "Health devices (read path)",
+   "criterion": "safety_leverage",
+   "score": "low",
+   "label": "INFERRED",
+   "evidence": "Touches third-party integrity verdicts as an authority over which apps run (C2 BF-44), at the edge of the criterion."
+  },
+  {
+   "direction": "M-18",
+   "name": "Health devices (read path)",
+   "criterion": "fit",
+   "score": "low",
+   "label": "INFERRED",
+   "evidence": "D9-X02 and X03 storage and ingress contracts (C1 DIR-10); no Lean or policy-app link."
+  },
+  {
+   "direction": "M-18",
+   "name": "Health devices (read path)",
+   "criterion": "time_to_first_use",
+   "score": "low",
+   "label": "INFERRED",
+   "evidence": "A wrong row risks lost glucose alarms (C2 failureModes); wording needs clinical-safety review first (C1 needs)."
+  },
+  {
+   "direction": "M-19",
+   "name": "Off-grid field operations",
+   "criterion": "value",
+   "score": "medium",
+   "label": "GENERATED",
+   "evidence": "Hundreds of thousands of responders, a smaller share with phones as primary tools (C2 DIR-17)."
+  },
+  {
+   "direction": "M-19",
+   "name": "Off-grid field operations",
+   "criterion": "feasibility",
+   "score": "low",
+   "label": "GENERATED",
+   "evidence": "Peers exist (C2: Meshtastic, ATAK-CIV) but no row of the dataset is shown; field conditions are unobserved."
+  },
+  {
+   "direction": "M-19",
+   "name": "Off-grid field operations",
+   "criterion": "upkeep",
+   "score": "medium",
+   "label": "INFERRED",
+   "evidence": "Satellite support moves with modem firmware and carrier deals; needs a responder partner (C2)."
+  },
+  {
+   "direction": "M-19",
+   "name": "Off-grid field operations",
+   "criterion": "distinctness",
+   "score": "medium",
+   "label": "SECONDARY",
+   "evidence": "No per-phone compatibility list was found by C2; not re-checked here."
+  },
+  {
+   "direction": "M-19",
+   "name": "Off-grid field operations",
+   "criterion": "defensive_balance",
+   "score": "medium",
+   "label": "INFERRED",
+   "evidence": "Responder communications information could aid disruption; scoped to device capability only (C2 dualUse)."
+  },
+  {
+   "direction": "M-19",
+   "name": "Off-grid field operations",
+   "criterion": "safety_leverage",
+   "score": "low",
+   "label": "INFERRED",
+   "evidence": "No authority reading."
+  },
+  {
+   "direction": "M-19",
+   "name": "Off-grid field operations",
+   "criterion": "fit",
+   "score": "low",
+   "label": "INFERRED",
+   "evidence": "Rests on M-16 only (R2); no D9 or Lean link named."
+  },
+  {
+   "direction": "M-19",
+   "name": "Off-grid field operations",
+   "criterion": "time_to_first_use",
+   "score": "low",
+   "label": "INFERRED",
+   "evidence": "Needs field observation and a partner (C2 needs)."
+  },
+  {
+   "direction": "M-20",
+   "name": "Instruments, bench and cellar",
+   "criterion": "value",
+   "score": "low",
+   "label": "GENERATED",
+   "evidence": "Tens of thousands of small producers and an education audience, small per instrument (C2 DIR-18)."
+  },
+  {
+   "direction": "M-20",
+   "name": "Instruments, bench and cellar",
+   "criterion": "feasibility",
+   "score": "medium",
+   "label": "SECONDARY",
+   "evidence": "User-space serial reach without root and on-phone sensor recording are already shown by existing projects (C2 priorArtNote: usb-serial-for-android, phyphox)."
+  },
+  {
+   "direction": "M-20",
+   "name": "Instruments, bench and cellar",
+   "criterion": "upkeep",
+   "score": "medium",
+   "label": "INFERRED",
+   "evidence": "Instruments change slowly (C2), but background-logging limits move per base and release."
+  },
+  {
+   "direction": "M-20",
+   "name": "Instruments, bench and cellar",
+   "criterion": "distinctness",
+   "score": "low",
+   "label": "SECONDARY",
+   "evidence": "Existing projects cover sensor and serial reach; what remains is background logging per base (C2 priorArtNote)."
+  },
+  {
+   "direction": "M-20",
+   "name": "Instruments, bench and cellar",
+   "criterion": "defensive_balance",
+   "score": "high",
+   "label": "INFERRED",
+   "evidence": "Benign sensors; write paths to process controllers excluded (C2)."
+  },
+  {
+   "direction": "M-20",
+   "name": "Instruments, bench and cellar",
+   "criterion": "safety_leverage",
+   "score": "low",
+   "label": "INFERRED",
+   "evidence": "No authority reading."
+  },
+  {
+   "direction": "M-20",
+   "name": "Instruments, bench and cellar",
+   "criterion": "fit",
+   "score": "medium",
+   "label": "READ",
+   "evidence": "C1's conformance kit is built on D9-X03's authenticated ingress (C1 DIR-15 needs)."
+  },
+  {
+   "direction": "M-20",
+   "name": "Instruments, bench and cellar",
+   "criterion": "time_to_first_use",
+   "score": "medium",
+   "label": "GENERATED",
+   "evidence": "A four-day bench kit (C1); a 24-hour logging run per base (C2)."
+  },
+  {
+   "direction": "M-21",
+   "name": "Hardware and repair atlas",
+   "criterion": "value",
+   "score": "medium",
+   "label": "GENERATED",
+   "evidence": "Repair technicians, refurbishers, hardware researchers (C1 DIR-14); no size."
+  },
+  {
+   "direction": "M-21",
+   "name": "Hardware and repair atlas",
+   "criterion": "feasibility",
+   "score": "low",
+   "label": "READ",
+   "evidence": "MM-DR-005 supplies software glue only, no teardown (C1 DIR-14 evidence)."
+  },
+  {
+   "direction": "M-21",
+   "name": "Hardware and repair atlas",
+   "criterion": "upkeep",
+   "score": "high",
+   "label": "INFERRED",
+   "evidence": "Hardware is fixed once a model ships; variants are the only motion."
+  },
+  {
+   "direction": "M-21",
+   "name": "Hardware and repair atlas",
+   "criterion": "distinctness",
+   "score": "unknown",
+   "label": "RECALLED",
+   "evidence": "Not checked; repair-guide sites are a recalled lead."
+  },
+  {
+   "direction": "M-21",
+   "name": "Hardware and repair atlas",
+   "criterion": "defensive_balance",
+   "score": "high",
+   "label": "INFERRED",
+   "evidence": "No procedural abuse content (C1 dualUse)."
+  },
+  {
+   "direction": "M-21",
+   "name": "Hardware and repair atlas",
+   "criterion": "safety_leverage",
+   "score": "low",
+   "label": "INFERRED",
+   "evidence": "Mentions attestation boundaries after repair (C1 DIR-14), at the edge of the criterion."
+  },
+  {
+   "direction": "M-21",
+   "name": "Hardware and repair atlas",
+   "criterion": "fit",
+   "score": "low",
+   "label": "INFERRED",
+   "evidence": "No D9, Lean or policy-app link in the record."
+  },
+  {
+   "direction": "M-21",
+   "name": "Hardware and repair atlas",
+   "criterion": "time_to_first_use",
+   "score": "medium",
+   "label": "GENERATED",
+   "evidence": "Twelve links in a four-day pilot (C1)."
+  },
+  {
+   "direction": "M-22",
+   "name": "Hardware from mainline device trees",
+   "criterion": "value",
+   "score": "low",
+   "label": "GENERATED",
+   "evidence": "Hundreds of porters, thousands of users (C2 DIR-19)."
+  },
+  {
+   "direction": "M-22",
+   "name": "Hardware from mainline device trees",
+   "criterion": "feasibility",
+   "score": "low",
+   "label": "INFERRED",
+   "evidence": "The vendor kernel device-tree repositories are listed in the closure but unread (C2 needs); reading compatible strings is mechanical (INFERRED)."
+  },
+  {
+   "direction": "M-22",
+   "name": "Hardware from mainline device trees",
+   "criterion": "upkeep",
+   "score": "high",
+   "label": "INFERRED",
+   "evidence": "Device trees are stable once merged (C2)."
+  },
+  {
+   "direction": "M-22",
+   "name": "Hardware from mainline device trees",
+   "criterion": "distinctness",
+   "score": "unknown",
+   "label": "unknown",
+   "evidence": "postmarketOS device tables could not be read by C2 or here (PMOS)."
+  },
+  {
+   "direction": "M-22",
+   "name": "Hardware from mainline device trees",
+   "criterion": "defensive_balance",
+   "score": "high",
+   "label": "INFERRED",
+   "evidence": "No material dual use (C2)."
+  },
+  {
+   "direction": "M-22",
+   "name": "Hardware from mainline device trees",
+   "criterion": "safety_leverage",
+   "score": "low",
+   "label": "INFERRED",
+   "evidence": "No authority reading."
+  },
+  {
+   "direction": "M-22",
+   "name": "Hardware from mainline device trees",
+   "criterion": "fit",
+   "score": "low",
+   "label": "INFERRED",
+   "evidence": "Competes with M-02 as the source of truth for what is on the board (R2 DIR-19 to DIR-02)."
+  },
+  {
+   "direction": "M-22",
+   "name": "Hardware from mainline device trees",
+   "criterion": "time_to_first_use",
+   "score": "medium",
+   "label": "GENERATED",
+   "evidence": "Five devices compared with porters' tables (C2 discriminatingTest)."
+  },
+  {
+   "direction": "M-23",
+   "name": "Build nothing public",
+   "criterion": "value",
+   "score": "low",
+   "label": "READ",
+   "evidence": "One person by definition (C1 DIR-12, C2 DIR-21); the stated aim of helping others is abandoned (C2 failureModes)."
+  },
+  {
+   "direction": "M-23",
+   "name": "Build nothing public",
+   "criterion": "feasibility",
+   "score": "high",
+   "label": "READ",
+   "evidence": "MM-DR-005 produced a full table for one device in one round (G5); both candidates grade it CONFIRMED (MERGED)."
+  },
+  {
+   "direction": "M-23",
+   "name": "Build nothing public",
+   "criterion": "upkeep",
+   "score": "high",
+   "label": "INFERRED",
+   "evidence": "One device's pins, re-read when the person updates; no promise to others (C2)."
+  },
+  {
+   "direction": "M-23",
+   "name": "Build nothing public",
+   "criterion": "distinctness",
+   "score": "low",
+   "label": "INFERRED",
+   "evidence": "Adds nothing to what is public, by definition."
+  },
+  {
+   "direction": "M-23",
+   "name": "Build nothing public",
+   "criterion": "defensive_balance",
+   "score": "high",
+   "label": "INFERRED",
+   "evidence": "Nothing is published (C2)."
+  },
+  {
+   "direction": "M-23",
+   "name": "Build nothing public",
+   "criterion": "safety_leverage",
+   "score": "low",
+   "label": "INFERRED",
+   "evidence": "Serves one person's phone; nothing reaches the public."
+  },
+  {
+   "direction": "M-23",
+   "name": "Build nothing public",
+   "criterion": "fit",
+   "score": "high",
+   "label": "INFERRED",
+   "evidence": "The Phone repository places the operator's instance offline (Phone CLAUDE.md, session context, not an attachment); C2 DIR-21 names the same place."
+  },
+  {
+   "direction": "M-23",
+   "name": "Build nothing public",
+   "criterion": "time_to_first_use",
+   "score": "high",
+   "label": "READ",
+   "evidence": "Usable now by the one user (G5)."
+  }
+ ],
+ "verdicts": [
+  {
+   "direction": "M-01",
+   "verdict": "NEEDS REFINEMENT",
+   "reason": "Only its inventory third is shown, at MARGINAL; routes and exposure are undemonstrated and its upkeep is the worst in the set."
+  },
+  {
+   "direction": "M-02",
+   "verdict": "MARGINAL",
+   "reason": "Shown on two trees; the closure and Soong step are the gap, and per-vendor rule drift across 288 devices is unmeasured."
+  },
+  {
+   "direction": "M-03",
+   "verdict": "PLAUSIBLE",
+   "reason": "Nothing built; distinctness unknown; cheap to test."
+  },
+  {
+   "direction": "M-04",
+   "verdict": "PLAUSIBLE",
+   "reason": "Target is open, small and stable; the C++ mirror is the gap. Publishing waits on the held fail-open finding."
+  },
+  {
+   "direction": "M-05",
+   "verdict": "NEEDS REFINEMENT",
+   "reason": "Likely ends at 'assumed' for decision-bearing nodes; a three-day ledger settles it."
+  },
+  {
+   "direction": "M-06",
+   "verdict": "PLAUSIBLE",
+   "reason": "Host routes exist; acceptance of receipted derived rows untested."
+  },
+  {
+   "direction": "M-07",
+   "verdict": "PLAUSIBLE",
+   "reason": "Nothing built; prior art unchecked."
+  },
+  {
+   "direction": "M-08",
+   "verdict": "PLAUSIBLE",
+   "reason": "Nothing built; needs contributors, which no evidence shows."
+  },
+  {
+   "direction": "M-09",
+   "verdict": "MARGINAL",
+   "reason": "Feasible and heavily covered by prior work; distinct only as a pinned grant-to-D9 map."
+  },
+  {
+   "direction": "M-10",
+   "verdict": "NEEDS REFINEMENT",
+   "reason": "A prototype elsewhere shows the idea and its cost; an unprivileged interposition point is the open gap."
+  },
+  {
+   "direction": "M-11",
+   "verdict": "MARGINAL",
+   "reason": "Mostly covered by an existing table as of 2026-12-05."
+  },
+  {
+   "direction": "M-12",
+   "verdict": "NEEDS REFINEMENT",
+   "reason": "No venue; value contingent on adoption."
+  },
+  {
+   "direction": "M-13",
+   "verdict": "CONFIRMED",
+   "reason": "The mechanism reproduces; its value per release (flag fatigue at 63 of 82) is what remains to measure."
+  },
+  {
+   "direction": "M-14",
+   "verdict": "PLAUSIBLE",
+   "reason": "Data collection shown by another project; its distinct part narrowed to per-device, source-read and graded cells."
+  },
+  {
+   "direction": "M-15",
+   "verdict": "PLAUSIBLE",
+   "reason": "No true positive shown; may be dead on its own pilot."
+  },
+  {
+   "direction": "M-16",
+   "verdict": "PLAUSIBLE",
+   "reason": "Readable per tree; added value over spec sheets untested."
+  },
+  {
+   "direction": "M-17",
+   "verdict": "NEEDS REFINEMENT",
+   "reason": "Read side unshown; needs a partner."
+  },
+  {
+   "direction": "M-18",
+   "verdict": "NEEDS REFINEMENT",
+   "reason": "High stakes, nothing shown, high upkeep."
+  },
+  {
+   "direction": "M-19",
+   "verdict": "UNVERIFIED",
+   "reason": "No row shown and no field observation."
+  },
+  {
+   "direction": "M-20",
+   "verdict": "PLAUSIBLE",
+   "reason": "Feasible from existing projects; adds little beyond them."
+  },
+  {
+   "direction": "M-21",
+   "verdict": "UNVERIFIED",
+   "reason": "No evidence; prior art unchecked."
+  },
+  {
+   "direction": "M-22",
+   "verdict": "UNVERIFIED",
+   "reason": "Distinctness blocked by an unreadable prior-art source."
+  },
+  {
+   "direction": "M-23",
+   "verdict": "CONFIRMED",
+   "reason": "Feasible as stated; it is the baseline every public direction has to beat."
+  }
+ ]
+}
