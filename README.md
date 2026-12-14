@@ -68,7 +68,7 @@ A condition is prose; a **hypothesis row** is the same thing in a form a chain c
 
 Entries of the systems domain can be bound to the platform primitives that would realize them: Android APIs (`mapfill/android.js`) and NixOS options, systemd unit settings and kernel features (`mapfill/nixos.js`), each at a pinned source release. A binding grades the platform primitive and the whole contract separately (enforced, monitored, unknown, not observable) and cites hashed source files. Bindings are generated claims from a graded round; none is a device or host test.
 
-`scripts/export-guardians.mjs` exports the systems entries as tool specifications for Guardians (github.com/metareflection/guardians, MIT), and a personal policy (`--source ID=label --forbid label`) as its taint rules, so an existing checker verifies agent workflows against the map's contracts. Relational and hyperproperty invariants and flows through branching stay outside it.
+`scripts/export-guardians.mjs` exports the systems entries as tool specifications for Guardians (github.com/metareflection/guardians, MIT), and a policy (`--source ID=label --forbid label`) as its taint rules, so an existing checker verifies agent workflows against the map's contracts. Relational and hyperproperty invariants and flows through branching stay outside it.
 
 ## Named invariants and composition
 
@@ -96,7 +96,7 @@ Every field of every entry, and every named-invariant claim, carries an evidence
 
 `scripts/misalign.mjs` lists every landed entry whose own content shares no significant word with its name, the shape of a row carrying a neighbour's content (`reports/MISALIGN.md`). A lead never flags: reading settles it, recorded in `mapfill/alignment.js` as aligned or held, and a misaligned one is flagged. A lead from a changed entry stays open until a sweep reads it.
 
-Beyond the sample, reviews grade whole populations field by field under the strict rule: a quoted window confirms a field only when it states the field's claim itself, every part of it. The authored fills were reviewed first and then read again under that rule (`reports/FILL-REVIEW.md`, `reports/STRICT-READING.md`); the landed entries follow domain by domain, D2 first (`reports/LANDED-REVIEW.md`). Before each batch's grades the reviewer commits what they recall each field to be, so recall can be scored against the sources, and blind rounds drawn from a seed measure agreement. The Mathlib match grades have a blind second reader of their own (`reports/SECOND-READING.md`).
+Beyond the sample, reviews grade whole populations field by field under the strict rule: a quoted window confirms a field only when it states the field's claim itself, every part of it. The authored fills were reviewed first and then read again under that rule (`reports/FILL-REVIEW.md`, `reports/STRICT-READING.md`); the landed entries follow domain by domain, D2 first (`reports/LANDED-REVIEW.md`). Blind rounds drawn from a seed measure agreement between readers. The Mathlib match grades have a blind second reader of their own (`reports/SECOND-READING.md`).
 
 ## Relations
 
@@ -112,7 +112,7 @@ Two rules wait for those rows. A rerunnable computation is evidence at its own l
 
 ## Generation
 
-New content that is generated, by a model or by a script, lands only through a graded round. `generation/` holds one directory per round: its record, the generators' reports and its grading; `prompts/` holds the prompts that started them. Rounds so far design systems contracts and their platform bindings, turn the typed map's gaps into questions, extend the Mathlib ingest, and run computations under controls registered before the run: the deformation rounds ask whether exact Lie algebra deformation, applied in historical order, selects the successor physical theory (`deform*.mjs`). A round's entries carry origin generated and their round. D10, the routes to the abc conjecture, was written twice, independently, by rounds ABC-CLAUDE-001 and ABC-ROUTES-001, and joined by round ABC-MERGE-001 (`generation/2026-12-09-abc-merge`): its entries carry a statement, hypotheses, a known status, typed relations and sources, the round each came from, and, where the two rounds read a field differently, both readings.
+New content that is generated, by a model or by a script, lands only through a graded round. `generation/` holds one directory per round: its record, the generators' reports and its grading; `prompts/` holds the prompts that started them. Rounds so far design systems contracts and their platform bindings, turn the typed map's gaps into questions, extend the Mathlib ingest, and run computations under controls registered before the run. A round's entries carry origin generated and their round. When two rounds write the same domain independently, a merge round joins them: each entry keeps the round it came from and, where the two read a field differently, both readings.
 
 ## Layout
 
@@ -120,7 +120,7 @@ Sources, edited by hand and checked:
 
 - `source/math_map.md`: the map as landed, verbatim. `source/Category_Theory_Transformation_Enumeration.pdf`: the report the D7 names come from.
 - `mapfill/`: the fill layer (clone resolution, authored fills, missing homes, flags), the additions (`mapfill/additions.js`), conditions, the invariant vocabulary, and the Mathlib links (`mapfill/formal.js`). See `mapfill/README.md`.
-- `audit/`: the fixed sample, its grades, the targeted receipts, and the reviews with their recall, strict and blind readings.
+- `audit/`: the fixed sample, its grades, the targeted receipts, and the reviews with their strict and blind readings.
 - `excerpts/`: the verbatim windows that receipt the additions, each with its source URL and the hash of the page or PDF as fetched. Quoted for reference; the sources keep their own licences. `catalogue/papers.json` lists every paper the map cites and how deeply each was read (`reports/CATALOGUE.md`).
 - `lean/`: the Lean project; `lean/WISHLIST.md`, what the claims need from Mathlib.
 - `generation/` and `prompts/`: the generation rounds and the prompts that started them.
