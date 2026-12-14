@@ -5,9 +5,7 @@ A typed map of mathematical transformations. Each entry gives an operation's inp
 <!-- layers:begin -->
 ## Where this fits
 
-Math_Map is one part of a substrate for doing research as typed, checked claims, which any research program can run on. The substrate has six parts: the research machine that runs it; the claim protocol and its checkers; the region kernels with the world model that joins them; the source library; the shared tooling repositories gate and write with; and the surfaces people read and write through. It belongs to the region kernels with the world model that joins them.
-
-It builds on the Lean checker ([Formalization](https://github.com/A-Viable-Fork/Formalization)). A private world model, a private concept kernel and a private research machine build on it. Beside it in the same part are a private kernel of the self, a private history kernel, a private complexity theory kernel, a private kernel for partial differential equations and a private physics kernel.
+Math_Map is reference data for any system that reasons with mathematics as typed operations. A checker can compose its entries and report which invariants survive a chain and how far the evidence carries, and any tool can read the map at a pinned commit without keeping a copy. It builds on a Lean checker ([Formalization](https://github.com/A-Viable-Fork/Formalization)).
 <!-- layers:end -->
 
 The machinery is general. The map is data: a landed source kept verbatim, an overlay that fills, corrects, adds and links it, and audit grades. Domains, entries, invariants and their bindings to platforms are rows in that data; the parser, evidence levels, composition checker, build and query tools work over whatever rows are there. One domain, systems and effects, holds operation contracts for software that the same checker composes, with bindings to platform primitives.
