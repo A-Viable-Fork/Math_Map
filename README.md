@@ -96,7 +96,7 @@ Every field of every entry, and every named-invariant claim, carries an evidence
 
 `scripts/misalign.mjs` lists every landed entry whose own content shares no significant word with its name, the shape of a row carrying a neighbour's content (`reports/MISALIGN.md`). A lead never flags: reading settles it, recorded in `mapfill/alignment.js` as aligned or held, and a misaligned one is flagged. A lead from a changed entry stays open until a sweep reads it.
 
-Beyond the sample, reviews grade whole populations field by field under the strict rule: a quoted window confirms a field only when it states the field's claim itself, every part of it [ruling: operator, 2026-11-13]. The authored fills were reviewed first and then read again under that rule (`reports/FILL-REVIEW.md`, `reports/STRICT-READING.md`); the landed entries follow domain by domain, D2 first (`reports/LANDED-REVIEW.md`). Before each batch's grades the reviewer commits what they recall each field to be, so recall can be scored against the sources, and blind rounds drawn from a seed measure agreement. The Mathlib match grades have a blind second reader of their own (`reports/SECOND-READING.md`).
+Beyond the sample, reviews grade whole populations field by field under the strict rule: a quoted window confirms a field only when it states the field's claim itself, every part of it. The authored fills were reviewed first and then read again under that rule (`reports/FILL-REVIEW.md`, `reports/STRICT-READING.md`); the landed entries follow domain by domain, D2 first (`reports/LANDED-REVIEW.md`). Before each batch's grades the reviewer commits what they recall each field to be, so recall can be scored against the sources, and blind rounds drawn from a seed measure agreement. The Mathlib match grades have a blind second reader of their own (`reports/SECOND-READING.md`).
 
 ## Relations
 
@@ -108,7 +108,7 @@ The theory atlas is a collection of charts over a library of mathematics (depend
 
 The schema survey (`docs/schema-survey-second/SURVEY.md`) ranks every kind of data the map could keep, judged against its consumers and the theory atlas, each verdict naming its basis: a pilot on real entries, a consumer's need, prior art, or generation alone. It lands them in order. Hypothesis rows came first. Next in its order: binder alignment, a lead report on hypotheses a Mathlib declaration states and an entry omits; a contract hash per entry, so a consumer that pins an entry learns when it changed; commuting squares, which carry intertwinings and commuting pairs, with receipts quoted or computed; inverses with the carrier they invert on; then charts as declared objects, transition maps between them with their conventions, and the cocycle check on overlaps, one region at a time from graphs, matroids and matrices. That last step is the theory atlas proper.
 
-Two rulings wait for those rows. A rerunnable computation is evidence at its own level, **tested**, above imprecise and below sourced, and a failing run is contradicted. Evidence carried along a chain is capped at its weakest link unless the caller chooses otherwise [rulings: operator, 2026-11-15]. Both apply from the first square and the first transition.
+Two rules wait for those rows. A rerunnable computation is evidence at its own level, **tested**, above imprecise and below sourced, and a failing run is contradicted. Evidence carried along a chain is capped at its weakest link unless the caller chooses otherwise. Both apply from the first square and the first transition.
 
 ## Generation
 
