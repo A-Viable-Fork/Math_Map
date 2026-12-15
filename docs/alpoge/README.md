@@ -99,6 +99,16 @@ D10's `theorem` status means proved in the literature. These statements need the
 
 The brief's split was 19 and 22; this draft gives 15, 8 and 18. If the 8 adjacent statements join D10, the split is 23 and 18. The Bombieri-Lang four could sit in D10 under Vojta [X25] as consequences, which gives 27 and 14. The draft seats by statement name and a glance at each final `Statement`; it has not read every statement in full. The seating cross-check against Rubinstein's grouping on the coordination queue (job al5) reads this table as its input.
 
+## Cross-checks against the deobfuscation repository
+
+Against 1337isnot1337/alpoge-lean-deobfuscated at `1297292`, an independent reading:
+
+- Its `data/targets.tsv` gives, for each of the 56 proof entry points, the number of modules the entry imports. This parser's import closure gives the same count for all 56. That is **confirmed** for file-level import parsing.
+- All 297 rows of its public-name table (`data/names.tsv`) name a declaration this parser found, and all 297 are strict-reachable. One name, `w439130.w408040.v732650` in project-05, is defined in three files that are never imported together; the copy the entry point uses is reachable.
+- 1,664 of the 4,052 rows of its name-evidence table match a declaration by module and short name, and 1,602 of those are strict-reachable. The other rows name local variables or proof blocks, which are not declarations.
+
+A second text parse made elsewhere for this project reported projects 07, 09 and 10 at 20% to 29% reachable. This parser read project-09 at 6.5% until it resolved dotted names by their longest declaration prefix (`w...w423685.w549186`, a theorem used by field notation). After that fix project-09 reads 80%. The low readings in that parse likely share the same cause (**inferred**).
+
 ## What lands, and what waits
 
 Landed here: this note, the parser and `stats/` (one summary per project: counts only, with the parser's source-quoting samples removed, since the proofs carry no licence). The node and edge lists stay outside the repository.
