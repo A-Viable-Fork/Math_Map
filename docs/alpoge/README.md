@@ -64,10 +64,21 @@ The brief's 72% does **not** reproduce as a stable figure. Each resolver fix rai
 
 ## Novelty census, first pass
 
-- 86% of reachable theorems across all projects (604,711 of 702,070) state something in terms of at least one project-defined declaration; per project, 81% to 92%. Pilot: 90% (the brief said about 92%).
-- Project definitions that appear in reachable statements number 5,800 to 20,500 per project; 7,757 in the pilot (the brief said about 7k).
-- Thin aliases (a definition whose body is one Mathlib name, possibly applied to its binders): 400 across all projects. These are the first candidates for "already in Mathlib".
-- A real novelty test needs a structural comparison against Mathlib at `d13f23b7` (type signatures after renaming). Not attempted here.
+Two readings, both text-level.
+
+**Statements in terms of project definitions.** 86% of reachable theorems across all projects (604,711 of 702,070) state something in terms of at least one project-defined declaration; per project, 81% to 92%. Pilot: 90% (the brief said about 92%). Project definitions that appear in reachable statements number 5,800 to 20,500 per project; 7,757 in the pilot (the brief said about 7k).
+
+**The projects' own definitions against Mathlib** (`scripts/alpoge-novelty.py`, Mathlib at `d13f23b7`, the proofs' pin; result in `novelty.json`). Every strict-reachable `def` and `abbrev` outside `src/Statements/` is normalized (locals made positional, global names cut to their last component, whitespace collapsed) and sorted into one class. Counted once per distinct normalized definition across the 15 projects:
+
+| class | distinct definitions |
+|---|---|
+| built on other project declarations | 41,581 |
+| leaf (uses Mathlib only), no Mathlib match | 9,106 |
+| thin alias of one Mathlib name | 65 |
+| leaf whose body matches a Mathlib definition's body | 14 |
+| leaf identical to a Mathlib definition, type and body | 1 |
+
+82% of the projects' reachable definitions are built on other project definitions, so the novelty question narrows to the 9,186 leaves. Of these, 80 match Mathlib by text: aliases, plus restatements of `Real.logb`, `Matrix.transpose`, `Subadditive`, `Subtype.val`, `Bundle.Trivial`, a weighted total degree and Mathlib's modular-form `E₄CubeSubE₆SqForm`. Verdict: **plausible** as a lead list; text matching catches only near-verbatim copies. A leaf without a match is still unread, and a definition built on project definitions may still restate a Mathlib concept under project names. The next step is a type-level comparison, which needs elaboration (the export graph's constant types would serve).
 
 ## Seating draft for the 41 statements
 

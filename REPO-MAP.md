@@ -178,6 +178,7 @@
 | `mapfill/lean.js` | the Lean layer's registry. |
 | `mapfill/nixos.js` | the NixOS binding layer. |
 | `mapfill/predicates.js` | hypotheses as predicates. |
+| `scripts/alpoge-novelty.py` | first-pass novelty census of the Alpöge projects' own definitions against Mathlib at the proofs' pin. |
 | `scripts/audit.mjs` | the math map audit. |
 | `scripts/blind.mjs` | second readings of the Mathlib match grades. |
 | `scripts/build.mjs` | the build. |
@@ -241,6 +242,7 @@
 | `catalogue/imports/pnp.json` | One sibling repository's paper list. |
 | `catalogue/papers.json` | The paper catalogue's source: ids, entries cited, reading status and excerpts. |
 | `docs/alpoge/README.md` | The Alpöge proofs report: sources and hashes, the parser's method, the pilot re-run, the 15-project DAG summary, the dead-code map, the shared ERH/abc bottleneck, a first novelty census and the seating draft for the 41 statements. |
+| `docs/alpoge/novelty.json` | The novelty census of the Alpöge projects' own reachable definitions against Mathlib at d13f23b7: class counts per project and per distinct definition, and the Mathlib matches found, by name and location. |
 | `docs/alpoge/stats/project-01.json` | One Lean project's summary from scripts/leandag.mjs: declaration counts, edges, reachable counts at four levels, resolution counters and novelty proxies. |
 | `docs/alpoge/stats/project-02.json` | One Lean project's summary from scripts/leandag.mjs: declaration counts, edges, reachable counts at four levels, resolution counters and novelty proxies. |
 | `docs/alpoge/stats/project-03.json` | One Lean project's summary from scripts/leandag.mjs: declaration counts, edges, reachable counts at four levels, resolution counters and novelty proxies. |
@@ -1784,6 +1786,7 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `CLAUDE.md` | names | `scripts/mathmap.mjs` |
 | `CLAUDE.md` | names | `SHA256SUMS` |
 | `CLAUDE.md` | names | `STATUS.md` |
+| `docs/alpoge/README.md` | names | `scripts/alpoge-novelty.py` |
 | `docs/alpoge/README.md` | names | `scripts/leandag.mjs` |
 | `docs/rounds/2026-12-08_abc_routes_chatgpt.md` | names | `scripts/check-all.mjs` |
 | `docs/rounds/2026-12-08_abc_routes_chatgpt.md` | names | `scripts/mathmap.mjs` |
@@ -3137,6 +3140,7 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `reports/STRICT-READING.md` | names | `scripts/strict.mjs` |
 | `reports/TOPOLOGY.md` | names | `scripts/topology.mjs` |
 | `reports/TYPING.md` | names | `scripts/type-lexicon.mjs` |
+| `scripts/alpoge-novelty.py` | names | `scripts/leandag.mjs` |
 | `scripts/audit.mjs` | imports | `audit/fill-review-0_1.js` |
 | `scripts/audit.mjs` | imports | `audit/fill-review-recall-0_1.js` |
 | `scripts/audit.mjs` | imports | `audit/grades-0_1.js` |

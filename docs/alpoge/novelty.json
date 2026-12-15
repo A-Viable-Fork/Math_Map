@@ -1,0 +1,298 @@
+{
+ "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+ "perProject": {
+  "project-01": {
+   "unmatched-leaf": 3981,
+   "built-on-project": 17148,
+   "body-matches-mathlib": 10,
+   "thin-alias": 34
+  },
+  "project-02": {
+   "built-on-project": 16276,
+   "unmatched-leaf": 3024,
+   "body-matches-mathlib": 8,
+   "thin-alias": 32
+  },
+  "project-03": {
+   "unmatched-leaf": 2901,
+   "built-on-project": 11285,
+   "body-matches-mathlib": 10,
+   "thin-alias": 14
+  },
+  "project-04": {
+   "unmatched-leaf": 2473,
+   "built-on-project": 10742,
+   "body-matches-mathlib": 6,
+   "thin-alias": 26
+  },
+  "project-05": {
+   "unmatched-leaf": 1640,
+   "built-on-project": 7724,
+   "body-matches-mathlib": 6,
+   "thin-alias": 17
+  },
+  "project-06": {
+   "unmatched-leaf": 1868,
+   "built-on-project": 8516,
+   "body-matches-mathlib": 7,
+   "thin-alias": 18
+  },
+  "project-07": {
+   "unmatched-leaf": 1758,
+   "built-on-project": 6984,
+   "body-matches-mathlib": 6,
+   "thin-alias": 11
+  },
+  "project-08": {
+   "unmatched-leaf": 1977,
+   "built-on-project": 7588,
+   "thin-alias": 15,
+   "body-matches-mathlib": 7,
+   "exact-mathlib-duplicate": 2
+  },
+  "project-09": {
+   "unmatched-leaf": 1264,
+   "built-on-project": 6576,
+   "body-matches-mathlib": 6,
+   "thin-alias": 16
+  },
+  "project-10": {
+   "unmatched-leaf": 916,
+   "built-on-project": 4951,
+   "body-matches-mathlib": 6,
+   "thin-alias": 9
+  },
+  "project-11": {
+   "unmatched-leaf": 1296,
+   "built-on-project": 5600,
+   "thin-alias": 11,
+   "body-matches-mathlib": 7
+  },
+  "project-12": {
+   "unmatched-leaf": 1280,
+   "built-on-project": 5962,
+   "body-matches-mathlib": 6,
+   "thin-alias": 12
+  },
+  "project-13": {
+   "unmatched-leaf": 1376,
+   "built-on-project": 6895,
+   "body-matches-mathlib": 6,
+   "thin-alias": 13
+  },
+  "project-zeros": {
+   "unmatched-leaf": 1367,
+   "built-on-project": 5803,
+   "body-matches-mathlib": 3,
+   "thin-alias": 13
+  },
+  "project-zilber-pink": {
+   "unmatched-leaf": 3736,
+   "built-on-project": 18260,
+   "thin-alias": 49,
+   "body-matches-mathlib": 10
+  }
+ },
+ "distinctNormalized": {
+  "unmatched-leaf": 9106,
+  "built-on-project": 41581,
+  "body-matches-mathlib": 14,
+  "thin-alias": 65,
+  "exact-mathlib-duplicate": 1
+ },
+ "matches": {
+  "body-matches-mathlib": [
+   {
+    "project": "project-01",
+    "decl": "w357961.w560388.w846893.w158898",
+    "file": "P/M01690.lean",
+    "mathlib": "Trivial",
+    "at": "Mathlib/Data/Bundle.lean:105"
+   },
+   {
+    "project": "project-01",
+    "decl": "w357961.v174784.w303464.v926054",
+    "file": "P/M02363.lean",
+    "mathlib": "Subtype.val",
+    "at": "Mathlib/Order/Hom/Basic.lean:487"
+   },
+   {
+    "project": "project-01",
+    "decl": "w439130.w611278.w613269",
+    "file": "P/M31554.lean",
+    "mathlib": "transpose",
+    "at": "Mathlib/LinearAlgebra/Matrix/Defs.lean:172"
+   },
+   {
+    "project": "project-01",
+    "decl": "w439130.w611278.w613269",
+    "file": "P/M39104.lean",
+    "mathlib": "transpose",
+    "at": "Mathlib/LinearAlgebra/Matrix/Defs.lean:172"
+   },
+   {
+    "project": "project-01",
+    "decl": "w357961.w075803.v996350.w021575",
+    "file": "P/M43079.lean",
+    "mathlib": "logb",
+    "at": "Mathlib/Analysis/SpecialFunctions/Log/Base.lean:43"
+   },
+   {
+    "project": "project-01",
+    "decl": "w439130.w906888.v285448.w747698.w663352",
+    "file": "P/M62585.lean",
+    "mathlib": "Trivial",
+    "at": "Mathlib/Data/Bundle.lean:105"
+   },
+   {
+    "project": "project-01",
+    "decl": "w439130.w611278.w613269",
+    "file": "P/M68968.lean",
+    "mathlib": "transpose",
+    "at": "Mathlib/LinearAlgebra/Matrix/Defs.lean:172"
+   },
+   {
+    "project": "project-01",
+    "decl": "w439130.E.w735106.w110935",
+    "file": "P/M71588.lean",
+    "mathlib": "weightedTotalDegree'",
+    "at": "Mathlib/RingTheory/MvPolynomial/WeightedHomogeneous.lean:75"
+   },
+   {
+    "project": "project-01",
+    "decl": "w439130.w949381.w230844.w017268",
+    "file": "P/M78817.lean",
+    "mathlib": "Trivial",
+    "at": "Mathlib/Data/Bundle.lean:105"
+   },
+   {
+    "project": "project-01",
+    "decl": "w357961.v174784.w826812.w993239",
+    "file": "P/M96956.lean",
+    "mathlib": "Subadditive",
+    "at": "Mathlib/Analysis/Subadditive.lean:36"
+   },
+   {
+    "project": "project-02",
+    "decl": "w357961.w560388.w846893.w158898",
+    "file": "P/M01690.lean",
+    "mathlib": "Trivial",
+    "at": "Mathlib/Data/Bundle.lean:105"
+   },
+   {
+    "project": "project-02",
+    "decl": "w357961.v174784.w303464.v926054",
+    "file": "P/M02363.lean",
+    "mathlib": "Subtype.val",
+    "at": "Mathlib/Order/Hom/Basic.lean:487"
+   },
+   {
+    "project": "project-02",
+    "decl": "w439130.w285463.w473136",
+    "file": "P/M03589.lean",
+    "mathlib": "boundaries",
+    "at": "Mathlib/Combinatorics/Enumerative/Composition.lean:269"
+   },
+   {
+    "project": "project-02",
+    "decl": "w357961.w075803.v996350.w021575",
+    "file": "P/M43079.lean",
+    "mathlib": "logb",
+    "at": "Mathlib/Analysis/SpecialFunctions/Log/Base.lean:43"
+   },
+   {
+    "project": "project-02",
+    "decl": "w439130.w906888.v285448.w747698.w663352",
+    "file": "P/M62585.lean",
+    "mathlib": "Trivial",
+    "at": "Mathlib/Data/Bundle.lean:105"
+   },
+   {
+    "project": "project-02",
+    "decl": "w439130.E.w735106.w110935",
+    "file": "P/M71588.lean",
+    "mathlib": "weightedTotalDegree'",
+    "at": "Mathlib/RingTheory/MvPolynomial/WeightedHomogeneous.lean:75"
+   },
+   {
+    "project": "project-02",
+    "decl": "w439130.w949381.w230844.w017268",
+    "file": "P/M78817.lean",
+    "mathlib": "Trivial",
+    "at": "Mathlib/Data/Bundle.lean:105"
+   },
+   {
+    "project": "project-02",
+    "decl": "w357961.v174784.w826812.w993239",
+    "file": "P/M96956.lean",
+    "mathlib": "Subadditive",
+    "at": "Mathlib/Analysis/Subadditive.lean:36"
+   },
+   {
+    "project": "project-03",
+    "decl": "w357961.w560388.w846893.w158898",
+    "file": "P/M01690.lean",
+    "mathlib": "Trivial",
+    "at": "Mathlib/Data/Bundle.lean:105"
+   },
+   {
+    "project": "project-03",
+    "decl": "w357961.v174784.w303464.v926054",
+    "file": "P/M02363.lean",
+    "mathlib": "Subtype.val",
+    "at": "Mathlib/Order/Hom/Basic.lean:487"
+   },
+   {
+    "project": "project-03",
+    "decl": "w439130.w611278.w613269",
+    "file": "P/M31554.lean",
+    "mathlib": "transpose",
+    "at": "Mathlib/LinearAlgebra/Matrix/Defs.lean:172"
+   },
+   {
+    "project": "project-03",
+    "decl": "w439130.w611278.w613269",
+    "file": "P/M39104.lean",
+    "mathlib": "transpose",
+    "at": "Mathlib/LinearAlgebra/Matrix/Defs.lean:172"
+   },
+   {
+    "project": "project-03",
+    "decl": "w357961.w075803.v996350.w021575",
+    "file": "P/M43079.lean",
+    "mathlib": "logb",
+    "at": "Mathlib/Analysis/SpecialFunctions/Log/Base.lean:43"
+   },
+   {
+    "project": "project-03",
+    "decl": "w439130.v447140.w635352",
+    "file": "P/M58536.lean",
+    "mathlib": "const",
+    "at": "Mathlib/Data/Stream/Defs.lean:69"
+   },
+   {
+    "project": "project-03",
+    "decl": "w439130.w611278.w613269",
+    "file": "P/M68968.lean",
+    "mathlib": "transpose",
+    "at": "Mathlib/LinearAlgebra/Matrix/Defs.lean:172"
+   }
+  ],
+  "exact-mathlib-duplicate": [
+   {
+    "project": "project-08",
+    "decl": "w387988.w406230",
+    "file": "P/M13272.lean",
+    "mathlib": "E₄CubeSubE₆SqForm",
+    "at": "Mathlib/NumberTheory/ModularForms/LevelOne/GradedRing.lean:33"
+   },
+   {
+    "project": "project-08",
+    "decl": "w387988.w318623.w406230",
+    "file": "P/M21162.lean",
+    "mathlib": "E₄CubeSubE₆SqForm",
+    "at": "Mathlib/NumberTheory/ModularForms/LevelOne/GradedRing.lean:33"
+   }
+  ]
+ }
+}
