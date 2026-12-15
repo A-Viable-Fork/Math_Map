@@ -2,6 +2,8 @@
 
 Checker job m2 from the coordination ledger (Repo-Infrastructure, branch `coordination`), Account B. Origin: the owner's message to Duet B, 2026-12-15T19:45Z. Read against openai/math `d8a83e95f2784780115951f4e26343f0de305676` (2026-12-14), two days after the pin of `2026-12-12-openai-december-claims.md` (`0a7d702`). Nothing here changes the map. Every reading below is a text parse of `lean/OAI/**/*.lean`: no build, no environment export, no Comparator run.
 
+**Corpus and status.** This note reads OpenAI's openai/math library, not the Alpöge December proofs (Deicyde/alpoge-dec14, projects project-zeros and project-11) that the reading guide's bottleneck claim and queue job al4 concern; the Alpöge side is in Math_Map PR #41. The two results are about different libraries and both can stand. At the owner's word (2026-12-15T20:14Z) this note stays a proposal until the export graph (al1) lands and a declaration-level check confirms it.
+
 ## Verdict
 
 **Confirmed at the text level, needs refinement in scope.** One public theorem sits on both routes: `OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.heightObstruction`. It is not the only thing the two routes share, so "one bottleneck lemma" holds in the single-point-of-failure sense and fails in the only-shared-dependence sense.
