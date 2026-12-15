@@ -1,0 +1,77 @@
+{
+ "project": "project-11",
+ "files": 3435,
+ "lines": 486081,
+ "filesImportReachable": 3435,
+ "filesWithStrictReachableDecl": 3032,
+ "decls": 44813,
+ "kinds": {
+  "def": 7708,
+  "lemma": 2787,
+  "abbrev": 696,
+  "theorem": 32767,
+  "structure": 652,
+  "class": 16,
+  "instance": 162,
+  "inductive": 25
+ },
+ "edges": 259868,
+ "notationEdges": 5655,
+ "roots": 62,
+ "reach": {
+  "exactOnly": {
+   "decls": 22239,
+   "theorems": 16877,
+   "defs": 5244,
+   "instances": 118
+  },
+  "narrow": {
+   "decls": 33431,
+   "theorems": 26228,
+   "defs": 7070,
+   "instances": 133
+  },
+  "strict": {
+   "decls": 37002,
+   "theorems": 29252,
+   "defs": 7608,
+   "instances": 142
+  },
+  "mid": {
+   "decls": 37060,
+   "theorems": 29286,
+   "defs": 7612,
+   "instances": 162
+  },
+  "upper": {
+   "decls": 37082,
+   "theorems": 29303,
+   "defs": 7617,
+   "instances": 162
+  }
+ },
+ "resolution": {
+  "headPrefixHits": 3609,
+  "boundLocalSkipped": 88232,
+  "tokens": 3468883,
+  "scrambledTokens": 365009,
+  "scrambledUnresolved": 10850,
+  "viaLastComponent": 44738,
+  "ambiguous": 20307,
+  "ambiguousNarrowed": 9267,
+  "ambiguousLeftWide": 10747
+ },
+ "duplicateFullNames": 189,
+ "novelty": {
+  "reachableTheorems": 29252,
+  "theoremsStatedWithProjectDefs": 26308,
+  "projectDefsInReachableStatements": 6686,
+  "thinAliasDefs": 16
+ },
+ "deadFilesWhole": 379,
+ "source": {
+  "mirror": "Deicyde/alpoge-dec14",
+  "commit": "e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+  "parser": "scripts/leandag.mjs"
+ }
+}
