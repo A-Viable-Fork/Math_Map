@@ -1,0 +1,42 @@
+seat	statement	parts	checked_parts	draft_parts	projects	final_check_32597ff	final_check_8d1dd2f
+direct	AbcInequalityRationals	1	1	-	11	pass	pass
+direct	AbcInequalityFields	1	1	-	13	pass	pass
+direct	AbcInequalityRelative	2	1	AllDegrees (02)	02,13	draft	draft
+direct	SzpiroConjecture	2	2	-	05,10	pass	pass
+direct	SzpiroConjectureSharp	2	2	-	01,10	pass	pass
+direct	VojtaConjecture	1	1	-	06	pass	pass
+direct	EffectiveMordell	1	1	-	03	pass	pass
+direct	EffectiveMordellSharp	2	2	-	03,06	pass	pass
+direct	SharpMordellConjecture	1	1	-	02	pass	pass
+direct	MordellPlaneCurves	1	1	-	11	pass	pass
+direct	EffectiveRoth	1	1	-	11	pass	pass
+direct	EffectiveRidout	1	1	-	03	pass	pass
+direct	EffectiveSubspace	1	1	-	11	pass	pass
+direct	BogomolovMiyaokaYau	1	1	-	02	pass	pass
+direct	FourTermEquation	1	1	-	12	pass	pass
+adjacent	HeightConjecture	1	0	Statement (03)	03	draft	draft
+adjacent	EffectiveFaltings	1	1	-	02	pass	pass
+adjacent	EffectiveFaltingsCosets	1	1	-	05	pass	pass
+adjacent	EffectiveShafarevich	1	1	-	02	pass	pass
+adjacent	ShafarevichVarieties	2	2	-	01	pass	pass
+adjacent	UniformMordellCount	1	1	-	08	pass	pass
+adjacent	UniformMordellCountSharp	2	2	-	03,08	pass	pass
+adjacent	ClassGroupsAndFields	1	1	-	11	pass	pass
+new region	ExtendedRiemannHypothesis	1	1	-	zeros	pass	pass
+new region	ArtinHolomorphy	1	1	-	zeros	pass	pass
+new region	DedekindConjecture	2	2	-	zeros	pass	pass
+new region	BombieriLangConjecture	2	2	-	01,05	pass	pass
+new region	BombieriLangHeights	3	2	FromEquations (04)	04,05,09	draft	draft
+new region	BombieriLangHypersurface	1	0	Statement (04)	04	draft	draft
+new region	UniformBombieriLang	1	0	Statement (04)	04	draft	draft
+new region	SerreUniformityQuestion	4	4	-	04,06,07,08	pass	pass
+new region	TorsionConjecture	1	1	-	01	pass	draft
+new region	LangSilvermanConjecture	1	0	Statement (01)	01	draft	draft
+new region	ZilberPinkConjecture	1	1	-	zilber-pink	pass	draft
+new region	ZilberPinkHeights	1	1	-	zilber-pink	pass	draft
+new region	SkolemProblem	1	1	-	03	pass	pass
+new region	SkolemPositivity	1	1	-	03	pass	pass
+new region	ErdosSzemeredi	1	1	-	03	pass	pass
+new region	FueterPolyaConjecture	2	2	-	05,07	pass	pass
+new region	FueterPolyaExplicit	1	1	-	03	pass	pass
+new region	PolynomialValues	2	2	-	07	pass	pass
