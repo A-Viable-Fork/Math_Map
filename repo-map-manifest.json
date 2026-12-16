@@ -62,6 +62,7 @@
     "generation/2026-12-06-mm-dr-009/candidate-chatgpt": "ChatGPT's MM-DR-009 package, landed verbatim from branch chatgpt/mm-dr-009-generator at 586c9c3.",
     "generation/2026-12-06-mm-dr-009/candidate-claude-code": "The Claude Code session's MM-DR-009 package, landed verbatim from branch claude/loving-planck-2rejyd at 301eb5c.",
     "generation/2026-12-09-abc-merge/candidate-chatgpt": "ChatGPT's version of the graded abc merge (PR #31, closed unmerged), landed verbatim from branch chatgpt/abc-region at 67e3c42 beside the merged version for comparison. Its entries are not in the map.",
+    "generation/2026-12-15-alpoge-new-region": "The AL2 outline: a proposed new region for the Alpöge statements outside the abc routes, one proposal per statement file, nothing in map data.",
     "docs/alpoge": "The Alpöge December 2026 Lean proofs: a text-parse declaration graph report, dead-code map and seating draft (README.md), unconfirmed until checked against Sutherland's exports. No Lean source: the proofs carry no licence.",
     "docs/alpoge/stats": "One summary per Lean project of the Alpöge proofs, written by scripts/leandag.mjs on the Deicyde/alpoge-dec14 mirror at e4d4ff2f: counts only, source-quoting samples removed."
   },

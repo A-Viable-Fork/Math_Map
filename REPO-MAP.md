@@ -69,6 +69,7 @@
 | `generation/2026-12-09-abc-claude-001` | The ABC-CLAUDE-001 round (claude runner): 66 D10 entries on routes to the abc conjecture, its report, record, grading and Crossref readings, landed verbatim; merged into ABC-MERGE-001. |
 | `generation/2026-12-09-abc-merge` | The ABC-MERGE-001 round: the two abc rounds matched by concept and merged into one D10 of 88 entries, with the match table, the id map, the decisions, the record and the grading. |
 | `generation/2026-12-09-abc-merge/candidate-chatgpt` | ChatGPT's version of the graded abc merge (PR #31, closed unmerged), landed verbatim from branch chatgpt/abc-region at 67e3c42 beside the merged version for comparison. Its entries are not in the map. |
+| `generation/2026-12-15-alpoge-new-region` | The AL2 outline: a proposed new region for the Alpöge statements outside the abc routes, one proposal per statement file, nothing in map data. |
 | `lean` | A Lean 4 project on the pinned Mathlib that states and proves claims Mathlib does not cover. |
 | `lean/MathMap` | The Lean sources, one file per topic, each naming the entries it bears on. |
 | `mapfill` | The fill layer the parser applies over the landed map: clone resolution, fills, additions, conditions, corrections, invariants and formal links. |
@@ -1514,6 +1515,7 @@
 | `generation/2026-12-09-abc-merge/matches.md` | The match table: pairs, claude only, chatgpt only, conflicts and dropped links, one line each on why (written by merge.mjs). |
 | `generation/2026-12-09-abc-merge/merged.json` | The merged D10 entries and Mathlib links that mapfill/d10-abc.js loads (written by merge.mjs; hashed in the round row). |
 | `generation/2026-12-09-abc-merge/record.md` | A generation record (kit template): the commission, seeds, candidates and handoff; expression, not evidence. |
+| `generation/2026-12-15-alpoge-new-region/record.md` | A generation record (kit template): the commission, seeds, candidates and handoff; expression, not evidence. |
 | `infra.json` | Configuration of the vendored Repo-Infrastructure kit: which checks run. |
 | `infra.lock.json` | Pins the vendored kit in .infra/: upstream commit and the hash of every file. |
 | `lean/.gitignore` | Keeps Lake's build directory out of git. |
