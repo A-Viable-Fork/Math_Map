@@ -28,6 +28,8 @@ const STATUS = {
   disputed: "A claimed proof whose correctness is contested in the literature, with both positions recorded.",
   obstruction: "Names what blocks a route, or why a proof does not transfer: a generated or sourced explanation, not a result.",
   heuristic: "An analogy or translation that suggests statements and proves none.",
+  // [ruling: the owner, 2026-12-16] the name "kernel-checked, unpublished, fidelity unsettled".
+  "kernel-checked": "Kernel-checked, unpublished, fidelity unsettled: a Lean proof that Lean's kernel accepts with the standard axioms only, not yet published or refereed in the literature, and whose formal statement is not settled to say what the named result says.",
 };
 const BLOCKING = ["open", "blocked", "failed", "obstruction"];
 const RELATIONS = ["implies", "implied-by", "equivalent", "uses", "instance-of", "generalizes", "analogue", "refines", "disputes", "blocks", "blocked-by", "related"];
