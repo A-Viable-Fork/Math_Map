@@ -1,0 +1,8 @@
+wrapper	internal	reading	kind	file
+BombieriLangHeightsProvedD	w439130.V.w052580.v107705	ArithmeticCore.V.SchemeSetting2.SearchProcedure2	abbrev	P/M67032.lean
+BombieriLangHeightsProvedD	w439130.V.w052580.v107705.val	ArithmeticCore.V.SchemeSetting2.SearchProcedure2.val	def	P/M67032.lean
+BombieriLangHeightsProvedD	w439130.w772194.v506607	ArithmeticCore.Hyperbolic2.ComplexVec	abbrev	P/M11240.lean
+BombieriLangHeightsProvedD	w439130.w772194.v887503	ArithmeticCore.Hyperbolic2.ImportedChain	inductive	P/M18323.lean
+BombieriLangHeightsProvedD	w439130.w772194.w910908	ArithmeticCore.Hyperbolic2.importedHyperbolicModulo	def	P/M18323.lean
+BombieriLangHeightsProvedD	w439130.w824234.w203157	ArithmeticCore.SearchHeights2.importedHyperbolicAlgorithmTheorem	theorem	P/M80750.lean
+BombieriLangHeightsProvedD	w439130.w824234.w410638	ArithmeticCore.SearchHeights2.commonZerosAtParameter	def	P/M12443.lean

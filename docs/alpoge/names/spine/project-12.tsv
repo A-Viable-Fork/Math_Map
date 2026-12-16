@@ -1,0 +1,9 @@
+wrapper	internal	reading	kind	file
+FourTermEquationProvedA	w439130.w208215.v594492	ArithmeticCore.GaussNorm.encoding_of_combined_input	def	P/M95274.lean
+FourTermEquationProvedA	w439130.w208215.w321541	ArithmeticCore.GaussNorm.nuUnitBall	def	P/M86628.lean
+FourTermEquationProvedA	w439130.w242815.w356692	ArithmeticCore.PlaneOctic2.sourceOffLines	def	P/M20795.lean
+FourTermEquationProvedA	w439130.w242815.w493557	ArithmeticCore.PlaneOctic2.sourceHeightLe	def	P/M20795.lean
+FourTermEquationProvedA	w439130.w242815.w646867	ArithmeticCore.PlaneOctic2.offLinesProof	theorem	P/M20912.lean
+FourTermEquationProvedA	w439130.w376741.w042822	ArithmeticCore.OcticBounds.realPart	def	P/M44014.lean
+FourTermEquationProvedA	w439130.w376741.w564744	ArithmeticCore.OcticBounds.intPart	def	P/M44014.lean
+FourTermEquationProvedA	w439130.w559789.Field.v655071	ArithmeticCore.DiophantineExamples.Field.primeLogNormSum	def	P/M03121.lean
