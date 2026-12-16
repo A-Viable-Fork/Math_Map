@@ -22,6 +22,8 @@
 | `catalogue` | The paper catalogue: every paper the map cites and how deeply it has been read. |
 | `catalogue/imports` | Paper lists imported from sibling repositories, bibliographic fields and reading status only. |
 | `docs` | Notes about the map that are neither data nor generated. |
+| `docs/alpoge` | The Alpöge December 2026 Lean proofs: a text-parse declaration graph report, dead-code map and seating draft (README.md), unconfirmed until checked against Sutherland's exports. No Lean source: the proofs carry no licence. |
+| `docs/alpoge/stats` | One summary per Lean project of the Alpöge proofs, written by scripts/leandag.mjs on the Deicyde/alpoge-dec14 mirror at e4d4ff2f: counts only, source-quoting samples removed. |
 | `docs/inbound` | Dated proposals from other repositories and sessions, to verify and then fold in or decline. |
 | `docs/rounds` | Generators reports landed verbatim from rounds whose own branch kept them outside generation/; each is hashed in its round record. |
 | `docs/schema-survey` | The ranked schema design survey: readings, immutable generation, source verification and disposable pilots. |
@@ -177,6 +179,7 @@
 | `mapfill/lean.js` | the Lean layer's registry. |
 | `mapfill/nixos.js` | the NixOS binding layer. |
 | `mapfill/predicates.js` | hypotheses as predicates. |
+| `scripts/alpoge-novelty.py` | first-pass novelty census of the Alpöge projects' own definitions against Mathlib at the proofs' pin. |
 | `scripts/audit.mjs` | the math map audit. |
 | `scripts/blind.mjs` | second readings of the Mathlib match grades. |
 | `scripts/build.mjs` | the build. |
@@ -196,6 +199,7 @@
 | `scripts/gaps.mjs` | the gap finder. |
 | `scripts/landed-review.mjs` | the landed review's check, blind draw and report, called by scripts/audit.mjs. |
 | `scripts/lean.mjs` | the Lean layer's gate. |
+| `scripts/leandag.mjs` | text-parses one Lean 4 Lake project into a declaration-level dependency graph without elaborating it; made for the Alpöge December proofs (docs/alpoge/README.md), whose names are scrambled and whose source is unlicensed. |
 | `scripts/mathmap.mjs` | the math map, made queryable. |
 | `scripts/mcp.mjs` | the map as a tool server. |
 | `scripts/misalign.mjs` | the misalignment lead finder. |
@@ -238,6 +242,23 @@
 | `catalogue/imports/physics.json` | One sibling repository's paper list. |
 | `catalogue/imports/pnp.json` | One sibling repository's paper list. |
 | `catalogue/papers.json` | The paper catalogue's source: ids, entries cited, reading status and excerpts. |
+| `docs/alpoge/README.md` | The Alpöge proofs report: sources and hashes, the parser's method, the pilot re-run, the 15-project DAG summary, the dead-code map, the shared ERH/abc bottleneck, a first novelty census and the seating draft for the 41 statements. |
+| `docs/alpoge/novelty.json` | The novelty census of the Alpöge projects' own reachable definitions against Mathlib at d13f23b7: class counts per project and per distinct definition, and the Mathlib matches found, by name and location. |
+| `docs/alpoge/stats/project-01.json` | One Lean project's summary from scripts/leandag.mjs: declaration counts, edges, reachable counts at four levels, resolution counters and novelty proxies. |
+| `docs/alpoge/stats/project-02.json` | One Lean project's summary from scripts/leandag.mjs: declaration counts, edges, reachable counts at four levels, resolution counters and novelty proxies. |
+| `docs/alpoge/stats/project-03.json` | One Lean project's summary from scripts/leandag.mjs: declaration counts, edges, reachable counts at four levels, resolution counters and novelty proxies. |
+| `docs/alpoge/stats/project-04.json` | One Lean project's summary from scripts/leandag.mjs: declaration counts, edges, reachable counts at four levels, resolution counters and novelty proxies. |
+| `docs/alpoge/stats/project-05.json` | One Lean project's summary from scripts/leandag.mjs: declaration counts, edges, reachable counts at four levels, resolution counters and novelty proxies. |
+| `docs/alpoge/stats/project-06.json` | One Lean project's summary from scripts/leandag.mjs: declaration counts, edges, reachable counts at four levels, resolution counters and novelty proxies. |
+| `docs/alpoge/stats/project-07.json` | One Lean project's summary from scripts/leandag.mjs: declaration counts, edges, reachable counts at four levels, resolution counters and novelty proxies. |
+| `docs/alpoge/stats/project-08.json` | One Lean project's summary from scripts/leandag.mjs: declaration counts, edges, reachable counts at four levels, resolution counters and novelty proxies. |
+| `docs/alpoge/stats/project-09.json` | One Lean project's summary from scripts/leandag.mjs: declaration counts, edges, reachable counts at four levels, resolution counters and novelty proxies. |
+| `docs/alpoge/stats/project-10.json` | One Lean project's summary from scripts/leandag.mjs: declaration counts, edges, reachable counts at four levels, resolution counters and novelty proxies. |
+| `docs/alpoge/stats/project-11.json` | One Lean project's summary from scripts/leandag.mjs: declaration counts, edges, reachable counts at four levels, resolution counters and novelty proxies. |
+| `docs/alpoge/stats/project-12.json` | One Lean project's summary from scripts/leandag.mjs: declaration counts, edges, reachable counts at four levels, resolution counters and novelty proxies. |
+| `docs/alpoge/stats/project-13.json` | One Lean project's summary from scripts/leandag.mjs: declaration counts, edges, reachable counts at four levels, resolution counters and novelty proxies. |
+| `docs/alpoge/stats/project-zeros.json` | One Lean project's summary from scripts/leandag.mjs: declaration counts, edges, reachable counts at four levels, resolution counters and novelty proxies. |
+| `docs/alpoge/stats/project-zilber-pink.json` | One Lean project's summary from scripts/leandag.mjs: declaration counts, edges, reachable counts at four levels, resolution counters and novelty proxies. |
 | `docs/inbound/2026-10-11-compose-findings.md` | A dated proposal from another repository or session; a lead, not a change. |
 | `docs/inbound/2026-10-11-from-research-os.md` | A dated proposal from another repository or session; a lead, not a change. |
 | `docs/inbound/2026-10-14-mathlib-algebra-leads.md` | A dated proposal from another repository or session; a lead, not a change. |
@@ -1767,6 +1788,8 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `CLAUDE.md` | names | `scripts/mathmap.mjs` |
 | `CLAUDE.md` | names | `SHA256SUMS` |
 | `CLAUDE.md` | names | `STATUS.md` |
+| `docs/alpoge/README.md` | names | `scripts/alpoge-novelty.py` |
+| `docs/alpoge/README.md` | names | `scripts/leandag.mjs` |
 | `docs/rounds/2026-12-08_abc_routes_chatgpt.md` | names | `scripts/check-all.mjs` |
 | `docs/rounds/2026-12-08_abc_routes_chatgpt.md` | names | `scripts/mathmap.mjs` |
 | `docs/schema-survey-second/pilots/lib.mjs` | names | `map.json` |
@@ -3119,6 +3142,7 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `reports/STRICT-READING.md` | names | `scripts/strict.mjs` |
 | `reports/TOPOLOGY.md` | names | `scripts/topology.mjs` |
 | `reports/TYPING.md` | names | `scripts/type-lexicon.mjs` |
+| `scripts/alpoge-novelty.py` | names | `scripts/leandag.mjs` |
 | `scripts/audit.mjs` | imports | `audit/fill-review-0_1.js` |
 | `scripts/audit.mjs` | imports | `audit/fill-review-recall-0_1.js` |
 | `scripts/audit.mjs` | imports | `audit/grades-0_1.js` |
@@ -3342,6 +3366,7 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `scripts/lean.mjs` | names | `lean/AUDIT.json` |
 | `scripts/lean.mjs` | names | `mapfill/formal.js` |
 | `scripts/lean.mjs` | names | `mapfill/lean.js` |
+| `scripts/leandag.mjs` | names | `docs/alpoge/README.md` |
 | `scripts/mathmap.mjs` | imports | `audit/fill-review-0_1.js` |
 | `scripts/mathmap.mjs` | imports | `audit/grades-0_1.js` |
 | `scripts/mathmap.mjs` | imports | `audit/landed-review-0_1.js` |
