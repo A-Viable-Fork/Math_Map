@@ -23,6 +23,8 @@
 | `catalogue/imports` | Paper lists imported from sibling repositories, bibliographic fields and reading status only. |
 | `docs` | Notes about the map that are neither data nor generated. |
 | `docs/alpoge` | The Alpöge December 2026 Lean proofs: a text-parse declaration graph report, dead-code map and seating draft (README.md), unconfirmed until checked against Sutherland's exports. No Lean source: the proofs carry no licence. |
+| `docs/alpoge/names` | Proposed readings from the deobfuscation repository joined onto the Alpöge declaration graphs: counts (summary.json) and each proof wrapper's readable direct dependencies (spine/). |
+| `docs/alpoge/names/spine` | One table per Lean project of the Alpöge proofs: each proof wrapper's direct project dependencies with their proposed readings, kind and file, written from scripts/alpoge-names.py output. |
 | `docs/alpoge/stats` | One summary per Lean project of the Alpöge proofs, written by scripts/leandag.mjs on the Deicyde/alpoge-dec14 mirror at e4d4ff2f: counts only, source-quoting samples removed. |
 | `docs/inbound` | Dated proposals from other repositories and sessions, to verify and then fold in or decline. |
 | `docs/rounds` | Generators reports landed verbatim from rounds whose own branch kept them outside generation/; each is hashed in its round record. |
@@ -178,6 +180,7 @@
 | `mapfill/lean.js` | the Lean layer's registry. |
 | `mapfill/nixos.js` | the NixOS binding layer. |
 | `mapfill/predicates.js` | hypotheses as predicates. |
+| `scripts/alpoge-names.py` | joins the deobfuscation repository's proposed names onto the scripts/leandag.mjs declaration graphs of the Alpöge proofs, component by component, with each file's local overrides first. |
 | `scripts/alpoge-novelty.py` | first-pass novelty census of the Alpöge projects' own definitions against Mathlib at the proofs' pin. |
 | `scripts/audit.mjs` | the math map audit. |
 | `scripts/blind.mjs` | second readings of the Mathlib match grades. |
@@ -242,6 +245,22 @@
 | `catalogue/imports/pnp.json` | One sibling repository's paper list. |
 | `catalogue/papers.json` | The paper catalogue's source: ids, entries cited, reading status and excerpts. |
 | `docs/alpoge/README.md` | The Alpöge proofs report: sources and hashes, the parser's method, the pilot re-run, the 15-project DAG summary, the dead-code map, the shared ERH/abc bottleneck, a first novelty census and the seating draft for the 41 statements. |
+| `docs/alpoge/names/spine/project-01.tsv` | One project's spine: wrapper, internal name, proposed reading, kind and file for each direct project dependency of a proof wrapper. |
+| `docs/alpoge/names/spine/project-02.tsv` | One project's spine: wrapper, internal name, proposed reading, kind and file for each direct project dependency of a proof wrapper. |
+| `docs/alpoge/names/spine/project-03.tsv` | One project's spine: wrapper, internal name, proposed reading, kind and file for each direct project dependency of a proof wrapper. |
+| `docs/alpoge/names/spine/project-04.tsv` | One project's spine: wrapper, internal name, proposed reading, kind and file for each direct project dependency of a proof wrapper. |
+| `docs/alpoge/names/spine/project-05.tsv` | One project's spine: wrapper, internal name, proposed reading, kind and file for each direct project dependency of a proof wrapper. |
+| `docs/alpoge/names/spine/project-06.tsv` | One project's spine: wrapper, internal name, proposed reading, kind and file for each direct project dependency of a proof wrapper. |
+| `docs/alpoge/names/spine/project-07.tsv` | One project's spine: wrapper, internal name, proposed reading, kind and file for each direct project dependency of a proof wrapper. |
+| `docs/alpoge/names/spine/project-08.tsv` | One project's spine: wrapper, internal name, proposed reading, kind and file for each direct project dependency of a proof wrapper. |
+| `docs/alpoge/names/spine/project-09.tsv` | One project's spine: wrapper, internal name, proposed reading, kind and file for each direct project dependency of a proof wrapper. |
+| `docs/alpoge/names/spine/project-10.tsv` | One project's spine: wrapper, internal name, proposed reading, kind and file for each direct project dependency of a proof wrapper. |
+| `docs/alpoge/names/spine/project-11.tsv` | One project's spine: wrapper, internal name, proposed reading, kind and file for each direct project dependency of a proof wrapper. |
+| `docs/alpoge/names/spine/project-12.tsv` | One project's spine: wrapper, internal name, proposed reading, kind and file for each direct project dependency of a proof wrapper. |
+| `docs/alpoge/names/spine/project-13.tsv` | One project's spine: wrapper, internal name, proposed reading, kind and file for each direct project dependency of a proof wrapper. |
+| `docs/alpoge/names/spine/project-zeros.tsv` | One project's spine: wrapper, internal name, proposed reading, kind and file for each direct project dependency of a proof wrapper. |
+| `docs/alpoge/names/spine/project-zilber-pink.tsv` | One project's spine: wrapper, internal name, proposed reading, kind and file for each direct project dependency of a proof wrapper. |
+| `docs/alpoge/names/summary.json` | Coverage of the name join per project: declarations named in every component, the source of each last component (local override, table, plain), files with a module reading; with the deobfuscation and mirror commits. |
 | `docs/alpoge/novelty.json` | The novelty census of the Alpöge projects' own reachable definitions against Mathlib at d13f23b7: class counts per project and per distinct definition, and the Mathlib matches found, by name and location. |
 | `docs/alpoge/stats/project-01.json` | One Lean project's summary from scripts/leandag.mjs: declaration counts, edges, reachable counts at four levels, resolution counters and novelty proxies. |
 | `docs/alpoge/stats/project-02.json` | One Lean project's summary from scripts/leandag.mjs: declaration counts, edges, reachable counts at four levels, resolution counters and novelty proxies. |
@@ -1786,6 +1805,7 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `CLAUDE.md` | names | `scripts/mathmap.mjs` |
 | `CLAUDE.md` | names | `SHA256SUMS` |
 | `CLAUDE.md` | names | `STATUS.md` |
+| `docs/alpoge/README.md` | names | `scripts/alpoge-names.py` |
 | `docs/alpoge/README.md` | names | `scripts/alpoge-novelty.py` |
 | `docs/alpoge/README.md` | names | `scripts/leandag.mjs` |
 | `docs/rounds/2026-12-08_abc_routes_chatgpt.md` | names | `scripts/check-all.mjs` |
@@ -3140,6 +3160,7 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `reports/STRICT-READING.md` | names | `scripts/strict.mjs` |
 | `reports/TOPOLOGY.md` | names | `scripts/topology.mjs` |
 | `reports/TYPING.md` | names | `scripts/type-lexicon.mjs` |
+| `scripts/alpoge-names.py` | names | `scripts/leandag.mjs` |
 | `scripts/alpoge-novelty.py` | names | `scripts/leandag.mjs` |
 | `scripts/audit.mjs` | imports | `audit/fill-review-0_1.js` |
 | `scripts/audit.mjs` | imports | `audit/fill-review-recall-0_1.js` |

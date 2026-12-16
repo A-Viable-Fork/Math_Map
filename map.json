@@ -1,7 +1,7 @@
 {
  "about": "A typed map of mathematical transformations: input, output, preserved and broken invariants, functional tags. Landed entries, an authored fill layer, and receipted additions; every entry states its origin.",
  "builtFrom": {
-  "commit": "ac4e568ce01baeec3b5c604c81926d3b60816623"
+  "commit": "5393b7732e9a430ff6134f522f9ea0b75c135d72"
  },
  "domains": {
   "D1": {

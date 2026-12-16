@@ -1,0 +1,6 @@
+wrapper	internal	reading	kind	file
+ArtinHolomorphyProved	w920300.v556251.w562178	ZetaTheory.Closed2.holomorphyProof	theorem	P/M13623.lean
+DedekindConjectureProvedC	w920300.w696083.w715011	ZetaTheory.DedekindResults.quotientIdentity	theorem	P/M72031.lean
+DedekindConjectureProvedE	w920300.w696083.w353361	ZetaTheory.DedekindResults.compositumIdentity	theorem	P/M72031.lean
+ExtendedRiemannHypothesisProvedB	w920300.w591126.w012975	ZetaTheory.Consequences.erhProof	theorem	P/M80051.lean
+ExtendedRiemannHypothesisProvedB	w920300.w740790	ZetaTheory.internalERH	def	P/M62342.lean

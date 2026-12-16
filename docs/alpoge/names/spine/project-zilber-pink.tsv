@@ -1,0 +1,8 @@
+wrapper	internal	reading	kind	file
+ZilberPinkConjectureProvedC	v556251.w175273.w418208	Closed2.MixedShimura3.importedMixedShimuraZilberPink	theorem	P/M06008.lean
+ZilberPinkConjectureProvedC	v556251.w581521.w418208	Closed2.PureShimura2.importedMixedShimuraZilberPink	theorem	P/M06008.lean
+ZilberPinkConjectureProvedC	v556251.w811610.w341522	Closed2.ZilberPinkCorollaries.importedPureShimuraEffectiveBound	theorem	P/M08372.lean
+ZilberPinkConjectureProvedC	v556251.w837530.J.v785543	Closed2.ShimuraComponentBounds.J.importedMixedShimuraEffectiveBound	theorem	P/M08372.lean
+ZilberPinkHeightsProvedC	v556251.w811610.w701125	Closed2.MainResult2.importedPureAnyModelBoundsProof	theorem	P/M90928.lean
+ZilberPinkHeightsProvedC	v556251.w811610.w799047	Closed2.MainResult2.importedPureModelHeightsProof	theorem	P/M90928.lean
+ZilberPinkHeightsProvedC	v556251.w837530.J.w580392	Closed2.ShimuraComponentBounds.J.importedMixedShimuraHeightsProof	theorem	P/M90928.lean

@@ -121,6 +121,16 @@ Against 1337isnot1337/alpoge-lean-deobfuscated at `1297292` (its head had moved 
 
 A second text parse made elsewhere for this project reported projects 07, 09 and 10 at 20% to 29% reachable. This parser read project-09 at 6.5% until it resolved dotted names by their longest declaration prefix (`w...w423685.w549186`, a theorem used by field notation). After that fix project-09 reads 80%. The low readings in that parse likely share the same cause (**inferred**).
 
+## Proposed names joined onto the graph
+
+`scripts/alpoge-names.py` joins the deobfuscation repository's name tables, at `32597ff` (2026-12-16), onto every declaration of the 15 graphs. Its `Edition/Names/` maps each scrambled name component (`w######`, `v######`) to a proposed reading: 282,394 entries, 81 components with more than one row (the first row is used). `Edition/Index/` gives each module a reading name and per-file local overrides, which take priority in their own file. Each component of a declaration's full name is replaced in that order: local override, table, or left scrambled.
+
+- All 1,143,725 declarations get a reading for their last component: 179,827 from a local override, 919,939 from the table, 43,959 already plain. 1,142,166 are named in every component; the other 1,559 keep a scrambled namespace component.
+- All 100,481 files get a module reading name.
+- `names/spine/<project>.tsv` lists each proof wrapper's direct project dependencies with their readings (681 rows), the readable top of each proof. `names/summary.json` holds the counts. The full per-declaration tables (internal name, kind, file, module reading, proposed reading, reach level, source of each component) are 25 MB compressed and stay outside the repository; the script regenerates them in seconds.
+
+Every reading is a **proposal** from another model family. The repository credits a GPT-family model and a human maintainer for it, and it is unchecked here. A reading says what the namer took the declaration to be. Whether it is right is a separate question, and only reading the declaration settles it.
+
 ## What lands, and what waits
 
 Landed here: this note, the parser and `stats/` (one summary per project: counts only, with the parser's source-quoting samples removed, since the proofs carry no licence). The node and edge lists stay outside the repository.
