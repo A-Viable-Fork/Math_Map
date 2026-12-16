@@ -180,6 +180,7 @@
 | `mapfill/lean.js` | the Lean layer's registry. |
 | `mapfill/nixos.js` | the NixOS binding layer. |
 | `mapfill/predicates.js` | hypotheses as predicates. |
+| `scripts/alpoge-entry-checks.py` | tags each of the 41 Alpöge statements in the docs/alpoge/README.md seating draft as passing or not passing the deobfuscation repository's final entry check, at one or more pinned commits of that repository. |
 | `scripts/alpoge-names.py` | joins the deobfuscation repository's proposed names onto the scripts/leandag.mjs declaration graphs of the Alpöge proofs, component by component, with each file's local overrides first. |
 | `scripts/alpoge-novelty.py` | first-pass novelty census of the Alpöge projects' own definitions against Mathlib at the proofs' pin. |
 | `scripts/audit.mjs` | the math map audit. |
@@ -245,6 +246,8 @@
 | `catalogue/imports/pnp.json` | One sibling repository's paper list. |
 | `catalogue/papers.json` | The paper catalogue's source: ids, entries cited, reading status and excerpts. |
 | `docs/alpoge/README.md` | The Alpöge proofs report: sources and hashes, the parser's method, the pilot re-run, the 15-project DAG summary, the dead-code map, the shared ERH/abc bottleneck, a first novelty census and the seating draft for the 41 statements. |
+| `docs/alpoge/entry-checks.md` | Which of the 41 Alpöge statements pass the deobfuscation repository's final entry check at a pinned commit (35 pass, 6 in draft at 32597ff), what counts as passing, and what it does not settle. |
+| `docs/alpoge/entry-checks.tsv` | Per statement in seating order: seat, parts, checked and draft parts, projects, and the final-check tag at two pinned commits of the deobfuscation repository; written by scripts/alpoge-entry-checks.py. |
 | `docs/alpoge/names/spine/project-01.tsv` | One project's spine: wrapper, internal name, proposed reading, kind and file for each direct project dependency of a proof wrapper. |
 | `docs/alpoge/names/spine/project-02.tsv` | One project's spine: wrapper, internal name, proposed reading, kind and file for each direct project dependency of a proof wrapper. |
 | `docs/alpoge/names/spine/project-03.tsv` | One project's spine: wrapper, internal name, proposed reading, kind and file for each direct project dependency of a proof wrapper. |
@@ -1805,6 +1808,10 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `CLAUDE.md` | names | `scripts/mathmap.mjs` |
 | `CLAUDE.md` | names | `SHA256SUMS` |
 | `CLAUDE.md` | names | `STATUS.md` |
+| `docs/alpoge/entry-checks.md` | names | `docs/alpoge/entry-checks.tsv` |
+| `docs/alpoge/entry-checks.md` | names | `docs/alpoge/README.md` |
+| `docs/alpoge/entry-checks.md` | names | `README.md` |
+| `docs/alpoge/entry-checks.md` | names | `scripts/alpoge-entry-checks.py` |
 | `docs/alpoge/README.md` | names | `scripts/alpoge-names.py` |
 | `docs/alpoge/README.md` | names | `scripts/alpoge-novelty.py` |
 | `docs/alpoge/README.md` | names | `scripts/leandag.mjs` |
@@ -3160,6 +3167,7 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `reports/STRICT-READING.md` | names | `scripts/strict.mjs` |
 | `reports/TOPOLOGY.md` | names | `scripts/topology.mjs` |
 | `reports/TYPING.md` | names | `scripts/type-lexicon.mjs` |
+| `scripts/alpoge-entry-checks.py` | names | `docs/alpoge/README.md` |
 | `scripts/alpoge-names.py` | names | `scripts/leandag.mjs` |
 | `scripts/alpoge-novelty.py` | names | `scripts/leandag.mjs` |
 | `scripts/audit.mjs` | imports | `audit/fill-review-0_1.js` |
