@@ -112,9 +112,10 @@ The brief's split was 19 and 22; this draft gives 15, 8 and 18. If the 8 adjacen
 
 ## Cross-checks against the deobfuscation repository
 
-Against 1337isnot1337/alpoge-lean-deobfuscated at `1297292`, an independent reading:
+Against 1337isnot1337/alpoge-lean-deobfuscated at `1297292` (its head had moved to `baa4d36` by 2026-12-16, with `data/names.tsv` and `data/name-evidence.tsv` unchanged). Its README credits a model of another family and a human maintainer for the names, so its names are proposals from outside this project's model family, not an outside human reading. Its import counts are mechanical and serve as an independent check:
 
 - Its `data/targets.tsv` gives, for each of the 56 proof entry points, the number of modules the entry imports. This parser's import closure gives the same count for all 56. That is **confirmed** for file-level import parsing.
+- Its `Edition/Names/` holds proposed names for all 15 projects (282,394 names); only the 297-row public table is joined here, and a fuller join is possible.
 - All 297 rows of its public-name table (`data/names.tsv`) name a declaration this parser found, and all 297 are strict-reachable. One name, `w439130.w408040.v732650` in project-05, is defined in three files that are never imported together; the copy the entry point uses is reachable.
 - 1,664 of the 4,052 rows of its name-evidence table match a declaration by module and short name, and 1,602 of those are strict-reachable. The other rows name local variables or proof blocks, which are not declarations.
 
