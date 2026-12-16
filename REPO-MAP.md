@@ -71,7 +71,7 @@
 | `generation/2026-12-09-abc-claude-001` | The ABC-CLAUDE-001 round (claude runner): 66 D10 entries on routes to the abc conjecture, its report, record, grading and Crossref readings, landed verbatim; merged into ABC-MERGE-001. |
 | `generation/2026-12-09-abc-merge` | The ABC-MERGE-001 round: the two abc rounds matched by concept and merged into one D10 of 88 entries, with the match table, the id map, the decisions, the record and the grading. |
 | `generation/2026-12-09-abc-merge/candidate-chatgpt` | ChatGPT's version of the graded abc merge (PR #31, closed unmerged), landed verbatim from branch chatgpt/abc-region at 67e3c42 beside the merged version for comparison. Its entries are not in the map. |
-| `generation/2026-12-16-alpoge-seating` | Round ALPOGE-SEATING-001, proposed and ungraded: 15 Alpöge statements seated in D10 under the status kernel-checked (record.md, proposed.json, grading.md). Not in the map until graded. |
+| `generation/2026-12-16-alpoge-seating` | Round ALPOGE-SEATING-001: 15 Alpöge statements seated in D10 under the status kernel-checked (record.md, proposed.json), graded by Account B (graded.json, grading.md) and awaiting Account A's check. Not in the map. |
 | `lean` | A Lean 4 project on the pinned Mathlib that states and proves claims Mathlib does not cover. |
 | `lean/MathMap` | The Lean sources, one file per topic, each naming the entries it bears on. |
 | `mapfill` | The fill layer the parser applies over the landed map: clone resolution, fills, additions, conditions, corrections, invariants and formal links. |
@@ -1534,7 +1534,8 @@
 | `generation/2026-12-09-abc-merge/matches.md` | The match table: pairs, claude only, chatgpt only, conflicts and dropped links, one line each on why (written by merge.mjs). |
 | `generation/2026-12-09-abc-merge/merged.json` | The merged D10 entries and Mathlib links that mapfill/d10-abc.js loads (written by merge.mjs; hashed in the round row). |
 | `generation/2026-12-09-abc-merge/record.md` | A generation record (kit template): the commission, seeds, candidates and handoff; expression, not evidence. |
-| `generation/2026-12-16-alpoge-seating/grading.md` | The seating round's grading: ungraded, waiting on the seating cross-check and an outside grader. |
+| `generation/2026-12-16-alpoge-seating/graded.json` | The grader's descriptive fields and relation kinds for D10-K01 to D10-K15, each marked read or inferred, written from the statement files without quoting them. |
+| `generation/2026-12-16-alpoge-seating/grading.md` | The seating round's grading by Account B, not the author: verdicts per seat, relation kinds and how they were chosen, the two plausible seats, and relations proposed but not set. |
 | `generation/2026-12-16-alpoge-seating/proposed.json` | The 15 proposed D10 entries D10-K01 to D10-K15: statement file, projects, SHA-256, status, related D10 entries and sources; descriptive fields left to write. |
 | `generation/2026-12-16-alpoge-seating/record.md` | The seating round's generation record: the new D10 status and its ruling, seeds, the 15 candidates, and what would kill each. |
 | `infra.json` | Configuration of the vendored Repo-Infrastructure kit: which checks run. |

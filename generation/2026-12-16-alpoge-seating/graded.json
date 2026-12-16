@@ -1,0 +1,428 @@
+{
+ "round": "ALPOGE-SEATING-001",
+ "grader": "Account B, Claude Duet task thread \"Work the epistemic-layer queue jobs, ef4 to ef9\"; not the round's author",
+ "gradedAt": "2026-12-16T21:33Z",
+ "source": "Statement files read in github.com/Deicyde/alpoge-dec14 at e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92; every copy's SHA-256 matches proposed.json",
+ "marks": {
+  "read": "the grader read the statement file for this",
+  "inferred": "the grader's reasoning; a step the file does not state"
+ },
+ "relationKinds": {
+  "refines": "the statement has the target's shape and adds precision (explicit constants, a sharper term, effectivity)",
+  "implies": "the statement gives the target through a step (specializing, Northcott, splitting a height)",
+  "related": "neither, explained in the reason"
+ },
+ "entries": [
+  {
+   "proposedId": "D10-K01",
+   "hashChecked": true,
+   "fields": {
+    "name": "abc over the rationals with an explicit constant (kernel-checked)",
+    "description": "An abc inequality over Q in which the constant is written down as a tower of three powers of two, one for each exponent 1 + 1/(n+1).",
+    "statement": "For every natural number n and every coprime positive a, b, c with a + b = c, c is at most K(n) times rad(abc) raised to 1 + 1/(n+1), where K(n) is two raised to two raised to two raised to 12n + 90.",
+    "hypotheses": "Positive coprime integers with a + b = c; the exponent runs over 1 + 1/(n+1), which covers every positive epsilon because the bound only weakens as epsilon grows.",
+    "input": "A coprime triple a + b = c and a natural number n.",
+    "output": "An explicit upper bound for c in terms of the radical of abc.",
+    "preserved": "The shape of the Masser-Oesterlé inequality: exponent 1 + epsilon on the radical.",
+    "broken": "Nothing: the constant is given, not left existential."
+   },
+   "fieldMark": "read",
+   "relations": [
+    {
+     "to": "D10-X16",
+     "kind": "refines",
+     "mark": "read",
+     "reason": "Same inequality as the conjecture, with the constant made explicit for each epsilon of the form 1/(n+1); every positive epsilon is covered."
+    },
+    {
+     "to": "D10-X19",
+     "kind": "implies",
+     "mark": "read",
+     "reason": "D10-X19 asks for a computable constant for each rational epsilon; this statement supplies one, a three-level tower in n."
+    }
+   ],
+   "verdict": "confirmed",
+   "graderNote": ""
+  },
+  {
+   "proposedId": "D10-K02",
+   "hashChecked": true,
+   "fields": {
+    "name": "abc over number fields with the discriminant term, explicit constants (kernel-checked)",
+    "description": "Three explicit forms of abc for a number field element x other than 0 and 1, with the root discriminant of the field added to the radical.",
+    "statement": "For a field of exact degree d and each n, the absolute log height of x is at most (1 + 1/(n+1)) times the sum of its logarithmic radical and the log root discriminant, plus a constant given twice: once as a three-level tower in d and n, once as a two-level tower using (d+3)! raised to 160. A third form holds for every field at once: slope 1 + 1/(t+1) on the radical alone, and a tower-sized multiple of the log root discriminant plus a large power of (1 + log degree).",
+    "hypotheses": "x in a number field, x not 0 or 1; the logarithmic radical counts the primes where x or 1 - x is not a unit, weighted by log norm and divided by the degree.",
+    "input": "A number field element x other than 0 and 1, the degree, and n or t.",
+    "output": "An explicit bound on the height of x.",
+    "preserved": "Slope 1 + epsilon on the radical, as in Vojta's form of abc.",
+    "broken": "In the third form the discriminant term no longer has slope 1 + epsilon; it carries a tower-sized factor instead."
+   },
+   "fieldMark": "read",
+   "relations": [
+    {
+     "to": "D10-X17",
+     "kind": "implies",
+     "mark": "read",
+     "reason": "Fixing the field makes the discriminant term a constant, which leaves D10-X17's bound."
+    },
+    {
+     "to": "D10-X18",
+     "kind": "refines",
+     "mark": "read",
+     "reason": "The fixed-degree forms are D10-X18's inequality with explicit constants; degree at most d follows by taking the largest constant over the finitely many degrees."
+    }
+   ],
+   "verdict": "confirmed",
+   "graderNote": ""
+  },
+  {
+   "proposedId": "D10-K03",
+   "hashChecked": true,
+   "fields": {
+    "name": "Relative abc over a base number field (kernel-checked)",
+    "description": "abc for points of the line over extensions of a base number field k, with an error term that grows with k's root discriminant and degree, and two uniform forms over all degrees.",
+    "statement": "For points over fields of bounded relative degree over k, the height is at most (1 + epsilon) times the radical plus the log root discriminant of the point's field, plus a constant times the root discriminant of k plus a power of (1 + log [k:Q]). Two uniform forms are also stated: one with slope 2 + 1/(t+1) on both the radical and the root discriminant, one with slope 1 + 1/(t+1) on the radical and a large function of t on the root discriminant.",
+    "hypotheses": "A base number field k; points of the line other than 0, 1 and infinity over finite extensions of k.",
+    "input": "A point over an extension of k, the relative degree bound, and epsilon or t.",
+    "output": "A height bound with the constant's dependence on k made explicit.",
+    "preserved": "Slope 1 + epsilon on the radical in the relative form.",
+    "broken": "The first uniform form gives up the slope: 2 + epsilon instead of 1 + epsilon."
+   },
+   "fieldMark": "read",
+   "relations": [
+    {
+     "to": "D10-X18",
+     "kind": "refines",
+     "mark": "read",
+     "reason": "Taking k = Q gives D10-X18's inequality; the statement adds how the constant depends on the base field."
+    }
+   ],
+   "verdict": "confirmed",
+   "graderNote": "The copies in project-02 and project-13 hash the same."
+  },
+  {
+   "proposedId": "D10-K04",
+   "hashChecked": true,
+   "fields": {
+    "name": "Szpiro's inequality over number fields and over Q, explicit (kernel-checked)",
+    "description": "Szpiro's inequality for elliptic curves over a number field with a computable constant, and over Q a fully explicit bound on the minimal model's invariants.",
+    "statement": "Over a number field: the normalized log of the minimal discriminant is at most (6 + 1/(m+1)) times the sum of the log tame conductor and the log root discriminant, plus a computable constant in the degree and m. The tame conductor uses exponent 0, 1 or 2 at each prime. Over Q, for a globally minimal integral model, the largest of |c4| cubed, c6 squared and 1728|Delta| is at most B to the 12th, where B is an explicit function of the conductor N and n with N raised to roughly (1 + epsilon) / (1 - 5 epsilon), epsilon = 1/(n+6).",
+    "hypotheses": "An elliptic curve over a number field; over Q, a globally minimal integral Weierstrass model and the conductor from Ogg's formula.",
+    "input": "An elliptic curve and m or n.",
+    "output": "A bound on the minimal discriminant, and over Q on c4 and c6.",
+    "preserved": "Exponent 6 + epsilon on the conductor.",
+    "broken": "Nothing; the tame conductor is at most the conductor, so the bound only gets stronger."
+   },
+   "fieldMark": "read",
+   "relations": [
+    {
+     "to": "D10-X47",
+     "kind": "refines",
+     "mark": "read",
+     "reason": "Over Q the root discriminant vanishes and the field form is D10-X47's inequality with the tame conductor, which is at most the conductor, and an explicit constant."
+    }
+   ],
+   "verdict": "confirmed",
+   "graderNote": "Proposed extra relation, not set: implies D10-X48, since the Q form bounds the largest of |c4| cubed and c6 squared by an explicit power of the conductor tending to 6."
+  },
+  {
+   "proposedId": "D10-K05",
+   "hashChecked": true,
+   "fields": {
+    "name": "Sharp Szpiro with heights, explicit (kernel-checked)",
+    "description": "Everything in the Szpiro statement above, plus bounds on the height of the j-invariant, a generalized naive height of the curve, and over Q the Faltings height and the Tamagawa product.",
+    "statement": "Over a number field of degree d: the minimal discriminant, the height of the j-invariant, and a naive curve height (minimal discriminant plus an archimedean j term) are each at most (6 + 1/(m+1)) times log tame conductor plus log root discriminant, plus C(d, m) = 7 times two to the two to ((d+3)! to the 160 times (36m+42) squared), plus 72. Over Q: the bound on c4, c6 and the discriminant as above; the Faltings height is at most log B; and the product of the Tamagawa numbers is at most (2k) to the 2^k times B to the 12/k for every k at least 1.",
+    "hypotheses": "An elliptic curve over a number field; over Q a globally minimal model.",
+    "input": "An elliptic curve and m, n or k.",
+    "output": "Explicit bounds on several heights of the curve and its Tamagawa product.",
+    "preserved": "Exponent 6 + epsilon on the conductor in every bound.",
+    "broken": "Nothing beyond the Szpiro statement above."
+   },
+   "fieldMark": "read",
+   "relations": [
+    {
+     "to": "D10-X47",
+     "kind": "refines",
+     "mark": "read",
+     "reason": "Contains the field form of the Szpiro statement above, with the constant now written out."
+    },
+    {
+     "to": "D10-X48",
+     "kind": "implies",
+     "mark": "read",
+     "reason": "The Q form bounds the largest of |c4| cubed and c6 squared by an explicit power of the conductor whose exponent tends to 6, which gives D10-X48 for every epsilon."
+    }
+   ],
+   "verdict": "confirmed",
+   "graderNote": "The copies in project-01 and project-10 hash the same. Proposed extra relation, not set: implies D10-X56 (the Faltings height form of Szpiro), from the Faltings height bound."
+  },
+  {
+   "proposedId": "D10-K06",
+   "hashChecked": true,
+   "fields": {
+    "name": "Vojta's inequality with truncated counting, effective (kernel-checked)",
+    "description": "Vojta's main inequality for algebraic points of bounded degree on a smooth projective variety, in the stronger form with the truncated counting function, with an explicitly described exceptional set and explicit constants.",
+    "statement": "For a smooth projective variety over a number field k with canonical divisor K, a normal crossings divisor D and a big divisor A, and epsilon > 0: for points over fields of relative degree at most r and outside a proper closed set containing the supports, the K height plus the D height is at most the truncated counting function of D away from S, plus epsilon times the A height, plus the log root discriminant of the point's field, plus a constant. A second form holds for all degrees at once, with the error term a constant times a power of log(2 times the degree) times (1 + log root discriminant). The explicit version gives the constants as a five-level and a three-level tower and describes the exceptional set by vanishing of bounded integer polynomials.",
+    "hypotheses": "Smooth projective geometrically integral variety over a number field; K canonical, D with normal crossings, A big; Weil functions for each; a finite set S of places of k.",
+    "input": "An algebraic point of bounded degree, epsilon and S.",
+    "output": "A height inequality off a proper closed set.",
+    "preserved": "The exponent 1 on the counting term and epsilon on the big divisor.",
+    "broken": "The exceptional set depends on the degree bound in the first form."
+   },
+   "fieldMark": "read",
+   "relations": [
+    {
+     "to": "D10-X25",
+     "kind": "implies",
+     "mark": "read",
+     "reason": "The D height splits into proximity plus counting, and the truncated count is at most the full count, so this gives D10-X25's form: K height plus proximity at most root discriminant plus epsilon A height plus a constant."
+    }
+   ],
+   "verdict": "confirmed",
+   "graderNote": "Reading detail: if S leaves out the infinite places, the counting term there adds nothing positive, so the form only gets stronger."
+  },
+  {
+   "proposedId": "D10-K07",
+   "hashChecked": true,
+   "fields": {
+    "name": "Effective Mordell for plane models, explicit (kernel-checked)",
+    "description": "An explicit height bound for the rational points of a plane curve of geometric genus at least two, with a check that the genus count used agrees with the genus of a smooth proper model.",
+    "statement": "For a polynomial G in two variables over a number field of degree d, of total degree at most delta, irreducible over the algebraic numbers with function field of genus at least two, and with coefficient heights at most H: every zero of G in the field has both coordinates of absolute log height at most (15 delta d) to the 2 times 10^9 d times (1 + H + log of the discriminant's absolute value), plus (15 delta d) to the 4 times 10^16 d.",
+    "hypotheses": "A plane affine model over a number field, irreducible over the algebraic numbers, genus at least two.",
+    "input": "The polynomial, the field and a bound on its coefficient heights.",
+    "output": "An explicit bound on the heights of all rational points of the model.",
+    "preserved": "The polynomial dependence on the coefficient height H.",
+    "broken": "Uniformity in the field degree: the exponents grow linearly with d."
+   },
+   "fieldMark": "read",
+   "relations": [
+    {
+     "to": "D10-X40",
+     "kind": "implies",
+     "mark": "read",
+     "reason": "Every curve of genus at least two has a plane model over its field of definition, and the model's points bound the curve's points up to finitely many explicitly computable ones; this gives a computable height bound."
+    }
+   ],
+   "verdict": "confirmed",
+   "graderNote": "The genus condition sits under a definition whose name in the file speaks of height; it states genus at least two. Contains D10-K10. Proposed extra relation, not set: implies D10-X39, by Northcott."
+  },
+  {
+   "proposedId": "D10-K08",
+   "hashChecked": true,
+   "fields": {
+    "name": "Effective Mordell and Siegel in all degrees, with sharper special cases (kernel-checked)",
+    "description": "Explicit height bounds for smooth plane curves and superelliptic curves, and bounds uniform in the field for rational points on plane curves of genus at least two and for S-integral points on affine curves.",
+    "statement": "Smooth plane curves of degree at least 4 and superelliptic curves s^N = f(t) in a stated range get height bounds like the plane model bound above with smaller exponents (2 times 10^8 d and 4 times 10^15 d). Uniform in the field: for a plane model of genus at least two, each coordinate's height is at most delta to the 2^420 times (H plus the log root discriminant plus (1 + log degree) to the 2^55). For an affine plane curve of genus g with n points at infinity, 2g + n > 2, every S-integral point has the same kind of bound with the S norms added.",
+    "hypotheses": "Plane or superelliptic models over a number field; for the integral case, an affine curve with 2g + n > 2 and a finite set S of primes.",
+    "input": "A model, the field, a coefficient height bound and, for integral points, S.",
+    "output": "Explicit height bounds for rational points and for S-integral points.",
+    "preserved": "Linear dependence on H and on the field terms.",
+    "broken": "Nothing beyond the plane model statement; the special families give smaller exponents."
+   },
+   "fieldMark": "read",
+   "relations": [
+    {
+     "to": "D10-X40",
+     "kind": "implies",
+     "mark": "read",
+     "reason": "The all-degrees Mordell part gives a computable height bound for every curve of genus at least two through a plane model."
+    }
+   ],
+   "verdict": "confirmed",
+   "graderNote": "The copies in project-03 and project-06 hash the same. Proposed extra relations, not set: implies D10-X42 (effective Siegel), and implies D10-X70, since x + y = 1 in S-units is S-integral points on the line minus three points (g = 0, n = 3)."
+  },
+  {
+   "proposedId": "D10-K09",
+   "hashChecked": true,
+   "fields": {
+    "name": "Sharp Mordell: moduli height against conductor (kernel-checked)",
+    "description": "A height inequality for pointed curves: the height of a curve with marked points, taken on its moduli space, is at most (1 + epsilon) times its conductor plus a constant, with Ackermann-function constants and many supporting comparisons.",
+    "statement": "For a smooth proper curve of genus gamma over a number field with one rational point and a set of closed points of total degree n - 1, with 2 gamma + n > 3, and fields of degree at most r: any height built from an ample family on the moduli of such pointed curves is at most (1 + epsilon) times the conductor plus a constant. The conductor is the sum of log norms of primes where the marked curve has no smooth model with étale marked points, plus the log discriminant of the field, divided by the degree. An explicit form uses a discriminant-defined height with constant Ackermann(19, s + 5). The statement also bundles completeness and comparability of such heights and several Ackermann-bounded auxiliary inequalities.",
+    "hypotheses": "A pointed curve over a number field, stable in the sense 2 gamma + n > 3; a height on the moduli of pointed curves from an ample family.",
+    "input": "A pointed curve, epsilon and a degree bound.",
+    "output": "A bound on the pointed curve's moduli height by its conductor.",
+    "preserved": "Slope 1 + epsilon on the conductor.",
+    "broken": "Nothing: all constants are explicit in the explicit forms."
+   },
+   "fieldMark": "read",
+   "relations": [
+    {
+     "to": "D10-X40",
+     "kind": "implies",
+     "mark": "inferred",
+     "reason": "Inferred, not shown in the file: with n = 1 the marked point varies on a fixed curve whose conductor is fixed, so the moduli height bounds the point's height once that height restricts to an ample height on the curve's fibre. That restriction is a standard fact but is not one of the bundled statements."
+    }
+   ],
+   "verdict": "plausible",
+   "graderNote": "Sharp Mordell is closer in shape to a height conjecture than to effective Mordell; a later round may want its own seat. Proposed extra relation, not set: implies D10-X39 through the same step."
+  },
+  {
+   "proposedId": "D10-K10",
+   "hashChecked": true,
+   "fields": {
+    "name": "Effective Mordell for plane models, single statement (kernel-checked)",
+    "description": "The plane model height bound of the effective Mordell statement above, stated alone for the larger of the two coordinates.",
+    "statement": "For a plane model over a number field, of total degree at most delta, irreducible with genus at least two and coefficient heights at most eta: the larger of the heights of x and y at a rational point is at most (15 delta d) to the 2 times 10^9 d times (1 + eta + log of the discriminant's absolute value), plus (15 delta d) to the 4 times 10^16 d.",
+    "hypotheses": "As for the effective Mordell statement above.",
+    "input": "As for the effective Mordell statement above.",
+    "output": "An explicit bound on the height of every rational point of the model.",
+    "preserved": "As for the effective Mordell statement above.",
+    "broken": "As for the effective Mordell statement above."
+   },
+   "fieldMark": "read",
+   "relations": [
+    {
+     "to": "D10-X39",
+     "kind": "implies",
+     "mark": "read",
+     "reason": "Bounded height and bounded degree leave finitely many points (Northcott), which is finiteness for curves given by plane models, hence for all curves of genus at least two."
+    },
+    {
+     "to": "D10-X40",
+     "kind": "implies",
+     "mark": "read",
+     "reason": "Same step as for the effective Mordell statement above."
+    }
+   ],
+   "verdict": "confirmed",
+   "graderNote": "Same inequality as the first part of D10-K07, without the genus comparison."
+  },
+  {
+   "proposedId": "D10-K11",
+   "hashChecked": true,
+   "fields": {
+    "name": "Roth's theorem with an explicit threshold (kernel-checked)",
+    "description": "An effective Roth theorem: for a real algebraic number, every rational approximation with a large enough denominator obeys Roth's bound, and how large is written down.",
+    "statement": "For a real root alpha of an integer polynomial of degree d at least 2, irreducible over Q, and every n: if log y is at least T(d, n) times (1 + log of the sum of the absolute values of the coefficients), then |alpha - x/y| exceeds y to the power -2 - 1/(n+1). T(d, n) is two raised to 2^64 times (n+1)^6 times (log base 2 of d(n+1) + 2)^5.",
+    "hypotheses": "alpha a real algebraic number of degree at least 2; x and y integers, y positive, not required to be coprime.",
+    "input": "A rational x/y and n.",
+    "output": "A lower bound for |alpha - x/y| once y passes an explicit threshold.",
+    "preserved": "The exponent 2 + epsilon.",
+    "broken": "Nothing: the statement is effective where the classical theorem is not."
+   },
+   "fieldMark": "read",
+   "relations": [
+    {
+     "to": "D10-X31",
+     "kind": "refines",
+     "mark": "read",
+     "reason": "Same exponent bound for every epsilon of the form 1/(n+1), with an explicit threshold on the denominator, which also makes it effective."
+    },
+    {
+     "to": "D10-X33",
+     "kind": "related",
+     "mark": "read",
+     "reason": "D10-X33 is an implication (effective abc gives an effective Roth constant). This statement gives the effective conclusion with no abc hypothesis, so neither implies nor refines describes it."
+    }
+   ],
+   "verdict": "confirmed",
+   "graderNote": ""
+  },
+  {
+   "proposedId": "D10-K12",
+   "hashChecked": true,
+   "fields": {
+    "name": "Ridout's theorem with an explicit threshold (kernel-checked)",
+    "description": "An effective Ridout theorem: Roth's bound with p-adic factors for a finite set of primes, valid past an explicit size of the denominator.",
+    "statement": "For a real root alpha of an irreducible integer polynomial of degree d at least 2, a finite set S of primes and each t: for coprime x nonzero and y positive with log y at least C(d, t) times (1 + log of the coefficient norm + the sum of log p over S), y to the -2 - 1/(t+1) is less than |alpha - x/y| times the product over S of the p-adic sizes of x and y. C(d, t) is an explicit tower.",
+    "hypotheses": "alpha real algebraic of degree at least 2; S a finite set of primes; x, y coprime.",
+    "input": "A rational x/y, S and t.",
+    "output": "An explicit lower bound for the S-weighted approximation.",
+    "preserved": "The exponent 2 + epsilon.",
+    "broken": "Nothing."
+   },
+   "fieldMark": "read",
+   "relations": [
+    {
+     "to": "D10-X31",
+     "kind": "implies",
+     "mark": "read",
+     "reason": "With S empty the product is 1 and the statement is Roth's inequality with an explicit threshold."
+    }
+   ],
+   "verdict": "confirmed",
+   "graderNote": ""
+  },
+  {
+   "proposedId": "D10-K13",
+   "hashChecked": true,
+   "fields": {
+    "name": "Schmidt's subspace theorem, effective (kernel-checked)",
+    "description": "An effective subspace theorem over a number field: a point that approximates the given linear forms too well and is large enough lies in a hyperplane whose height is bounded explicitly.",
+    "statement": "For a number field K, linear forms in r variables, r at least 2, a finite set T of finite places, and at each infinite place and each place in T a choice of r linearly independent forms: if a nonzero point x makes the product over those places of |L(x)|/|x| at most exp(-(r + 1/(n+1)) times [K:Q] times h(x)), and h(x) exceeds an explicit bound in r, the number of forms, the degree and n times (1 + height of the forms + log discriminant + sum of log norms over T), then x lies in a hyperplane y.x = 0 with h(y) at most 4^r (r+1)^2 (1 + height of the forms).",
+    "hypotheses": "Linear forms over a number field with a linearly independent choice at every infinite place and every place in T.",
+    "input": "A point of K^r, T and n.",
+    "output": "Either a height bound for the point or a hyperplane of bounded height containing it.",
+    "preserved": "The exponent r + epsilon.",
+    "broken": "Nothing: the exceptional hyperplanes have explicitly bounded height, which the classical theorem does not give."
+   },
+   "fieldMark": "read",
+   "relations": [
+    {
+     "to": "D10-X34",
+     "kind": "implies",
+     "mark": "read",
+     "reason": "Hyperplanes of bounded height over K are finitely many, so outside their union the inequality holds with a constant, which is D10-X34's form."
+    }
+   ],
+   "verdict": "confirmed",
+   "graderNote": "Proposed extra relation, not set: implies D10-X31 (r = 2 gives Roth)."
+  },
+  {
+   "proposedId": "D10-K14",
+   "hashChecked": true,
+   "fields": {
+    "name": "Arithmetic Bogomolov-Miyaoka-Yau-type bounds for stable curves (kernel-checked)",
+    "description": "Computable bounds, in the style of Parshin's arithmetic analogue of Bogomolov-Miyaoka-Yau, on a degree invariant and the weighted node count of a stable model of a curve over a number field, in terms of the discriminant and the bad primes.",
+    "statement": "For a curve of genus g at least 2 over a field of degree at most d, with a stable model over an extension, and epsilon at least 1/(n+1): the difference kappa of the normalized degrees of the determinants of sections of the dualizing sheaf squared and of the dualizing sheaf is at most (2g - 2 + epsilon) times the log discriminant plus (1 + epsilon) times the sum over primes of min(2g - 2, 3 nu) log N, plus A; the normalized node count delta is at most (4g + 2 + epsilon) times (log discriminant plus the bad primes' log norms), plus A; two sharper forms use a local invariant tau at each bad prime. A is a computable function of g, d and n. The statement adds identities for ranks of sections and fibres and asserts that some curve over Q of genus at least two has a stable model over Z.",
+    "hypotheses": "A curve of genus at least 2 over a number field, a stable model after base change, frames of sections.",
+    "input": "A curve with a stable model, epsilon.",
+    "output": "Computable bounds on kappa and delta.",
+    "preserved": "Linear dependence on the discriminant and the bad primes.",
+    "broken": "Nothing about complex surfaces: the name is by analogy."
+   },
+   "fieldMark": "read",
+   "relations": [
+    {
+     "to": "D10-X60",
+     "kind": "related",
+     "mark": "read",
+     "reason": "D10-X60 is the inequality for complex surfaces; this statement is about stable models over rings of integers and asserts nothing about Chern numbers."
+    },
+    {
+     "to": "D10-X63",
+     "kind": "implies",
+     "mark": "inferred",
+     "reason": "Inferred: by arithmetic Riemann-Roch, kappa is the self-intersection of the dualizing sheaf up to the analytic terms, so the kappa bound is the bound D10-X63 seeks. The file does not state that identification."
+    }
+   ],
+   "verdict": "plausible",
+   "graderNote": "The existence claim for a stable model over Z was not checked."
+  },
+  {
+   "proposedId": "D10-K15",
+   "hashChecked": true,
+   "fields": {
+    "name": "Four-term diagonal equation, effective height bound (kernel-checked)",
+    "description": "An effective height bound for solutions of c1 x1^N + c2 x2^N + c3 x3^N + c4 x4^N = 0 over a number field, for N at least 7 other than 8, off the lines where two terms cancel.",
+    "statement": "For nonzero coefficients c in a number field F and N at least 7, N not 8: every solution x with no two terms summing to zero has N h(x) at most the height of the vector of reciprocal coefficients, plus Ackermann(13, 28) times the sum of log norms of primes where some coefficient is not a unit, plus Ackermann(13, [F:Q] + 29) times (1 + log of the discriminant's absolute value).",
+    "hypotheses": "Nonzero coefficients; solutions off the lines where a pair of terms cancels.",
+    "input": "Coefficients, a solution and the field.",
+    "output": "An explicit bound on the projective height of the solution.",
+    "preserved": "The diagonal shape of the equation.",
+    "broken": "Degree 8 and degrees below 7 are excluded."
+   },
+   "fieldMark": "read",
+   "relations": [
+    {
+     "to": "D10-X70",
+     "kind": "related",
+     "mark": "read",
+     "reason": "Both bound heights of solutions of a unit-type equation with explicit constants, but neither statement gives the other: this one has four terms of the special diagonal shape, D10-X70 two terms in S-units."
+    }
+   ],
+   "verdict": "confirmed",
+   "graderNote": ""
+  }
+ ]
+}
