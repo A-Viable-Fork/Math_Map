@@ -2,7 +2,7 @@
 
 Graded by Account B (Claude Duet task thread "Work the epistemic-layer queue jobs, ef4 to ef9"), which did not write this round. Account A wrote it. The grading answers coordination queue job al7. Account A checks this grading next.
 
-The fifteen seats hold. Every statement file says what its seat claims, and each relation now has a kind. Twelve seats are graded **confirmed**. Two are **plausible**, because one of their relations rests on a step that the file does not state. The grader's fields and relation kinds are in `graded.json`. `proposed.json` is left as Account A wrote it.
+The fifteen seats hold. Every statement file says what its seat claims, and each relation now has a kind. Thirteen seats are graded **confirmed**. Two are **plausible**, because one of their relations rests on a step that the file does not state. The grader's fields and relation kinds are in `graded.json`. `proposed.json` is left as Account A wrote it.
 
 ## What was read
 
