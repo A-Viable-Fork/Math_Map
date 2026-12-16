@@ -1,0 +1,619 @@
+{
+ "round": "ALPOGE-SEATING-001",
+ "status": "proposed, ungraded",
+ "entries": [
+  {
+   "proposedId": "D10-K01",
+   "statementFile": "src/Statements/AbcInequalityRationals.lean",
+   "projects": [
+    "project-11"
+   ],
+   "statementSha256": "5a7bfe3c05b84cc88862e290ec0b5e37f2a80a7a48672875781e612ee5025af1",
+   "status": "kernel-checked",
+   "relations": [
+    {
+     "kind": "related",
+     "to": "D10-X16"
+    },
+    {
+     "kind": "related",
+     "to": "D10-X19"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "https://math.mit.edu/~drew/alpoge-anon-claude/",
+     "cite": "Sutherland, verification of the Alpöge-Anonymous-Claude Lean proofs (41 of 41 statements pass every finished check, standard axioms only; statement fidelity not settled)",
+     "check": "secondary",
+     "note": "page unreachable from this environment; read through the community survey and the mirror README"
+    },
+    {
+     "ref": "github.com/Deicyde/alpoge-dec14@e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+     "cite": "unofficial mirror; tarballs match the mirror's hash list",
+     "check": "read"
+    }
+   ],
+   "fieldsToWrite": [
+    "name",
+    "description",
+    "statement",
+    "hypotheses",
+    "input",
+    "output",
+    "preserved",
+    "broken"
+   ],
+   "note": "The statement file carries no licence: it is cited by hash, never quoted."
+  },
+  {
+   "proposedId": "D10-K02",
+   "statementFile": "src/Statements/AbcInequalityFields.lean",
+   "projects": [
+    "project-13"
+   ],
+   "statementSha256": "13707a9cf812a12e1017bd3e8a3eb6dd3984c03351e8d53e3cf6d8f7da64af82",
+   "status": "kernel-checked",
+   "relations": [
+    {
+     "kind": "related",
+     "to": "D10-X17"
+    },
+    {
+     "kind": "related",
+     "to": "D10-X18"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "https://math.mit.edu/~drew/alpoge-anon-claude/",
+     "cite": "Sutherland, verification of the Alpöge-Anonymous-Claude Lean proofs (41 of 41 statements pass every finished check, standard axioms only; statement fidelity not settled)",
+     "check": "secondary",
+     "note": "page unreachable from this environment; read through the community survey and the mirror README"
+    },
+    {
+     "ref": "github.com/Deicyde/alpoge-dec14@e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+     "cite": "unofficial mirror; tarballs match the mirror's hash list",
+     "check": "read"
+    }
+   ],
+   "fieldsToWrite": [
+    "name",
+    "description",
+    "statement",
+    "hypotheses",
+    "input",
+    "output",
+    "preserved",
+    "broken"
+   ],
+   "note": "The statement file carries no licence: it is cited by hash, never quoted."
+  },
+  {
+   "proposedId": "D10-K03",
+   "statementFile": "src/Statements/AbcInequalityRelative.lean",
+   "projects": [
+    "project-02",
+    "project-13"
+   ],
+   "statementSha256": "a9f6bb7f69af92add5a317752577157f4497b800b4da7f4266a2df6ead8f84d6",
+   "status": "kernel-checked",
+   "relations": [
+    {
+     "kind": "related",
+     "to": "D10-X18"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "https://math.mit.edu/~drew/alpoge-anon-claude/",
+     "cite": "Sutherland, verification of the Alpöge-Anonymous-Claude Lean proofs (41 of 41 statements pass every finished check, standard axioms only; statement fidelity not settled)",
+     "check": "secondary",
+     "note": "page unreachable from this environment; read through the community survey and the mirror README"
+    },
+    {
+     "ref": "github.com/Deicyde/alpoge-dec14@e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+     "cite": "unofficial mirror; tarballs match the mirror's hash list",
+     "check": "read"
+    }
+   ],
+   "fieldsToWrite": [
+    "name",
+    "description",
+    "statement",
+    "hypotheses",
+    "input",
+    "output",
+    "preserved",
+    "broken"
+   ],
+   "note": "The statement file carries no licence: it is cited by hash, never quoted."
+  },
+  {
+   "proposedId": "D10-K04",
+   "statementFile": "src/Statements/SzpiroConjecture.lean",
+   "projects": [
+    "project-05",
+    "project-10"
+   ],
+   "statementSha256": "6ad341ee4fd6e7e9bad77f51cc06bdffd2c438dbd3376af2f2aab76ca45bfc8c",
+   "status": "kernel-checked",
+   "relations": [
+    {
+     "kind": "related",
+     "to": "D10-X47"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "https://math.mit.edu/~drew/alpoge-anon-claude/",
+     "cite": "Sutherland, verification of the Alpöge-Anonymous-Claude Lean proofs (41 of 41 statements pass every finished check, standard axioms only; statement fidelity not settled)",
+     "check": "secondary",
+     "note": "page unreachable from this environment; read through the community survey and the mirror README"
+    },
+    {
+     "ref": "github.com/Deicyde/alpoge-dec14@e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+     "cite": "unofficial mirror; tarballs match the mirror's hash list",
+     "check": "read"
+    }
+   ],
+   "fieldsToWrite": [
+    "name",
+    "description",
+    "statement",
+    "hypotheses",
+    "input",
+    "output",
+    "preserved",
+    "broken"
+   ],
+   "note": "The statement file carries no licence: it is cited by hash, never quoted."
+  },
+  {
+   "proposedId": "D10-K05",
+   "statementFile": "src/Statements/SzpiroConjectureSharp.lean",
+   "projects": [
+    "project-01",
+    "project-10"
+   ],
+   "statementSha256": "88f539320e9c96cfcacbf7f0d9c3edfa0b4d5849bb60e535a87bd30afe17479d",
+   "status": "kernel-checked",
+   "relations": [
+    {
+     "kind": "related",
+     "to": "D10-X47"
+    },
+    {
+     "kind": "related",
+     "to": "D10-X48"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "https://math.mit.edu/~drew/alpoge-anon-claude/",
+     "cite": "Sutherland, verification of the Alpöge-Anonymous-Claude Lean proofs (41 of 41 statements pass every finished check, standard axioms only; statement fidelity not settled)",
+     "check": "secondary",
+     "note": "page unreachable from this environment; read through the community survey and the mirror README"
+    },
+    {
+     "ref": "github.com/Deicyde/alpoge-dec14@e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+     "cite": "unofficial mirror; tarballs match the mirror's hash list",
+     "check": "read"
+    }
+   ],
+   "fieldsToWrite": [
+    "name",
+    "description",
+    "statement",
+    "hypotheses",
+    "input",
+    "output",
+    "preserved",
+    "broken"
+   ],
+   "note": "The statement file carries no licence: it is cited by hash, never quoted."
+  },
+  {
+   "proposedId": "D10-K06",
+   "statementFile": "src/Statements/VojtaConjecture.lean",
+   "projects": [
+    "project-06"
+   ],
+   "statementSha256": "29b667df790923869048b99d40fc33e24b253ca069f2843837c078ac8fda8b46",
+   "status": "kernel-checked",
+   "relations": [
+    {
+     "kind": "related",
+     "to": "D10-X25"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "https://math.mit.edu/~drew/alpoge-anon-claude/",
+     "cite": "Sutherland, verification of the Alpöge-Anonymous-Claude Lean proofs (41 of 41 statements pass every finished check, standard axioms only; statement fidelity not settled)",
+     "check": "secondary",
+     "note": "page unreachable from this environment; read through the community survey and the mirror README"
+    },
+    {
+     "ref": "github.com/Deicyde/alpoge-dec14@e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+     "cite": "unofficial mirror; tarballs match the mirror's hash list",
+     "check": "read"
+    }
+   ],
+   "fieldsToWrite": [
+    "name",
+    "description",
+    "statement",
+    "hypotheses",
+    "input",
+    "output",
+    "preserved",
+    "broken"
+   ],
+   "note": "The statement file carries no licence: it is cited by hash, never quoted."
+  },
+  {
+   "proposedId": "D10-K07",
+   "statementFile": "src/Statements/EffectiveMordell.lean",
+   "projects": [
+    "project-03"
+   ],
+   "statementSha256": "261ae54304b6852cf35ff7534d570a63735758d4cef096619a727ccf97611ac7",
+   "status": "kernel-checked",
+   "relations": [
+    {
+     "kind": "related",
+     "to": "D10-X40"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "https://math.mit.edu/~drew/alpoge-anon-claude/",
+     "cite": "Sutherland, verification of the Alpöge-Anonymous-Claude Lean proofs (41 of 41 statements pass every finished check, standard axioms only; statement fidelity not settled)",
+     "check": "secondary",
+     "note": "page unreachable from this environment; read through the community survey and the mirror README"
+    },
+    {
+     "ref": "github.com/Deicyde/alpoge-dec14@e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+     "cite": "unofficial mirror; tarballs match the mirror's hash list",
+     "check": "read"
+    }
+   ],
+   "fieldsToWrite": [
+    "name",
+    "description",
+    "statement",
+    "hypotheses",
+    "input",
+    "output",
+    "preserved",
+    "broken"
+   ],
+   "note": "The statement file carries no licence: it is cited by hash, never quoted."
+  },
+  {
+   "proposedId": "D10-K08",
+   "statementFile": "src/Statements/EffectiveMordellSharp.lean",
+   "projects": [
+    "project-03",
+    "project-06"
+   ],
+   "statementSha256": "a06de72225e4c09a7e610fb0147e95b39db7f34cc7ad6f08cfc69adc81a59f53",
+   "status": "kernel-checked",
+   "relations": [
+    {
+     "kind": "related",
+     "to": "D10-X40"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "https://math.mit.edu/~drew/alpoge-anon-claude/",
+     "cite": "Sutherland, verification of the Alpöge-Anonymous-Claude Lean proofs (41 of 41 statements pass every finished check, standard axioms only; statement fidelity not settled)",
+     "check": "secondary",
+     "note": "page unreachable from this environment; read through the community survey and the mirror README"
+    },
+    {
+     "ref": "github.com/Deicyde/alpoge-dec14@e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+     "cite": "unofficial mirror; tarballs match the mirror's hash list",
+     "check": "read"
+    }
+   ],
+   "fieldsToWrite": [
+    "name",
+    "description",
+    "statement",
+    "hypotheses",
+    "input",
+    "output",
+    "preserved",
+    "broken"
+   ],
+   "note": "The statement file carries no licence: it is cited by hash, never quoted."
+  },
+  {
+   "proposedId": "D10-K09",
+   "statementFile": "src/Statements/SharpMordellConjecture.lean",
+   "projects": [
+    "project-02"
+   ],
+   "statementSha256": "fb46547c0feb477da20dc6f3e7130ff5fd97525263c4d26e9cc1f4b5db7558ab",
+   "status": "kernel-checked",
+   "relations": [
+    {
+     "kind": "related",
+     "to": "D10-X40"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "https://math.mit.edu/~drew/alpoge-anon-claude/",
+     "cite": "Sutherland, verification of the Alpöge-Anonymous-Claude Lean proofs (41 of 41 statements pass every finished check, standard axioms only; statement fidelity not settled)",
+     "check": "secondary",
+     "note": "page unreachable from this environment; read through the community survey and the mirror README"
+    },
+    {
+     "ref": "github.com/Deicyde/alpoge-dec14@e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+     "cite": "unofficial mirror; tarballs match the mirror's hash list",
+     "check": "read"
+    }
+   ],
+   "fieldsToWrite": [
+    "name",
+    "description",
+    "statement",
+    "hypotheses",
+    "input",
+    "output",
+    "preserved",
+    "broken"
+   ],
+   "note": "The statement file carries no licence: it is cited by hash, never quoted."
+  },
+  {
+   "proposedId": "D10-K10",
+   "statementFile": "src/Statements/MordellPlaneCurves.lean",
+   "projects": [
+    "project-11"
+   ],
+   "statementSha256": "054db6496b3217dd2dca3cfe5888795d76998dc26bc5b979099887438673d3c8",
+   "status": "kernel-checked",
+   "relations": [
+    {
+     "kind": "related",
+     "to": "D10-X39"
+    },
+    {
+     "kind": "related",
+     "to": "D10-X40"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "https://math.mit.edu/~drew/alpoge-anon-claude/",
+     "cite": "Sutherland, verification of the Alpöge-Anonymous-Claude Lean proofs (41 of 41 statements pass every finished check, standard axioms only; statement fidelity not settled)",
+     "check": "secondary",
+     "note": "page unreachable from this environment; read through the community survey and the mirror README"
+    },
+    {
+     "ref": "github.com/Deicyde/alpoge-dec14@e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+     "cite": "unofficial mirror; tarballs match the mirror's hash list",
+     "check": "read"
+    }
+   ],
+   "fieldsToWrite": [
+    "name",
+    "description",
+    "statement",
+    "hypotheses",
+    "input",
+    "output",
+    "preserved",
+    "broken"
+   ],
+   "note": "The statement file carries no licence: it is cited by hash, never quoted."
+  },
+  {
+   "proposedId": "D10-K11",
+   "statementFile": "src/Statements/EffectiveRoth.lean",
+   "projects": [
+    "project-11"
+   ],
+   "statementSha256": "0671a7b4fdf44698b3e0035ed8013eb2ec625f07194ae8772e3b45fefc6cc1f2",
+   "status": "kernel-checked",
+   "relations": [
+    {
+     "kind": "related",
+     "to": "D10-X31"
+    },
+    {
+     "kind": "related",
+     "to": "D10-X33"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "https://math.mit.edu/~drew/alpoge-anon-claude/",
+     "cite": "Sutherland, verification of the Alpöge-Anonymous-Claude Lean proofs (41 of 41 statements pass every finished check, standard axioms only; statement fidelity not settled)",
+     "check": "secondary",
+     "note": "page unreachable from this environment; read through the community survey and the mirror README"
+    },
+    {
+     "ref": "github.com/Deicyde/alpoge-dec14@e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+     "cite": "unofficial mirror; tarballs match the mirror's hash list",
+     "check": "read"
+    }
+   ],
+   "fieldsToWrite": [
+    "name",
+    "description",
+    "statement",
+    "hypotheses",
+    "input",
+    "output",
+    "preserved",
+    "broken"
+   ],
+   "note": "The statement file carries no licence: it is cited by hash, never quoted."
+  },
+  {
+   "proposedId": "D10-K12",
+   "statementFile": "src/Statements/EffectiveRidout.lean",
+   "projects": [
+    "project-03"
+   ],
+   "statementSha256": "b754ca7b2b94a2292dbea193cbce5dfb8653b3b9904891b15db35569aa1d13d7",
+   "status": "kernel-checked",
+   "relations": [
+    {
+     "kind": "related",
+     "to": "D10-X31"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "https://math.mit.edu/~drew/alpoge-anon-claude/",
+     "cite": "Sutherland, verification of the Alpöge-Anonymous-Claude Lean proofs (41 of 41 statements pass every finished check, standard axioms only; statement fidelity not settled)",
+     "check": "secondary",
+     "note": "page unreachable from this environment; read through the community survey and the mirror README"
+    },
+    {
+     "ref": "github.com/Deicyde/alpoge-dec14@e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+     "cite": "unofficial mirror; tarballs match the mirror's hash list",
+     "check": "read"
+    }
+   ],
+   "fieldsToWrite": [
+    "name",
+    "description",
+    "statement",
+    "hypotheses",
+    "input",
+    "output",
+    "preserved",
+    "broken"
+   ],
+   "note": "The statement file carries no licence: it is cited by hash, never quoted."
+  },
+  {
+   "proposedId": "D10-K13",
+   "statementFile": "src/Statements/EffectiveSubspace.lean",
+   "projects": [
+    "project-11"
+   ],
+   "statementSha256": "4d03a73bf635831b2a191e82162abf4976eee215ce9fc6486e90610d45351678",
+   "status": "kernel-checked",
+   "relations": [
+    {
+     "kind": "related",
+     "to": "D10-X34"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "https://math.mit.edu/~drew/alpoge-anon-claude/",
+     "cite": "Sutherland, verification of the Alpöge-Anonymous-Claude Lean proofs (41 of 41 statements pass every finished check, standard axioms only; statement fidelity not settled)",
+     "check": "secondary",
+     "note": "page unreachable from this environment; read through the community survey and the mirror README"
+    },
+    {
+     "ref": "github.com/Deicyde/alpoge-dec14@e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+     "cite": "unofficial mirror; tarballs match the mirror's hash list",
+     "check": "read"
+    }
+   ],
+   "fieldsToWrite": [
+    "name",
+    "description",
+    "statement",
+    "hypotheses",
+    "input",
+    "output",
+    "preserved",
+    "broken"
+   ],
+   "note": "The statement file carries no licence: it is cited by hash, never quoted."
+  },
+  {
+   "proposedId": "D10-K14",
+   "statementFile": "src/Statements/BogomolovMiyaokaYau.lean",
+   "projects": [
+    "project-02"
+   ],
+   "statementSha256": "e86d9e9aed2fd14b704b5ca0c2ee5dc9b17bc09a2c69ca9cff3379590c603970",
+   "status": "kernel-checked",
+   "relations": [
+    {
+     "kind": "related",
+     "to": "D10-X60"
+    },
+    {
+     "kind": "related",
+     "to": "D10-X63"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "https://math.mit.edu/~drew/alpoge-anon-claude/",
+     "cite": "Sutherland, verification of the Alpöge-Anonymous-Claude Lean proofs (41 of 41 statements pass every finished check, standard axioms only; statement fidelity not settled)",
+     "check": "secondary",
+     "note": "page unreachable from this environment; read through the community survey and the mirror README"
+    },
+    {
+     "ref": "github.com/Deicyde/alpoge-dec14@e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+     "cite": "unofficial mirror; tarballs match the mirror's hash list",
+     "check": "read"
+    }
+   ],
+   "fieldsToWrite": [
+    "name",
+    "description",
+    "statement",
+    "hypotheses",
+    "input",
+    "output",
+    "preserved",
+    "broken"
+   ],
+   "note": "The statement file carries no licence: it is cited by hash, never quoted."
+  },
+  {
+   "proposedId": "D10-K15",
+   "statementFile": "src/Statements/FourTermEquation.lean",
+   "projects": [
+    "project-12"
+   ],
+   "statementSha256": "083dabec93e7c5b02b258669873897ffcc756e77b6258faadb56eee3f4f62606",
+   "status": "kernel-checked",
+   "relations": [
+    {
+     "kind": "related",
+     "to": "D10-X70"
+    }
+   ],
+   "sources": [
+    {
+     "ref": "https://math.mit.edu/~drew/alpoge-anon-claude/",
+     "cite": "Sutherland, verification of the Alpöge-Anonymous-Claude Lean proofs (41 of 41 statements pass every finished check, standard axioms only; statement fidelity not settled)",
+     "check": "secondary",
+     "note": "page unreachable from this environment; read through the community survey and the mirror README"
+    },
+    {
+     "ref": "github.com/Deicyde/alpoge-dec14@e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+     "cite": "unofficial mirror; tarballs match the mirror's hash list",
+     "check": "read"
+    }
+   ],
+   "fieldsToWrite": [
+    "name",
+    "description",
+    "statement",
+    "hypotheses",
+    "input",
+    "output",
+    "preserved",
+    "broken"
+   ],
+   "note": "The statement file carries no licence: it is cited by hash, never quoted."
+  }
+ ]
+}
