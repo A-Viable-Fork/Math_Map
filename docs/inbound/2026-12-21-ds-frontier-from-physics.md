@@ -1,0 +1,16 @@
+# Four operations from the frontier M-theory de Sitter model, 2026-12-21
+
+Proposal for intake, from a session working for the operator on Physics. Read against Math_Map `342f8eb`. The source is De Luca, Silverstein, Torroba, arXiv:2612.30255v1, landed in Private_Library `works/deluca2026` (receipts `deluca2026-r1` to `r11`), with the authors' code at github.com/gbdl/ds-frontier `17e778f`; Physics enters it as `sw.dlst-ds-model` with sorries `S-DSF-OM5`, `S-DSF-CASIMIR`, `S-DSF-KK`, `S-DSF-LEAN` (Physics branch `claude/project-thread-92mviy`). No entry is installed and no id is allocated by this note. The map has no entry for any of the four below (search of `map.json` for Epstein, nilmanifold, Kantorovich, saddle-node, fold bifurcation, Casimir and interval arithmetic: no hits); D4-054 (Chern-Simons form integration) is the nearest neighbour for the second.
+
+Every mathematical statement below is **recalled** unless marked otherwise; each needs a verbatim window before it lands.
+
+## Proposed operations
+
+1. **Casimir energy on a flat torus as a lattice sum (D6, analysis).** Input: a flat n-torus with metric g and a field content with given periodicities. Output: the one-loop vacuum energy as a sum over the winding lattice of |w|_g^(-(n+d)) terms, an Epstein zeta value. Preserved: dependence on the moduli of g only through lattice lengths. Broken: locality (the energy is global). The paper's code evaluates exactly this sum to a winding cutoff (read in `section5/check_minimum.py`, `casimir()`). Use in the stack: the term that fixes the second tier, and the place `S-DSF-CASIMIR` asks for corrections.
+2. **E8 bundle gluing over a twisted torus to flux quantization (D4, topology).** Input: an E8 bundle on a wall over a nilmanifold, with transition data on two cycles. Output: Chern-Simons periods and a quantization condition on a bulk flux coefficient. The paper's Lean project checks these statements under its hypotheses (receipt `deluca2026-r6`; Lean not built in this session). Neighbour: D4-054.
+3. **Fold (saddle-node) of a minimum and its barrier under a parameter (D6, analysis).** Input: a smooth one-parameter family of potentials with a nondegenerate minimum. Output: the parameter value where the minimum and the nearest saddle merge and the least Hessian eigenvalue reaches zero. Observed (read, from the Physics scan `docs/research/ds-frontier/casimir_scan-output.txt`): rescaling the Casimir coefficient by -1975 ppm drives the least eigenvalue from 0.0164 to 0.0037, and by -2000 ppm the minimum is gone.
+4. **A posteriori existence certificate for a critical point (D8, computational methods).** Input: an approximate critical point, a Lipschitz bound on the Hessian over a ball, and an interval enclosure of the gradient. Output: a certified critical point in the ball (Newton-Kantorovich or Krawczyk), with positivity of the Hessian certified over the same ball. This is what `S-DSF-LEAN` asks for, and the method the November Navier-Stokes result used for existence (Physics memory, secondary).
+
+## What Physics would carry
+
+Items 1 and 4 would let a Physics sorry name a map entry as its closing method; items 2 and 3 are structure the construction uses. None of them grounds anything in Physics until a claim there types it.
