@@ -180,6 +180,7 @@
 | `mapfill/lean.js` | the Lean layer's registry. |
 | `mapfill/nixos.js` | the NixOS binding layer. |
 | `mapfill/predicates.js` | hypotheses as predicates. |
+| `scripts/alpoge-bottleneck.py` | the reading guide's shared-bottleneck claim (queue job al4) on the text-parse graphs of scripts/leandag.mjs. |
 | `scripts/alpoge-names.py` | joins the deobfuscation repository's proposed names onto the scripts/leandag.mjs declaration graphs of the Alpöge proofs, component by component, with each file's local overrides first. |
 | `scripts/alpoge-novelty.py` | first-pass novelty census of the Alpöge projects' own definitions against Mathlib at the proofs' pin. |
 | `scripts/audit.mjs` | the math map audit. |
@@ -1805,6 +1806,7 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `CLAUDE.md` | names | `scripts/mathmap.mjs` |
 | `CLAUDE.md` | names | `SHA256SUMS` |
 | `CLAUDE.md` | names | `STATUS.md` |
+| `docs/alpoge/README.md` | names | `scripts/alpoge-bottleneck.py` |
 | `docs/alpoge/README.md` | names | `scripts/alpoge-names.py` |
 | `docs/alpoge/README.md` | names | `scripts/alpoge-novelty.py` |
 | `docs/alpoge/README.md` | names | `scripts/leandag.mjs` |
@@ -3160,6 +3162,7 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `reports/STRICT-READING.md` | names | `scripts/strict.mjs` |
 | `reports/TOPOLOGY.md` | names | `scripts/topology.mjs` |
 | `reports/TYPING.md` | names | `scripts/type-lexicon.mjs` |
+| `scripts/alpoge-bottleneck.py` | names | `scripts/leandag.mjs` |
 | `scripts/alpoge-names.py` | names | `scripts/leandag.mjs` |
 | `scripts/alpoge-novelty.py` | names | `scripts/leandag.mjs` |
 | `scripts/audit.mjs` | imports | `audit/fill-review-0_1.js` |
