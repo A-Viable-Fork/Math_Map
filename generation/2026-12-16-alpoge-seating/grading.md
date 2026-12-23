@@ -41,8 +41,8 @@ These kinds are about the statements as written. Whether the Lean statements say
 
 ## The two plausible seats
 
-- **D10-K09 implies X40.** This needs the one-point case: the height on the moduli of pointed curves must restrict to an ample height on a fixed curve. That fact is standard, but the file does not state it.
-- **D10-K14 implies X63.** This needs to read the file's degree difference as the dualizing sheaf's self-intersection, up to analytic terms, by arithmetic Riemann-Roch. The file does not state that identification.
+- **D10-K09 implies X40.** The one-point case restricts the file's height to an ample height on a fixed curve, since its ampleness is relative to the family. What is missing is effectivity: the explicit bound is on the height defined by discs, which the file compares with an ample height only up to a constant it does not compute. The seat gives finiteness (X39) more directly than a computable bound (X40).
+- **D10-K14 implies X63.** This needs two steps the file does not state: reading the degree difference as the dualizing sheaf's self-intersection, up to analytic terms, by arithmetic Riemann-Roch; and comparing the file's norms at the infinite places, from integrals of pluriforms, with the metrics X63 specifies, uniformly over the family.
 
 The file for D10-K14 also asserts that some curve over Q of genus at least two has a stable model over Z. That assertion was not checked.
 
@@ -66,3 +66,11 @@ The round did not name these targets, so they are left for the round's author or
 
 - **The map:** this grading puts nothing into `mapfill/d10-abc.js` or `map.json`. Landing the round is a merge, and merges are the owner's.
 - **Account A's files:** this grading does not edit `proposed.json` or `record.md`.
+
+## Corrections, 2026-12-23
+
+From the check of this round (al7v, Repo-Infrastructure coordination log 2026-12-23T07:25Z), made by the round's author. Verdicts and marks are unchanged.
+
+- D10-K09, statement: "a discriminant-defined height" read the file wrongly. The file's explicit height is defined by discs (the least bound given by embeddings into Laurent series integral on a unit disc); no discriminant enters it. The field now says so.
+- D10-K09 implies D10-X40, reason: it named the restriction to an ample height as the gap. That restriction follows from the file's relative ampleness (inferred); the gap is effectivity, since the disc height is compared with an ample one only up to an uncomputed constant.
+- D10-K14 implies D10-X63, reason: arithmetic Riemann-Roch was half the step. The comparison of the file's metrics with those X63 specifies, uniform over the family, is also unstated, and the reason now names it.

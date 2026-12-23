@@ -237,7 +237,7 @@
    "fields": {
     "name": "Sharp Mordell: moduli height against conductor (kernel-checked)",
     "description": "A height inequality for pointed curves: the height of a curve with marked points, taken on its moduli space, is at most (1 + epsilon) times its conductor plus a constant, with Ackermann-function constants and many supporting comparisons.",
-    "statement": "For a smooth proper curve of genus gamma over a number field with one rational point and a set of closed points of total degree n - 1, with 2 gamma + n > 3, and fields of degree at most r: any height built from an ample family on the moduli of such pointed curves is at most (1 + epsilon) times the conductor plus a constant. The conductor is the sum of log norms of primes where the marked curve has no smooth model with étale marked points, plus the log discriminant of the field, divided by the degree. An explicit form uses a discriminant-defined height with constant Ackermann(19, s + 5). The statement also bundles completeness and comparability of such heights and several Ackermann-bounded auxiliary inequalities.",
+    "statement": "For a smooth proper curve of genus gamma over a number field with one rational point and a set of closed points of total degree n - 1, with 2 gamma + n > 3, and fields of degree at most r: any height built from an ample family on the moduli of such pointed curves is at most (1 + epsilon) times the conductor plus a constant. The conductor is the sum of log norms of primes where the marked curve has no smooth model with étale marked points, plus the log discriminant of the field, divided by the degree. An explicit form uses a height defined by discs, the least bound given by embeddings into Laurent series that are integral on a unit disc, with constant Ackermann(19, s + 5). The statement also bundles completeness and comparability of such heights and several Ackermann-bounded auxiliary inequalities.",
     "hypotheses": "A pointed curve over a number field, stable in the sense 2 gamma + n > 3; a height on the moduli of pointed curves from an ample family.",
     "input": "A pointed curve, epsilon and a degree bound.",
     "output": "A bound on the pointed curve's moduli height by its conductor.",
@@ -250,7 +250,7 @@
      "to": "D10-X40",
      "kind": "implies",
      "mark": "inferred",
-     "reason": "Inferred, not shown in the file: with n = 1 the marked point varies on a fixed curve whose conductor is fixed, so the moduli height bounds the point's height once that height restricts to an ample height on the curve's fibre. That restriction is a standard fact but is not one of the bundled statements."
+     "reason": "Inferred, not shown in the file: with n = 1 the marked point varies on a fixed curve whose conductor is fixed, and the file's ampleness is relative to the family, so its height restricts to an ample height on the fixed curve. The gap is effectivity: the explicit bound is on the height defined by discs, and the file compares that height with an ample one only up to a constant it does not compute. So the seat gives finiteness (D10-X39) more directly than a computable bound."
     }
    ],
    "verdict": "plausible",
@@ -393,7 +393,7 @@
      "to": "D10-X63",
      "kind": "implies",
      "mark": "inferred",
-     "reason": "Inferred: by arithmetic Riemann-Roch, kappa is the self-intersection of the dualizing sheaf up to the analytic terms, so the kappa bound is the bound D10-X63 seeks. The file does not state that identification."
+     "reason": "Inferred, in two steps the file does not state: by arithmetic Riemann-Roch, kappa is the self-intersection of the dualizing sheaf up to analytic terms; and the file's norms at the infinite places, which come from integrals of pluriforms, must be compared with the metrics D10-X63 specifies, uniformly over the family."
     }
    ],
    "verdict": "plausible",
