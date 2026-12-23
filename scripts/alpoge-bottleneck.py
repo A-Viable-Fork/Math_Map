@@ -1,9 +1,11 @@
 # Role: the reading guide's shared-bottleneck claim (queue job al4) on the text-parse graphs of scripts/leandag.mjs.
-# Contract: python3 -I scripts/alpoge-bottleneck.py <graph of project-11> <graph of project-zeros>, each the
+# Contract: python3 -I scripts/alpoge-bottleneck.py project-11=<graph> project-zeros=<graph>, either or both, each the
 #   out.graph.json that `node scripts/leandag.mjs <mirror>/Arithmetic/project-NN out.json` writes; prints, per project, the target declaration,
 #   its reach level, which Statements roots reach it, a shortest path from each final theorem, the declarations it
 #   dominates from that theorem, whether that theorem still reaches the target's direct dependencies with the target
-#   removed, and the import-closure comparison of the target's file across the two projects.
+#   removed, how much of what lies below the target it dominates, and, given both graphs, the import-closure comparison
+#   of the target's file across the two projects. The 13-and-2 split of P/M91195.lean across all projects and the
+#   comparison of P/M32970.lean were made by hand from git blob ids and file text, not by this script (al4f).
 # Invariant: reads the graph files only; prints names and counts, never Lean source.
 import json, sys
 from collections import deque
@@ -11,8 +13,11 @@ TARGET = "w357961.v810778.w423685"
 FINAL = {"project-11": "Statements/AbcInequalityRationals", "project-zeros": "Statements/ExtendedRiemannHypothesis"}
 LEVEL = {4: "exact", 3: "narrow", 2: "strict", 1: "mid", 0: "upper", -1: "unreached"}
 graphs = {}
-for path in sys.argv[1:]:
-    proj = "project-11" if "-11" in path else "project-zeros"
+for arg in sys.argv[1:]:
+    # the project is named on the command line, never guessed from the path (al4f: a folder with -11 in its name
+    # mislabelled project-zeros)
+    proj, sep, path = arg.partition("=")
+    if not sep or proj not in FINAL: sys.exit(f"alpoge-bottleneck: give each graph as project-11=<path> or project-zeros=<path>, not {arg!r}")
     g = json.load(open(path)); graphs[proj] = g
     D = g["decls"]; idx = {d[0]: i for i, d in enumerate(D)}
     E = [set(d[5]) for d in D]
@@ -49,6 +54,9 @@ for path in sys.argv[1:]:
         deps = E[t]
         print(f"   from it: reaches {len(full)}; with the target removed reaches {len(without)}; dominated by the target {len(dominated)} (target included)")
         print(f"   target's direct dependencies still reached without it: {len(deps & without)} of {len(deps)}")
+        below = reach([t]) - {t}
+        print(f"   below the target: {len(below)}; of them dominated by it {len(below & dominated)} ({100 * len(below & dominated) / max(len(below), 1):.0f}%), reached other ways {len(below - dominated)}")
+if set(graphs) != set(FINAL): sys.exit(0)  # the closure comparison needs both projects
 for proj, g in graphs.items():
     files = g["files"]
     rel = "P/M91195.lean"
