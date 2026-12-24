@@ -139,6 +139,7 @@
 | `audit/strict/sweep-0_2.js` | the targeted sweep of the strict second reading: every confirmed field of the fill review whose quote is under 60 characters or names no relation (scripts/strict.mjs, sweepSelection), read again under the strict rule because the blind sample found the review's confirmed grades flip at more than 5%. |
 | `audit/targeted-0_1.js` | targeted receipts. |
 | `checks/ms1v/draw.mjs` | the seeded draw of target entries for the everyday-search check (queue job ms1v), so no target is picked for being easy. |
+| `checks/ms1v/score.mjs` | score the everyday-search check (queue job ms1v) from checks/ms1v/searches.json, written before this ran. |
 | `docs/schema-survey-second/check-quotes.mjs` | the survey's receipt tripwire. |
 | `docs/schema-survey-second/pilots/instances.mjs` | small exact instances for the schema-survey pilots: graphs, matroids as rank functions, integer matrices with rank over the rationals and over GF(2), polynomials, and a few numeric transforms. |
 | `docs/schema-survey-second/pilots/lib.mjs` | shared helpers for the schema-survey pilots: loads map.json, verifies a row's receipt, and gives a seeded random source. |
@@ -251,6 +252,8 @@
 | `catalogue/imports/pnp.json` | One sibling repository's paper list. |
 | `catalogue/papers.json` | The paper catalogue's source: ids, entries cited, reading status and excerpts. |
 | `checks/ms1v/README.md` | How the everyday-search check's searches were drawn and written, and the order of its commits. |
+| `checks/ms1v/RESULTS.md` | The everyday-search check's verdict: scores with intervals, no-answer searches, misses, nearest entries and the other-names read. |
+| `checks/ms1v/results.json` | Every rank and count behind RESULTS.md, as score.mjs printed it. |
 | `checks/ms1v/searches.json` | The check's 80 targeted searches with their fair answers, 30 with no answer, and 30 nearest-entries drafts. |
 | `docs/alpoge/README.md` | The Alpöge proofs report: sources and hashes, the parser's method, the pilot re-run, the 15-project DAG summary, the dead-code map, the shared ERH/abc bottleneck, a first novelty census and the seating draft for the 41 statements. |
 | `docs/alpoge/names/spine/project-01.tsv` | One project's spine: wrapper, internal name, proposed reading, kind and file for each direct project dependency of a proof wrapper. |
@@ -1799,6 +1802,14 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `checks/ms1v/draw.mjs` | imports | `scripts/mathmap.mjs` |
 | `checks/ms1v/draw.mjs` | names | `scripts/mathmap.mjs` |
 | `checks/ms1v/README.md` | names | `checks/ms1v/draw.mjs` |
+| `checks/ms1v/RESULTS.md` | names | `scripts/check-all.mjs` |
+| `checks/ms1v/RESULTS.md` | names | `scripts/wordsearch.test.mjs` |
+| `checks/ms1v/score.mjs` | imports | `scripts/wordsearch.mjs` |
+| `checks/ms1v/score.mjs` | names | `checks/ms1v/results.json` |
+| `checks/ms1v/score.mjs` | names | `checks/ms1v/searches.json` |
+| `checks/ms1v/score.mjs` | names | `map.json` |
+| `checks/ms1v/score.mjs` | names | `scripts/mathmap.mjs` |
+| `checks/ms1v/score.mjs` | names | `scripts/wordsearch.mjs` |
 | `CLAUDE.md` | names | `.infra/CONVENTIONS.md` |
 | `CLAUDE.md` | names | `.infra/run.mjs` |
 | `CLAUDE.md` | names | `.infra/tools/repo-map.mjs` |

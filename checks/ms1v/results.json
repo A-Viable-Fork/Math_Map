@@ -1,0 +1,1627 @@
+{
+ "seed": 20261224,
+ "domainsWithOtherNames": [
+  "D5",
+  "D9"
+ ],
+ "scores": {
+  "D9 and D5": {
+   "exact": {
+    "first": {
+     "n": 0,
+     "of": 40,
+     "ci95": [
+      0,
+      0.088
+     ]
+    },
+    "top5": {
+     "n": 0,
+     "of": 40,
+     "ci95": [
+      0,
+      0.088
+     ]
+    },
+    "top10": {
+     "n": 0,
+     "of": 40,
+     "ci95": [
+      0,
+      0.088
+     ]
+    }
+   },
+   "without": {
+    "first": {
+     "n": 18,
+     "of": 40,
+     "ci95": [
+      0.307,
+      0.602
+     ]
+    },
+    "top5": {
+     "n": 23,
+     "of": 40,
+     "ci95": [
+      0.422,
+      0.715
+     ]
+    },
+    "top10": {
+     "n": 24,
+     "of": 40,
+     "ci95": [
+      0.446,
+      0.737
+     ]
+    }
+   },
+   "with": {
+    "first": {
+     "n": 27,
+     "of": 40,
+     "ci95": [
+      0.52,
+      0.799
+     ]
+    },
+    "top5": {
+     "n": 32,
+     "of": 40,
+     "ci95": [
+      0.652,
+      0.895
+     ]
+    },
+    "top10": {
+     "n": 32,
+     "of": 40,
+     "ci95": [
+      0.652,
+      0.895
+     ]
+    }
+   }
+  },
+  "other domains": {
+   "exact": {
+    "first": {
+     "n": 0,
+     "of": 40,
+     "ci95": [
+      0,
+      0.088
+     ]
+    },
+    "top5": {
+     "n": 0,
+     "of": 40,
+     "ci95": [
+      0,
+      0.088
+     ]
+    },
+    "top10": {
+     "n": 0,
+     "of": 40,
+     "ci95": [
+      0,
+      0.088
+     ]
+    }
+   },
+   "without": {
+    "first": {
+     "n": 22,
+     "of": 40,
+     "ci95": [
+      0.398,
+      0.693
+     ]
+    },
+    "top5": {
+     "n": 28,
+     "of": 40,
+     "ci95": [
+      0.546,
+      0.819
+     ]
+    },
+    "top10": {
+     "n": 30,
+     "of": 40,
+     "ci95": [
+      0.598,
+      0.858
+     ]
+    }
+   },
+   "with": {
+    "first": {
+     "n": 23,
+     "of": 40,
+     "ci95": [
+      0.422,
+      0.715
+     ]
+    },
+    "top5": {
+     "n": 28,
+     "of": 40,
+     "ci95": [
+      0.546,
+      0.819
+     ]
+    },
+    "top10": {
+     "n": 30,
+     "of": 40,
+     "ci95": [
+      0.598,
+      0.858
+     ]
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "id": "D5-040",
+   "pool": "D9 and D5",
+   "domain": "D5",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 2,
+   "id": "D9-X18",
+   "pool": "D9 and D5",
+   "domain": "D9",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": null,
+    "with": null
+   }
+  },
+  {
+   "n": 3,
+   "id": "D9-X03",
+   "pool": "D9 and D5",
+   "domain": "D9",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": null,
+    "with": null
+   }
+  },
+  {
+   "n": 4,
+   "id": "D9-X38",
+   "pool": "D9 and D5",
+   "domain": "D9",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": null,
+    "with": 1
+   }
+  },
+  {
+   "n": 5,
+   "id": "D5-141",
+   "pool": "D9 and D5",
+   "domain": "D5",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": null,
+    "with": 1
+   }
+  },
+  {
+   "n": 6,
+   "id": "D5-037",
+   "pool": "D9 and D5",
+   "domain": "D5",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 7,
+   "id": "D5-126",
+   "pool": "D9 and D5",
+   "domain": "D5",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": 2,
+    "with": 2
+   }
+  },
+  {
+   "n": 8,
+   "id": "D5-X03",
+   "pool": "D9 and D5",
+   "domain": "D5",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 9,
+   "id": "D5-X02",
+   "pool": "D9 and D5",
+   "domain": "D5",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 10,
+   "id": "D5-009",
+   "pool": "D9 and D5",
+   "domain": "D5",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 11,
+   "id": "D5-062",
+   "pool": "D9 and D5",
+   "domain": "D5",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 12,
+   "id": "D5-077",
+   "pool": "D9 and D5",
+   "domain": "D5",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": null,
+    "with": null
+   }
+  },
+  {
+   "n": 13,
+   "id": "D5-045",
+   "pool": "D9 and D5",
+   "domain": "D5",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 14,
+   "id": "D9-X08",
+   "pool": "D9 and D5",
+   "domain": "D9",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": null,
+    "with": 1
+   }
+  },
+  {
+   "n": 15,
+   "id": "D9-X09",
+   "pool": "D9 and D5",
+   "domain": "D9",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": 4,
+    "with": 1
+   }
+  },
+  {
+   "n": 16,
+   "id": "D5-007",
+   "pool": "D9 and D5",
+   "domain": "D5",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 17,
+   "id": "D5-146",
+   "pool": "D9 and D5",
+   "domain": "D5",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 18,
+   "id": "D5-082",
+   "pool": "D9 and D5",
+   "domain": "D5",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 19,
+   "id": "D5-012",
+   "pool": "D9 and D5",
+   "domain": "D5",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 20,
+   "id": "D9-X32",
+   "pool": "D9 and D5",
+   "domain": "D9",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": 2,
+    "with": 3
+   }
+  },
+  {
+   "n": 21,
+   "id": "D5-030",
+   "pool": "D9 and D5",
+   "domain": "D5",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": 2,
+    "with": 1
+   }
+  },
+  {
+   "n": 22,
+   "id": "D5-113",
+   "pool": "D9 and D5",
+   "domain": "D5",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": null,
+    "with": 1
+   }
+  },
+  {
+   "n": 23,
+   "id": "D5-052",
+   "pool": "D9 and D5",
+   "domain": "D5",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": 12,
+    "with": 2
+   }
+  },
+  {
+   "n": 24,
+   "id": "D5-017",
+   "pool": "D9 and D5",
+   "domain": "D5",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 25,
+   "id": "D5-138",
+   "pool": "D9 and D5",
+   "domain": "D5",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 26,
+   "id": "D5-057",
+   "pool": "D9 and D5",
+   "domain": "D5",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": 8,
+    "with": 1
+   }
+  },
+  {
+   "n": 27,
+   "id": "D5-144",
+   "pool": "D9 and D5",
+   "domain": "D5",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 28,
+   "id": "D5-056",
+   "pool": "D9 and D5",
+   "domain": "D5",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": null,
+    "with": 1
+   }
+  },
+  {
+   "n": 29,
+   "id": "D5-026",
+   "pool": "D9 and D5",
+   "domain": "D5",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 4
+   }
+  },
+  {
+   "n": 30,
+   "id": "D5-137",
+   "pool": "D9 and D5",
+   "domain": "D5",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 31,
+   "id": "D5-059",
+   "pool": "D9 and D5",
+   "domain": "D5",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 32,
+   "id": "D9-X06",
+   "pool": "D9 and D5",
+   "domain": "D9",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": null,
+    "with": null
+   }
+  },
+  {
+   "n": 33,
+   "id": "D5-100",
+   "pool": "D9 and D5",
+   "domain": "D5",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": 4,
+    "with": 3
+   }
+  },
+  {
+   "n": 34,
+   "id": "D5-036",
+   "pool": "D9 and D5",
+   "domain": "D5",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": null,
+    "with": 1
+   }
+  },
+  {
+   "n": 35,
+   "id": "D5-122",
+   "pool": "D9 and D5",
+   "domain": "D5",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": null,
+    "with": null
+   }
+  },
+  {
+   "n": 36,
+   "id": "D5-035",
+   "pool": "D9 and D5",
+   "domain": "D5",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 37,
+   "id": "D5-129",
+   "pool": "D9 and D5",
+   "domain": "D5",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": null,
+    "with": null
+   }
+  },
+  {
+   "n": 38,
+   "id": "D5-055",
+   "pool": "D9 and D5",
+   "domain": "D5",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": null,
+    "with": 1
+   }
+  },
+  {
+   "n": 39,
+   "id": "D5-136",
+   "pool": "D9 and D5",
+   "domain": "D5",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": null,
+    "with": null
+   }
+  },
+  {
+   "n": 40,
+   "id": "D5-083",
+   "pool": "D9 and D5",
+   "domain": "D5",
+   "hasOther": true,
+   "ranks": {
+    "exact": null,
+    "without": null,
+    "with": null
+   }
+  },
+  {
+   "n": 41,
+   "id": "D2-023",
+   "pool": "other domains",
+   "domain": "D2",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 42,
+   "id": "D7-260",
+   "pool": "other domains",
+   "domain": "D7",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 43,
+   "id": "D1-039",
+   "pool": "other domains",
+   "domain": "D1",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 44,
+   "id": "D7-349",
+   "pool": "other domains",
+   "domain": "D7",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": null,
+    "with": null
+   }
+  },
+  {
+   "n": 45,
+   "id": "D7-033",
+   "pool": "other domains",
+   "domain": "D7",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": 3,
+    "with": 3
+   }
+  },
+  {
+   "n": 46,
+   "id": "D4-185",
+   "pool": "other domains",
+   "domain": "D4",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": 7,
+    "with": 7
+   }
+  },
+  {
+   "n": 47,
+   "id": "D1-029",
+   "pool": "other domains",
+   "domain": "D1",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": 3,
+    "with": 3
+   }
+  },
+  {
+   "n": 48,
+   "id": "D4-260",
+   "pool": "other domains",
+   "domain": "D4",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 49,
+   "id": "D2-177",
+   "pool": "other domains",
+   "domain": "D2",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": null,
+    "with": null
+   }
+  },
+  {
+   "n": 50,
+   "id": "D4-078",
+   "pool": "other domains",
+   "domain": "D4",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": null,
+    "with": null
+   }
+  },
+  {
+   "n": 51,
+   "id": "D2-185",
+   "pool": "other domains",
+   "domain": "D2",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": 2,
+    "with": 2
+   }
+  },
+  {
+   "n": 52,
+   "id": "D4-031",
+   "pool": "other domains",
+   "domain": "D4",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 53,
+   "id": "D4-147",
+   "pool": "other domains",
+   "domain": "D4",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": 5,
+    "with": 5
+   }
+  },
+  {
+   "n": 54,
+   "id": "D8-224",
+   "pool": "other domains",
+   "domain": "D8",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": null,
+    "with": null
+   }
+  },
+  {
+   "n": 55,
+   "id": "D4-326",
+   "pool": "other domains",
+   "domain": "D4",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": null,
+    "with": null
+   }
+  },
+  {
+   "n": 56,
+   "id": "D4-001",
+   "pool": "other domains",
+   "domain": "D4",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": null,
+    "with": null
+   }
+  },
+  {
+   "n": 57,
+   "id": "D8-190",
+   "pool": "other domains",
+   "domain": "D8",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 58,
+   "id": "D8-215",
+   "pool": "other domains",
+   "domain": "D8",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": 10,
+    "with": 10
+   }
+  },
+  {
+   "n": 59,
+   "id": "D8-127",
+   "pool": "other domains",
+   "domain": "D8",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 60,
+   "id": "D7-431",
+   "pool": "other domains",
+   "domain": "D7",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": null,
+    "with": null
+   }
+  },
+  {
+   "n": 61,
+   "id": "D4-084",
+   "pool": "other domains",
+   "domain": "D4",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": 2,
+    "with": 1
+   }
+  },
+  {
+   "n": 62,
+   "id": "D4-169",
+   "pool": "other domains",
+   "domain": "D4",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 63,
+   "id": "D3-106",
+   "pool": "other domains",
+   "domain": "D3",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 64,
+   "id": "D7-098",
+   "pool": "other domains",
+   "domain": "D7",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": 2,
+    "with": 2
+   }
+  },
+  {
+   "n": 65,
+   "id": "D7-114",
+   "pool": "other domains",
+   "domain": "D7",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 66,
+   "id": "D8-140",
+   "pool": "other domains",
+   "domain": "D8",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 67,
+   "id": "D6-146",
+   "pool": "other domains",
+   "domain": "D6",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": null,
+    "with": null
+   }
+  },
+  {
+   "n": 68,
+   "id": "D7-333",
+   "pool": "other domains",
+   "domain": "D7",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 69,
+   "id": "D4-305",
+   "pool": "other domains",
+   "domain": "D4",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 70,
+   "id": "D8-148",
+   "pool": "other domains",
+   "domain": "D8",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 71,
+   "id": "D10-X03",
+   "pool": "other domains",
+   "domain": "D10",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 72,
+   "id": "D7-135",
+   "pool": "other domains",
+   "domain": "D7",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 73,
+   "id": "D7-263",
+   "pool": "other domains",
+   "domain": "D7",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 74,
+   "id": "D2-097",
+   "pool": "other domains",
+   "domain": "D2",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 75,
+   "id": "D8-168",
+   "pool": "other domains",
+   "domain": "D8",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 76,
+   "id": "D8-058",
+   "pool": "other domains",
+   "domain": "D8",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 77,
+   "id": "D7-148",
+   "pool": "other domains",
+   "domain": "D7",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 78,
+   "id": "D4-369",
+   "pool": "other domains",
+   "domain": "D4",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": null,
+    "with": null
+   }
+  },
+  {
+   "n": 79,
+   "id": "D8-095",
+   "pool": "other domains",
+   "domain": "D8",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": 1,
+    "with": 1
+   }
+  },
+  {
+   "n": 80,
+   "id": "D3-184",
+   "pool": "other domains",
+   "domain": "D3",
+   "hasOther": false,
+   "ranks": {
+    "exact": null,
+    "without": null,
+    "with": null
+   }
+  }
+ ],
+ "misses": [
+  {
+   "n": 2,
+   "id": "D9-X18",
+   "pool": "D9 and D5",
+   "rank": null,
+   "kind": "poor ranking"
+  },
+  {
+   "n": 3,
+   "id": "D9-X03",
+   "pool": "D9 and D5",
+   "rank": null,
+   "kind": "no shared word"
+  },
+  {
+   "n": 12,
+   "id": "D5-077",
+   "pool": "D9 and D5",
+   "rank": null,
+   "kind": "poor ranking"
+  },
+  {
+   "n": 32,
+   "id": "D9-X06",
+   "pool": "D9 and D5",
+   "rank": null,
+   "kind": "poor ranking"
+  },
+  {
+   "n": 35,
+   "id": "D5-122",
+   "pool": "D9 and D5",
+   "rank": null,
+   "kind": "poor ranking"
+  },
+  {
+   "n": 37,
+   "id": "D5-129",
+   "pool": "D9 and D5",
+   "rank": null,
+   "kind": "missing name"
+  },
+  {
+   "n": 39,
+   "id": "D5-136",
+   "pool": "D9 and D5",
+   "rank": null,
+   "kind": "poor ranking"
+  },
+  {
+   "n": 40,
+   "id": "D5-083",
+   "pool": "D9 and D5",
+   "rank": null,
+   "kind": "poor ranking"
+  },
+  {
+   "n": 44,
+   "id": "D7-349",
+   "pool": "other domains",
+   "rank": null,
+   "kind": "missing name"
+  },
+  {
+   "n": 46,
+   "id": "D4-185",
+   "pool": "other domains",
+   "rank": 7,
+   "kind": "missing name"
+  },
+  {
+   "n": 49,
+   "id": "D2-177",
+   "pool": "other domains",
+   "rank": null,
+   "kind": "missing name"
+  },
+  {
+   "n": 50,
+   "id": "D4-078",
+   "pool": "other domains",
+   "rank": null,
+   "kind": "no shared word"
+  },
+  {
+   "n": 54,
+   "id": "D8-224",
+   "pool": "other domains",
+   "rank": null,
+   "kind": "missing name"
+  },
+  {
+   "n": 55,
+   "id": "D4-326",
+   "pool": "other domains",
+   "rank": null,
+   "kind": "missing name"
+  },
+  {
+   "n": 56,
+   "id": "D4-001",
+   "pool": "other domains",
+   "rank": null,
+   "kind": "missing name"
+  },
+  {
+   "n": 58,
+   "id": "D8-215",
+   "pool": "other domains",
+   "rank": 10,
+   "kind": "poor ranking"
+  },
+  {
+   "n": 60,
+   "id": "D7-431",
+   "pool": "other domains",
+   "rank": null,
+   "kind": "poor ranking"
+  },
+  {
+   "n": 67,
+   "id": "D6-146",
+   "pool": "other domains",
+   "rank": null,
+   "kind": "missing name"
+  },
+  {
+   "n": 78,
+   "id": "D4-369",
+   "pool": "other domains",
+   "rank": null,
+   "kind": "missing name"
+  },
+  {
+   "n": 80,
+   "id": "D3-184",
+   "pool": "other domains",
+   "rank": null,
+   "kind": "poor ranking"
+  }
+ ],
+ "noAnswer": [
+  {
+   "n": 1,
+   "kind": "near",
+   "toldNothingClose": false,
+   "top": [
+    "D5-137",
+    "D9-X02",
+    "D9-X26"
+   ]
+  },
+  {
+   "n": 2,
+   "kind": "near",
+   "toldNothingClose": false,
+   "top": [
+    "D5-129",
+    "D3-183",
+    "D4-359"
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "near",
+   "toldNothingClose": true,
+   "top": []
+  },
+  {
+   "n": 4,
+   "kind": "near",
+   "toldNothingClose": true,
+   "top": []
+  },
+  {
+   "n": 5,
+   "kind": "near",
+   "toldNothingClose": false,
+   "top": [
+    "D1-052",
+    "D1-012",
+    "D4-433"
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "near",
+   "toldNothingClose": true,
+   "top": []
+  },
+  {
+   "n": 7,
+   "kind": "near",
+   "toldNothingClose": true,
+   "top": []
+  },
+  {
+   "n": 8,
+   "kind": "near",
+   "toldNothingClose": true,
+   "top": []
+  },
+  {
+   "n": 9,
+   "kind": "near",
+   "toldNothingClose": true,
+   "top": []
+  },
+  {
+   "n": 10,
+   "kind": "near",
+   "toldNothingClose": true,
+   "top": []
+  },
+  {
+   "n": 11,
+   "kind": "near",
+   "toldNothingClose": true,
+   "top": []
+  },
+  {
+   "n": 12,
+   "kind": "near",
+   "toldNothingClose": true,
+   "top": []
+  },
+  {
+   "n": 13,
+   "kind": "near",
+   "toldNothingClose": true,
+   "top": []
+  },
+  {
+   "n": 14,
+   "kind": "near",
+   "toldNothingClose": true,
+   "top": []
+  },
+  {
+   "n": 15,
+   "kind": "near",
+   "toldNothingClose": true,
+   "top": []
+  },
+  {
+   "n": 16,
+   "kind": "far",
+   "toldNothingClose": true,
+   "top": []
+  },
+  {
+   "n": 17,
+   "kind": "far",
+   "toldNothingClose": true,
+   "top": []
+  },
+  {
+   "n": 18,
+   "kind": "far",
+   "toldNothingClose": true,
+   "top": []
+  },
+  {
+   "n": 19,
+   "kind": "far",
+   "toldNothingClose": true,
+   "top": []
+  },
+  {
+   "n": 20,
+   "kind": "far",
+   "toldNothingClose": false,
+   "top": [
+    "D8-213",
+    "D5-X02",
+    "D8-214"
+   ]
+  },
+  {
+   "n": 21,
+   "kind": "far",
+   "toldNothingClose": true,
+   "top": []
+  },
+  {
+   "n": 22,
+   "kind": "far",
+   "toldNothingClose": true,
+   "top": []
+  },
+  {
+   "n": 23,
+   "kind": "far",
+   "toldNothingClose": true,
+   "top": []
+  },
+  {
+   "n": 24,
+   "kind": "far",
+   "toldNothingClose": true,
+   "top": []
+  },
+  {
+   "n": 25,
+   "kind": "far",
+   "toldNothingClose": true,
+   "top": []
+  },
+  {
+   "n": 26,
+   "kind": "far",
+   "toldNothingClose": true,
+   "top": []
+  },
+  {
+   "n": 27,
+   "kind": "far",
+   "toldNothingClose": true,
+   "top": []
+  },
+  {
+   "n": 28,
+   "kind": "far",
+   "toldNothingClose": true,
+   "top": []
+  },
+  {
+   "n": 29,
+   "kind": "far",
+   "toldNothingClose": true,
+   "top": []
+  },
+  {
+   "n": 30,
+   "kind": "far",
+   "toldNothingClose": true,
+   "top": []
+  }
+ ],
+ "nearest": {
+  "reworded": [
+   {
+    "of": "D5-120",
+    "rank": 2,
+    "top": 6.25
+   },
+   {
+    "of": "D7-X11",
+    "rank": 1,
+    "top": 61.17
+   },
+   {
+    "of": "D10-X22",
+    "rank": 1,
+    "top": 44.8
+   },
+   {
+    "of": "D3-020",
+    "rank": 1,
+    "top": 4.41
+   },
+   {
+    "of": "D4-187",
+    "rank": 1,
+    "top": 19.58
+   },
+   {
+    "of": "D4-134",
+    "rank": 3,
+    "top": 43.28
+   },
+   {
+    "of": "D6-136",
+    "rank": 1,
+    "top": 21.17
+   },
+   {
+    "of": "D7-348",
+    "rank": 4,
+    "top": 2.04
+   },
+   {
+    "of": "D4-203",
+    "rank": null,
+    "top": 9.21
+   },
+   {
+    "of": "D7-227",
+    "rank": 1,
+    "top": 45.88
+   },
+   {
+    "of": "D8-012",
+    "rank": 2,
+    "top": 21.8
+   },
+   {
+    "of": "D2-186",
+    "rank": 1,
+    "top": 60.3
+   },
+   {
+    "of": "D4-222",
+    "rank": 1,
+    "top": 23.75
+   },
+   {
+    "of": "D4-261",
+    "rank": 1,
+    "top": 22.33
+   },
+   {
+    "of": "D4-317",
+    "rank": 1,
+    "top": 4.18
+   }
+  ],
+  "new": [
+   {
+    "name": "Kelvin transform",
+    "top": 17.25,
+    "first": "D5-129"
+   },
+   {
+    "name": "Fredkin gate",
+    "top": 22.78,
+    "first": "D5-137"
+   },
+   {
+    "name": "Huffman coding",
+    "top": 0.23,
+    "first": "D9-X30"
+   },
+   {
+    "name": "Logit transform",
+    "top": 8.16,
+    "first": "D8-106"
+   },
+   {
+    "name": "Kalman filter",
+    "top": 0.77,
+    "first": "D9-X07"
+   },
+   {
+    "name": "Viterbi decoding",
+    "top": 1.85,
+    "first": "D5-X10"
+   },
+   {
+    "name": "Standard score",
+    "top": 2.62,
+    "first": "D4-197"
+   },
+   {
+    "name": "Collatz map",
+    "top": 7.55,
+    "first": "D2-X07"
+   },
+   {
+    "name": "Runge-Kutta step",
+    "top": 0.54,
+    "first": "D8-104"
+   },
+   {
+    "name": "Bisection method",
+    "top": 1.07,
+    "first": "D9-X25"
+   },
+   {
+    "name": "Diffie-Hellman key exchange",
+    "top": 1.88,
+    "first": "D9-X20"
+   },
+   {
+    "name": "PageRank",
+    "top": 11.09,
+    "first": "D5-X03"
+   },
+   {
+    "name": "k-means clustering",
+    "top": 1.11,
+    "first": "D7-238"
+   },
+   {
+    "name": "Histogram equalization",
+    "top": 0.39,
+    "first": "D2-090"
+   },
+   {
+    "name": "Moving average filter",
+    "top": 0.98,
+    "first": "D2-016"
+   }
+  ]
+ }
+}
