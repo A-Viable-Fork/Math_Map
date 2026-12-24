@@ -50,3 +50,7 @@ The D9 entries carry one context label in `invariants.js`, `compartment-context`
 ## Android bindings
 
 `android.js` binds the D9 entries to Android APIs at one pinned AOSP tag, from the MM-DR-002 round. Each binding grades the platform primitive and the whole D9 contract separately (enforced, monitored, unknown, not observable); its sources are hash-only rows of files read at the tag, five of whose hashes this repository's grading fetched and reproduced. Where the grading added a fact the generator missed, it sits in `gradingNote`, apart from the generator's text.
+
+## Other names
+
+`othernames.js` lists, for some entries, the words a beginner or a neighbouring field would use to look for them ("upload" for D9-X01 Send, "make data normal" for the Box-Cox transformation). They exist so the word search (`scripts/wordsearch.mjs`, `search_entries` with `words`, `mathmap.mjs --words`) finds an entry without its own wording. Each list names its entry by id and by the map's exact name. Other names are **authored**, written here from common usage, and are **for finding only**: never a claim about the entry, never merged into its fields, and shown apart from them, as `otherNames { names, grade: "authored", use: "finding only" }` in `map.json`. One other name may belong to several entries. A search result says, word by word, whether a word matched the entry itself or only an other name. For the first trial (queue job ms1) every entry of D9 and D5 has other names and no other domain does, so a check can see whether named entries push unnamed ones down.

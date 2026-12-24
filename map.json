@@ -1,7 +1,7 @@
 {
  "about": "A typed map of mathematical transformations: input, output, preserved and broken invariants, functional tags. Landed entries, an authored fill layer, and receipted additions; every entry states its origin.",
  "builtFrom": {
-  "commit": "5393b7732e9a430ff6134f522f9ea0b75c135d72"
+  "commit": "342f8eb7366c996d4bcd1b2c03b54201b4d542b8"
  },
  "domains": {
   "D1": {
@@ -34146,6 +34146,17 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "projection of a radial profile",
+     "line of sight integral",
+     "inverse abel",
+     "plasma tomography",
+     "radially symmetric image"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -34178,6 +34189,15 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "laplace-like transform",
+     "integral transform for odes",
+     "laplace variant"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -34209,6 +34229,16 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "linear map plus shift",
+     "scale rotate translate",
+     "affine map",
+     "shear"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -34237,6 +34267,16 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "reduce one problem to another",
+     "complexity reduction",
+     "kolmogorov complexity",
+     "problem reduction"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -34263,6 +34303,17 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "variance stabilizing",
+     "make count data gaussian",
+     "photon noise",
+     "poisson noise to gaussian",
+     "square root of counts"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -34292,6 +34343,17 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "amp",
+     "belief propagation",
+     "compressed sensing decoder",
+     "iterative decoding",
+     "message passing"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -34318,6 +34380,16 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "angular transformation",
+     "proportions transform",
+     "percentages to normal",
+     "binomial variance stabilizing"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -34351,6 +34423,15 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "spherical expansion",
+     "legendre functions",
+     "expansion on a sphere"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -34378,6 +34459,16 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "genie aided bound",
+     "capacity upper bound",
+     "list decoding helper",
+     "channel capacity bound"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -34404,6 +34495,14 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "conjugacy graph",
+     "group based cryptography"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -34437,6 +34536,14 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "wave equation solution",
+     "integral transform for waves"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -34469,6 +34576,17 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "tustin method",
+     "analog to digital filter",
+     "s to z",
+     "discretize a filter",
+     "trapezoidal rule"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -34496,6 +34614,16 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "quasiparticles",
+     "mix creation and annihilation operators",
+     "superconductivity",
+     "squeezing"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -34525,6 +34653,17 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "power transform",
+     "make data normal",
+     "fix skewed data",
+     "normalize skew",
+     "lambda transform"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -34551,6 +34690,15 @@
     "output": "sourced",
     "preserved": "sourced",
     "broken": "unsupported"
+   },
+   "otherNames": {
+    "names": [
+     "generate normal random numbers",
+     "gaussian random numbers from uniform",
+     "random normal sampler"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "audited",
    "auditVerdict": "partly unsupported"
@@ -34582,6 +34730,17 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "bwt",
+     "block sorting",
+     "bzip2",
+     "compression preprocessing",
+     "text compression"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -34615,6 +34774,16 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "new solutions from old",
+     "solitons",
+     "integrable equations",
+     "kdv solutions"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -34641,6 +34810,15 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "shift brownian motion",
+     "translate wiener measure",
+     "change of measure"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -34672,6 +34850,16 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "girsanov theorem",
+     "change of drift",
+     "change of measure",
+     "semimartingale drift"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -34702,6 +34890,15 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "symplectic map",
+     "hamiltonian mechanics change of variables",
+     "phase space change"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -34728,6 +34925,17 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "substitution",
+     "jacobian",
+     "density of a function of a random variable",
+     "transform a probability density",
+     "u substitution"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -34761,6 +34969,15 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "chirp analysis",
+     "time frequency with sweeps",
+     "radar chirp"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -34792,6 +35009,15 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "channel state duality",
+     "choi matrix",
+     "quantum channel as a state"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -34825,6 +35051,16 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "quantum channel",
+     "quantum operation",
+     "noise on a qubit",
+     "quantum noise"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -34857,6 +35093,15 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "angle preserving map",
+     "conformal map",
+     "map that keeps angles"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -34883,6 +35128,16 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "controlled not",
+     "controlled x",
+     "entangling gate",
+     "xor gate on qubits"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -34916,6 +35171,16 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "change coordinates",
+     "switch coordinate system",
+     "polar to cartesian",
+     "chart change"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -34944,6 +35209,16 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "large deviations rate function",
+     "exponential tilting",
+     "rare event probability",
+     "chernoff bound"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -34970,6 +35245,14 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "cube data",
+     "fix left skew"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -35013,6 +35296,15 @@
      "url": "https://github.com/leanprover-community/mathlib4/blob/380f2aafb622cb2c1c93dac545b6389083c68c51/Mathlib/Geometry/Manifold/Diffeomorph.lean"
     }
    ],
+   "otherNames": {
+    "names": [
+     "smooth bijection",
+     "smooth change of shape",
+     "smooth deformation"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "audited",
    "auditVerdict": "partly unsupported"
   },
@@ -35046,6 +35338,15 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "dht",
+     "real fourier transform",
+     "hartley"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -35073,6 +35374,15 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "quantum circuit synthesis",
+     "fewer cnots",
+     "unitary decomposition"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -35106,6 +35416,15 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "dst",
+     "sine series",
+     "fourier sine for sequences"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -35138,6 +35457,17 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "dwt",
+     "wavelets",
+     "multiresolution",
+     "image compression wavelets",
+     "jpeg 2000"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -35164,6 +35494,15 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "coherent state",
+     "displacement operator",
+     "shift a quantum oscillator"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -35196,6 +35535,16 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "distance map",
+     "how far from the edge",
+     "nearest boundary distance",
+     "distance field"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -35365,6 +35714,15 @@
      "evidence": "sourced"
     }
    ],
+   "otherNames": {
+    "names": [
+     "condition a markov process",
+     "bridge process",
+     "process conditioned to survive"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "audited",
    "auditVerdict": "confirmed",
    "landedAuditVerdict": "imprecise"
@@ -35394,6 +35752,15 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "kramers-wannier duality",
+     "high temperature low temperature",
+     "ising duality"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -35427,6 +35794,15 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "area preserving map",
+     "keep areas",
+     "symplectic map in 2d"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -35454,6 +35830,16 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "risk neutral measure",
+     "option pricing",
+     "arbitrage free pricing",
+     "derivative pricing"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -35480,6 +35866,14 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "exponential connection",
+     "information geometry"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -35513,6 +35907,18 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "fft",
+     "fast dft",
+     "frequency spectrum",
+     "frequencies in a sound",
+     "cooley-tukey",
+     "spectrum analyzer"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -35544,6 +35950,15 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "mallat algorithm",
+     "fast dwt",
+     "filter bank wavelets"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -35577,6 +35992,14 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "legendre series",
+     "polynomial expansion on an interval"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -35603,6 +36026,16 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "fisher z",
+     "correlation to normal",
+     "confidence interval for correlation",
+     "arctanh of r"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -35636,6 +36069,17 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "frequency spectrum",
+     "spectrum",
+     "frequencies in a signal",
+     "frequencies in a sound",
+     "decompose into sine waves"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -35667,6 +36111,14 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "cosine transform",
+     "even function spectrum"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -35700,6 +36152,14 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "sine transform",
+     "odd function spectrum"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -35731,6 +36191,15 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "fbi transform",
+     "microlocal analysis",
+     "wave packet transform"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -35764,6 +36233,15 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "frft",
+     "rotate time frequency",
+     "partial fourier"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -35791,6 +36269,15 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "fractal compression",
+     "iterated function system",
+     "self-similar image"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -35824,6 +36311,16 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "gaussian window",
+     "time frequency",
+     "spectrogram",
+     "windowed fourier"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -35855,6 +36352,15 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "banach algebra",
+     "commutative algebra to functions",
+     "spectrum of an algebra"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -35889,6 +36395,16 @@
     "preserved": "sourced",
     "broken": "sourced"
    },
+   "otherNames": {
+    "names": [
+     "girsanov theorem",
+     "change of drift",
+     "change of measure",
+     "risk neutral drift"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "audited",
    "auditVerdict": "confirmed"
   },
@@ -35920,6 +36436,15 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "superposition gate",
+     "put a qubit in superposition",
+     "plus state"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -35953,6 +36478,15 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "walsh transform",
+     "plus minus matrix",
+     "boolean fourier"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -35984,6 +36518,15 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "bessel transform",
+     "fourier in cylindrical coordinates",
+     "radial fourier"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -36017,6 +36560,14 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "real fourier transform",
+     "cas kernel"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -36048,6 +36599,14 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "hermite expansion",
+     "gaussian basis"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -36081,6 +36640,16 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "90 degree phase shift",
+     "analytic signal",
+     "envelope of a signal",
+     "quadrature"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -36111,6 +36680,15 @@
     "output": "imprecise",
     "preserved": "sourced",
     "broken": "unsupported"
+   },
+   "otherNames": {
+    "names": [
+     "integral kernel operator",
+     "compact operator",
+     "kernel operator"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "audited",
    "auditVerdict": "partly unsupported"
@@ -36145,6 +36723,15 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "continuous deformation",
+     "topological equivalence",
+     "rubber sheet"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -36175,6 +36762,16 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "pca",
+     "principal components",
+     "decorrelate",
+     "karhunen-loeve"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -36208,6 +36805,16 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "detect lines in an image",
+     "find circles",
+     "shape detection",
+     "line detection"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -36236,6 +36843,15 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "auxiliary field",
+     "decouple interactions",
+     "gaussian trick"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -36262,6 +36878,16 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "weighted sampling",
+     "variance reduction",
+     "sample from another distribution",
+     "rare event simulation"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -36295,6 +36921,15 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "bromwich integral",
+     "back to time domain",
+     "undo laplace"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -36326,6 +36961,14 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "undo mellin",
+     "back from mellin"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -36359,6 +37002,16 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "solitons",
+     "solve kdv",
+     "nonlinear fourier",
+     "integrable pde solution"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -36385,6 +37038,16 @@
     "output": "sourced",
     "preserved": "sourced",
     "broken": "unsupported"
+   },
+   "otherNames": {
+    "names": [
+     "inverse cdf sampling",
+     "sample from a distribution",
+     "generate random numbers from a cdf",
+     "quantile sampling"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "audited",
    "auditVerdict": "partly unsupported"
@@ -36417,6 +37080,14 @@
     "output": "sourced",
     "preserved": "sourced",
     "broken": "unsupported"
+   },
+   "otherNames": {
+    "names": [
+     "undo bilateral laplace",
+     "inverse bilateral laplace"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "audited",
    "auditVerdict": "partly unsupported"
@@ -36489,6 +37160,15 @@
      }
     ]
    },
+   "otherNames": {
+    "names": [
+     "circle inversion",
+     "reflect in a circle",
+     "inversive geometry"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "audited",
    "auditVerdict": "imprecise",
    "landedAuditVerdict": "imprecise"
@@ -36522,6 +37202,15 @@
     "preserved": "sourced",
     "broken": "sourced"
    },
+   "otherNames": {
+    "names": [
+     "big number multiplication",
+     "mersenne prime search",
+     "weighted fft"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "audited",
    "auditVerdict": "confirmed"
   },
@@ -36553,6 +37242,16 @@
     "output": "sourced",
     "preserved": "imprecise",
     "broken": "unsupported"
+   },
+   "otherNames": {
+    "names": [
+     "rigid motion",
+     "distance preserving",
+     "move without stretching",
+     "rotate and translate"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "audited",
    "auditVerdict": "imprecise"
@@ -36587,6 +37286,14 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "jacobi polynomials",
+     "orthogonal polynomial expansion"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -36620,6 +37327,15 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "spins to fermions",
+     "qubits to fermions",
+     "fermion encoding"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -36648,6 +37364,18 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "klt",
+     "pca",
+     "principal components",
+     "reduce dimensions",
+     "optimal basis",
+     "eigenfaces"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -36674,6 +37402,14 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "connection on a statistical manifold",
+     "information geometry"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -36707,6 +37443,15 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "kraus operators",
+     "operator sum",
+     "quantum channel"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -36733,6 +37478,15 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "kt estimator",
+     "universal compression",
+     "graph compression"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -36766,6 +37520,14 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "laguerre expansion",
+     "half line expansion"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -36792,6 +37554,15 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "make noise additive",
+     "sde transform",
+     "variance stabilizing for sdes"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -36825,6 +37596,16 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "solve differential equations",
+     "s domain",
+     "transfer function",
+     "moment generating function"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -36856,6 +37637,14 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "carson transform",
+     "operational calculus"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -36889,6 +37678,14 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "laplace of a distribution",
+     "transform of a cdf"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -36915,6 +37712,16 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "saddle point approximation",
+     "approximate an integral",
+     "large n integral",
+     "steepest descent"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -36949,6 +37756,16 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "convex conjugate",
+     "dual function",
+     "free energy",
+     "hamiltonian from lagrangian"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -36982,6 +37799,16 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "convex conjugate",
+     "fenchel conjugate",
+     "duality",
+     "rate function"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -37014,6 +37841,15 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "lct",
+     "generalized fourier",
+     "optics transform"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -37041,6 +37877,18 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "rescale",
+     "normalize",
+     "change units",
+     "standardize",
+     "z score",
+     "shift and scale"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -37067,6 +37915,17 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "log scale",
+     "take the log",
+     "log transform",
+     "fix right skew",
+     "exponential growth to line"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -37100,6 +37959,15 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "multiplicative fourier",
+     "scale invariant transform",
+     "mellin"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -37128,6 +37996,16 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "mcmc",
+     "markov chain monte carlo",
+     "sample from a complicated distribution",
+     "bayesian sampling"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -37154,6 +38032,15 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "gaussian process supremum",
+     "packing numbers",
+     "relay capacity"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -37187,6 +38074,15 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "discrete tomography",
+     "redundant projections",
+     "distributed storage"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -37215,6 +38111,15 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "reciprocal",
+     "one over x",
+     "invert values"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -37241,6 +38146,14 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "mixture connection",
+     "information geometry"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -37274,6 +38187,15 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "fractional linear map",
+     "linear fractional transformation",
+     "conformal map of the sphere"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -37305,6 +38227,13 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "integral transform variant"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -37338,6 +38267,16 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "ntt",
+     "fft over integers",
+     "modular fft",
+     "exact convolution"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -37365,6 +38304,15 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "reduced density matrix",
+     "trace out a subsystem",
+     "ignore part of a system"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -37391,6 +38339,15 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "peres-horodecki",
+     "entanglement test",
+     "ppt criterion"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -37423,6 +38380,16 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "bit flip",
+     "flip a qubit",
+     "quantum not",
+     "x gate"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -37451,6 +38418,14 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "y gate",
+     "bit and phase flip"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -37478,6 +38453,14 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "phase flip",
+     "z gate"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -37511,6 +38494,16 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "homography",
+     "keystone correction",
+     "warp an image",
+     "camera perspective"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -37539,6 +38532,15 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "raise to a power",
+     "power transform",
+     "make data normal"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -37566,6 +38568,17 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "pca",
+     "principal components",
+     "dimensionality reduction",
+     "reduce dimensions",
+     "decorrelate"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -37599,6 +38612,15 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "homography",
+     "perspective map",
+     "collineation"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -37625,6 +38647,15 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "fit a distribution to quantiles",
+     "metalog",
+     "expert elicitation"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -37653,6 +38684,15 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "qft",
+     "shor's algorithm",
+     "quantum fft"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -37679,6 +38719,14 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "conjugacy graph",
+     "group based cryptography"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -37712,6 +38760,16 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "ct scan",
+     "tomography",
+     "sinogram",
+     "projections of an image"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -37738,6 +38796,15 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "slepian-wolf",
+     "distributed compression",
+     "hashing into bins"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -37770,6 +38837,14 @@
     "preserved": "sourced",
     "broken": "imprecise"
    },
+   "otherNames": {
+    "names": [
+     "boxcar window",
+     "rectangular window spectrogram"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "audited",
    "auditVerdict": "confirmed"
   },
@@ -37798,6 +38873,15 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "accept reject",
+     "sample from a distribution",
+     "acceptance rejection"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -37824,6 +38908,15 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "sample a stream",
+     "random sample of unknown size",
+     "streaming sample"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -37853,6 +38946,14 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "x rotation",
+     "rotate a qubit"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -37880,6 +38981,14 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "y rotation",
+     "rotate a qubit"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -37909,6 +39018,15 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "z rotation",
+     "phase rotation",
+     "rotate a qubit"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -37935,6 +39053,14 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "field automorphism twisted linear map",
+     "frobenius twisted map"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -37968,6 +39094,16 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "series acceleration",
+     "transform a sequence",
+     "binomial transform",
+     "euler transform"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -38000,6 +39136,14 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "laplace-like transform",
+     "laplace variant"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -38026,6 +39170,16 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "shift a sequence",
+     "time shift",
+     "shift map",
+     "stationarity"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -38059,6 +39213,16 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "stft",
+     "spectrogram",
+     "windowed fourier",
+     "time frequency"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -38091,6 +39255,16 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "scale and rotate",
+     "shape preserving",
+     "similar figures",
+     "zoom"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -38118,6 +39292,16 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "pick at random",
+     "random sample",
+     "lottery sample",
+     "survey sample"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -38144,6 +39328,14 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "polytope approximation",
+     "approximate a convex set"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -38177,6 +39369,15 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "spherical harmonics",
+     "expansion on a sphere",
+     "fourier on a sphere"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -38203,6 +39404,15 @@
     "output": "sourced",
     "preserved": "sourced",
     "broken": "unsupported"
+   },
+   "otherNames": {
+    "names": [
+     "take the square root",
+     "variance stabilizing",
+     "count data transform"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "audited",
    "auditVerdict": "partly unsupported"
@@ -38232,6 +39442,15 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "fold a graph",
+     "simplify an automaton",
+     "subgroup graph"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -38259,6 +39478,15 @@
     "output": "sourced",
     "preserved": "unsupported",
     "broken": "unsupported"
+   },
+   "otherNames": {
+    "names": [
+     "folding graphs",
+     "core graph",
+     "subgroup membership"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "audited",
    "auditVerdict": "imprecise"
@@ -38293,6 +39521,15 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "cauchy transform",
+     "resolvent",
+     "random matrix spectrum"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -38326,6 +39563,15 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "dilation",
+     "channel as unitary plus environment",
+     "purification of a channel"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -38356,6 +39602,14 @@
     "output": "sourced",
     "preserved": "sourced",
     "broken": "unsupported"
+   },
+   "otherNames": {
+    "names": [
+     "stirling numbers",
+     "sequence transform"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "audited",
    "auditVerdict": "partly unsupported"
@@ -38390,6 +39644,14 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "laplace-like transform",
+     "laplace variant"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -38418,6 +39680,14 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "swap two qubits",
+     "exchange qubits"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -38444,6 +39714,15 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "every kth item",
+     "interval sampling",
+     "regular sample"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -38472,6 +39751,15 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "random time change",
+     "dambis-dubins-schwarz",
+     "clock change"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -38498,6 +39786,15 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "remove drift",
+     "change of drift",
+     "girsanov"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -38530,6 +39827,14 @@
     "preserved": "sourced",
     "broken": "imprecise"
    },
+   "otherNames": {
+    "names": [
+     "bilateral laplace",
+     "laplace on the whole line"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "audited",
    "auditVerdict": "confirmed"
   },
@@ -38557,6 +39862,16 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "reversible quantum operation",
+     "unitary",
+     "quantum gate",
+     "rotation"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -38590,6 +39905,15 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "walsh transform",
+     "hadamard transform",
+     "sequency"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -38621,6 +39945,15 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "image segmentation",
+     "separate touching objects",
+     "watershed segmentation"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -38654,6 +39987,16 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "wavelets",
+     "multiscale analysis",
+     "cwt",
+     "time scale"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -38685,6 +40028,16 @@
     "output": "unchecked",
     "preserved": "unchecked",
     "broken": "unchecked"
+   },
+   "otherNames": {
+    "names": [
+     "gaussian blur",
+     "heat kernel smoothing",
+     "gaussian convolution",
+     "smooth a function"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "landed"
   },
@@ -38718,6 +40071,15 @@
     "preserved": "unchecked",
     "broken": "unchecked"
    },
+   "otherNames": {
+    "names": [
+     "line integrals",
+     "ct scan",
+     "tomography"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "landed"
   },
   {
@@ -38748,6 +40110,16 @@
     "output": "sourced",
     "preserved": "imprecise",
     "broken": "sourced"
+   },
+   "otherNames": {
+    "names": [
+     "star delta",
+     "wye delta",
+     "three phase network",
+     "resistor network"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "audited",
    "auditVerdict": "imprecise"
@@ -38780,6 +40152,16 @@
     "output": "imprecise",
     "preserved": "imprecise",
     "broken": "sourced"
+   },
+   "otherNames": {
+    "names": [
+     "generating function",
+     "discrete laplace",
+     "digital filter analysis",
+     "z domain"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "audited",
    "auditVerdict": "confirmed"
@@ -66588,6 +67970,16 @@
      ]
     }
    ],
+   "otherNames": {
+    "names": [
+     "escape over a barrier",
+     "arrhenius rate",
+     "reaction rate",
+     "thermal activation"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "receipted"
   },
   {
@@ -66659,6 +68051,15 @@
      ]
     }
    ],
+   "otherNames": {
+    "names": [
+     "hitting time",
+     "when a random walk first reaches a level",
+     "levy distribution"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "receipted"
   },
   {
@@ -67333,6 +68734,16 @@
     "preserved": "sourced",
     "broken": "sourced"
    },
+   "otherNames": {
+    "names": [
+     "markov chain on a graph",
+     "pagerank",
+     "random surfer",
+     "graph walk"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "receipted"
   },
   {
@@ -67374,6 +68785,15 @@
     "output": "sourced",
     "preserved": "sourced",
     "broken": "sourced"
+   },
+   "otherNames": {
+    "names": [
+     "infinitesimal generator",
+     "semigroup",
+     "feller process"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "receipted"
   },
@@ -68603,6 +70023,16 @@
     "preserved": "sourced",
     "broken": "sourced"
    },
+   "otherNames": {
+    "names": [
+     "label cover",
+     "two prover game",
+     "nonlocal game",
+     "pcp"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "receipted"
   },
   {
@@ -69090,6 +70520,15 @@
     "preserved": "sourced",
     "broken": "sourced"
    },
+   "otherNames": {
+    "names": [
+     "parallel repetition",
+     "amplify a gap",
+     "repeated game"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "receipted"
   },
   {
@@ -69330,6 +70769,15 @@
     "preserved": "sourced",
     "broken": "sourced"
    },
+   "otherNames": {
+    "names": [
+     "noisy test",
+     "subspace test",
+     "pcp soundness"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "receipted"
   },
   {
@@ -69373,6 +70821,15 @@
     "preserved": "sourced",
     "broken": "sourced"
    },
+   "otherNames": {
+    "names": [
+     "advice from a test",
+     "pcp soundness",
+     "decoding from a test"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "receipted"
   },
   {
@@ -69415,6 +70872,15 @@
     "output": "sourced",
     "preserved": "sourced",
     "broken": "sourced"
+   },
+   "otherNames": {
+    "names": [
+     "total variation bound",
+     "sparse to uniform",
+     "distance between distributions"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "receipted"
   },
@@ -69463,6 +70929,15 @@
     "preserved": "sourced",
     "broken": "sourced"
    },
+   "otherNames": {
+    "names": [
+     "local decoding",
+     "affine witness",
+     "decode locally"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "receipted"
   },
   {
@@ -69505,6 +70980,15 @@
     "output": "sourced",
     "preserved": "sourced",
     "broken": "sourced"
+   },
+   "otherNames": {
+    "names": [
+     "local decoding bound",
+     "parity source",
+     "decoding probability"
+    ],
+    "grade": "authored",
+    "use": "finding only"
    },
    "tier": "receipted"
   },
@@ -70886,6 +72370,16 @@
     "preserved": "sourced",
     "broken": "sourced"
    },
+   "otherNames": {
+    "names": [
+     "entanglement test",
+     "ppt criterion",
+     "peres-horodecki",
+     "is this state entangled"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "receipted"
   },
   {
@@ -71285,6 +72779,19 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "upload",
+     "post a message",
+     "transmit",
+     "network request",
+     "push data out",
+     "egress",
+     "outbound call"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -71541,6 +73048,18 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "save",
+     "write to disk",
+     "persist",
+     "put",
+     "save a file",
+     "database write"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -71773,6 +73292,18 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "take a reading",
+     "camera capture",
+     "measure",
+     "sample a device",
+     "microphone input",
+     "gps fix"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -72006,6 +73537,18 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "sandbox",
+     "container",
+     "jail",
+     "separate process",
+     "compartment",
+     "virtual machine"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -72190,6 +73733,17 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "give permission",
+     "allow access",
+     "issue a token",
+     "authorize",
+     "hand out a key"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -72365,6 +73919,17 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "take away permission",
+     "cancel access",
+     "invalidate tokens",
+     "revoke a key",
+     "log out everywhere"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -72568,6 +74133,17 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "load",
+     "open a file",
+     "fetch from storage",
+     "database read",
+     "get saved data"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -72788,6 +74364,17 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "compute",
+     "calculate",
+     "pure function",
+     "side-effect free calculation",
+     "run a formula"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -72988,6 +74575,17 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "create a new object",
+     "make a new file",
+     "new handle",
+     "allocate memory",
+     "mint an id"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -73173,6 +74771,17 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "make public",
+     "release private data",
+     "lower secrecy",
+     "unredact",
+     "share outside"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -73344,6 +74953,17 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "trust this input",
+     "vouch for data",
+     "mark as checked",
+     "approve untrusted input",
+     "sanitize and accept"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -73521,6 +75141,17 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "narrow a permission",
+     "read-only copy of access",
+     "restrict a token",
+     "least privilege",
+     "scoped key"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -73716,6 +75347,17 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "pass a permission on",
+     "share access",
+     "act on behalf of",
+     "hand over a key",
+     "delegation"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -73910,6 +75552,18 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "start a process",
+     "launch a job",
+     "fork",
+     "run in background",
+     "new thread",
+     "kick off a worker"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -74061,6 +75715,17 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "wait for a job",
+     "collect a result",
+     "await",
+     "wait for a thread to finish",
+     "gather output"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -74245,6 +75910,17 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "intercept calls",
+     "middleware",
+     "hook",
+     "mock side effects",
+     "interpreter for effects"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -74438,6 +76114,17 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "encrypt",
+     "lock data",
+     "scramble with a key",
+     "keystore encryption",
+     "seal"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -74657,6 +76344,17 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "decrypt",
+     "unlock data",
+     "unscramble",
+     "keystore decryption",
+     "open sealed data"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -74829,6 +76527,17 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "sign",
+     "approve",
+     "digital signature",
+     "sign off",
+     "consent receipt"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -75012,6 +76721,17 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "check a signature",
+     "verify",
+     "validate signed data",
+     "authenticate a message",
+     "is this signed"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -75203,6 +76923,17 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "audit log",
+     "tamper-evident log",
+     "write a log entry",
+     "record what happened",
+     "hash chain"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -75384,6 +77115,18 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "delete",
+     "wipe",
+     "erase",
+     "shred",
+     "remove all copies",
+     "forget data"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -75557,6 +77300,17 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "one-time code",
+     "nonce",
+     "random token",
+     "replay protection",
+     "challenge"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -75727,6 +77481,17 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "permission check",
+     "access control",
+     "is this allowed",
+     "authorization check",
+     "policy check"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -75915,6 +77680,17 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "approved merge",
+     "owner sign-off",
+     "merge a change",
+     "accept a pull request",
+     "commit with approval"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -76123,6 +77899,17 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "compare and swap",
+     "atomic update",
+     "optimistic locking",
+     "update if unchanged",
+     "version check"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -76324,6 +78111,16 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "run a local service",
+     "dispatch a job",
+     "call a component",
+     "start a helper"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -76490,6 +78287,16 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "signed log entry",
+     "receipt",
+     "self-describing record",
+     "record an action"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -76626,6 +78433,17 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "merge logs",
+     "combine journals",
+     "union of logs",
+     "sync append-only lists",
+     "crdt merge"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -76720,6 +78538,17 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "build a package",
+     "nix build",
+     "compile",
+     "fetch from cache",
+     "substitute"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -76822,6 +78651,16 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "download with checksum",
+     "verified download",
+     "fetch by hash",
+     "pinned download"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -76914,6 +78753,16 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "pure evaluation",
+     "reproducible evaluation",
+     "no ambient inputs",
+     "hermetic build config"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -76993,6 +78842,16 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "impure evaluation",
+     "read environment",
+     "nix impure",
+     "non-reproducible evaluation"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -77080,6 +78939,17 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "lock a dependency",
+     "pin a version",
+     "lockfile",
+     "flake lock",
+     "freeze an input"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -77180,6 +79050,16 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "patch a package set",
+     "override packages",
+     "nix overlay",
+     "customize packages"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -77266,6 +79146,17 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "apply config",
+     "nixos-rebuild switch",
+     "update the system",
+     "deploy configuration",
+     "activate"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -77345,6 +79236,16 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "undo an update",
+     "rollback",
+     "go back to previous version",
+     "restore previous system"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -77402,6 +79303,16 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "clean up disk",
+     "garbage collection",
+     "free space",
+     "remove unused packages"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -77459,6 +79370,16 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "delete old versions",
+     "prune generations",
+     "remove old rollbacks",
+     "clean old profiles"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -77582,6 +79503,16 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "guarded action",
+     "checked side effect",
+     "commit through a gate",
+     "policy-enforced action"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -77693,6 +79624,17 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "resize a web page",
+     "fit to screen",
+     "zoom a page",
+     "responsive layout",
+     "css override"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -77814,6 +79756,17 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "pause an app",
+     "freeze an app",
+     "disable a user",
+     "suspend account",
+     "force stop and block"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -77934,6 +79887,16 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "unpause an app",
+     "unfreeze",
+     "re-enable a user",
+     "restore an app"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {
@@ -78047,6 +80010,17 @@
      "basis": []
     }
    ],
+   "otherNames": {
+    "names": [
+     "kill an app",
+     "force stop",
+     "end processes",
+     "quit an app",
+     "kill all"
+    ],
+    "grade": "authored",
+    "use": "finding only"
+   },
    "tier": "generated"
   },
   {

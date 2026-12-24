@@ -13,6 +13,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { createInterface } from "node:readline";
 import { compose, describe } from "./compose.mjs";
+import { searchWords } from "./wordsearch.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const MAP = JSON.parse(readFileSync(join(ROOT, "map.json"), "utf8"));
@@ -21,14 +22,15 @@ const VERSION = { builtFrom: MAP.builtFrom.commit, repo: "https://github.com/A-V
 const CAVEAT = "Tiers, strongest evidence first: flagged (known wrong; do not use), audited (graded against sources; auditVerdict is the worst field), receipted (every claim quoted), landed (as written, unreviewed), authored (a fill, unreviewed), generated (a graded generation round's entry; claims unchecked unless a round receipt states the whole field). Cite the entry id and builtFrom commit.";
 
 const str = (description) => ({ type: "string", description });
-const TOOLS = [
+export const TOOLS = [
   { name: "map_info", description: "What the math map is, its domains, counts by origin and trust tier, the functional-tag vocabulary, and the commit it was built from. Call this first.",
     inputSchema: { type: "object", properties: {} } },
   { name: "search_entries", description: "Find typed transformations (input, output, preserved and broken invariants). All filters are optional and combine with AND. Returns short records; use get_entry for the full entry.",
     inputSchema: { type: "object", properties: {
       text: str("Case-insensitive substring of name, description, input, output, preserved or broken."),
+      words: str("Everyday words, ranked: matches name, other names, description, input, output, preserved and broken word by word, best first. Each result says which words matched and whether from the entry or from an other name (authored, for finding only, never a claim about the entry). When nothing is close, close is false and no entries are returned."),
       domain: str("Where the entry was minted, D1 to D9; see map_info for names."), facet: str("Any domain the entry belongs to (its own plus listed facets)."), tag: { type: "array", items: { type: "string" }, description: "Functional tags; every one must match." },
-      kind: str("Operation kind, e.g. Transformer."), tier: { type: "string", enum: ["flagged", "audited", "receipted", "landed", "authored"] },
+      kind: str("Operation kind, e.g. Transformer."), tier: { type: "string", enum: ["flagged", "audited", "receipted", "landed", "authored", "generated"] },
       anchorable: { type: "boolean", description: "Only entries with input, output and at least one invariant field." },
       invariant: str("A named invariant id (see list_invariants) the entry preserves, breaks or produces."),
       formal: { type: "boolean", description: "Only entries linked to Mathlib declarations (get_entry shows the links and their match grades)." },
@@ -48,7 +50,7 @@ const TOOLS = [
 const short = (e) => ({ id: e.id, name: e.name, domain: e.domain, ...(e.facets?.length > 1 ? { facets: e.facets } : {}), kind: e.kind, tier: e.tier, ...(e.auditVerdict ? { auditVerdict: e.auditVerdict } : {}), ...(e.formal ? { mathlib: e.formal.map((k) => `${k.decl} (${k.match})`) } : {}), input: e.input, output: e.output, description: e.description });
 const sub = (k, c, C) => { for (let x = k; x; x = C[x]) if (x === c) return true; return false; };
 
-const HANDLERS = {
+export const HANDLERS = {
   map_info: () => ({ about: MAP.about, ...VERSION, domains: MAP.domains, counts: MAP.counts, origins: MAP.origins, tiers: CAVEAT, tags: MAP.vocabulary, domainTags: MAP.domainTags }),
   search_entries: (a) => {
     let es = MAP.entries;
@@ -62,6 +64,11 @@ const HANDLERS = {
     if (a.invariant) es = es.filter((e) => e.invariants && ["preserved", "broken", "output"].some((f) => e.invariants[f].includes(a.invariant)));
     if (a.text) { const q = String(a.text).toLowerCase(); es = es.filter((e) => [e.name, e.description, e.input, e.output, e.preserved, e.broken].filter(Boolean).join(" ").toLowerCase().includes(q)); }
     const lim = Math.min(Math.max(Number(a.limit) || 20, 1), 100);
+    if (a.words !== undefined) {
+      const r = searchWords(es, String(a.words), { limit: lim });
+      return { ...VERSION, close: r.close, ...(r.say ? { say: r.say } : {}), matches: r.entries.length, shown: r.entries.length,
+        entries: r.entries.map((x) => ({ ...short(BY_ID[x.id]), score: x.score, matched: x.matched })) };
+    }
     return { ...VERSION, matches: es.length, shown: Math.min(lim, es.length), entries: es.slice(0, lim).map(short) };
   },
   get_entry: (a) => { const e = BY_ID[a.id]; if (!e) throw new Error(`no entry ${a.id}`); return { ...VERSION, tiers: CAVEAT, entry: e }; },

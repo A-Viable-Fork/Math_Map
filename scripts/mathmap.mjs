@@ -3,7 +3,8 @@
 //   the fills, reports data quality, and answers queries.
 // Contract: `node scripts/mathmap.mjs` checks and writes reports/MATHMAP.md; `--check` only checks;
 //   query flags print matching entries: --id D1-004, --domain D4 (where the entry was minted), --facet D4 (any domain it belongs to), --tag compression (repeatable, all must
-//   match), --kind Transformer, --text quotient (searches name, description, types and invariants),
+//   match), --kind Transformer, --text quotient (searches name, description, types and invariants), --words "everyday
+//   words" (ranked, with other names: scripts/wordsearch.mjs),
 //   --stubs, --origin fill|clone|map|dangling, --limit N, --full. --landed queries the map as landed,
 //   without the fill layer. Exit 1 if the parse disagrees with the map's declared counts or a fill is bad.
 //   `--selftest` checks that an entry's domain is read from its id up to the hyphen (D10-X01 in D10, not D1).
@@ -15,6 +16,7 @@ import { createHash } from "node:crypto";
 import { createRequire } from "node:module";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { searchWords } from "./wordsearch.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const require = createRequire(import.meta.url);
@@ -492,7 +494,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   }
   const all = (k) => a.flatMap((x, i) => (x === k ? [a[i + 1]] : []));
   const one = (k) => all(k)[0];
-  const query = ["--id", "--domain", "--facet", "--tag", "--kind", "--text", "--stubs", "--origin"].some((k) => a.includes(k));
+  const query = ["--id", "--domain", "--facet", "--tag", "--kind", "--text", "--words", "--stubs", "--origin"].some((k) => a.includes(k));
   if (query) {
     let es = a.includes("--landed") ? P.landed : P.entries;
     if (one("--id")) es = es.filter((e) => e.id === one("--id"));
@@ -504,6 +506,13 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     if (one("--origin")) { const o = one("--origin"); es = es.filter((e) => (o === "dangling" ? e.origin === "clone-dangling" : e.origin.startsWith(o))); }
     if (a.includes("--stubs")) es = es.filter(isStub);
     const lim = Number(one("--limit") || 25);
+    if (one("--words")) {
+      // Ranked everyday words (scripts/wordsearch.mjs), over what the other filters left (ms1).
+      const r = searchWords(es, one("--words"), { limit: lim }), byId = Object.fromEntries(es.map((e) => [e.id, e]));
+      if (!r.close) console.log(r.say);
+      for (const x of r.entries) console.log(`${show(byId[x.id], false)}\n  matched: ${x.matched.map((m) => `${m.word} (${m.from})`).join(", ")}`);
+      process.exit(0);
+    }
     console.log(`${es.length} match(es)${es.length > lim ? `, showing ${lim}` : ""}`);
     for (const e of es.slice(0, lim)) console.log(show(e, a.includes("--full") || !!one("--id")));
     process.exit(0);

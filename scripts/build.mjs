@@ -5,7 +5,8 @@
 //   (the commit stamp aside). Sources: source/math_map.md, mapfill/, audit/, excerpts/. Exports build(),
 //   relationOf(iso) (the landed ISO / DEP / CS field as a relation) and clustersOf(entries).
 //   Hypothesis rows (mapfill/predicates.js) go on each entry as hypotheses and hypothesisCounterexamples, each
-//   row with its evidence level; the predicate vocabulary and implications go in map.json under predicates.
+//   row with its evidence level; the predicate vocabulary and implications go in map.json under predicates. Other names
+//   (mapfill/othernames.js) go on an entry as otherNames { names, grade: authored, use: finding only }, apart from its fields.
 // Invariant: generated files are never edited by hand.
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync } from "node:fs";
 import { createHash } from "node:crypto";
@@ -81,6 +82,7 @@ export function build() {
   const HY = hypothesisRows(P, E), PD = predicateData();
   const ANDROID = require("../mapfill/android.js");
   const NIXOS = require("../mapfill/nixos.js");
+  const ON = new Map(require("../mapfill/othernames.js").OTHER_NAMES.map((o) => [o.id, o.names]));
   const entries = P.entries.map((e) => {
     const o = { id: e.id, domain: e.domain, name: e.name, kind: e.kind, tags: e.tags, description: e.description,
       input: e.input, output: e.output, preserved: e.preserved, broken: e.broken, complexity: e.complexity || null,
@@ -115,6 +117,8 @@ export function build() {
     if (e.conditions) { o.conditions = e.conditions; o.counterexamples = e.counterexamples; o.conditionReceipts = e.conditionReceipts; }
     if (HY.rows[e.id]) o.hypotheses = HY.rows[e.id];
     if (HY.cx[e.id]) o.hypothesisCounterexamples = HY.cx[e.id];
+    // Other names (mapfill/othernames.js): for finding only, never merged into a field and never a claim (ms1).
+    if (ON.has(e.id)) o.otherNames = { names: ON.get(e.id), grade: "authored", use: "finding only" };
     const g = grades[e.id];
     o.tier = e.flag ? "flagged" : e.flagResolved ? "receipted" : g ? "audited" : e.origin === "added" ? "receipted" : e.origin === "fill" ? "authored" : e.origin === "generated" ? "generated" : "landed";
     if (g) { o.auditVerdict = e.corrected ? worst({ fields: Object.fromEntries(FIELDS6.map((f) => [f, e.corrected.includes(f) || (f === "name" && e.flagResolved) ? { verdict: "confirmed" } : gradeOf[e.id].fields[f]])) }) : g; if (e.corrected) o.landedAuditVerdict = g; }
