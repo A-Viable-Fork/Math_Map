@@ -21,6 +21,8 @@
 | `audit/strict` | The strict second reading of the fill review: the blind sample and its packet, the strict reader's grades, and the targeted sweep. |
 | `catalogue` | The paper catalogue: every paper the map cites and how deeply it has been read. |
 | `catalogue/imports` | Paper lists imported from sibling repositories, bibliographic fields and reading status only. |
+| `checks` | Checks run by a session that did not write the work, each with its fixed inputs and results. |
+| `checks/ms1v` | The everyday-search check: seeded targets, searches written before the run, and their scores. |
 | `docs` | Notes about the map that are neither data nor generated. |
 | `docs/alpoge` | The Alpöge December 2026 Lean proofs: a text-parse declaration graph report, dead-code map and seating draft (README.md), unconfirmed until checked against Sutherland's exports. No Lean source: the proofs carry no licence. |
 | `docs/alpoge/names` | Proposed readings from the deobfuscation repository joined onto the Alpöge declaration graphs: counts (summary.json) and each proof wrapper's readable direct dependencies (spine/). |
@@ -136,6 +138,7 @@
 | `audit/strict/reading-0_2.js` | the strict reader's grades of the blind sample (audit/strict/sample-0_2.json), made from the packet (audit/strict/packet-0_2.md) and the excerpt files it names, without the review's grade, quote or note. |
 | `audit/strict/sweep-0_2.js` | the targeted sweep of the strict second reading: every confirmed field of the fill review whose quote is under 60 characters or names no relation (scripts/strict.mjs, sweepSelection), read again under the strict rule because the blind sample found the review's confirmed grades flip at more than 5%. |
 | `audit/targeted-0_1.js` | targeted receipts. |
+| `checks/ms1v/draw.mjs` | the seeded draw of target entries for the everyday-search check (queue job ms1v), so no target is picked for being easy. |
 | `docs/schema-survey-second/check-quotes.mjs` | the survey's receipt tripwire. |
 | `docs/schema-survey-second/pilots/instances.mjs` | small exact instances for the schema-survey pilots: graphs, matroids as rank functions, integer matrices with rank over the rationals and over GF(2), polynomials, and a few numeric transforms. |
 | `docs/schema-survey-second/pilots/lib.mjs` | shared helpers for the schema-survey pilots: loads map.json, verifies a row's receipt, and gives a seeded random source. |
@@ -247,6 +250,8 @@
 | `catalogue/imports/physics.json` | One sibling repository's paper list. |
 | `catalogue/imports/pnp.json` | One sibling repository's paper list. |
 | `catalogue/papers.json` | The paper catalogue's source: ids, entries cited, reading status and excerpts. |
+| `checks/ms1v/README.md` | How the everyday-search check's searches were drawn and written, and the order of its commits. |
+| `checks/ms1v/searches.json` | The check's 80 targeted searches with their fair answers, 30 with no answer, and 30 nearest-entries drafts. |
 | `docs/alpoge/README.md` | The Alpöge proofs report: sources and hashes, the parser's method, the pilot re-run, the 15-project DAG summary, the dead-code map, the shared ERH/abc bottleneck, a first novelty census and the seating draft for the 41 statements. |
 | `docs/alpoge/names/spine/project-01.tsv` | One project's spine: wrapper, internal name, proposed reading, kind and file for each direct project dependency of a proof wrapper. |
 | `docs/alpoge/names/spine/project-02.tsv` | One project's spine: wrapper, internal name, proposed reading, kind and file for each direct project dependency of a proof wrapper. |
@@ -1791,6 +1796,9 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `audit/targeted-0_1.js` | names | `reports/FORMAL-QUEUE.md` |
 | `audit/targeted-0_1.js` | names | `scripts/audit.mjs` |
 | `audit/targeted-0_1.js` | names | `scripts/compose.mjs` |
+| `checks/ms1v/draw.mjs` | imports | `scripts/mathmap.mjs` |
+| `checks/ms1v/draw.mjs` | names | `scripts/mathmap.mjs` |
+| `checks/ms1v/README.md` | names | `checks/ms1v/draw.mjs` |
 | `CLAUDE.md` | names | `.infra/CONVENTIONS.md` |
 | `CLAUDE.md` | names | `.infra/run.mjs` |
 | `CLAUDE.md` | names | `.infra/tools/repo-map.mjs` |

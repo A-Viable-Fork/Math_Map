@@ -1,0 +1,1209 @@
+{
+ "about": "The everyday-search check's searches (queue job ms1v), written before the new search was run and before the other-names file or the builder's practice searches were opened. Targets drawn by checks/ms1v/draw.mjs, seed 20261224, from the map as it stands on main (342f8eb), stubs left out. Fair answers listed before scoring: the target, its clone home and the home's other clones, entries of the same name, entries its description points to, and six chosen by hand (the same operation in another domain).",
+ "seed": 20261224,
+ "pools": {
+  "named": 205,
+  "rest": 1950
+ },
+ "targets": [
+  {
+   "n": 1,
+   "pool": "D9 and D5",
+   "id": "D5-040",
+   "name": "Equivalent martingale measure",
+   "search": "probability under which discounted prices have no drift, for pricing derivatives",
+   "fair": [
+    "D5-040"
+   ]
+  },
+  {
+   "n": 2,
+   "pool": "D9 and D5",
+   "id": "D9-X18",
+   "name": "Decrypt with opaque key service",
+   "search": "unlock a scrambled file using a secret held by a separate server",
+   "fair": [
+    "D9-X18"
+   ]
+  },
+  {
+   "n": 3,
+   "pool": "D9 and D5",
+   "id": "D9-X03",
+   "name": "Read sensor",
+   "search": "get a measurement from a temperature gauge into the computer",
+   "fair": [
+    "D9-X03"
+   ]
+  },
+  {
+   "n": 4,
+   "pool": "D9 and D5",
+   "id": "D9-X38",
+   "name": "Garbage-collect the store",
+   "search": "free up disk space by deleting nix packages nothing uses anymore",
+   "fair": [
+    "D9-X38"
+   ]
+  },
+  {
+   "n": 5,
+   "pool": "D9 and D5",
+   "id": "D5-141",
+   "name": "Two-sided Laplace transform",
+   "search": "integral of a function times an exponential over the whole real line, converging in a strip",
+   "fair": [
+    "D2-028",
+    "D3-162",
+    "D5-141",
+    "D7-436",
+    "D8-221"
+   ]
+  },
+  {
+   "n": 6,
+   "pool": "D9 and D5",
+   "id": "D5-037",
+   "name": "Doob h-transform",
+   "search": "condition a Markov process to hit a target by reweighting its jump probabilities with a harmonic function",
+   "fair": [
+    "D5-037"
+   ]
+  },
+  {
+   "n": 7,
+   "pool": "D9 and D5",
+   "id": "D5-126",
+   "name": "Similarity transformation",
+   "search": "map that scales all distances by the same factor",
+   "fair": [
+    "D2-170",
+    "D4-346",
+    "D5-126"
+   ]
+  },
+  {
+   "n": 8,
+   "pool": "D9 and D5",
+   "id": "D5-X03",
+   "name": "Random walk on a graph",
+   "search": "move to a neighbouring node chosen uniformly at each step, a Markov chain on the nodes",
+   "fair": [
+    "D5-X03"
+   ]
+  },
+  {
+   "n": 9,
+   "pool": "D9 and D5",
+   "id": "D5-X02",
+   "name": "First passage time of Brownian motion",
+   "search": "how long a diffusion takes to reach a fixed level, Levy distributed",
+   "fair": [
+    "D5-X02"
+   ]
+  },
+  {
+   "n": 10,
+   "pool": "D9 and D5",
+   "id": "D5-009",
+   "name": "Auxiliary receiver approach",
+   "search": "genie that gives a short list of codewords to bound channel capacity",
+   "fair": [
+    "D5-009"
+   ]
+  },
+  {
+   "n": 11,
+   "pool": "D9 and D5",
+   "id": "D5-062",
+   "name": "Homeomorphism",
+   "search": "continuous bijection whose inverse is also continuous",
+   "fair": [
+    "D4-180",
+    "D5-062"
+   ]
+  },
+  {
+   "n": 12,
+   "pool": "D9 and D5",
+   "id": "D5-077",
+   "name": "Karhunen-Loeve transform",
+   "search": "basis from covariance eigenvectors giving least mean square error compression",
+   "fair": [
+    "D5-077",
+    "D8-108"
+   ]
+  },
+  {
+   "n": 13,
+   "pool": "D9 and D5",
+   "id": "D5-045",
+   "name": "Fisher transformation",
+   "search": "arctanh of a correlation coefficient to make it roughly normal",
+   "fair": [
+    "D5-045"
+   ]
+  },
+  {
+   "n": 14,
+   "pool": "D9 and D5",
+   "id": "D9-X08",
+   "name": "Evaluate pure expression",
+   "search": "compute a formula with no side effects and track where the result's data came from",
+   "fair": [
+    "D9-X08"
+   ]
+  },
+  {
+   "n": 15,
+   "pool": "D9 and D5",
+   "id": "D9-X09",
+   "name": "Allocate fresh resource",
+   "search": "create a brand new object with its own permissions",
+   "fair": [
+    "D9-X09"
+   ]
+  },
+  {
+   "n": 16,
+   "pool": "D9 and D5",
+   "id": "D5-007",
+   "name": "Arcsine square root transformation",
+   "search": "stabilize the variance of proportions near zero or one",
+   "fair": [
+    "D5-007"
+   ]
+  },
+  {
+   "n": 17,
+   "pool": "D9 and D5",
+   "id": "D5-146",
+   "name": "Weierstrass transform",
+   "search": "smooth a function by convolving with a gaussian, the heat kernel at time one",
+   "fair": [
+    "D4-423",
+    "D5-146",
+    "D6-153",
+    "D7-451",
+    "D8-230"
+   ]
+  },
+  {
+   "n": 18,
+   "pool": "D9 and D5",
+   "id": "D5-082",
+   "name": "Lamperti transform",
+   "search": "change of variable that turns multiplicative noise in an SDE into additive noise",
+   "fair": [
+    "D5-082"
+   ]
+  },
+  {
+   "n": 19,
+   "pool": "D9 and D5",
+   "id": "D5-012",
+   "name": "Bilinear transform",
+   "search": "convert an analog filter to digital, mapping the s-plane to the z-plane keeping stability",
+   "fair": [
+    "D4-030",
+    "D5-012",
+    "D6-013",
+    "D8-011"
+   ]
+  },
+  {
+   "n": 20,
+   "pool": "D9 and D5",
+   "id": "D9-X32",
+   "name": "Evaluate in pure-eval mode",
+   "search": "run a nix build expression without letting it read the environment or untracked files",
+   "fair": [
+    "D9-X32"
+   ]
+  },
+  {
+   "n": 21,
+   "pool": "D9 and D5",
+   "id": "D5-030",
+   "name": "Diffeomorphism",
+   "search": "smooth invertible map between manifolds with a smooth inverse",
+   "fair": [
+    "D4-101",
+    "D5-030"
+   ]
+  },
+  {
+   "n": 22,
+   "pool": "D9 and D5",
+   "id": "D5-113",
+   "name": "Radon transform",
+   "search": "integrate over every line or plane through an image for CT scan reconstruction",
+   "fair": [
+    "D2-034",
+    "D4-319",
+    "D5-113",
+    "D6-116",
+    "D7-445",
+    "D8-170"
+   ]
+  },
+  {
+   "n": 23,
+   "pool": "D9 and D5",
+   "id": "D5-052",
+   "name": "Gabor transform",
+   "search": "windowed fourier analysis with a gaussian window, best time-frequency resolution",
+   "fair": [
+    "D2-019",
+    "D3-153",
+    "D4-149",
+    "D5-052",
+    "D6-053",
+    "D7-426",
+    "D8-072"
+   ]
+  },
+  {
+   "n": 24,
+   "pool": "D9 and D5",
+   "id": "D5-017",
+   "name": "Backlund transform",
+   "search": "make a new soliton solution of a PDE from a known one",
+   "fair": [
+    "D5-017",
+    "D6-007",
+    "D8-009"
+   ]
+  },
+  {
+   "n": 25,
+   "pool": "D9 and D5",
+   "id": "D5-138",
+   "name": "Systematic sampling",
+   "search": "pick every tenth item after a random starting point",
+   "fair": [
+    "D5-138"
+   ]
+  },
+  {
+   "n": 26,
+   "pool": "D9 and D5",
+   "id": "D5-057",
+   "name": "Hankel transform",
+   "search": "fourier analysis for radially symmetric functions using bessel functions",
+   "fair": [
+    "D2-020",
+    "D3-154",
+    "D4-168",
+    "D5-057",
+    "D6-062",
+    "D7-427",
+    "D8-086"
+   ]
+  },
+  {
+   "n": 27,
+   "pool": "D9 and D5",
+   "id": "D5-144",
+   "name": "Watershed transform",
+   "search": "split an image into regions by flooding the basins of the gradient",
+   "fair": [
+    "D4-419",
+    "D5-144",
+    "D6-149",
+    "D8-229"
+   ]
+  },
+  {
+   "n": 28,
+   "pool": "D9 and D5",
+   "id": "D5-056",
+   "name": "Hadamard transform",
+   "search": "recursive matrix of plus and minus ones used for fast spectral analysis",
+   "fair": [
+    "D3-176",
+    "D4-164",
+    "D5-056",
+    "D6-060",
+    "D7-456",
+    "D8-084"
+   ]
+  },
+  {
+   "n": 29,
+   "pool": "D9 and D5",
+   "id": "D5-026",
+   "name": "CNOT gate",
+   "search": "flip one qubit only when another qubit is one",
+   "fair": [
+    "D5-026"
+   ]
+  },
+  {
+   "n": 30,
+   "pool": "D9 and D5",
+   "id": "D5-137",
+   "name": "SWAP gate",
+   "search": "exchange the states of two qubits",
+   "fair": [
+    "D5-137"
+   ]
+  },
+  {
+   "n": 31,
+   "pool": "D9 and D5",
+   "id": "D5-059",
+   "name": "Hermite transform",
+   "search": "expand a function in the eigenfunctions of the harmonic oscillator with a gaussian weight",
+   "fair": [
+    "D2-022",
+    "D3-156",
+    "D4-173",
+    "D5-059",
+    "D6-065",
+    "D7-429",
+    "D8-089"
+   ]
+  },
+  {
+   "n": 32,
+   "pool": "D9 and D5",
+   "id": "D9-X06",
+   "name": "Revoke capability generation",
+   "search": "take away access permissions from everyone who was given them before",
+   "fair": [
+    "D9-X06"
+   ]
+  },
+  {
+   "n": 33,
+   "pool": "D9 and D5",
+   "id": "D5-100",
+   "name": "Number-theoretic transform",
+   "search": "discrete fourier analysis over integers modulo a prime with exact arithmetic",
+   "fair": [
+    "D3-182",
+    "D4-271",
+    "D5-100",
+    "D6-107",
+    "D7-461",
+    "D8-144"
+   ]
+  },
+  {
+   "n": 34,
+   "pool": "D9 and D5",
+   "id": "D5-036",
+   "name": "Distance transform",
+   "search": "for each pixel, how far away is the nearest edge",
+   "fair": [
+    "D4-112",
+    "D5-036",
+    "D6-037",
+    "D8-045"
+   ]
+  },
+  {
+   "n": 35,
+   "pool": "D9 and D5",
+   "id": "D5-122",
+   "name": "Sequence transform",
+   "search": "turn one list of numbers into another, like the binomial or Euler mappings",
+   "fair": [
+    "D4-338",
+    "D5-122",
+    "D6-129",
+    "D8-191"
+   ]
+  },
+  {
+   "n": 36,
+   "pool": "D9 and D5",
+   "id": "D5-035",
+   "name": "Displacement transformation",
+   "search": "shift the vacuum to a coherent state of light",
+   "fair": [
+    "D5-035"
+   ]
+  },
+  {
+   "n": 37,
+   "pool": "D9 and D5",
+   "id": "D5-129",
+   "name": "Spherical Harmonic transform",
+   "search": "decompose a function on the surface of a ball into angular momentum modes",
+   "fair": [
+    "D3-183",
+    "D4-359",
+    "D5-129",
+    "D6-135",
+    "D7-462",
+    "D8-200"
+   ]
+  },
+  {
+   "n": 38,
+   "pool": "D9 and D5",
+   "id": "D5-055",
+   "name": "Hadamard gate",
+   "search": "put a qubit into an equal superposition of zero and one",
+   "fair": [
+    "D5-055"
+   ]
+  },
+  {
+   "n": 39,
+   "pool": "D9 and D5",
+   "id": "D5-136",
+   "name": "Sumudu transform",
+   "search": "variant of the exponential-kernel integral that keeps units and scale",
+   "fair": [
+    "D4-377",
+    "D5-136",
+    "D6-142",
+    "D7-449",
+    "D8-208"
+   ]
+  },
+  {
+   "n": 40,
+   "pool": "D9 and D5",
+   "id": "D5-083",
+   "name": "Laplace transform",
+   "search": "turn a differential equation into algebra using an exponential integral from zero to infinity",
+   "fair": [
+    "D2-026",
+    "D3-160",
+    "D4-215",
+    "D5-083",
+    "D6-086",
+    "D7-434",
+    "D8-112"
+   ]
+  },
+  {
+   "n": 41,
+   "pool": "other domains",
+   "id": "D2-023",
+   "name": "Hilbert Transform",
+   "search": "get the imaginary part that makes a real signal analytic, a ninety degree phase shift",
+   "fair": [
+    "D2-023",
+    "D3-157",
+    "D4-174",
+    "D5-060",
+    "D6-067",
+    "D7-430",
+    "D8-092"
+   ]
+  },
+  {
+   "n": 42,
+   "pool": "other domains",
+   "id": "D7-260",
+   "name": "Serre Spectral Sequence",
+   "search": "compute the homology of the total space of a fibration from the base and the fiber",
+   "fair": [
+    "D4-340",
+    "D7-260"
+   ]
+  },
+  {
+   "n": 43,
+   "pool": "other domains",
+   "id": "D1-039",
+   "name": "Transitive orientation",
+   "search": "direct the edges so that whenever a goes to b and b goes to c, a goes to c",
+   "fair": [
+    "D1-039"
+   ]
+  },
+  {
+   "n": 44,
+   "pool": "other domains",
+   "id": "D7-349",
+   "name": "Operadic Whiskering",
+   "search": "partially compose one multi-input map with identities in the other slots",
+   "fair": [
+    "D7-348",
+    "D7-349"
+   ]
+  },
+  {
+   "n": 45,
+   "pool": "other domains",
+   "id": "D7-033",
+   "name": "Beck's Monadicity Theorem Application",
+   "search": "when is a category equivalent to the algebras over the composite of an adjunction",
+   "fair": [
+    "D7-033"
+   ]
+  },
+  {
+   "n": 46,
+   "pool": "other domains",
+   "id": "D4-185",
+   "name": "Hopf fibration",
+   "search": "the three-sphere as a circle bundle over the two-sphere",
+   "fair": [
+    "D4-185"
+   ]
+  },
+  {
+   "n": 47,
+   "pool": "other domains",
+   "id": "D1-029",
+   "name": "Root",
+   "search": "pick one special vertex of a tree so every node gets a parent",
+   "fair": [
+    "D1-029"
+   ]
+  },
+  {
+   "n": 48,
+   "pool": "other domains",
+   "id": "D4-260",
+   "name": "Multiscale Gauss linking integral",
+   "search": "measure how tangled curves are at different scales in data",
+   "fair": [
+    "D4-260"
+   ]
+  },
+  {
+   "n": 49,
+   "pool": "other domains",
+   "id": "D2-177",
+   "name": "Homogeneous Coordinate Transformation",
+   "search": "add a third entry equal to one to put a point of the plane into the projective plane",
+   "fair": [
+    "D2-177"
+   ]
+  },
+  {
+   "n": 50,
+   "pool": "other domains",
+   "id": "D4-078",
+   "name": "Connected sum of knots",
+   "search": "join two tangled loops of string into one by cutting and splicing",
+   "fair": [
+    "D4-077",
+    "D4-078"
+   ]
+  },
+  {
+   "n": 51,
+   "pool": "other domains",
+   "id": "D2-185",
+   "name": "Derived Category Construction",
+   "search": "invert quasi-isomorphisms of chain complexes of an abelian setting",
+   "fair": [
+    "D2-185",
+    "D7-273"
+   ]
+  },
+  {
+   "n": 52,
+   "pool": "other domains",
+   "id": "D4-031",
+   "name": "Blowdown",
+   "search": "contract an exceptional divisor back to a point",
+   "fair": [
+    "D4-031"
+   ]
+  },
+  {
+   "n": 53,
+   "pool": "other domains",
+   "id": "D4-147",
+   "name": "Fundamental groupoid functor",
+   "search": "all paths between points up to homotopy, not just loops at one base point",
+   "fair": [
+    "D4-147"
+   ]
+  },
+  {
+   "n": 54,
+   "pool": "other domains",
+   "id": "D8-224",
+   "name": "Variable gadget transformation",
+   "search": "piece of a reduction that encodes a true or false choice for a boolean literal in a graph",
+   "fair": [
+    "D8-224"
+   ]
+  },
+  {
+   "n": 55,
+   "pool": "other domains",
+   "id": "D4-326",
+   "name": "Relative homology functor",
+   "search": "measure the holes of a space ignoring what lies in a chosen subspace",
+   "fair": [
+    "D4-326"
+   ]
+  },
+  {
+   "n": 56,
+   "pool": "other domains",
+   "id": "D4-001",
+   "name": "0-handle attachment",
+   "search": "start building a manifold by adding a disk as the first piece",
+   "fair": [
+    "D4-001"
+   ]
+  },
+  {
+   "n": 57,
+   "pool": "other domains",
+   "id": "D8-190",
+   "name": "Sectoral decomposition",
+   "search": "split a matrix by the angles of its eigenvalues",
+   "fair": [
+    "D2-064",
+    "D8-190"
+   ]
+  },
+  {
+   "n": 58,
+   "pool": "other domains",
+   "id": "D8-215",
+   "name": "Topological sort transformation",
+   "search": "grow balls around data points and record when they connect, nested complexes",
+   "fair": [
+    "D4-416",
+    "D8-215"
+   ]
+  },
+  {
+   "n": 59,
+   "pool": "other domains",
+   "id": "D8-127",
+   "name": "Logarithmic-space reduction",
+   "search": "transform one problem into another using O(log n) memory",
+   "fair": [
+    "D3-091",
+    "D8-127"
+   ]
+  },
+  {
+   "n": 60,
+   "pool": "other domains",
+   "id": "D7-431",
+   "name": "Hilbert-Schmidt Integral Operator",
+   "search": "compact map given by a kernel with finite L2 norm",
+   "fair": [
+    "D4-175",
+    "D5-061",
+    "D7-431",
+    "D8-093"
+   ]
+  },
+  {
+   "n": 61,
+   "pool": "other domains",
+   "id": "D4-084",
+   "name": "Coordinate transformation",
+   "search": "switch between two charts on a manifold",
+   "fair": [
+    "D4-084",
+    "D5-027"
+   ]
+  },
+  {
+   "n": 62,
+   "pool": "other domains",
+   "id": "D4-169",
+   "name": "Harmonic map heat flow",
+   "search": "evolve a function between Riemannian manifolds by gradient descent of its Dirichlet energy",
+   "fair": [
+    "D4-169"
+   ]
+  },
+  {
+   "n": 63,
+   "pool": "other domains",
+   "id": "D3-106",
+   "name": "Neat reduct transformation",
+   "search": "restrict a cylindric algebra to fewer dimensions",
+   "fair": [
+    "D3-106"
+   ]
+  },
+  {
+   "n": 64,
+   "pool": "other domains",
+   "id": "D7-098",
+   "name": "Subalgebra Generation",
+   "search": "smallest closed subset containing given elements under all operations",
+   "fair": [
+    "D7-098"
+   ]
+  },
+  {
+   "n": 65,
+   "pool": "other domains",
+   "id": "D7-114",
+   "name": "Nilpotent Reduction",
+   "search": "quotient by the lower central series",
+   "fair": [
+    "D7-114"
+   ]
+  },
+  {
+   "n": 66,
+   "pool": "other domains",
+   "id": "D8-140",
+   "name": "Mycielskian transformation",
+   "search": "build a triangle-free graph with chromatic number one higher",
+   "fair": [
+    "D1-014",
+    "D8-140"
+   ]
+  },
+  {
+   "n": 67,
+   "pool": "other domains",
+   "id": "D6-146",
+   "name": "Undecimated wavelet transform",
+   "search": "multiresolution analysis without downsampling, shift invariant",
+   "fair": [
+    "D6-137",
+    "D6-146"
+   ]
+  },
+  {
+   "n": 68,
+   "pool": "other domains",
+   "id": "D7-333",
+   "name": "Suspension Functor Application",
+   "search": "double cone on a space, shifts homology up by one",
+   "fair": [
+    "D4-380",
+    "D4-381",
+    "D7-333"
+   ]
+  },
+  {
+   "n": 69,
+   "pool": "other domains",
+   "id": "D4-305",
+   "name": "Pontryagin class computation",
+   "search": "4i-dimensional cohomology invariants of a real vector bundle via complexification",
+   "fair": [
+    "D4-305"
+   ]
+  },
+  {
+   "n": 70,
+   "pool": "other domains",
+   "id": "D8-148",
+   "name": "Partial persistence transformation",
+   "search": "keep every old version of a data structure readable but only edit the latest",
+   "fair": [
+    "D8-148"
+   ]
+  },
+  {
+   "n": 71,
+   "pool": "other domains",
+   "id": "D10-X03",
+   "name": "Northcott finiteness",
+   "search": "there are only a limited number of algebraic points of bounded height and degree",
+   "fair": [
+    "D10-X03"
+   ]
+  },
+  {
+   "n": 72,
+   "pool": "other domains",
+   "id": "D7-135",
+   "name": "Ring Completion",
+   "search": "inverse limit of R mod I to the n, the adic topology",
+   "fair": [
+    "D2-073",
+    "D7-135"
+   ]
+  },
+  {
+   "n": 73,
+   "pool": "other domains",
+   "id": "D7-263",
+   "name": "Eilenberg-Moore Spectral Sequence",
+   "search": "cohomology of a pullback or loop space as Tor over the base's cohomology",
+   "fair": [
+    "D7-263"
+   ]
+  },
+  {
+   "n": 74,
+   "pool": "other domains",
+   "id": "D2-097",
+   "name": "Ext Functor",
+   "search": "derived version of Hom that classifies how modules glue together",
+   "fair": [
+    "D2-097",
+    "D4-128",
+    "D7-233"
+   ]
+  },
+  {
+   "n": 75,
+   "pool": "other domains",
+   "id": "D8-168",
+   "name": "Quantum Phase Estimation (QPE) transformation",
+   "search": "work out the eigenvalue angle of a unitary using controlled powers and an inverse QFT",
+   "fair": [
+    "D8-168"
+   ]
+  },
+  {
+   "n": 76,
+   "pool": "other domains",
+   "id": "D8-058",
+   "name": "Finite Difference Method (FDM) discretization",
+   "search": "replace derivatives with quotients on a grid to solve a PDE numerically",
+   "fair": [
+    "D8-058"
+   ]
+  },
+  {
+   "n": 77,
+   "pool": "other domains",
+   "id": "D7-148",
+   "name": "Matrix Ring Construction",
+   "search": "n by n arrays with entries from R, Morita equivalent to R",
+   "fair": [
+    "D7-148"
+   ]
+  },
+  {
+   "n": 78,
+   "pool": "other domains",
+   "id": "D4-369",
+   "name": "Steenrod square",
+   "search": "mod 2 cohomology operation raising degree, equal to the cup product with itself in top degree",
+   "fair": [
+    "D4-369"
+   ]
+  },
+  {
+   "n": 79,
+   "pool": "other domains",
+   "id": "D8-095",
+   "name": "Hough transform",
+   "search": "detect lines and circles in an image by voting in parameter space",
+   "fair": [
+    "D4-186",
+    "D5-064",
+    "D6-071",
+    "D8-095"
+   ]
+  },
+  {
+   "n": 80,
+   "pool": "other domains",
+   "id": "D3-184",
+   "name": "Stirling transform",
+   "search": "turn a list a_k into b_n weighted by the numbers of set partitions of n into k blocks",
+   "fair": [
+    "D3-184",
+    "D5-135",
+    "D7-463",
+    "D8-204"
+   ]
+  }
+ ],
+ "noAnswer": [
+  {
+   "n": 1,
+   "kind": "near",
+   "search": "swap two qubits only when a third qubit is one"
+  },
+  {
+   "n": 2,
+   "kind": "near",
+   "search": "invert a harmonic function through a sphere"
+  },
+  {
+   "n": 3,
+   "kind": "near",
+   "search": "give shorter bit codes to more frequent symbols"
+  },
+  {
+   "n": 4,
+   "kind": "near",
+   "search": "log of the odds of a probability, to put it on the whole real line"
+  },
+  {
+   "n": 5,
+   "kind": "near",
+   "search": "cheapest route between two nodes of a weighted graph"
+  },
+  {
+   "n": 6,
+   "kind": "near",
+   "search": "resample the data with replacement to get a confidence interval"
+  },
+  {
+   "n": 7,
+   "kind": "near",
+   "search": "recursive estimate of a hidden state from noisy measurements over time"
+  },
+  {
+   "n": 8,
+   "kind": "near",
+   "search": "most likely sequence of hidden states for an observed sequence"
+  },
+  {
+   "n": 9,
+   "kind": "near",
+   "search": "subtract the mean and divide by the standard deviation"
+  },
+  {
+   "n": 10,
+   "kind": "near",
+   "search": "rotate old log files on my server every night"
+  },
+  {
+   "n": 11,
+   "kind": "near",
+   "search": "turn up the screen brightness on my laptop"
+  },
+  {
+   "n": 12,
+   "kind": "near",
+   "search": "reset a forgotten wifi password"
+  },
+  {
+   "n": 13,
+   "kind": "near",
+   "search": "send an email attachment from the terminal"
+  },
+  {
+   "n": 14,
+   "kind": "near",
+   "search": "take a screenshot of my desktop"
+  },
+  {
+   "n": 15,
+   "kind": "near",
+   "search": "print a document from the command line"
+  },
+  {
+   "n": 16,
+   "kind": "far",
+   "search": "how to bake sourdough bread at home"
+  },
+  {
+   "n": 17,
+   "kind": "far",
+   "search": "train a puppy to sit and stay"
+  },
+  {
+   "n": 18,
+   "kind": "far",
+   "search": "when to plant garlic in the garden"
+  },
+  {
+   "n": 19,
+   "kind": "far",
+   "search": "tune a guitar to standard tuning"
+  },
+  {
+   "n": 20,
+   "kind": "far",
+   "search": "a training plan for a first marathon"
+  },
+  {
+   "n": 21,
+   "kind": "far",
+   "search": "renew a passport before a trip"
+  },
+  {
+   "n": 22,
+   "kind": "far",
+   "search": "knit a scarf for a beginner"
+  },
+  {
+   "n": 23,
+   "kind": "far",
+   "search": "brew coffee with a french press"
+  },
+  {
+   "n": 24,
+   "kind": "far",
+   "search": "the offside rule in football"
+  },
+  {
+   "n": 25,
+   "kind": "far",
+   "search": "what to wear to a summer wedding"
+  },
+  {
+   "n": 26,
+   "kind": "far",
+   "search": "find a dentist open on saturday"
+  },
+  {
+   "n": 27,
+   "kind": "far",
+   "search": "pack a suitcase for a long flight"
+  },
+  {
+   "n": 28,
+   "kind": "far",
+   "search": "remove a red wine stain from a carpet"
+  },
+  {
+   "n": 29,
+   "kind": "far",
+   "search": "a recipe for vegetable soup"
+  },
+  {
+   "n": 30,
+   "kind": "far",
+   "search": "what time is sunrise tomorrow"
+  }
+ ],
+ "nearest": {
+  "seed": 20261225,
+  "reworded": [
+   {
+    "of": "D5-120",
+    "name": "Phase turn of one qubit about the vertical axis",
+    "description": "Applies exp(-i angle Z/2), rotating a qubit's phase around the z direction."
+   },
+   {
+    "of": "D7-X11",
+    "name": "Semisimplicity test via the trace form",
+    "description": "A finite-dimensional Lie algebra in characteristic zero is semisimple exactly when tr(ad x ad y) is a nondegenerate form."
+   },
+   {
+    "of": "D10-X22",
+    "name": "abc for congruence-restricted triples suffices",
+    "description": "To prove abc it is enough to handle triples that meet a congruence condition, as the Frey curve routes give."
+   },
+   {
+    "of": "D3-020",
+    "name": "Embedding under which ((P->Q)->P)->P holds",
+    "description": "A translation between logics under which the classical law ((P implies Q) implies P) implies P is valid; corresponds to call-with-current-continuation."
+   },
+   {
+    "of": "D4-187",
+    "name": "Map from homotopy groups to homology groups",
+    "description": "Sends the class of a sphere map in pi_n to its image in H_n; an isomorphism in the first nontrivial degree."
+   },
+   {
+    "of": "D4-134",
+    "name": "Expansion in orthogonal polynomials on [-1, 1]",
+    "description": "Writes a function on the interval as a series in Legendre polynomials."
+   },
+   {
+    "of": "D6-136",
+    "name": "Rearrange a function so its level sets are concentric balls",
+    "description": "A radial rearrangement that keeps the measure of every level set."
+   },
+   {
+    "of": "D7-348",
+    "name": "Plugging operations into the inputs of another",
+    "description": "gamma takes an operation of arity k and k further operations and returns one whose arity is their sum."
+   },
+   {
+    "of": "D4-203",
+    "name": "Bijective map that preserves all structure",
+    "description": "A one-to-one correspondence preserving every operation and relation, so all invariants agree."
+   },
+   {
+    "of": "D7-227",
+    "name": "Long exact sequence from a short exact sequence of complexes",
+    "description": "Connecting maps join the homology of the three chain complexes of a short exact sequence into one long exact sequence."
+   },
+   {
+    "of": "D8-012",
+    "name": "Sequence map with alternating binomial coefficients",
+    "description": "b_n = sum over k of (-1)^k C(n, k) a_k; applying it twice gives the sequence back."
+   },
+   {
+    "of": "D2-186",
+    "name": "Linear fractional map of the complex plane",
+    "description": "z goes to (az + b)/(cz + d), a conformal automorphism of the Riemann sphere."
+   },
+   {
+    "of": "D4-222",
+    "name": "Quotient of the 3-sphere by a cyclic group",
+    "description": "L(p, q): S^3 divided by a free action of Z_p, a family of 3-manifolds."
+   },
+   {
+    "of": "D4-261",
+    "name": "Knot polynomial at several scales for data",
+    "description": "Computes the Jones polynomial of curves in data across several scales."
+   },
+   {
+    "of": "D4-317",
+    "name": "Coarse equivalence between metric spaces",
+    "description": "A map that distorts distances by at most a multiplicative and an additive constant, and is coarsely onto."
+   }
+  ],
+  "new": [
+   {
+    "name": "Kelvin transform",
+    "description": "Inversion in a sphere that takes harmonic functions to harmonic functions."
+   },
+   {
+    "name": "Fredkin gate",
+    "description": "Swaps two qubits exactly when a control qubit is one."
+   },
+   {
+    "name": "Huffman coding",
+    "description": "Builds a prefix code that gives shorter codewords to more frequent symbols."
+   },
+   {
+    "name": "Logit transform",
+    "description": "Maps a probability p to log(p/(1 - p))."
+   },
+   {
+    "name": "Kalman filter",
+    "description": "Recursively estimates a hidden linear state from noisy measurements."
+   },
+   {
+    "name": "Viterbi decoding",
+    "description": "Finds the most likely hidden state sequence of a hidden Markov model."
+   },
+   {
+    "name": "Standard score",
+    "description": "Subtracts the mean and divides by the standard deviation."
+   },
+   {
+    "name": "Collatz map",
+    "description": "Sends n to n/2 when n is even and to 3n + 1 when n is odd."
+   },
+   {
+    "name": "Runge-Kutta step",
+    "description": "Advances the solution of an ODE by a weighted average of slopes taken inside the step."
+   },
+   {
+    "name": "Bisection method",
+    "description": "Halves an interval holding a sign change until it brackets a root closely enough."
+   },
+   {
+    "name": "Diffie-Hellman key exchange",
+    "description": "Two parties agree on a shared secret over a public channel by modular exponentiation."
+   },
+   {
+    "name": "PageRank",
+    "description": "Ranks the nodes of a directed graph by the stationary distribution of a damped random surfer."
+   },
+   {
+    "name": "k-means clustering",
+    "description": "Splits points into k groups by alternating assignment to the nearest centre and recomputing the centres."
+   },
+   {
+    "name": "Histogram equalization",
+    "description": "Remaps the intensities of an image so that their histogram becomes roughly flat."
+   },
+   {
+    "name": "Moving average filter",
+    "description": "Replaces each sample by the mean of a sliding window around it."
+   }
+  ]
+ }
+}
