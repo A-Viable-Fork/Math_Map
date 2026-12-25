@@ -1,0 +1,93 @@
+{
+  "id": "shop.undo-move",
+  "name": "Undo a move",
+  "kind": "Transformer",
+  "tags": [
+    "shop.stock"
+  ],
+  "description": "Puts back what one move took, and forgets the move.",
+  "input": "A stock record and the id of a move it holds. What was moved must still be there.",
+  "output": "The record with the count of each place as it was before the move; or a refusal, with the record unchanged.",
+  "preserved": "The total over all places. No place goes below zero.",
+  "broken": "The record that the move happened.",
+  "actsOn": {
+    "input": [
+      "shop.record"
+    ],
+    "output": [
+      "shop.record"
+    ]
+  },
+  "invariants": {
+    "preserved": [
+      {
+        "invariant": "shop.total",
+        "phrase": "the total over all places"
+      },
+      {
+        "invariant": "shop.not-below-zero",
+        "phrase": "no place goes below zero"
+      }
+    ],
+    "broken": [],
+    "output": [
+      {
+        "invariant": "shop.each-count",
+        "phrase": "the count of each place as it was before the move"
+      }
+    ]
+  },
+  "hypotheses": [
+    {
+      "role": "requires",
+      "predicate": "shop.moved-still-there",
+      "field": "input",
+      "phrase": "what was moved must still be there"
+    }
+  ],
+  "counterexamples": [
+    {
+      "drops": "shop.moved-still-there",
+      "field": "description",
+      "phrase": "puts back what one move took",
+      "witness": "Move 5 to an empty van, use 3 from the van, then undo: 2 are left to put back 5."
+    }
+  ],
+  "code": {
+    "files": [
+      "stock.mjs"
+    ]
+  },
+  "checks": [
+    {
+      "id": "undo-total",
+      "run": [
+        "node",
+        "check-stock.mjs",
+        "undo-total"
+      ],
+      "files": [
+        "check-stock.mjs"
+      ],
+      "shows": [
+        "preserved:shop.total"
+      ]
+    },
+    {
+      "id": "undo-restores",
+      "run": [
+        "node",
+        "check-stock.mjs",
+        "undo-restores"
+      ],
+      "files": [
+        "check-stock.mjs"
+      ],
+      "shows": [
+        "output:shop.each-count",
+        "output"
+      ]
+    }
+  ],
+  "writer": "example writer"
+}

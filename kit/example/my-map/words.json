@@ -1,0 +1,50 @@
+{
+  "carriers": {
+    "shop.record": null
+  },
+  "invariants": [
+    {
+      "id": "shop.total",
+      "name": "Total over all places",
+      "carrier": "shop.record",
+      "class": "state",
+      "definition": "The sum of the counts of every place."
+    },
+    {
+      "id": "shop.each-count",
+      "name": "Count of each place",
+      "carrier": "shop.record",
+      "class": "state",
+      "definition": "The number recorded for each single place."
+    },
+    {
+      "id": "shop.not-below-zero",
+      "name": "No place below zero",
+      "carrier": "shop.record",
+      "class": "state",
+      "definition": "Every place holds zero or more."
+    }
+  ],
+  "relations": [],
+  "context": [],
+  "predicates": [
+    {
+      "id": "shop.enough-there",
+      "carrier": "shop.record",
+      "definition": "The place a step takes from holds at least the amount it takes."
+    },
+    {
+      "id": "shop.moved-still-there",
+      "carrier": "shop.record",
+      "definition": "Everything the last move brought to a place is still in that place."
+    }
+  ],
+  "implications": [],
+  "counterexamples": [],
+  "tags": [
+    {
+      "id": "shop.stock",
+      "definition": "Changes how many of something are recorded in a place."
+    }
+  ]
+}

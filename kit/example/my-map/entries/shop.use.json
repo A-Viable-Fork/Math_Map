@@ -1,0 +1,76 @@
+{
+  "id": "shop.use",
+  "name": "Use up stock",
+  "kind": "Transformer",
+  "tags": [
+    "shop.stock"
+  ],
+  "description": "Takes an amount out of one place for good.",
+  "input": "A stock record, a place and a whole amount. There must be enough there.",
+  "output": "The new record; or a refusal, with the record unchanged.",
+  "preserved": "No place goes below zero.",
+  "broken": "The total over all places and the count of each place. What an earlier move brought may be gone.",
+  "actsOn": {
+    "input": [
+      "shop.record"
+    ],
+    "output": [
+      "shop.record"
+    ]
+  },
+  "invariants": {
+    "preserved": [
+      {
+        "invariant": "shop.not-below-zero",
+        "phrase": "no place goes below zero"
+      }
+    ],
+    "broken": [
+      {
+        "invariant": "shop.total",
+        "phrase": "the total over all places"
+      },
+      {
+        "invariant": "shop.each-count",
+        "phrase": "the count of each place"
+      }
+    ],
+    "output": []
+  },
+  "hypotheses": [
+    {
+      "role": "requires",
+      "predicate": "shop.enough-there",
+      "field": "input",
+      "phrase": "there must be enough there"
+    },
+    {
+      "role": "destroys",
+      "predicate": "shop.moved-still-there",
+      "field": "broken",
+      "phrase": "what an earlier move brought may be gone"
+    }
+  ],
+  "code": {
+    "files": [
+      "stock.mjs"
+    ]
+  },
+  "checks": [
+    {
+      "id": "use-not-below-zero",
+      "run": [
+        "node",
+        "check-stock.mjs",
+        "use-not-below-zero"
+      ],
+      "files": [
+        "check-stock.mjs"
+      ],
+      "shows": [
+        "preserved:shop.not-below-zero"
+      ]
+    }
+  ],
+  "writer": "example writer"
+}

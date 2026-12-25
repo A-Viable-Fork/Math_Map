@@ -1,0 +1,118 @@
+{
+  "id": "shop.move",
+  "name": "Move stock between two places",
+  "kind": "Transformer",
+  "tags": [
+    "shop.stock"
+  ],
+  "description": "Takes an amount from one place and adds it to another, in one step, under a request id.",
+  "input": "A stock record, a request id, two different places and a whole amount. There must be enough in the first place.",
+  "output": "The new record, with everything moved now in the second place; or a refusal, with the record unchanged. The same request sent again changes nothing, and its id used for another move is refused.",
+  "preserved": "The total over all places. No place goes below zero.",
+  "broken": "The count of each place.",
+  "actsOn": {
+    "input": [
+      "shop.record"
+    ],
+    "output": [
+      "shop.record"
+    ]
+  },
+  "invariants": {
+    "preserved": [
+      {
+        "invariant": "shop.total",
+        "phrase": "the total over all places"
+      },
+      {
+        "invariant": "shop.not-below-zero",
+        "phrase": "no place goes below zero"
+      }
+    ],
+    "broken": [
+      {
+        "invariant": "shop.each-count",
+        "phrase": "the count of each place"
+      }
+    ],
+    "output": []
+  },
+  "hypotheses": [
+    {
+      "role": "requires",
+      "predicate": "shop.enough-there",
+      "field": "input",
+      "phrase": "there must be enough in the first place"
+    },
+    {
+      "role": "establishes",
+      "predicate": "shop.moved-still-there",
+      "field": "output",
+      "phrase": "everything moved now in the second place"
+    }
+  ],
+  "code": {
+    "files": [
+      "stock.mjs"
+    ]
+  },
+  "checks": [
+    {
+      "id": "move-total",
+      "run": [
+        "node",
+        "check-stock.mjs",
+        "move-total"
+      ],
+      "files": [
+        "check-stock.mjs"
+      ],
+      "shows": [
+        "preserved:shop.total"
+      ]
+    },
+    {
+      "id": "move-not-below-zero",
+      "run": [
+        "node",
+        "check-stock.mjs",
+        "move-not-below-zero"
+      ],
+      "files": [
+        "check-stock.mjs"
+      ],
+      "shows": [
+        "preserved:shop.not-below-zero"
+      ]
+    },
+    {
+      "id": "move-once",
+      "run": [
+        "node",
+        "check-stock.mjs",
+        "move-once"
+      ],
+      "files": [
+        "check-stock.mjs"
+      ],
+      "shows": [
+        "output"
+      ]
+    },
+    {
+      "id": "move-id-not-reused",
+      "run": [
+        "node",
+        "check-stock.mjs",
+        "move-id-not-reused"
+      ],
+      "files": [
+        "check-stock.mjs"
+      ],
+      "shows": [
+        "output"
+      ]
+    }
+  ],
+  "writer": "example writer"
+}

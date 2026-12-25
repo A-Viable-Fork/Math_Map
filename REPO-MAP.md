@@ -71,6 +71,13 @@
 | `generation/2026-12-09-abc-claude-001` | The ABC-CLAUDE-001 round (claude runner): 66 D10 entries on routes to the abc conjecture, its report, record, grading and Crossref readings, landed verbatim; merged into ABC-MERGE-001. |
 | `generation/2026-12-09-abc-merge` | The ABC-MERGE-001 round: the two abc rounds matched by concept and merged into one D10 of 88 entries, with the match table, the id map, the decisions, the record and the grading. |
 | `generation/2026-12-09-abc-merge/candidate-chatgpt` | ChatGPT's version of the graded abc merge (PR #31, closed unmerged), landed verbatim from branch chatgpt/abc-region at 67e3c42 beside the merged version for comparison. Its entries are not in the map. |
+| `kit` | The downstream kit: a map of one's own for another project, with its tool, guide, format and tests. |
+| `kit/engine` | What stands in for the full map's loader and evidence when the shared checker runs in the kit. |
+| `kit/example` | The kit's worked example: an invented stock record, its checks and its map. |
+| `kit/example/my-map` | The worked example's map. |
+| `kit/example/my-map/entries` | The worked example's three entries. |
+| `kit/example/my-map/sources` | Kept source texts (none in the example). |
+| `kit/example/my-map/things` | Imported lists of things (none in the example). |
 | `lean` | A Lean 4 project on the pinned Mathlib that states and proves claims Mathlib does not cover. |
 | `lean/MathMap` | The Lean sources, one file per topic, each naming the entries it bears on. |
 | `mapfill` | The fill layer the parser applies over the landed map: clone resolution, fills, additions, conditions, corrections, invariants and formal links. |
@@ -157,6 +164,13 @@
 | `generation/2026-12-09-abc-claude-001/entries.js` | D10, routes to the abc conjecture. |
 | `generation/2026-12-09-abc-merge/decisions.js` | the merge's authored decisions for D10 (round ABC-MERGE-001): which entries of ABC-CLAUDE-001 and ABC-ROUTES-001 state the same concept, why, the order of the merged region, the conflicts this merge found between paired readings, and the graded whole-or-part reading of each ABC-ROUTES-001 receipt. |
 | `generation/2026-12-09-abc-merge/merge.mjs` | the D10 merge (round ABC-MERGE-001). |
+| `kit/engine/evidence.mjs` | evidence levels for the kit, standing where scripts/evidence.mjs stands in the full map. |
+| `kit/engine/formal.mjs` | stands where scripts/formal.mjs stands in the full map, for the one name the hypothesis rows import from it. |
+| `kit/engine/mathmap.mjs` | the kit's loader, standing where scripts/mathmap.mjs stands in the full map. |
+| `kit/example/check-stock.mjs` | the worked example's checks, one per claim of an entry. |
+| `kit/example/stock.mjs` | the worked example's program: how many of a thing are kept in each place. |
+| `kit/kit.test.mjs` | the kit's tests, run on a built kit and library. |
+| `kit/mapkit.mjs` | a map of your own. |
 | `mapfill/additions.js` | additions. |
 | `mapfill/alignment.js` | the reading ledger for misalignment leads (scripts/misalign.mjs). |
 | `mapfill/android.js` | the Android binding layer. |
@@ -203,6 +217,7 @@
 | `scripts/landed-review.mjs` | the landed review's check, blind draw and report, called by scripts/audit.mjs. |
 | `scripts/lean.mjs` | the Lean layer's gate. |
 | `scripts/leandag.mjs` | text-parses one Lean 4 Lake project into a declaration-level dependency graph without elaborating it; made for the Alpöge December proofs (docs/alpoge/README.md), whose names are scrambled and whose source is unlicensed. |
+| `scripts/make-kit.mjs` | makes the downstream kit: the tools and rules for a map of one's own, and, as a separate part, this map's entries as a library that such a map can read beside its own. |
 | `scripts/mathmap.mjs` | the math map, made queryable. |
 | `scripts/mcp.mjs` | the map as a tool server. |
 | `scripts/misalign.mjs` | the misalignment lead finder. |
@@ -1538,6 +1553,18 @@
 | `generation/2026-12-09-abc-merge/record.md` | A generation record (kit template): the commission, seeds, candidates and handoff; expression, not evidence. |
 | `infra.json` | Configuration of the vendored Repo-Infrastructure kit: which checks run. |
 | `infra.lock.json` | Pins the vendored kit in .infra/: upstream commit and the hash of every file. |
+| `kit/FORMAT.md` | Every file and field of a map, how to choose words, and how to read a chain. |
+| `kit/LICENSE` | The kit's MIT licence. |
+| `kit/START-HERE.md` | The kit's guide: what it is for, ten minutes with the example, making something with it, its limits. |
+| `kit/example/my-map/entries/shop.move.json` | Example entry: move stock between two places. |
+| `kit/example/my-map/entries/shop.undo-move.json` | Example entry: undo a move. |
+| `kit/example/my-map/entries/shop.use.json` | Example entry: use up stock. |
+| `kit/example/my-map/map.json` | The example map's name, prefix and packs. |
+| `kit/example/my-map/runs.json` | The example's run records, empty as shipped. |
+| `kit/example/my-map/sources/.gitkeep` | Keeps the empty folder. |
+| `kit/example/my-map/things/.gitkeep` | Keeps the empty folder. |
+| `kit/example/my-map/words.json` | The example's kinds, invariants, predicates and tag. |
+| `kit/library-readme.md` | The page that travels with the library part; make-kit fills in the counts. |
 | `lean/.gitignore` | Keeps Lake's build directory out of git. |
 | `lean/AUDIT.json` | Each registered declaration's axioms, status (proved or stated) and dependencies, regenerated by scripts/lean.mjs --audit. |
 | `lean/MathMap.lean` | The library root; imports every MathMap module. |
@@ -1916,6 +1943,17 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `generation/2026-12-09-abc-merge/merge.mjs` | names | `generation/2026-12-09-abc-merge/idmap.json` |
 | `generation/2026-12-09-abc-merge/merge.mjs` | names | `generation/2026-12-09-abc-merge/matches.md` |
 | `generation/2026-12-09-abc-merge/merge.mjs` | names | `generation/2026-12-09-abc-merge/merged.json` |
+| `kit/engine/evidence.mjs` | names | `scripts/evidence.mjs` |
+| `kit/engine/formal.mjs` | names | `scripts/formal.mjs` |
+| `kit/engine/mathmap.mjs` | names | `scripts/mathmap.mjs` |
+| `kit/example/check-stock.mjs` | imports | `kit/example/stock.mjs` |
+| `kit/FORMAT.md` | names | `map.json` |
+| `kit/kit.test.mjs` | names | `map.json` |
+| `kit/kit.test.mjs` | names | `scripts/make-kit.mjs` |
+| `kit/library-readme.md` | names | `LICENSE` |
+| `kit/mapkit.mjs` | imports | `kit/engine/evidence.mjs` |
+| `kit/mapkit.mjs` | imports | `kit/engine/mathmap.mjs` |
+| `kit/mapkit.mjs` | names | `map.json` |
 | `lean/WISHLIST.md` | names | `lean/MathMap/LawvereTierneyInternal.lean` |
 | `mapfill/additions.js` | names | `excerpts/arxiv-1003.5944.txt` |
 | `mapfill/additions.js` | names | `excerpts/arxiv-1603.04641.txt` |
@@ -2358,6 +2396,7 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `README.md` | names | `scripts/export-guardians.mjs` |
 | `README.md` | names | `scripts/formal.mjs` |
 | `README.md` | names | `scripts/lean.mjs` |
+| `README.md` | names | `scripts/make-kit.mjs` |
 | `README.md` | names | `scripts/mathmap.mjs` |
 | `README.md` | names | `scripts/mcp.mjs` |
 | `README.md` | names | `scripts/misalign.mjs` |
@@ -3258,6 +3297,7 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `scripts/build.mjs` | names | `scripts/export-guardians.mjs` |
 | `scripts/build.mjs` | names | `scripts/formal.mjs` |
 | `scripts/build.mjs` | names | `scripts/lean.mjs` |
+| `scripts/build.mjs` | names | `scripts/make-kit.mjs` |
 | `scripts/build.mjs` | names | `scripts/mathmap.mjs` |
 | `scripts/build.mjs` | names | `scripts/mcp.mjs` |
 | `scripts/build.mjs` | names | `scripts/misalign.mjs` |
@@ -3290,6 +3330,7 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `scripts/check-all.mjs` | names | `scripts/formal.mjs` |
 | `scripts/check-all.mjs` | names | `scripts/gaps.mjs` |
 | `scripts/check-all.mjs` | names | `scripts/lean.mjs` |
+| `scripts/check-all.mjs` | names | `scripts/make-kit.mjs` |
 | `scripts/check-all.mjs` | names | `scripts/mathmap.mjs` |
 | `scripts/check-all.mjs` | names | `scripts/mcp.mjs` |
 | `scripts/check-all.mjs` | names | `scripts/misalign.mjs` |
@@ -3397,6 +3438,13 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `scripts/lean.mjs` | names | `mapfill/formal.js` |
 | `scripts/lean.mjs` | names | `mapfill/lean.js` |
 | `scripts/leandag.mjs` | names | `docs/alpoge/README.md` |
+| `scripts/make-kit.mjs` | imports | `scripts/evidence.mjs` |
+| `scripts/make-kit.mjs` | imports | `scripts/mathmap.mjs` |
+| `scripts/make-kit.mjs` | imports | `scripts/predicates.mjs` |
+| `scripts/make-kit.mjs` | names | `kit/kit.test.mjs` |
+| `scripts/make-kit.mjs` | names | `kit/library-readme.md` |
+| `scripts/make-kit.mjs` | names | `LICENSE` |
+| `scripts/make-kit.mjs` | names | `map.json` |
 | `scripts/mathmap.mjs` | imports | `audit/fill-review-0_1.js` |
 | `scripts/mathmap.mjs` | imports | `audit/grades-0_1.js` |
 | `scripts/mathmap.mjs` | imports | `audit/landed-review-0_1.js` |

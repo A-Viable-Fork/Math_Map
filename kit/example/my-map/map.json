@@ -1,0 +1,7 @@
+{
+  "format": "math-map-local/1",
+  "name": "Worked example, a small stock record",
+  "prefix": "shop",
+  "root": "..",
+  "uses": []
+}

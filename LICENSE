@@ -3,7 +3,7 @@ Copyright (c) 2026 A-Viable-Fork
 
 This repository is dual-licensed by content type.
 
-DATA: everything except the scripts/ directory and the excerpts/ directory,
+DATA: everything except the scripts/, kit/ and excerpts/ directories,
 including source/, mapfill/, audit/, map.json, audit.json, domains/, reports/
 and the manifests, is licensed under the Creative Commons Attribution 4.0
 International licence (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
@@ -18,7 +18,7 @@ remains under its source's own terms (Wikipedia text: CC BY-SA 4.0; arXiv
 papers and nLab pages: their authors' terms). The headers written around the
 quotations are CC BY 4.0 as above.
 
-CODE: the scripts/ directory is licensed under the MIT licence:
+CODE: the scripts/ and kit/ directories are licensed under the MIT licence:
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
