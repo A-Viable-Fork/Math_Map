@@ -7,12 +7,15 @@
 // Invariant: evidence is worked out, never typed in: a claim is "tested" only while a passing run matches the
 //   entry, its words, its code and its check byte for byte; a failing run makes it "contradicted"; a quote found in
 //   a kept source makes it "sourced"; anything else is "unchecked". Only `run` starts a program, and only the
-//   commands written in this map's own entries, never one from a pack.
-import { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync, statSync } from "node:fs";
+//   commands written in this map's own entries, never one from a pack. An entry may name several implementations;
+//   each check runs once for each, is told which (MAPKIT_IMPLEMENTATION, MAPKIT_FILES), and its result is kept for
+//   that implementation alone. A run that was not seen to load the implementation it was given counts for nothing.
+import { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync, statSync, mkdtempSync, rmSync, realpathSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { spawnSync } from "node:child_process";
 import { join, resolve, relative, dirname, isAbsolute } from "node:path";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
+import { tmpdir } from "node:os";
 import { assemble, loadPack, emptyWords, FORMAT } from "./engine/mathmap.mjs";
 import { rank, weaker } from "./engine/evidence.mjs";
 import { compose, describe } from "./engine/compose.mjs";
@@ -23,7 +26,7 @@ const SIDES = ["preserved", "broken", "output"];
 const KINDS = ["Transformer", "Constructor", "Correspondence"];
 const ROLES = ["requires", "establishes", "keeps", "destroys", "silent"];
 const CLASSES = ["state", "step", "trace", "relational", "hyperproperty"];
-const ENTRY_KEYS = ["id", "name", "kind", "tags", ...TEXT, "conditions", "actsOn", "invariants", "hypotheses", "counterexamples", "receipts", "context", "code", "checks", "writer", "about", "note"];
+const ENTRY_KEYS = ["id", "name", "kind", "tags", ...TEXT, "conditions", "actsOn", "invariants", "hypotheses", "counterexamples", "receipts", "context", "code", "checks", "writer", "about", "note", "implementations"];
 const WORD_KEYS = Object.keys(emptyWords());
 const sha = (x) => createHash("sha256").update(x).digest("hex");
 const flat = (s) => String(s || "").replace(/\s+/g, " ").trim();
@@ -58,34 +61,48 @@ export function readMap(dir) {
 
 const shownKey = (s) => { const i = s.indexOf(":"); return i < 0 ? { field: s } : { field: s.slice(0, i), invariant: s.slice(i + 1) }; };
 const inside = (M, f) => { const p = resolve(M.root, f), r = relative(M.root, p); return r && !r.startsWith("..") && !isAbsolute(r) ? p : null; };
+const HERE = dirname(fileURLToPath(import.meta.url));
+
+// The ways an entry's promise is kept. An entry without "implementations" has one, unnamed: its code files, as
+// before, so its runs and their fingerprints are those of kit version 1.
+export const implementationsOf = (e) => (Array.isArray(e.implementations) && e.implementations.length
+  ? e.implementations.map((x) => ({ id: x.id, files: arr(x.files), named: true }))
+  : [{ id: undefined, files: arr(e.code?.files), named: false }]);
 
 // What a run of one check was a run of: the entry's contract, the meaning of the words it names, the code and the check.
-export function fingerprint(M, e, c) {
+export function fingerprint(M, e, c, impl = implementationsOf(e)[0]) {
   const ids = new Set([...SIDES.flatMap((s) => arr(e.invariants?.[s]).map((x) => x.invariant)), ...arr(e.hypotheses).map((h) => h.predicate)]);
   const all = [M.words, ...M.packs.map((p) => p.words)];
   const meaning = [...ids].sort().map((id) => all.flatMap((w) => [...w.invariants, ...w.predicates]).find((w) => w.id === id) || id);
-  const files = [...new Set([...arr(e.code?.files), ...arr(c.files)])].sort().map((f) => { const p = inside(M, f); return [f, p && existsSync(p) ? sha(readFileSync(p)) : "missing"]; });
+  const files = [...new Set([...impl.files, ...arr(c.files)])].sort().map((f) => { const p = inside(M, f); return [f, p && existsSync(p) ? sha(readFileSync(p)) : "missing"]; });
   const contract = Object.fromEntries(["id", ...TEXT, "conditions", "actsOn", "invariants", "hypotheses"].map((k) => [k, e[k] ?? null]));
-  return sha(JSON.stringify({ contract, meaning, files, run: c.run, shows: c.shows })).slice(0, 24);
+  return sha(JSON.stringify({ contract, meaning, files, run: c.run, shows: c.shows, ...(impl.named ? { implementation: impl.id } : {}) })).slice(0, 24);
 }
 
-// The state of one check: never run, out of date, failed, passed, or could not run. Any current failure counts,
-// whoever else saw it pass, until the entry or its code changes.
-export function checkState(M, e, c) {
-  const mine = M.runs.filter((r) => r.entry === e.id && r.check === c.id);
+// Whether a run counts for the implementation it was given. A run seen not to load it never counts. For a named
+// implementation the run must be seen to load it; a run nobody could watch (not Node, or a record from kit version
+// 1) counts only for an entry's unnamed implementation, as it always did.
+export const shownUsed = (r, impl) => r.used !== "no" && (!impl.named || r.used === "yes");
+
+// The state of one check for one implementation: never run, out of date, could not run, not shown to have used it,
+// failed or passed. Any current failure counts, whoever else saw it pass, until the entry or its code changes.
+export function checkState(M, e, c, impl = implementationsOf(e)[0]) {
+  const mine = M.runs.filter((r) => r.entry === e.id && r.check === c.id && r.implementation === impl.id);
   if (!mine.length) return { state: "never run" };
-  const fp = fingerprint(M, e, c), now = mine.filter((r) => r.fingerprint === fp && r.result !== "could not run");
-  if (!now.length) return { state: mine.some((r) => r.fingerprint === fp) ? "could not run" : "out of date" };
+  const fp = fingerprint(M, e, c, impl), all = mine.filter((r) => r.fingerprint === fp && r.result !== "could not run");
+  if (!all.length) return { state: mine.some((r) => r.fingerprint === fp) ? "could not run" : "out of date" };
+  const now = all.filter((r) => shownUsed(r, impl));
+  if (!now.length) return { state: "not shown to have used it", by: [...new Set(all.map((r) => r.by))] };
   const by = [...new Set(now.filter((r) => r.result === "passed").map((r) => r.by))];
-  const lastBy = new Map(now.map((r) => [r.by, r]));
-  const failed = [...lastBy.values()].filter((r) => r.result === "failed");
+  const lastBy = new Map(all.map((r) => [r.by, r]));
+  const failed = [...lastBy.values()].filter((r) => r.result === "failed" && shownUsed(r, impl));
   if (failed.length) return { state: "failed", by: failed.map((r) => r.by), alsoPassed: by };
   return { state: "passed", by, independent: !!e.writer && by.some((b) => b !== e.writer) };
 }
 
-function levels(M, e) {
+function levels(M, e, impl) {
   const quoted = (r) => { const p = join(M.dir, "sources", r.file || ""); return !relative(join(M.dir, "sources"), p).startsWith("..") && existsSync(p) && statSync(p).isFile() && has(readFileSync(p, "utf8"), r.quote); };
-  const checks = arr(e.checks).map((c) => ({ c, s: checkState(M, e, c) }));
+  const checks = arr(e.checks).map((c) => ({ c, s: checkState(M, e, c, impl) }));
   const level = (field, invariant) => {
     const basis = []; let l = "unchecked";
     const on = checks.filter(({ c }) => arr(c.shows).some((x) => { const k = shownKey(x); return k.field === field && k.invariant === invariant; }));
@@ -101,15 +118,25 @@ function levels(M, e) {
   return { evidence, claims };
 }
 
+// Each claim's standing for each implementation, the weakest first, so whatever reads only the first row of a claim
+// (as a chain does) carries the weakest. A row for a named implementation names it.
+function standing(M, e) {
+  const per = implementationsOf(e).map((impl) => ({ impl, ...levels(M, e, impl) }));
+  const evidence = Object.fromEntries(Object.keys(per[0].evidence).map((f) => [f, per.map((x) => x.evidence[f]).reduce(weaker)]));
+  const claims = per[0].claims.flatMap((_, i) => per.map(({ impl, claims: c }) => ({ ...c[i], ...(impl.named ? { implementation: impl.id } : {}) }))
+    .map((x, k) => [x, k]).sort((a, b) => rank(a[0].level) - rank(b[0].level) || a[1] - b[1]).map(([x]) => x));
+  return { evidence, claims: claims.map(({ field, invariant, implementation, level, basis }) => ({ field, invariant, ...(implementation ? { implementation } : {}), level, basis })) };
+}
+
 // This map as a pack: what the checker reads, and what `pack` writes for somebody else.
 export function toPack(M) {
   const rel = (r) => ({ ...r, evidence: r.definitional ? "formal" : "unchecked" });
   const entries = M.entries.map((e) => {
-    const { file, code, checks, invariants, hypotheses, counterexamples, about, context, ...rest } = e;
+    const { file, code, implementations, checks, invariants, hypotheses, counterexamples, about, context, ...rest } = e;
     return { ...rest, origin: "local", tier: "local", otherNames: { names: [] },
       invariants: Object.fromEntries(SIDES.map((s) => [s, arr(invariants?.[s]).map((x) => x.invariant)])),
       phrases: Object.fromEntries(SIDES.map((s) => [s, Object.fromEntries(arr(invariants?.[s]).map((x) => [x.invariant, x.phrase]))])),
-      hypotheses: arr(hypotheses).map(({ field, phrase, ...h }) => ({ ...h, own: { field, phrase } })), ...levels(M, e) };
+      hypotheses: arr(hypotheses).map(({ field, phrase, ...h }) => ({ ...h, own: { field, phrase } })), ...standing(M, e) };
   });
   const words = { ...M.words, relations: M.words.relations.map(rel),
     context: [...M.words.context, ...M.entries.filter((e) => e.context).map((e) => ({ entry: e.id, ...e.context }))],
@@ -135,6 +162,7 @@ export function check(M) {
     for (const k of ["tags", "hypotheses", "counterexamples", "receipts", "checks"]) if (e[k] !== undefined && !Array.isArray(e[k])) bad.push(`${e.id}: ${k} must be a list`);
     for (const s of Object.keys(e.invariants || {})) if (!SIDES.includes(s) || !Array.isArray(e.invariants[s])) bad.push(`${e.id}: invariants has preserved, broken and output, each a list`);
     if (e.actsOn && !(Array.isArray(e.actsOn.input) && Array.isArray(e.actsOn.output))) bad.push(`${e.id}: actsOn needs an input list and an output list`);
+    if (e.implementations !== undefined && (!Array.isArray(e.implementations) || e.implementations.some((x) => !x || typeof x !== "object" || Array.isArray(x)))) bad.push(`${e.id}: implementations is a list of { "id": ..., "files": [...] }`);
   }
   if (bad.length) return { faults: [...F, ...bad], notes: N };
   const P = together(M); F.push(...P.faults);
@@ -205,7 +233,22 @@ export function check(M) {
       if (relative(join(M.dir, "sources"), p).startsWith("..") || !existsSync(p) || !statSync(p).isFile()) F.push(`${at}: no kept source sources/${r.file}`);
       else if (!has(readFileSync(p, "utf8"), r.quote)) F.push(`${at}: the quote "${flat(r.quote).slice(0, 50)}" is not in sources/${r.file}`);
     }
-    for (const f of [...arr(e.code?.files), ...arr(e.checks).flatMap((c) => arr(c.files))]) { const p = inside(M, f); if (!p) F.push(`${at}: ${f} is outside the project folder`); else if (!existsSync(p)) F.push(`${at}: no file ${f}`); }
+    if (e.implementations !== undefined) {
+      if (!e.implementations.length) F.push(`${at}: implementations is empty; leave it out, or name at least one`);
+      if (arr(e.code?.files).length) F.push(`${at}: names code files and implementations; put the files inside each implementation`);
+      const iids = new Set(), sets = new Map();
+      for (const x of e.implementations) {
+        const w = `${at} implementation ${x.id}`;
+        for (const k of Object.keys(x)) if (!["id", "files", "note"].includes(k)) F.push(`${w}: unknown part "${k}"`);
+        if (typeof x.id !== "string" || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(x.id)) F.push(`${w}: an id is lowercase words joined by hyphens`);
+        else if (iids.has(x.id)) F.push(`${w}: defined twice`);
+        iids.add(x.id);
+        if (!Array.isArray(x.files) || !x.files.length || x.files.some((f) => typeof f !== "string")) { F.push(`${w}: files must name its code files`); continue; }
+        const key = JSON.stringify([...new Set(x.files)].sort());
+        if (sets.has(key)) F.push(`${w}: names the same files as ${sets.get(key)}, so no run could tell the two apart`); else sets.set(key, x.id);
+      }
+    }
+    for (const f of [...arr(e.code?.files), ...arr(e.implementations).flatMap((x) => arr(x.files).filter((y) => typeof y === "string")), ...arr(e.checks).flatMap((c) => arr(c.files))]) { const p = inside(M, f); if (!p) F.push(`${at}: ${f} is outside the project folder`); else if (!existsSync(p)) F.push(`${at}: no file ${f}`); }
     const cids = new Set();
     for (const c of arr(e.checks)) {
       const w = `${at} check ${c.id}`;
@@ -215,7 +258,7 @@ export function check(M) {
       if (!arr(c.shows).length) F.push(`${w}: shows must name the claims it tests`);
       for (const x of arr(c.shows)) if (!claimed(x)) F.push(`${w}: shows ${x}, which the entry does not claim`);
     }
-    if (arr(e.checks).length && !arr(e.code?.files).length) F.push(`${at}: has checks and names no code files`);
+    if (arr(e.checks).length && !implementationsOf(e).some((x) => x.files.length)) F.push(`${at}: has checks and names no code files`);
     if (arr(e.checks).length && !flat(e.writer)) F.push(`${at}: needs writer, so a run by somebody else can be told apart`);
     if (e.about) {
       const t = things[e.about.thing];
@@ -232,17 +275,42 @@ export function check(M) {
 
 // ---- running checks
 
+// Whether a watched run loaded the implementation it was given: "yes", "no", or "unknown" when no Node program
+// in it could be watched. Loading a file that belongs to another implementation of the entry, and to this one not,
+// is "no". Otherwise it is "yes" when it loaded one of this implementation's own files (those no other names), or,
+// where it has none of its own, any of its files.
+export function usedBy(M, e, impl, loadedText) {
+  const lines = String(loadedText || "").split("\n");
+  if (!lines.includes("node")) return "unknown";
+  const real = (f) => { try { return realpathSync(f); } catch { return resolve(f); } };
+  const set = (files) => new Set(files.map((f) => inside(M, f)).filter(Boolean).map(real));
+  const loaded = new Set(lines.filter((l) => l.startsWith("load ")).map((l) => real(l.slice(5))));
+  const mine = set(impl.files), others = implementationsOf(e).filter((x) => x.id !== impl.id).map((x) => set(x.files));
+  if (others.some((o) => [...o].some((f) => !mine.has(f) && loaded.has(f)))) return "no";
+  const own = [...mine].filter((f) => !others.some((o) => o.has(f)));
+  return (own.length ? own : [...mine]).some((f) => loaded.has(f)) ? "yes" : "no";
+}
+
 export function runChecks(M, { only, by, now = () => new Date().toISOString() }) {
-  const out = [];
-  for (const e of M.entries) for (const c of arr(e.checks)) {
+  const out = [], watcher = pathToFileURL(join(HERE, "watch.mjs")).href;
+  for (const e of M.entries) for (const impl of implementationsOf(e)) for (const c of arr(e.checks)) {
     if (only && e.id !== only) continue;
-    const before = fingerprint(M, e, c), [cmd, ...args] = c.run;
-    const r = spawnSync(cmd, args, { cwd: M.root, encoding: "utf8", timeout: (c.seconds || 120) * 1000 });
+    const before = fingerprint(M, e, c, impl), [cmd, ...args] = c.run;
+    const scratch = mkdtempSync(join(tmpdir(), "mapkit-")), seen = join(scratch, "loaded");
+    const env = { ...process.env, MAPKIT_FILES: impl.files.join("\n"), MAPKIT_WATCH: seen, NODE_OPTIONS: `${process.env.NODE_OPTIONS || ""} --import ${watcher}`.trim() };
+    if (impl.named) env.MAPKIT_IMPLEMENTATION = impl.id; else delete env.MAPKIT_IMPLEMENTATION;
+    let r, used;
+    try {
+      r = spawnSync(cmd, args, { cwd: M.root, encoding: "utf8", timeout: (c.seconds || 120) * 1000, env });
+      used = usedBy(M, e, impl, existsSync(seen) ? readFileSync(seen, "utf8") : "");
+    } finally { rmSync(scratch, { recursive: true, force: true }); }
     const result = r.error || r.signal ? "could not run" : r.status === 0 ? "passed" : r.status === 2 ? "could not run" : "failed";
-    const changed = fingerprint(M, e, c) !== before;
-    const rec = { entry: e.id, check: c.id, result: changed ? "could not run" : result, by, at: now(), fingerprint: before, ...(r.status === null ? {} : { exit: r.status }) };
+    const changed = fingerprint(M, e, c, impl) !== before;
+    const rec = { entry: e.id, ...(impl.named ? { implementation: impl.id } : {}), check: c.id, result: changed ? "could not run" : result, by, at: now(), fingerprint: before, ...(r.status === null ? {} : { exit: r.status }), used };
     M.runs.push(rec);
-    out.push({ ...rec, said: changed ? "a file it is about changed while it ran" : flat(r.error?.message || (result !== "passed" ? (r.stderr || r.stdout || "").slice(-400) : "")) });
+    const counts = rec.result === "could not run" || shownUsed(rec, impl);
+    const unseen = `not shown to have used ${impl.named ? `implementation ${impl.id}` : "its code"} (${impl.files.join(", ")}): ${used === "no" ? "it was seen not to load it" : "no Node program in it could be watched"}, so this run counts for nothing`;
+    out.push({ ...rec, counts, said: changed ? "a file it is about changed while it ran" : !counts ? unseen : flat(r.error?.message || (result !== "passed" ? (r.stderr || r.stdout || "").slice(-400) : "")) });
   }
   write(join(M.dir, "runs.json"), M.runs);
   return out;
@@ -254,17 +322,18 @@ export function todo(M) {
   const L = [], pack = toPack(M);
   const by = Object.fromEntries(M.entries.map((e) => [e.id, e]));
   const group = (title, rows) => { if (rows.length) L.push(`${title} (${rows.length})`, ...rows.map((r) => `  ${r}`)); };
-  const bad = [], stale = [], none = [], self = [];
+  const bad = [], stale = [], unshown = [], none = [], self = [];
   for (const p of pack.entries) {
     for (const c of p.claims) {
-      const what = `${p.id}: ${c.field} ${c.invariant}`;
+      const what = `${p.id}: ${c.field} ${c.invariant}${c.implementation ? `, implementation ${c.implementation}` : ""}`;
       if (c.level === "contradicted") bad.push(`${what} (${c.basis.join("; ")})`);
-      else if (c.level === "unchecked") (c.basis.some((b) => /out of date|could not run|never run/.test(b)) ? stale : none).push(c.basis.length ? `${what} (${c.basis.join("; ")})` : what);
+      else if (c.level === "unchecked") (c.basis.some((b) => /out of date|could not run|never run/.test(b)) ? stale : c.basis.some((b) => /not shown to have used it/.test(b)) ? unshown : none).push(c.basis.length ? `${what} (${c.basis.join("; ")})` : what);
     }
-    for (const c of arr(by[p.id].checks)) { const s = checkState(M, by[p.id], c); if (s.state === "passed" && !s.independent) self.push(`${p.id} ${c.id} (run by ${s.by.join(", ")})`); }
+    for (const impl of implementationsOf(by[p.id])) for (const c of arr(by[p.id].checks)) { const s = checkState(M, by[p.id], c, impl); if (s.state === "passed" && !s.independent) self.push(`${p.id}${impl.named ? ` (${impl.id})` : ""} ${c.id} (run by ${s.by.join(", ")})`); }
   }
   group("Found wrong: fix the code or the entry", bad);
   group("Has a check that needs running", stale);
+  group("Its check ran but was not shown to use the implementation it was given", unshown);
   group("Has neither a check nor a source", none);
   group("Passed, and only its writer has run it", self);
   const covered = new Set(M.entries.filter((e) => e.about?.operation).map((e) => `${e.about.thing}|${e.about.operation}`));
@@ -389,9 +458,9 @@ function cli(argv) {
     const F = check(M).faults; if (F.length) throw new Error(`fix the map first (${F.length} fault(s)): run check`);
     if (a[0] && !M.entries.some((e) => e.id === a[0])) throw new Error(`no entry ${a[0]} here`);
     const R = runChecks(M, { only: a[0], by: o.by });
-    for (const r of R) say(`${r.result.toUpperCase().padEnd(14)}${r.entry} ${r.check}${r.said ? `\n    ${r.said}` : ""}`);
+    for (const r of R) say(`${(r.counts ? r.result : "not shown").toUpperCase().padEnd(14)}${r.entry}${r.implementation ? ` (${r.implementation})` : ""} ${r.check}${r.said ? `\n    ${r.said}` : ""}`);
     if (!R.length) say("No checks to run.");
-    if (R.some((r) => r.result !== "passed")) process.exitCode = 1;
+    if (R.some((r) => r.result !== "passed" || !r.counts)) process.exitCode = 1;
     return;
   }
   if (cmd === "todo") return say(todo(M).join("\n"));
@@ -428,7 +497,7 @@ function cli(argv) {
     say(`${label(e)}\n  ${e.kind}; ${e.tier}${e.tier === "flagged" ? ", known wrong, do not use" : ""}`);
     for (const f of [...TEXT, "conditions"]) if (e[f]) say(`  ${f}: ${flat(e[f])} [${e.evidence?.[f] || "unchecked"}]`);
     if (e.actsOn) say(`  takes ${e.actsOn.input.join(", ") || "nothing"}; gives ${e.actsOn.output.join(", ") || "nothing"}`);
-    for (const c of arr(e.claims)) say(`  ${c.field} ${c.invariant} [${c.level}]${c.basis.length ? ` ${c.basis.join("; ")}` : ""}`);
+    for (const c of arr(e.claims)) say(`  ${c.field} ${c.invariant}${c.implementation ? `, implementation ${c.implementation}` : ""} [${c.level}]${c.basis.length ? ` ${c.basis.join("; ")}` : ""}`);
     for (const h of arr(e.hypotheses)) say(`  ${h.role} ${h.predicate}`);
     return;
   }

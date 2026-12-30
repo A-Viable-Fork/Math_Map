@@ -4,7 +4,8 @@
 // Invariant: works on copies; nothing in the repository or the built kit changes.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { cpSync, mkdtempSync, readFileSync, writeFileSync, existsSync, readdirSync } from "node:fs";
+import { cpSync, mkdtempSync, readFileSync, writeFileSync, existsSync, readdirSync, rmSync } from "node:fs";
+import { createHash } from "node:crypto";
 import { spawnSync } from "node:child_process";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
@@ -149,4 +150,131 @@ test("the kit part holds no entry of the map and asks for nothing outside itself
   assert.ok(files.length > 8);
   for (const f of files) assert.doesNotMatch(readFileSync(join(KIT, f), "utf8"), /^(import|export) .*from "(?!node:|\.\.?\/)|\bfetch\(/m, f);
   for (const f of ["library.json", "map.json"]) assert.ok(!existsSync(join(KIT, f)));
+});
+
+// ---- implementations (fd1)
+
+// check-stock.mjs as kit version 1 shipped it: it always imports stock.mjs, whatever the kit chose.
+const OLD_CHECK_HEAD = `// Contract: \`node check-stock.mjs NAME\` exits 0 when the claim holds on 2000 invented records, 1 when it fails, and 2
+//   when there is no check of that name, so a misspelt name is never taken for a pass.
+// Invariant: the records come from a fixed seed, so a failure repeats.
+import { move, use, undoMove } from "./stock.mjs";
+`;
+const oldCheck = (d) => {
+  const f = join(d, "check-stock.mjs"), t = readFileSync(f, "utf8").replace(/\/\/ Contract:[\s\S]*?"stock\.mjs"\)\.href\);\n/, OLD_CHECK_HEAD);
+  writeFileSync(f, t);
+  assert.equal(createHash("sha256").update(t).digest("hex"), "223b8741955a59d003c5f7e2419c096a531534d49e802ff17ae20c8aa6693ee3", "the old check is rebuilt byte for byte");
+};
+const brokenCopy = (d) => writeFileSync(join(d, "stock-b.mjs"), readFileSync(join(d, "stock.mjs"), "utf8").replace("+ amount }", "+ amount + 1 }"));
+const twoWays = (d) => edit(E(d, "shop.move"), (e) => { delete e.code; e.implementations = [{ id: "a", files: ["stock.mjs"] }, { id: "b", files: ["stock-b.mjs"] }]; });
+const claim = (out, inv, impl) => new RegExp(`${inv.replace(".", "\\.")}${impl ? `, implementation ${impl}` : ""} \\[(\\w+)\\]`).exec(out)?.[1];
+
+test("a copy pointed at other code is not tested by a check that never loads that code", () => {
+  // Found 2026-12-29 at 4cde65c: shop.move copied as shop.move-b, pointed at a broken copy of stock.mjs, read "tested",
+  // because the check imports stock.mjs, the original.
+  const d = example(); oldCheck(d); brokenCopy(d);
+  edit(E(d, "shop.move"), (e) => { e.id = "shop.move-b"; e.code.files = ["stock-b.mjs"]; writeFileSync(join(d, "my-map/entries/shop.move-b.json"), JSON.stringify(e)); e.id = "shop.move"; e.code.files = ["stock.mjs"]; });
+  assert.match(kit(d, "check").out, /No faults\. 4 entries/);
+  const r = kit(d, "run", "shop.move-b", "--by", "tester");
+  assert.equal(r.code, 1); assert.match(r.out, /NOT SHOWN +shop\.move-b move-total\n +not shown to have used its code \(stock-b\.mjs\): it was seen not to load it/);
+  const out = kit(d, "show", "shop.move-b").out;
+  assert.equal(claim(out, "shop.total"), "unchecked"); assert.match(out, /move-total: not shown to have used it/);
+  assert.match(kit(d, "todo").out, /was not shown to use the implementation[\s\S]*shop\.move-b: preserved shop\.total/);
+  assert.equal(kit(d, "run", "shop.move", "--by", "tester").code, 0);
+  assert.equal(claim(kit(d, "show", "shop.move").out, "shop.total"), "tested");
+});
+
+test("implementations: the broken one fails, the original passes, and each claim names its implementation", () => {
+  const d = example(); brokenCopy(d); twoWays(d);
+  assert.match(kit(d, "check").out, /No faults/);
+  assert.equal(kit(d, "run", "shop.move", "--by", "tester").code, 1);
+  const out = kit(d, "show", "shop.move").out;
+  assert.equal(claim(out, "shop.total", "a"), "tested"); assert.equal(claim(out, "shop.total", "b"), "contradicted");
+  assert.equal(claim(out, "shop.not-below-zero", "b"), "tested");
+  assert.doesNotMatch(out, /shop\.total \[/);
+  // A chain reads the weakest implementation, and says which.
+  assert.match(kit(d, "chain", "shop.move", "--json").out, /contradicted/);
+  assert.match(kit(d, "todo").out, /Found wrong[^\n]*\n  shop\.move: preserved shop\.total, implementation b/);
+});
+
+test("the chosen implementation reaches the check, and a check that ignores it is not shown to have used it", () => {
+  const d = example(); brokenCopy(d); twoWays(d);
+  writeFileSync(join(d, "seen.mjs"), `import { writeFileSync } from "node:fs";\nwriteFileSync("seen-" + process.env.MAPKIT_IMPLEMENTATION, process.env.MAPKIT_FILES);\nawait import("./" + process.env.MAPKIT_FILES);\n`);
+  edit(E(d, "shop.move"), (e) => { e.checks = [{ id: "move-total", run: ["node", "seen.mjs"], files: ["seen.mjs"], shows: ["preserved:shop.total"] }]; });
+  assert.equal(kit(d, "run", "shop.move", "--by", "tester").code, 0);
+  assert.equal(readFileSync(join(d, "seen-a"), "utf8"), "stock.mjs"); assert.equal(readFileSync(join(d, "seen-b"), "utf8"), "stock-b.mjs");
+  oldCheck(d); edit(E(d, "shop.move"), (e) => { e.checks = [{ id: "move-total", run: ["node", "check-stock.mjs", "move-total"], files: ["check-stock.mjs"], shows: ["preserved:shop.total"] }]; });
+  const r = kit(d, "run", "shop.move", "--by", "tester");
+  assert.equal(r.code, 1); assert.match(r.out, /NOT SHOWN +shop\.move \(b\) move-total/);
+  const out = kit(d, "show", "shop.move").out;
+  assert.equal(claim(out, "shop.total", "a"), "tested"); assert.equal(claim(out, "shop.total", "b"), "unchecked");
+  // A program the kit cannot watch never makes a named implementation tested; for an unnamed one it counts as before.
+  edit(E(d, "shop.move"), (e) => { e.checks[0].run = ["sh", "-c", "exit 0"]; });
+  assert.equal(kit(d, "run", "shop.move", "--by", "tester").code, 1);
+  assert.match(kit(d, "run", "shop.move", "--by", "tester").out, /no Node program in it could be watched/);
+  assert.equal(claim(kit(d, "show", "shop.move").out, "shop.total", "a"), "unchecked");
+  edit(E(d, "shop.move"), (e) => { delete e.implementations; e.code = { files: ["stock.mjs"] }; });
+  assert.equal(kit(d, "run", "shop.move", "--by", "tester").code, 0);
+  assert.equal(claim(kit(d, "show", "shop.move").out, "shop.total"), "tested");
+});
+
+test("removing one implementation leaves the other's results alone", () => {
+  const d = example(); brokenCopy(d); twoWays(d);
+  kit(d, "run", "shop.move", "--by", "tester");
+  edit(E(d, "shop.move"), (e) => { e.implementations = e.implementations.filter((x) => x.id === "a"); });
+  let out = kit(d, "show", "shop.move").out;
+  assert.equal(claim(out, "shop.total", "a"), "tested"); assert.equal(claim(out, "shop.total", "b"), undefined);
+  edit(E(d, "shop.move"), (e) => { e.implementations.push({ id: "c", files: ["stock-b.mjs"] }); });
+  out = kit(d, "show", "shop.move").out;
+  assert.equal(claim(out, "shop.total", "a"), "tested"); assert.equal(claim(out, "shop.total", "c"), "unchecked");
+  writeFileSync(join(d, "stock-b.mjs"), readFileSync(join(d, "stock.mjs")));
+  assert.equal(claim(kit(d, "show", "shop.move").out, "shop.total", "a"), "tested");
+});
+
+test("a map and run record made by kit version 1 read the same", () => {
+  // Made with the kit at 4cde65c: run --by "example writer", then run shop.move --by tester, on the example.
+  const d = example(); oldCheck(d);
+  const at = "2026-12-30T04:20:00.000Z", fp = { "move-total": "fa5a6788ce3fd1ad680339ec", "move-not-below-zero": "a199315e712f3783c9a4669f", "move-once": "4ca1616ac69ac5c6486b8576", "move-id-not-reused": "9d4af94d7154e54f800671a4", "undo-total": "7be0472f58843040ae83e8e0", "undo-restores": "aa96d9bdcd4d06f7bcea5518", "use-not-below-zero": "186d58da96c1b243e51364a3" };
+  const rec = (entry, check, by) => ({ entry, check, result: "passed", by, at, fingerprint: fp[check], exit: 0 });
+  const moves = ["move-total", "move-not-below-zero", "move-once", "move-id-not-reused"];
+  writeFileSync(join(d, "my-map/runs.json"), JSON.stringify([...moves.map((c) => rec("shop.move", c, "example writer")), rec("shop.undo-move", "undo-total", "example writer"), rec("shop.undo-move", "undo-restores", "example writer"), rec("shop.use", "use-not-below-zero", "example writer"), ...moves.map((c) => rec("shop.move", c, "tester"))]));
+  assert.match(kit(d, "check").out, /No faults\. 3 entries, 0 things; claims: 5 tested, 4 unchecked\./);
+  const move = kit(d, "show", "shop.move").out;
+  for (const l of ["  output: The new record, with everything moved now in the second place; or a refusal, with the record unchanged. The same request sent again changes nothing, and its id used for another move is refused. [tested]",
+    "  preserved shop.total [tested] check move-total: passed by example writer, tester",
+    "  preserved shop.not-below-zero [tested] check move-not-below-zero: passed by example writer, tester",
+    "  broken shop.each-count [unchecked]"]) assert.ok(move.includes(l + "\n"), l);
+  assert.ok(kit(d, "show", "shop.undo-move").out.includes("  output shop.each-count [tested] check undo-restores: passed by example writer (nobody but the writer yet)\n"));
+  assert.equal(kit(d, "todo").out, `Has neither a check nor a source (4)
+  shop.move: broken shop.each-count
+  shop.undo-move: preserved shop.not-below-zero
+  shop.use: broken shop.total
+  shop.use: broken shop.each-count
+Passed, and only its writer has run it (3)
+  shop.undo-move undo-total (run by example writer)
+  shop.undo-move undo-restores (run by example writer)
+  shop.use use-not-below-zero (run by example writer)
+`);
+});
+
+const IMPL_MISTAKES = [
+  ["an implementation without files", (e) => { e.implementations = [{ id: "a", files: [] }]; }, /implementation a: files must name/],
+  ["two implementations with one id", (e) => { e.implementations = [{ id: "a", files: ["stock.mjs"] }, { id: "a", files: ["check-stock.mjs"] }]; }, /implementation a: defined twice/],
+  ["two implementations with the same files", (e) => { e.implementations = [{ id: "a", files: ["stock.mjs"] }, { id: "b", files: ["stock.mjs"] }]; }, /same files as a/],
+  ["an implementation id in capitals", (e) => { e.implementations = [{ id: "A", files: ["stock.mjs"] }]; }, /lowercase words/],
+  ["a missing implementation file", (e) => { e.implementations = [{ id: "a", files: ["gone.mjs"] }]; }, /no file gone\.mjs/],
+  ["code files beside implementations", (e) => { e.implementations = [{ id: "a", files: ["stock.mjs"] }]; e.code = { files: ["stock.mjs"] }; }, /put the files inside each implementation/],
+  ["implementations that are not a list", (e) => { e.implementations = { id: "a" }; }, /implementations is a list/],
+];
+for (const [what, spoil, says] of IMPL_MISTAKES) test(`check finds ${what}`, () => {
+  const d = example(); edit(E(d, "shop.move"), (e) => { delete e.code; spoil(e); });
+  const r = kit(d, "check"); assert.equal(r.code, 1); assert.match(r.out, says);
+});
+
+test("a pack names implementations by id and carries none of their files", () => {
+  const d = example(); brokenCopy(d); twoWays(d); kit(d, "run", "shop.move", "--by", "tester");
+  assert.equal(kit(d, "pack", "out.json", "--only", "shop.move").code, 0);
+  const t = readFileSync(join(d, "out.json"), "utf8"), p = JSON.parse(t);
+  for (const x of ["stock-b.mjs", "stock.mjs", "implementations"]) assert.ok(!t.includes(x), `the pack holds ${x}`);
+  assert.deepEqual(p.entries[0].claims.filter((c) => c.invariant === "shop.total").map((c) => [c.implementation, c.level]), [["b", "contradicted"], ["a", "tested"]]);
 });

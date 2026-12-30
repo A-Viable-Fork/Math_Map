@@ -171,6 +171,8 @@
 | `kit/example/stock.mjs` | the worked example's program: how many of a thing are kept in each place. |
 | `kit/kit.test.mjs` | the kit's tests, run on a built kit and library. |
 | `kit/mapkit.mjs` | a map of your own. |
+| `kit/watch-hooks.mjs` | the module hooks watch.mjs registers: they note each ES module a watched program loads. |
+| `kit/watch.mjs` | loaded by `run` into every Node program a check starts, to see which files that program loads as code. |
 | `mapfill/additions.js` | additions. |
 | `mapfill/alignment.js` | the reading ledger for misalignment leads (scripts/misalign.mjs). |
 | `mapfill/android.js` | the Android binding layer. |
@@ -1946,7 +1948,6 @@ Extracted from code and Markdown files outside any family: `imports` (a relative
 | `kit/engine/evidence.mjs` | names | `scripts/evidence.mjs` |
 | `kit/engine/formal.mjs` | names | `scripts/formal.mjs` |
 | `kit/engine/mathmap.mjs` | names | `scripts/mathmap.mjs` |
-| `kit/example/check-stock.mjs` | imports | `kit/example/stock.mjs` |
 | `kit/FORMAT.md` | names | `map.json` |
 | `kit/kit.test.mjs` | names | `map.json` |
 | `kit/kit.test.mjs` | names | `scripts/make-kit.mjs` |

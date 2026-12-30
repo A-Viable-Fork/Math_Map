@@ -63,6 +63,16 @@ It stays exactly as it was written. Each entry you add can say which thing and w
 
 Begin with the few operations where a mistake would cost the most. A map of ten true entries is worth more than a hundred plausible ones.
 
+## Two ways of keeping one promise
+
+When two pieces of code are meant to keep the same entry, name both on it, in place of `code`:
+
+```json
+"implementations": [{ "id": "a", "files": ["stock.mjs"] }, { "id": "b", "files": ["stock-b.mjs"] }]
+```
+
+`run` then runs each check once for each, telling it which in `MAPKIT_FILES`, and `show` gives every claim for each implementation by name. Make your checks test the file they are told about; the example's `check-stock.mjs` does. A run that was not seen to load the implementation it was given counts for nothing, so a check that always tests the original can never call a copy tested. FORMAT.md has the rest.
+
 ## How far to trust it
 
 Nobody types in how good a claim is. The tool works it out:

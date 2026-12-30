@@ -1,8 +1,10 @@
 // Role: the worked example's checks, one per claim of an entry.
 // Contract: `node check-stock.mjs NAME` exits 0 when the claim holds on 2000 invented records, 1 when it fails, and 2
-//   when there is no check of that name, so a misspelt name is never taken for a pass.
+//   when there is no check of that name, so a misspelt name is never taken for a pass. It tests the first file in
+//   MAPKIT_FILES, the implementation the kit chose, and stock.mjs when run by hand.
 // Invariant: the records come from a fixed seed, so a failure repeats.
-import { move, use, undoMove } from "./stock.mjs";
+import { pathToFileURL } from "node:url";
+const { move, use, undoMove } = await import(pathToFileURL(process.env.MAPKIT_FILES?.split("\n")[0] || "stock.mjs").href);
 
 let seed = 7;
 const pick = (n) => { seed = (seed * 48271) % 2147483647; return seed % n; };

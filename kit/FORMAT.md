@@ -9,7 +9,7 @@ my-map/
   entries/      one file per entry, or a file holding a list of them
   sources/      texts your entries quote, kept as they were
   things/       imported lists of things, kept as they were
-  runs.json     what each run of a check found; written by the tool
+  runs.json     what each run of a check found, for which implementation, and whether it was seen to load it; written by the tool
 ```
 
 `map.json` has `root`, the project folder relative to the map (`".."` unless you change it). Code and check files are named from there, and checks run there.
@@ -65,6 +65,12 @@ my-map/
 A condition an entry leaves unmentioned is dropped at that step, so write `keeps` where it matters. `given` on an establishes or keeps row lists predicates that must hold for the row to count.
 
 **checks** each have `run` (the program, then its arguments), `files` (the test's own files) and `shows` (the claims it tests, as `preserved:ID`, `broken:ID`, `output:ID`, or a sentence such as `input`). Exit 0 means the claim held and 1 that it failed. Exit 2 means the check could not be made, and counts for nothing. Any program works, in any language. `seconds` changes the limit of 120. Two traps: a test runner that finds no test often reports success, and a test that crashes counts as a failure.
+
+**implementations** list the ways the promise is kept, in place of `code`: `[{ "id": "a", "files": ["stock.mjs"] }, { "id": "b", "files": ["stock-b.mjs"] }]`. Every check then runs once for each implementation, and each claim's standing is kept for each one apart, naming it: `preserved shop.total, implementation b [contradicted]`. A chain carries the weakest implementation's standing, and its row says which. Removing an implementation leaves the others' results as they were. An entry without `implementations` keeps one unnamed implementation, its `code` files, and reads as before, old run records included.
+
+A check learns which implementation it is testing from two environment variables: `MAPKIT_IMPLEMENTATION`, the id (unset for an entry without `implementations`), and `MAPKIT_FILES`, the implementation's files, one per line, relative to the project folder, in the order the entry lists them. The example's `check-stock.mjs` imports the first. They are environment variables and not a last argument because an argument changes the command, and many test runners read an extra argument as a filter or a path: one that matches no test often reports success, the trap named above.
+
+`run` watches every Node program a check starts, through `watch.mjs`, and sees which files it loads as code. A run counts only when it loaded the implementation it was given: one of the files only that implementation names (or, if it has none of its own, any of its files), and no file only another implementation names. Any other run is shown as "not shown to have used it" and counts for nothing, pass or fail. A check that starts no Node program cannot be watched: for a named implementation that is also "not shown to have used it", so such a check never makes a claim tested; for an entry without `implementations` it counts as it always did. Reading a file as data is not loading it. Only the files a check loads are seen, so a check written in another language, or one that loads the implementation and tests a copy it never loads, is beyond what the watch can tell.
 
 **receipts** quote a text kept in `sources/`: `{ "field": "preserved", "invariant": "shop.total", "file": "manual.txt", "quote": "..." }`. Leave `invariant` out to support the whole sentence. The tool checks that the quote is there. Whether it says what the entry claims is your judgment.
 
